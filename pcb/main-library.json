@@ -1447,5 +1447,59 @@
       "Operating Temperature": "-40℃~+85℃",
       "Name": "={Manufacturer Part}"
     }
+  },
+  "C5563894": {
+    "uuid": "2f7121f46be1abd3",
+    "libraryUuid": "",
+    "name": "FTSH-107-01-L-DV-K-A",
+    "symbolName": "FTSH-107-01-L-DV-K-A",
+    "symbolUuid": "6c72a4d0e549e17f",
+    "symbol": {
+      "name": "FTSH-107-01-L-DV-K-A",
+      "uuid": "6c72a4d0e549e17f",
+      "libraryUuid": ""
+    },
+    "footprintUuid": "d5dcab7a5d040eeb",
+    "footprint": {
+      "name": "HDR-SMD_14P-P1.27_FTSH-107-01-L-DV-K-A",
+      "uuid": "d5dcab7a5d040eeb",
+      "libraryUuid": ""
+    },
+    "description": "Samtec STDC14 / 1.27 mm 2x7 vertical SMT, alignment pins",
+    "otherProperty": {
+      "LCSC Part Name": "2x7P 间距:1.27mm 方针 立贴",
+      "Supplier Part": "C5563894",
+      "Manufacturer": "SAMTEC",
+      "Manufacturer Part": "FTSH-107-01-L-DV-K-A",
+      "Supplier Footprint": "SMD,P=1.27mm",
+      "JLCPCB Part Class": "Extended Part",
+      "Datasheet": "https://item.szlcsc.com/datasheet/FTSH-107-01-L-DV-K-A/6482051.html",
+      "Supplier": "LCSC",
+      "Add into BOM": "yes",
+      "Convert to PCB": "yes",
+      "Symbol": "6c72a4d0e549e17f",
+      "Designator": "CN?",
+      "Footprint": "d5dcab7a5d040eeb",
+      "3D Model": "0bfd3f5a5a0d440ab496ecbbdf06de18",
+      "3D Model Title": "HDR-SMD_14P-P1.27_FTSH-107-01-L-DV-K-A",
+      "3D Model Transform": "349.9993,229.99954,0,0,0,0,0,0,-31.496",
+      "Pin Structure": "2x7P",
+      "Pitch": "1.27mm",
+      "Circluar Pins/Square Pins": "Square pin",
+      "Mounting Type": "Surface Mount,Vertical",
+      "Number of Rows": "2",
+      "Number of Pins": "14P",
+      "Current Rating": "3.4A",
+      "Length of Mating Pin": "3.05mm",
+      "Length of End Connection Pin": "-",
+      "Contact Material": "Phosphor bronze",
+      "Contact Plating": "Gold",
+      "Operating Temperature": "-55℃~+125℃",
+      "Color": "Black",
+      "Name": "={Manufacturer Part}",
+      "Description": "Pin Structure:2x7P Pitch:1.27mm Circluar Pins/Square Pins:Square pin Mounting Type:Surface Mount,Vertical Number of Rows:2 Number of Pins:14P Current Rating:3.4A Length of Mating Pin:3.05mm Length of End Connection Pin:- Contact Material:Phosphor bronze C",
+      "SymbolName": "{\"name\":\"FTSH-107-01-L-DV-K-A\",\"uuid\":\"6c72a4d0e549e17f\",\"source\":\"\"}",
+      "FootprintName": "{\"name\":\"HDR-SMD_14P-P1.27_FTSH-107-01-L-DV-K-A\",\"uuid\":\"d5dcab7a5d040eeb\",\"source\":\"\"}"
+    }
   }
 }

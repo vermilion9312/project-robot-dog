@@ -1,15 +1,15 @@
 {
   "component_count": 68,
   "planned_components": 68,
-  "unique_parts": 24,
-  "named_nets": 70,
-  "pins": 287,
+  "unique_parts": 25,
+  "named_nets": 73,
+  "pins": 296,
   "failures": [],
   "unnamed_nets": [],
   "bom_matches": true,
   "bom_delta": {},
   "erc_counts": {},
-  "planned_pins": 287,
-  "connected_pins": 252,
+  "planned_pins": 296,
+  "connected_pins": 259,
   "bom_missing": {}
 }

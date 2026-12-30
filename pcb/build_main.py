@@ -51,7 +51,8 @@ def header(ref,code,x,y,nets):
 # 1. Power and STM32 support.
 N('ROBOT DOG / MAIN BOARD',70,1110,24,True)
 N('01  POWER + MCU',70,1070,17,True)
-C('U1','C8734',900,820,{1:'MAIN_3V3',2:'STATUS_N',5:'OSC_IN',6:'OSC_OUT',7:'NRST',8:'GND',9:'VDDA',10:'FB_ADC',11:'VBAT_ADC',12:'CURRENT_ADC',18:'MUX_S0',19:'MUX_S1',20:'BOOT1',21:'MUX_S2',22:'MUX_S3',23:'GND',24:'MAIN_3V3',25:'MUX_EN_N',26:'SERVO_OE_N',27:'IMU_INT',28:'PWR_FAULT_N',30:'HEAD_UART_TX',31:'HEAD_UART_RX',34:'SWDIO',35:'GND',36:'MAIN_3V3',37:'SWCLK',42:'MAIN_I2C_SCL',43:'MAIN_I2C_SDA',44:'BOOT0',47:'GND',48:'MAIN_3V3'})
+C('U1','C8734',900,820,{1:'MAIN_3V3',2:'STATUS_N',5:'OSC_IN',6:'OSC_OUT',7:'NRST',8:'GND',9:'VDDA',10:'FB_ADC',11:'VBAT_ADC',
+    12:'USART2_TX',13:'USART2_RX',14:'CURRENT_ADC',18:'MUX_S0',19:'MUX_S1',20:'BOOT1',21:'MUX_S2',22:'MUX_S3',23:'GND',24:'MAIN_3V3',25:'MUX_EN_N',26:'SERVO_OE_N',27:'IMU_INT',28:'PWR_FAULT_N',30:'HEAD_UART_TX',31:'HEAD_UART_RX',34:'SWDIO',35:'GND',36:'MAIN_3V3',37:'SWCLK',39:'SWO',42:'MAIN_I2C_SCL',43:'MAIN_I2C_SDA',44:'BOOT0',47:'GND',48:'MAIN_3V3'})
 stubs('U1',exclude=(5,6),length=110)
 N('STM32F103C8T6 / 72 MHz / 3.3 V',765,1010,13,True)
 C('U2','C51118',260,1000,{1:'LOGIC_5V',2:'GND',3:'LDO_EN',5:'MAIN_3V3'})
@@ -178,7 +179,7 @@ N('Mux address: S3 S2 S1 S0 = binary channel index (0..11).',70,315,12)
 # 4. IMU and external harnesses.
 P=3
 N('04  IMU + EXTERNAL INTERFACES',70,1110,24,True)
-N('MPU6050 direct mounted / 3.3 V logic. Harness pin numbers follow the Molex 5267 footprint.',70,1070,13)
+N('MPU6050 / 3.3 V logic     J9, J10: Molex 5267     J11: STDC14 / 1.27 mm',70,1070,13)
 im={1:'GND',8:'MAIN_3V3',9:'GND',10:'IMU_REGOUT',11:'GND',12:'IMU_INT',13:'MAIN_3V3',18:'GND',20:'IMU_CPOUT',23:'MAIN_I2C_SCL',24:'MAIN_I2C_SDA',25:'GND'}
 C('U5','C24112',400,900,im);stubs('U5',exclude=(1,8,10,13,20,25),length=95);stub('U5',1,'GND',20)
 # EP may be on top; route using actual geometry.
@@ -203,14 +204,19 @@ header('J10','C185191',1400,670,{1:'LOGIC_5V',2:'GND',3:'VBAT_SENSE',4:'CURRENT_
 N('POWER BOARD / 5267-06A',1190,750,15,True)
 N('[SPEC] Pins 3/4: already scaled to 0..3.3 V.',1130,565,11)
 N('Pin 5: open-drain fault, active LOW. No raw VBAT.',1130,535,11)
-header('J11','C293436',1000,390,{1:'MAIN_3V3',2:'SWDIO',3:'GND',4:'SWCLK',5:'NRST'})
-N('SWD / 5267-05A (custom cable)',860,495,15,True)
-N('Pin 1 is target Vref. Do not power 3V3 from debugger.',860,290,11)
+# UM2910 Rev 5, table 4. Pin names match the zero-padded Samtec catalog pads.
+# Pin 11 is optional probe detection, unused on this standalone target.
+header('J11','C5563894',1040,390,{'03':'MAIN_3V3','04':'SWDIO','05':'GND','06':'SWCLK',
+    '07':'GND','08':'SWO','12':'NRST','13':'USART2_RX','14':'USART2_TX'})
+N('STDC14 / SWD + SWO + USART2',865,495,15,True)
+N('[SPEC] 3 = Vref only. Power the target separately.',865,300,11)
+N('8 = PB3 / SWO     13 = PA3 / RX     14 = PA2 / TX',865,275,11)
+N('1, 2, 9, 10, 11 = NC. UART directions at MCU.',865,250,11)
 for r,c,x,inputnet,out in [('R25','C20',240,'VBAT_SENSE','VBAT_ADC'),('R26','C21',610,'CURRENT_SENSE','CURRENT_ADC')]:
     C(r,'C21190',x,450,{1:inputnet,2:out});W(inputnet,pin(r,1),(x-125,450),label=True);W(out,pin(r,2),(x+170,450),label=True)
     cap(c,'C1588',x+100,380,out,top=450,bottom=325);F('GND',x+100,325)
-N('POWER TELEMETRY / ADC1_IN1 + ADC1_IN2',75,555,14,True)
-N('[TARGET] RC parts beside PA1/PA2. Validate source impedance and ADC settling.',75,250,11)
+N('POWER TELEMETRY / ADC1_IN1 + ADC1_IN4',75,555,14,True)
+N('[TARGET] R25/C20 at PA1, R26/C21 at PA4. Check ADC settling.',75,250,11)
 C('R27','C25804',1390,385,{1:'PWR_FAULT_N',2:'MAIN_3V3'},90)
 W('PWR_FAULT_N',pin('R27',1),(1390,325),label=True);W('MAIN_3V3',pin('R27',2),(1390,440));F('MAIN_3V3',1390,440)
 
@@ -239,7 +245,7 @@ def check_embedded_parts():
             dev = lib[c['code']]
             if bindings.get(c['ref']) != (dev['uuid'],dev['symbolUuid']):
                 raise SystemExit(f"{pg['name']} {c['ref']} needs the embedded {dev['name']} device. "
-                                 "Restore the v0.5 RobotDog_Main project with its schematic and PCB folders "
+                                 "Restore the v0.6 RobotDog_Main project with its schematic and PCB folders "
                                  "before --apply. Project-local devices cannot be added by catalog name.")
 
 if '--apply' in sys.argv:

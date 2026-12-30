@@ -37,7 +37,9 @@
         "9": "VDDA",
         "10": "FB_ADC",
         "11": "VBAT_ADC",
-        "12": "CURRENT_ADC",
+        "12": "USART2_TX",
+        "13": "USART2_RX",
+        "14": "CURRENT_ADC",
         "18": "MUX_S0",
         "19": "MUX_S1",
         "20": "BOOT1",
@@ -55,6 +57,7 @@
         "35": "GND",
         "36": "MAIN_3V3",
         "37": "SWCLK",
+        "39": "SWO",
         "42": "MAIN_I2C_SCL",
         "43": "MAIN_I2C_SDA",
         "44": "BOOT0",
@@ -941,17 +944,21 @@
     },
     {
       "ref": "J11",
-      "code": "C293436",
+      "code": "C5563894",
       "page": 3,
-      "x": 1000,
+      "x": 1040,
       "y": 390,
       "rotation": 0,
       "nets": {
-        "1": "MAIN_3V3",
-        "2": "SWDIO",
-        "3": "GND",
-        "4": "SWCLK",
-        "5": "NRST"
+        "03": "MAIN_3V3",
+        "04": "SWDIO",
+        "05": "GND",
+        "06": "SWCLK",
+        "07": "GND",
+        "08": "SWO",
+        "12": "NRST",
+        "13": "USART2_RX",
+        "14": "USART2_TX"
       },
       "dnp": false
     },
@@ -1101,13 +1108,35 @@
     },
     {
       "page": 0,
-      "net": "CURRENT_ADC",
+      "net": "USART2_TX",
       "label": true,
       "line": [
         815,
         825,
         705,
         825
+      ]
+    },
+    {
+      "page": 0,
+      "net": "USART2_RX",
+      "label": true,
+      "line": [
+        815,
+        815,
+        705,
+        815
+      ]
+    },
+    {
+      "page": 0,
+      "net": "CURRENT_ADC",
+      "label": true,
+      "line": [
+        815,
+        805,
+        705,
+        805
       ]
     },
     {
@@ -1295,6 +1324,17 @@
         825,
         1095,
         825
+      ]
+    },
+    {
+      "page": 0,
+      "net": "SWO",
+      "label": true,
+      "line": [
+        985,
+        845,
+        1095,
+        845
       ]
     },
     {
@@ -3606,9 +3646,9 @@
       "net": "MAIN_3V3",
       "label": true,
       "line": [
-        980,
+        1010,
         410,
-        865,
+        895,
         410
       ]
     },
@@ -3617,9 +3657,31 @@
       "net": "SWDIO",
       "label": true,
       "line": [
-        980,
+        1070,
+        410,
+        1185,
+        410
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1010,
         400,
-        865,
+        895,
+        400
+      ]
+    },
+    {
+      "page": 3,
+      "net": "SWCLK",
+      "label": true,
+      "line": [
+        1070,
+        400,
+        1185,
         400
       ]
     },
@@ -3628,21 +3690,21 @@
       "net": "GND",
       "label": true,
       "line": [
-        980,
+        1010,
         390,
-        865,
+        895,
         390
       ]
     },
     {
       "page": 3,
-      "net": "SWCLK",
+      "net": "SWO",
       "label": true,
       "line": [
-        980,
-        380,
-        865,
-        380
+        1070,
+        390,
+        1185,
+        390
       ]
     },
     {
@@ -3650,10 +3712,32 @@
       "net": "NRST",
       "label": true,
       "line": [
-        980,
+        1070,
         370,
-        865,
+        1185,
         370
+      ]
+    },
+    {
+      "page": 3,
+      "net": "USART2_RX",
+      "label": true,
+      "line": [
+        1010,
+        360,
+        895,
+        360
+      ]
+    },
+    {
+      "page": 3,
+      "net": "USART2_TX",
+      "label": true,
+      "line": [
+        1070,
+        360,
+        1185,
+        360
       ]
     },
     {
@@ -4361,7 +4445,7 @@
     },
     {
       "page": 3,
-      "text": "MPU6050 direct mounted / 3.3 V logic. Harness pin numbers follow the Molex 5267 footprint.",
+      "text": "MPU6050 / 3.3 V logic     J9, J10: Molex 5267     J11: STDC14 / 1.27 mm",
       "x": 70,
       "y": 1070,
       "size": 13,
@@ -4449,23 +4533,39 @@
     },
     {
       "page": 3,
-      "text": "SWD / 5267-05A (custom cable)",
-      "x": 860,
+      "text": "STDC14 / SWD + SWO + USART2",
+      "x": 865,
       "y": 495,
       "size": 15,
       "bold": true
     },
     {
       "page": 3,
-      "text": "Pin 1 is target Vref. Do not power 3V3 from debugger.",
-      "x": 860,
-      "y": 290,
+      "text": "[SPEC] 3 = Vref only. Power the target separately.",
+      "x": 865,
+      "y": 300,
       "size": 11,
       "bold": false
     },
     {
       "page": 3,
-      "text": "POWER TELEMETRY / ADC1_IN1 + ADC1_IN2",
+      "text": "8 = PB3 / SWO     13 = PA3 / RX     14 = PA2 / TX",
+      "x": 865,
+      "y": 275,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "1, 2, 9, 10, 11 = NC. UART directions at MCU.",
+      "x": 865,
+      "y": 250,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "POWER TELEMETRY / ADC1_IN1 + ADC1_IN4",
       "x": 75,
       "y": 555,
       "size": 14,
@@ -4473,7 +4573,7 @@
     },
     {
       "page": 3,
-      "text": "[TARGET] RC parts beside PA1/PA2. Validate source impedance and ADC settling.",
+      "text": "[TARGET] R25/C20 at PA1, R26/C21 at PA4. Check ADC settling.",
       "x": 75,
       "y": 250,
       "size": 11,

@@ -40,6 +40,29 @@ script=re.search(r'<script>(.*?)</script>',text,re.S)[1]
 (ROOT/'automation').mkdir(exist_ok=True)
 (ROOT/'automation/review-script.js').write_text(script,encoding='utf8')
 pcb=ROOT/'RobotDog_Main/pcb/PCB1.epcb2'
+previous=ROOT/'old/v0.5-Molex'
+protected=read(previous/'native-source-sha256.json')
+for path in ['RobotDog_Main/pcb/PCB1.epcb2','RobotDog_Main/panel/Panel1.epan2','RobotDog_Main/sch/Main/Main.ecfg']:
+    if hashlib.sha256((ROOT/path).read_bytes()).hexdigest()!=protected[path]:
+        raise SystemExit(f'Unexpected change in protected file {path} during schematic-only revision.')
+# Independently constrain the actual v0.5 -> v0.6 delta, including NC positions.
+import csv
+def hookup(file):
+    with file.open(encoding='utf-8-sig', newline='') as f:
+        return {(r['reference'],int(r['pin'])):r['net'] for r in csv.DictReader(f)}
+before=hookup(previous/'main-pin-net.csv')
+target={k:v for k,v in before.items() if k[0]!='J11'}
+for pin,net in [(12,'USART2_TX'),(13,'USART2_RX'),(14,'CURRENT_ADC'),(39,'SWO')]:
+    target['U1',pin]=net
+for pin,net in enumerate(['','','MAIN_3V3','SWDIO','GND','SWCLK','GND','SWO','','','','NRST','USART2_RX','USART2_TX'],1):
+    target['J11',pin]=net
+if target!=hookup(ROOT/'exports/main-pin-net.csv'):
+    raise SystemExit('Pin changes outside the approved J11 / U1 mapping.')
+if read(previous/'native-erc.json')!=[]:
+    raise SystemExit('Check the baseline ERC.')
+other_parts=lambda obj:{c['ref']:c for c in obj['components'] if c['ref']!='J11'}
+if other_parts(read(previous/'actual-connectivity.json'))!=other_parts(read(actual)):
+    raise SystemExit('Unexpected BOM change outside J11.')
 # Exporting images checks their presence only. A visual PASS is recorded after review.
 visual_status='PASS' if '--visual-reviewed' in sys.argv else 'REVIEW_REQUIRED'
 sheets=[]
@@ -56,22 +79,27 @@ if not crops:
     raise SystemExit('Run build_review.py to generate schematic detail images.')
 audit=dict(
     schema='schematic-visual-audit-v1', status=visual_status,
-    source_type='Native EasyEDA Pro schematic, v0.5 Molex 5267 connector revision',
+    source_type='Native EasyEDA Pro schematic v0.6, STDC14 with SWO and USART2, PA4 current sense',
     adapter='EasyEDA Pro CLI and eprj3. Native JLCEDA netlist normalized to schematic-connectivity-v1.',
     authoritative_sources=['pcb/RobotDog_Main/RobotDog_Main.eprj3','pcb/RobotDog_Main/sch/Main/*.esch2'],
-    baseline_connectivity='pcb/exports/expected-connectivity.json',
+    baseline_connectivity='pcb/old/v0.5-Molex/actual-connectivity.json',
+    expected_connectivity='pcb/exports/expected-connectivity.json',
+    approved_changes='J11 and MCU pins 12, 13, 14 and 39 only. All other pin assignments and parts match v0.5.',
     final_connectivity='pcb/exports/actual-connectivity.json', connectivity_result=result['status'],
-    erc_or_lint=dict(after=f"Native strict ERC passed with zero issues. Verified {report['component_count']} components, "
+    erc_or_lint=dict(before='v0.5 native strict ERC passed with zero issues.',after=f"Native strict ERC passed with zero issues. Verified {report['component_count']} components, "
                            f"{report['named_nets']} nets and all {report['pins']} pins."),
-    protected_artifacts_unchanged=None,
+    protected_artifacts_unchanged=True,
     protected_artifacts_evidence=dict(path='pcb/RobotDog_Main/pcb/PCB1.epcb2',
         sha256=hashlib.sha256(pcb.read_bytes()).hexdigest(),
-        evidence='The PCB is included in the connector revision. This digest identifies the current file.'),
+        evidence='Hash matches the archived v0.5 PCB. No PCB sync or routing changes.'),
     sheets=sheets, dense_crops=crops,
-    remaining_limitations=['Confirm harness fit, pin 1 and enclosure clearance on the assembled board.',
+    remaining_limitations=['PCB and manufacturing exports are still v0.5. Re-layout and verify before fabrication.',
+        'Confirm harness fit, pin 1 and enclosure clearance on the assembled board.',
         'Measure ADC settling, 3.3 V servo input recognition, HSE load capacitance and LDO temperature.'],
     final_snapshot='pcb/main-board.html')
 (ROOT/'exports/schematic-visual-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2),encoding='utf8')
+(ROOT/'.pcba-workflow').mkdir(exist_ok=True)
+(ROOT/'.pcba-workflow/schematic-visual-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2),encoding='utf8')
 hashes={p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT/'RobotDog_Main').rglob('*') if p.is_file()}
 (ROOT/'exports/native-source-sha256.json').write_text(json.dumps(hashes,indent=2),encoding='utf8')
 print('HTML local links verified; visual audit saved; native source hashes saved.')

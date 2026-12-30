@@ -1,21 +1,31 @@
 {
+  "project": "8e942073b9aee4d75f6ca84c88457a003957fd0c5b3fe38f199330c27578c13c",
   "sync": {
     "ok": true,
     "timeout": false,
-    "startTime": 1798613106967,
-    "endTime": 1798613107104
-  },
-  "erc": [],
-  "png": {
-    "name": "RobotDog_Main.zip",
-    "size": 4700711,
-    "saved": true
+    "startTime": 1798617979179,
+    "endTime": 1798617979787
   },
   "persist": {
     "ok": true,
     "value": {
-      "waitedMs": 0,
+      "waitedMs": 1,
       "pendingDocs": []
     }
+  },
+  "png": {
+    "size": 4633456,
+    "name": "RobotDog_Main.zip",
+    "saved": true
+  },
+  "pdf": {
+    "size": 365277,
+    "name": "RobotDog_Main.pdf",
+    "saved": true
+  },
+  "svg": {
+    "size": 844323,
+    "name": "RobotDog_Main.zip",
+    "saved": true
   }
 }

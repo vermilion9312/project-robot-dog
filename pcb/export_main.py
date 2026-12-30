@@ -12,7 +12,7 @@ if '--add-notes' in sys.argv and not (ROOT/'automation'/'notes-created.json').ex
             raise SystemExit(f"{pg['name']} already has schematic notes. Export without --add-notes.")
     code='''const m=DATA;const out=[];for(let p=0;p<m.pages.length;p++){
     const tab=await eda.dmt_EditorControl.openDocument(m.pages[p].uuid);if(!await eda.dmt_EditorControl.activateDocument(tab))throw Error('Activation failed');if(!await eda.dmt_EditorControl.waitForDocumentReady(tab,15000))throw Error('Page unavailable');
-    await eda.dmt_Schematic.modifySchematicPageTitleBlock(true,{'Company':{showTitle:false,showValue:false,value:'RobotDog'},'Version':{showTitle:false,showValue:false,value:'v0.5'},'Page Size':{showTitle:false,showValue:false,value:'A3'},'Size':{showTitle:false,showValue:false,value:'A3'},'Width':{showTitle:false,showValue:false,value:1654},'Height':{showTitle:false,showValue:false,value:1169}});
+    await eda.dmt_Schematic.modifySchematicPageTitleBlock(true,{'Company':{showTitle:false,showValue:false,value:'RobotDog'},'Version':{showTitle:false,showValue:false,value:'v0.6'},'Page Size':{showTitle:false,showValue:false,value:'A3'},'Size':{showTitle:false,showValue:false,value:'A3'},'Width':{showTitle:false,showValue:false,value:1654},'Height':{showTitle:false,showValue:false,value:1169}});
     for(const n of m.notes.filter(n=>n.page===p)){const t=await eda.sch_SourcePrimitiveText.add({projectId:m.project,schematicName:'Main',pageName:m.pages[p].name,x:n.x,y:n.y,text:n.text});if(!t.ok)throw Error(JSON.stringify(t));out.push(t.value);}
     if(!await eda.sch_Document.save())throw Error('Save failed');}
     return out;'''.replace('DATA',json.dumps(m))
