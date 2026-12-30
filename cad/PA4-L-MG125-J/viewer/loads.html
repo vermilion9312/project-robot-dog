@@ -1,0 +1,42 @@
+<aside id="dynamics" aria-label="전신 토크 분석">
+ <div class="dynTop"><b>모터 토크 여유</b><button id="massDetails"><span id="massEstimate"></span> <span aria-hidden="true">ⓘ</span></button></div>
+ <div id="scope" class="dynKind"></div>
+ <div id="contactMode" role="group" aria-label="하중 위치와 표시할 최대 토크">
+  <button data-contact="center" title="발바닥 중앙에서 지지">중앙</button>
+  <button data-contact="edge" title="모서리 하중에서 12축 중 최대 토크">모서리</button>
+  <button data-contact="concentrated" title="모서리에서 평형을 유지하는 모든 지면 반력 분배 중 최대 토크">극단 편중</button>
+  <select id="edgeAxis" aria-label="모서리 집중 축">
+    <option value="" disabled hidden>축별</option>
+    <option value="roll">모서리 벌림</option><option value="hip">모서리 허벅지</option><option value="knee">모서리 크랭크</option>
+    <option value="max-roll">편중 벌림</option><option value="max-hip">편중 허벅지</option><option value="max-knee">편중 크랭크</option>
+  </select>
+ </div>
+ <div id="dynamicNotice" hidden>접지한 발에 무게를 균등 배분한 추정값입니다. 자립 보행과 착지 충격은 검증하지 않았습니다.</div>
+ <div id="reserve">
+  <div class="dynLabel"><span id="peakLabel">최대 부하 기준</span><span id="worstTag"></span></div>
+  <div class="dynFocus"><strong id="worstMargin">—</strong> <span id="worstBalance"></span></div>
+  <div class="dynLabel dynPeak"><span id="peakSeries"></span><span id="peakTarget"></span></div>
+  <div id="traceArea"><svg viewBox="0 0 280 58" preserveAspectRatio="none" role="img" aria-label="자세별 최대 필요 토크와 설계 기준">
+    <path id="traceFill"/><path id="traceInk"/><line x1="0" x2="280" id="traceGoal" stroke-dasharray="3 3"/>
+    <line y1="1" y2="57" id="traceCursor"/><circle id="traceDot" r="3"/>
+  </svg></div>
+  <div class="dynLabel"><span id="worstPart"></span><button id="jumpWorst" title="최대 토크가 발생한 자세로 이동">최대 자세 ↗</button></div>
+ </div>
+ <div id="liveLoads">
+  <div class="dynLabel"><b id="liveLabel">현재 최대</b><span id="liveValue"></span></div>
+  <div class="dynLabel"><span id="livePart"></span><span id="liveLeft"></span></div>
+  <div id="axisMatrix"></div>
+  <button id="edgeDirections" title="모서리 접촉점 표시 전환" aria-pressed="false"></button><div id="supportStats"></div><button id="springLive" title="감속기와 스프링 분석"></button>
+ </div>
+ <div><div id="priorMargin" aria-label="클릭하여 각 축의 최대 부하 자세 확인"></div><div id="limitNote"></div></div>
+ <div class="dynBottom"><button id="openDetails">현재 12축</button><button id="openCompare">동작 비교</button><button id="openBalance">감속·보조</button></div>
+</aside>
+<dialog id="loadDialog" aria-labelledby="analysisTitle">
+ <div class="dynDialogHead">
+  <h2 id="analysisTitle">전신 하중 분석</h2><button id="dismissAnalysis" aria-label="분석 닫기">×</button>
+ </div>
+ <div class="dynModes" role="group" aria-label="분석 선택">
+   <button data-sheet="now">현재 12축</button><button data-sheet="compare">동작 비교</button><button data-sheet="balance">감속·보조</button><button data-sheet="mass">중량과 기준</button>
+ </div>
+ <div id="loadSheet"></div>
+</dialog>

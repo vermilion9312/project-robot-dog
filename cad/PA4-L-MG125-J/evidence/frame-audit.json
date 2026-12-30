@@ -1,0 +1,33 @@
+{
+ "pairs": 387,
+ "count": 198,
+ "hits": [],
+ "issues": [],
+ "split": [],
+ "dimensions_mm": [
+  405.1,
+  224.0,
+  86.3
+ ],
+ "features": 1244,
+ "sketches": 239,
+ "battery_removal": {
+  "lift_mm": 50.0,
+  "excluded": [
+   "BAT_",
+   "B_Hatch",
+   "F16_",
+   "F17_"
+  ],
+  "aperture_gap_mm": 1.1,
+  "blocking_volumes_mm3": {}
+ },
+ "inserts": 24,
+ "direct_taps": 20,
+ "sha256": {
+  "frame.sc": "5c2de20bd5b1a9f5be044899b426e87e7a0e65d72567e246e0292fc685f78a75",
+  "evidence/frame-inspect.json": "2bb40bef9ba431964417c0f5018f675307a4537680907c6157a52ede4252380b",
+  "evidence/frame.json": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
+  "evidence/frame-meta.json": "541a46f38e3ea23c0d24a30171fbaaed0aea371f2e06023adfcac1040f7ce365"
+ }
+}

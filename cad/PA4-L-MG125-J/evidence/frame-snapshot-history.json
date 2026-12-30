@@ -1,0 +1,30 @@
+{
+ "sources": [
+  {
+   "section": 0,
+   "source_digest": "f0ab5b7a07d673a0a9029441c1b2a3d5b8a2bed1307a562804b8ea2b1fa63ae8",
+   "count": 37
+  },
+  {
+   "section": 1,
+   "source_digest": "e42f1c663c6bb290b915fa7dd5334901257b34bbc2b7f379a1df5ee53259802a",
+   "count": 36
+  },
+  {
+   "section": 2,
+   "source_digest": "46057a4a8f059007cd7bfa06e907d6136e4de2d74ed6243d875e36e382aac14f",
+   "count": 37
+  },
+  {
+   "section": 3,
+   "source_digest": "c8f111e7bd21bd54ed2e39de3b9d1e28d69863ade8bdc0ccf44988dbcf15cc91",
+   "count": 44
+  },
+  {
+   "section": 4,
+   "source_digest": "e2e621b95f4914d0b9f0f26cbf1cfe4b9539e306b9673f41ac2cdd1663ee8144",
+   "count": 44
+  }
+ ],
+ "snapshot": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e"
+}

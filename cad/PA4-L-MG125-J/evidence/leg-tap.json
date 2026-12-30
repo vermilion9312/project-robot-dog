@@ -1,0 +1,1296 @@
+[
+ {
+  "key": "MountL1",
+  "part": "P01_Dock",
+  "p": [
+   -48,
+   -37,
+   -23.4
+  ],
+  "s": [
+   0,
+   0,
+   1
+  ],
+  "length": 8,
+  "grip": 2.1,
+  "depth": 9.9,
+  "through": true,
+  "kind": "insert",
+  "metric": "M3",
+  "drill": 4.0,
+  "cut_mm": 9.9,
+  "socket_depth": 6.0,
+  "engagement": 5.0,
+  "pitch": 0.5,
+  "pilot_diameter": 4.0,
+  "penetration": 5.9,
+  "bottom_margin": null,
+  "insert_id": "I_MountL1"
+ },
+ {
+  "key": "MountL2",
+  "part": "P01_Dock",
+  "p": [
+   -48,
+   -18,
+   -23.4
+  ],
+  "s": [
+   0,
+   0,
+   1
+  ],
+  "length": 8,
+  "grip": 2.1,
+  "depth": 9.9,
+  "through": true,
+  "kind": "insert",
+  "metric": "M3",
+  "drill": 4.0,
+  "cut_mm": 9.9,
+  "socket_depth": 6.0,
+  "engagement": 5.0,
+  "pitch": 0.5,
+  "pilot_diameter": 4.0,
+  "penetration": 5.9,
+  "bottom_margin": null,
+  "insert_id": "I_MountL2"
+ },
+ {
+  "key": "MountR1",
+  "part": "P01_Dock",
+  "p": [
+   34,
+   -37,
+   -23.4
+  ],
+  "s": [
+   0,
+   0,
+   1
+  ],
+  "length": 8,
+  "grip": 2.1,
+  "depth": 9.9,
+  "through": true,
+  "kind": "insert",
+  "metric": "M3",
+  "drill": 4.0,
+  "cut_mm": 9.9,
+  "socket_depth": 6.0,
+  "engagement": 5.0,
+  "pitch": 0.5,
+  "pilot_diameter": 4.0,
+  "penetration": 5.9,
+  "bottom_margin": null,
+  "insert_id": "I_MountR1"
+ },
+ {
+  "key": "MountR2",
+  "part": "P01_Dock",
+  "p": [
+   34,
+   -18,
+   -23.4
+  ],
+  "s": [
+   0,
+   0,
+   1
+  ],
+  "length": 8,
+  "grip": 2.1,
+  "depth": 9.9,
+  "through": true,
+  "kind": "insert",
+  "metric": "M3",
+  "drill": 4.0,
+  "cut_mm": 9.9,
+  "socket_depth": 6.0,
+  "engagement": 5.0,
+  "pitch": 0.5,
+  "pilot_diameter": 4.0,
+  "penetration": 5.9,
+  "bottom_margin": null,
+  "insert_id": "I_MountR2"
+ },
+ {
+  "key": "Flank1",
+  "part": "P03_Flank",
+  "p": [
+   62.5,
+   -37.4,
+   -19.65
+  ],
+  "s": [
+   0,
+   0,
+   1
+  ],
+  "length": 8,
+  "grip": 1.69,
+  "depth": 7.15,
+  "through": false,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.15,
+  "socket_depth": null,
+  "engagement": 6.3100000000000005,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 6.31,
+  "bottom_margin": 0.84
+ },
+ {
+  "key": "Flank2",
+  "part": "P03_Flank",
+  "p": [
+   62.5,
+   -18.2,
+   -19.65
+  ],
+  "s": [
+   0,
+   0,
+   1
+  ],
+  "length": 8,
+  "grip": 1.69,
+  "depth": 7.15,
+  "through": false,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.15,
+  "socket_depth": null,
+  "engagement": 6.3100000000000005,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 6.31,
+  "bottom_margin": 0.84
+ },
+ {
+  "key": "RDPivot",
+  "part": "P03_Flank",
+  "p": [
+   68.5,
+   -72.0,
+   0.0
+  ],
+  "s": [
+   -1,
+   0,
+   0
+  ],
+  "length": 14,
+  "grip": 7.0,
+  "depth": 7.65,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.65,
+  "socket_depth": null,
+  "engagement": 7.0,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 7.0,
+  "bottom_margin": null
+ },
+ {
+  "key": "RSPivot",
+  "part": "P01_Dock",
+  "p": [
+   -60.5,
+   -72.0,
+   0.0
+  ],
+  "s": [
+   1,
+   0,
+   0
+  ],
+  "length": 14,
+  "grip": 7.0,
+  "depth": 7.65,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.65,
+  "socket_depth": null,
+  "engagement": 7.0,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 7.0,
+  "bottom_margin": null
+ },
+ {
+  "key": "RTie",
+  "part": "P01_Dock",
+  "p": [
+   -60.5,
+   -14,
+   -12
+  ],
+  "s": [
+   1,
+   0,
+   0
+  ],
+  "length": 20,
+  "grip": 14.0,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 6.0,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 6.0,
+  "bottom_margin": null
+ },
+ {
+  "key": "REar1",
+  "part": "P01_Dock",
+  "p": [
+   50.9,
+   -32.8,
+   -14.150000000000002
+  ],
+  "s": [
+   -1,
+   0,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "REar2",
+  "part": "P01_Dock",
+  "p": [
+   50.9,
+   -22.8,
+   -14.150000000000002
+  ],
+  "s": [
+   -1,
+   0,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "REar3",
+  "part": "P01_Dock",
+  "p": [
+   50.9,
+   -32.8,
+   35.05
+  ],
+  "s": [
+   -1,
+   0,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "REar4",
+  "part": "P01_Dock",
+  "p": [
+   50.9,
+   -22.8,
+   35.05
+  ],
+  "s": [
+   -1,
+   0,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "HEar1",
+  "part": "P02_Cradle",
+  "p": [
+   -22.5,
+   -70.5,
+   39.738083163847975
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "HEar2",
+  "part": "P02_Cradle",
+  "p": [
+   -12.5,
+   -70.5,
+   39.738083163847975
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "HEar3",
+  "part": "P02_Cradle",
+  "p": [
+   -22.5,
+   -70.5,
+   -9.461916836152028
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "HEar4",
+  "part": "P02_Cradle",
+  "p": [
+   -12.5,
+   -70.5,
+   -9.461916836152028
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "KEar1",
+  "part": "P02_Cradle",
+  "p": [
+   12.5,
+   -70.5,
+   39.738083163847975
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "KEar2",
+  "part": "P02_Cradle",
+  "p": [
+   22.5,
+   -70.5,
+   39.738083163847975
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "KEar3",
+  "part": "P02_Cradle",
+  "p": [
+   12.5,
+   -70.5,
+   -9.461916836152028
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "KEar4",
+  "part": "P02_Cradle",
+  "p": [
+   22.5,
+   -70.5,
+   -9.461916836152028
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 7.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "Roof1",
+  "part": "P02_Cradle",
+  "p": [
+   -34,
+   -69.05,
+   48.87
+  ],
+  "s": [
+   0,
+   0,
+   -1
+  ],
+  "length": 8,
+  "grip": 2.15,
+  "depth": 7.15,
+  "through": false,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.15,
+  "socket_depth": null,
+  "engagement": 5.85,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.85,
+  "bottom_margin": 1.3
+ },
+ {
+  "key": "Roof2",
+  "part": "P02_Cradle",
+  "p": [
+   48,
+   -69.05,
+   48.87
+  ],
+  "s": [
+   0,
+   0,
+   -1
+  ],
+  "length": 8,
+  "grip": 2.15,
+  "depth": 7.15,
+  "through": false,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.15,
+  "socket_depth": null,
+  "engagement": 5.85,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.85,
+  "bottom_margin": 1.3
+ },
+ {
+  "key": "RS1",
+  "part": "P02_Cradle",
+  "p": [
+   -61,
+   -87.0,
+   -9
+  ],
+  "s": [
+   1,
+   0,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 8.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "RS2",
+  "part": "P02_Cradle",
+  "p": [
+   -61,
+   -87.0,
+   9
+  ],
+  "s": [
+   1,
+   0,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 8.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "RD1",
+  "part": "P02_Cradle",
+  "p": [
+   69,
+   -71.7,
+   -14.0
+  ],
+  "s": [
+   -1,
+   0,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 8.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 12.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "RD2",
+  "part": "P02_Cradle",
+  "p": [
+   69,
+   -87.0,
+   9
+  ],
+  "s": [
+   -1,
+   0,
+   0
+  ],
+  "length": 8,
+  "grip": 2.6,
+  "depth": 8.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.5,
+  "socket_depth": null,
+  "engagement": 5.4,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.4,
+  "bottom_margin": null
+ },
+ {
+  "key": "HPivot",
+  "part": "P02_Cradle",
+  "p": [
+   0,
+   -87.6,
+   0
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 16,
+  "grip": 9.2,
+  "depth": 8.35,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.35,
+  "socket_depth": null,
+  "engagement": 6.800000000000001,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 6.8,
+  "bottom_margin": null
+ },
+ {
+  "key": "KPivot",
+  "part": "P02_Cradle",
+  "p": [
+   43,
+   -87.6,
+   0
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 16,
+  "grip": 9.2,
+  "depth": 8.35,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.35,
+  "socket_depth": null,
+  "engagement": 6.800000000000001,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 6.8,
+  "bottom_margin": null
+ },
+ {
+  "key": "HDisc1",
+  "part": "G_HSector",
+  "p": [
+   8.2,
+   -96.6,
+   0
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 20,
+  "grip": 12.5,
+  "depth": 8.74,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.74,
+  "socket_depth": null,
+  "engagement": 7.5,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 7.5,
+  "bottom_margin": null
+ },
+ {
+  "key": "HDisc2",
+  "part": "G_HSector",
+  "p": [
+   0,
+   -96.6,
+   8.2
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 20,
+  "grip": 12.5,
+  "depth": 8.74,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.74,
+  "socket_depth": null,
+  "engagement": 7.5,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 7.5,
+  "bottom_margin": null
+ },
+ {
+  "key": "HDisc3",
+  "part": "G_HSector",
+  "p": [
+   -8.2,
+   -96.6,
+   0
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 20,
+  "grip": 12.5,
+  "depth": 8.74,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.74,
+  "socket_depth": null,
+  "engagement": 7.5,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 7.5,
+  "bottom_margin": null
+ },
+ {
+  "key": "HDisc4",
+  "part": "G_HSector",
+  "p": [
+   0,
+   -96.6,
+   -8.2
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 20,
+  "grip": 12.5,
+  "depth": 8.74,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.74,
+  "socket_depth": null,
+  "engagement": 7.5,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 7.5,
+  "bottom_margin": null
+ },
+ {
+  "key": "HTie",
+  "part": "G_HSector",
+  "p": [
+   -24,
+   -88.1,
+   -45
+  ],
+  "s": [
+   0,
+   -1,
+   0
+  ],
+  "length": 16,
+  "grip": 8.1,
+  "depth": 8.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.5,
+  "socket_depth": null,
+  "engagement": 7.9,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 7.9,
+  "bottom_margin": null
+ },
+ {
+  "key": "KDisc1",
+  "part": "G_KSector",
+  "p": [
+   50.101408311032394,
+   -96.6,
+   4.099999999999999
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 14,
+  "grip": 6.0,
+  "depth": 8.74,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.74,
+  "socket_depth": null,
+  "engagement": 8.0,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 8.0,
+  "bottom_margin": null
+ },
+ {
+  "key": "KDisc2",
+  "part": "G_KSector",
+  "p": [
+   38.900000000000006,
+   -96.6,
+   7.1014083110323964
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 14,
+  "grip": 6.0,
+  "depth": 8.74,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.74,
+  "socket_depth": null,
+  "engagement": 8.0,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 8.0,
+  "bottom_margin": null
+ },
+ {
+  "key": "KDisc3",
+  "part": "G_KSector",
+  "p": [
+   35.898591688967606,
+   -96.6,
+   -4.1000000000000005
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 14,
+  "grip": 6.0,
+  "depth": 8.74,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.74,
+  "socket_depth": null,
+  "engagement": 8.0,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 8.0,
+  "bottom_margin": null
+ },
+ {
+  "key": "KDisc4",
+  "part": "G_KSector",
+  "p": [
+   47.1,
+   -96.6,
+   -7.101408311032396
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 14,
+  "grip": 6.0,
+  "depth": 8.74,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.74,
+  "socket_depth": null,
+  "engagement": 8.0,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 8.0,
+  "bottom_margin": null
+ },
+ {
+  "key": "KTie",
+  "part": "G_KSector",
+  "p": [
+   57.5,
+   -88.1,
+   -15
+  ],
+  "s": [
+   0,
+   -1,
+   0
+  ],
+  "length": 16,
+  "grip": 8.1,
+  "depth": 8.5,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.5,
+  "socket_depth": null,
+  "engagement": 7.9,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 7.9,
+  "bottom_margin": null
+ },
+ {
+  "key": "RLever",
+  "part": "P04_Idler",
+  "p": [
+   -68.45,
+   -72,
+   -22
+  ],
+  "s": [
+   1,
+   0,
+   0
+  ],
+  "length": 14,
+  "grip": 6.05,
+  "depth": 7.45,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 7.45,
+  "socket_depth": null,
+  "engagement": 7.45,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 7.95,
+  "bottom_margin": null
+ },
+ {
+  "key": "NAxle",
+  "part": "P05_Thigh",
+  "p": [
+   -57,
+   -118.6,
+   -99
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 16,
+  "grip": 6.7,
+  "depth": 10.0,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 10.0,
+  "socket_depth": null,
+  "engagement": 9.3,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 9.3,
+  "bottom_margin": null
+ },
+ {
+  "key": "AAxle",
+  "part": "P15_Crank",
+  "p": [
+   43,
+   -108.1,
+   17
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 16,
+  "grip": 7,
+  "depth": 9.6,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 9.6,
+  "socket_depth": null,
+  "engagement": 9,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 9,
+  "bottom_margin": null
+ },
+ {
+  "key": "UAxle",
+  "part": "P07_Rocker",
+  "p": [
+   -27,
+   -127.1,
+   20
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 16,
+  "grip": 7,
+  "depth": 12.0,
+  "through": false,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 12.0,
+  "socket_depth": null,
+  "engagement": 9,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 9,
+  "bottom_margin": 3.0
+ },
+ {
+  "key": "BAxle",
+  "part": "P07_Rocker",
+  "p": [
+   17,
+   -108.1,
+   26
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 14,
+  "grip": 7,
+  "depth": 8.0,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.0,
+  "socket_depth": null,
+  "engagement": 7,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 7,
+  "bottom_margin": null
+ },
+ {
+  "key": "LAxle",
+  "part": "P06_Shin",
+  "p": [
+   -78,
+   -127.1,
+   -76.33275663033837
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 14,
+  "grip": 7,
+  "depth": 8.0,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.0,
+  "socket_depth": null,
+  "engagement": 5.0,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 7,
+  "bottom_margin": null,
+  "lead_clearance": 2.0,
+  "thread_stock": 6.0
+ },
+ {
+  "key": "Toe",
+  "part": "P06_Shin",
+  "p": [
+   52.47692307692307,
+   -127.1,
+   -147.6846153846154
+  ],
+  "s": [
+   0,
+   1,
+   0
+  ],
+  "length": 8,
+  "grip": 2.8,
+  "depth": 8,
+  "through": true,
+  "kind": "tap",
+  "metric": "M3",
+  "drill": 2.5,
+  "cut_mm": 8.0,
+  "socket_depth": null,
+  "engagement": 5.2,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "penetration": 5.2,
+  "bottom_margin": null
+ }
+]

@@ -1,0 +1,53 @@
+{
+ "scope": "J four legs in neutral. 75 mm upward motion of PCB and chips plus screw insertion enveloped within Ø5.90 cylinder through z=92. Upper body removed.",
+ "pairs": 36,
+ "checks": 46,
+ "hits": [],
+ "minimums": {
+  "FR_board": {
+   "leg": "P01_Dock",
+   "probe": "PCB_Head",
+   "gap_mm": 3.7696257162967157
+  },
+  "FR_hardware": {
+   "leg": "P01_Dock",
+   "probe": "B_PCBHead1",
+   "gap_mm": 6.0
+  },
+  "RR_board": {
+   "leg": "B_RPin2",
+   "probe": "PCB_Main",
+   "gap_mm": 2.249999999999986
+  },
+  "RR_hardware": {
+   "leg": "P01_Dock",
+   "probe": "B_PCBPower1",
+   "gap_mm": 6.0
+  },
+  "FL_board": {
+   "leg": "P01_Dock",
+   "probe": "PCB_Head",
+   "gap_mm": 3.769625716296715
+  },
+  "FL_hardware": {
+   "leg": "P01_Dock",
+   "probe": "B_PCBHead2",
+   "gap_mm": 6.0
+  },
+  "RL_board": {
+   "leg": "B_RPin2",
+   "probe": "PCB_Main",
+   "gap_mm": 2.249999999999986
+  },
+  "RL_hardware": {
+   "leg": "P01_Dock",
+   "probe": "B_PCBPower2",
+   "gap_mm": 6.0
+  }
+ },
+ "sha256": {
+  "frame.json": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
+  "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
+  "frame-access.json": "55eee3064c585ff5d2414f81ba245740eb4e7090e9cf089556e0fe4f7232439e"
+ }
+}

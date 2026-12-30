@@ -1,0 +1,476 @@
+{
+  "source_sha256": {
+    "C": "78bbd4fdf64403865c74d649d75740fc155a37dd33dd7c1001d556bc9bcaa407",
+    "J": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767"
+  },
+  "input": "PA4-L-MG125-{C,J}/evidence/leg.json",
+  "method": "Neutral right-leg CAD display triangles. Cuts normal to the XZ chord at stated fractions, spanning Y. Signed boundary moments include voids and ribs. Imin and Imax are centroidal principal second moments of area. Width is transverse in XZ. Depth is the Y extent.",
+  "band": "121 equally spaced sections over 35 to 65% of the chord, inclusive. Each property in band_min_by_property is minimized independently, unlike the paired ratios. All ratios are dimensionless.",
+  "limits": "Separate P05 and P06 shells only. No inlays, hardware, material properties, toolpaths, supports, stress concentration, loading, buckling, fatigue or layer effects. Display meshes approximate curved CAD. Minima refer to sampled cuts only.",
+  "parts": {
+    "P05_Thigh": {
+      "axis_XZ_mm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -57.0,
+          -99.0
+        ]
+      ],
+      "sections_by_fraction": {
+        "0.35": {
+          "C": {
+            "width_mm": 33.04151,
+            "depth_mm": 4.5,
+            "area_mm2": 50.98431,
+            "Imin_mm4": 81.2407,
+            "Imax_mm4": 7124.68369
+          },
+          "J": {
+            "width_mm": 37.10279,
+            "depth_mm": 4.9,
+            "area_mm2": 59.98659,
+            "Imin_mm4": 94.15516,
+            "Imax_mm4": 9800.40574
+          },
+          "J_over_C": {
+            "width_mm": 1.12291,
+            "depth_mm": 1.08889,
+            "area_mm2": 1.17657,
+            "Imin_mm4": 1.15897,
+            "Imax_mm4": 1.37556
+          }
+        },
+        "0.4": {
+          "C": {
+            "width_mm": 34.10391,
+            "depth_mm": 4.5,
+            "area_mm2": 44.16523,
+            "Imin_mm4": 54.72021,
+            "Imax_mm4": 5960.10542
+          },
+          "J": {
+            "width_mm": 38.26021,
+            "depth_mm": 4.9,
+            "area_mm2": 61.92608,
+            "Imin_mm4": 97.35057,
+            "Imax_mm4": 10772.14126
+          },
+          "J_over_C": {
+            "width_mm": 1.12187,
+            "depth_mm": 1.08889,
+            "area_mm2": 1.40215,
+            "Imin_mm4": 1.77906,
+            "Imax_mm4": 1.80737
+          }
+        },
+        "0.45": {
+          "C": {
+            "width_mm": 34.69545,
+            "depth_mm": 4.5,
+            "area_mm2": 46.18014,
+            "Imin_mm4": 60.17004,
+            "Imax_mm4": 6567.03142
+          },
+          "J": {
+            "width_mm": 38.8287,
+            "depth_mm": 4.9,
+            "area_mm2": 63.95718,
+            "Imin_mm4": 103.14268,
+            "Imax_mm4": 11550.17795
+          },
+          "J_over_C": {
+            "width_mm": 1.11913,
+            "depth_mm": 1.08889,
+            "area_mm2": 1.38495,
+            "Imin_mm4": 1.71419,
+            "Imax_mm4": 1.75881
+          }
+        },
+        "0.5": {
+          "C": {
+            "width_mm": 34.47969,
+            "depth_mm": 4.5,
+            "area_mm2": 47.35434,
+            "Imin_mm4": 65.45585,
+            "Imax_mm4": 6811.20538
+          },
+          "J": {
+            "width_mm": 38.58717,
+            "depth_mm": 4.9,
+            "area_mm2": 188.36045,
+            "Imin_mm4": 374.93358,
+            "Imax_mm4": 23201.78671
+          },
+          "J_over_C": {
+            "width_mm": 1.11913,
+            "depth_mm": 1.08889,
+            "area_mm2": 3.97768,
+            "Imin_mm4": 5.72804,
+            "Imax_mm4": 3.40641
+          }
+        },
+        "0.55": {
+          "C": {
+            "width_mm": 33.48827,
+            "depth_mm": 4.5,
+            "area_mm2": 45.44833,
+            "Imin_mm4": 61.59972,
+            "Imax_mm4": 6113.72749
+          },
+          "J": {
+            "width_mm": 37.55169,
+            "depth_mm": 4.9,
+            "area_mm2": 62.70785,
+            "Imin_mm4": 103.74658,
+            "Imax_mm4": 10700.88475
+          },
+          "J_over_C": {
+            "width_mm": 1.12134,
+            "depth_mm": 1.08889,
+            "area_mm2": 1.37976,
+            "Imin_mm4": 1.68421,
+            "Imax_mm4": 1.7503
+          }
+        },
+        "0.6": {
+          "C": {
+            "width_mm": 31.877,
+            "depth_mm": 4.5,
+            "area_mm2": 42.66567,
+            "Imin_mm4": 56.61456,
+            "Imax_mm4": 5153.52719
+          },
+          "J": {
+            "width_mm": 35.81838,
+            "depth_mm": 4.9,
+            "area_mm2": 59.46756,
+            "Imin_mm4": 97.68303,
+            "Imax_mm4": 9202.49367
+          },
+          "J_over_C": {
+            "width_mm": 1.12364,
+            "depth_mm": 1.08889,
+            "area_mm2": 1.3938,
+            "Imin_mm4": 1.7254,
+            "Imax_mm4": 1.78567
+          }
+        },
+        "0.65": {
+          "C": {
+            "width_mm": 29.92043,
+            "depth_mm": 4.5,
+            "area_mm2": 39.67523,
+            "Imin_mm4": 51.90713,
+            "Imax_mm4": 4195.29302
+          },
+          "J": {
+            "width_mm": 33.59778,
+            "depth_mm": 4.9,
+            "area_mm2": 55.35319,
+            "Imin_mm4": 90.01656,
+            "Imax_mm4": 7503.01482
+          },
+          "J_over_C": {
+            "width_mm": 1.1229,
+            "depth_mm": 1.08889,
+            "area_mm2": 1.39516,
+            "Imin_mm4": 1.73418,
+            "Imax_mm4": 1.78844
+          }
+        }
+      },
+      "band_mean": {
+        "C": {
+          "width_mm": 33.38221,
+          "depth_mm": 4.5,
+          "area_mm2": 48.98415,
+          "Imin_mm4": 66.89944,
+          "Imax_mm4": 6261.96966
+        },
+        "J": {
+          "width_mm": 37.4336,
+          "depth_mm": 4.9,
+          "area_mm2": 70.07369,
+          "Imin_mm4": 118.48952,
+          "Imax_mm4": 11241.36171
+        },
+        "J_over_C": {
+          "width_mm": 1.12136,
+          "depth_mm": 1.08889,
+          "area_mm2": 1.43054,
+          "Imin_mm4": 1.77116,
+          "Imax_mm4": 1.79518
+        }
+      },
+      "band_min_by_property": {
+        "C": {
+          "width_mm": 29.92043,
+          "depth_mm": 4.5,
+          "area_mm2": 39.67523,
+          "Imin_mm4": 51.43363,
+          "Imax_mm4": 4195.29302
+        },
+        "J": {
+          "width_mm": 33.59778,
+          "depth_mm": 4.9,
+          "area_mm2": 55.35319,
+          "Imin_mm4": 90.01656,
+          "Imax_mm4": 7503.01482
+        },
+        "J_over_C": {
+          "width_mm": 1.1229,
+          "depth_mm": 1.08889,
+          "area_mm2": 1.39516,
+          "Imin_mm4": 1.75015,
+          "Imax_mm4": 1.78844
+        }
+      },
+      "minimum_I_station": {
+        "C": 0.385,
+        "J": 0.65
+      },
+      "minimum_paired_J_over_C_ratio": {
+        "width_mm": 1.11871,
+        "depth_mm": 1.08889,
+        "area_mm2": 0.40414,
+        "Imin_mm4": 0.37644,
+        "Imax_mm4": 0.73136
+      }
+    },
+    "P06_Shin": {
+      "axis_XZ_mm": [
+        [
+          -57.0,
+          -99.0
+        ],
+        [
+          50.0,
+          -155.0
+        ]
+      ],
+      "sections_by_fraction": {
+        "0.35": {
+          "C": {
+            "width_mm": 30.07276,
+            "depth_mm": 3.55,
+            "area_mm2": 37.363,
+            "Imin_mm4": 26.71989,
+            "Imax_mm4": 3731.42689
+          },
+          "J": {
+            "width_mm": 34.03628,
+            "depth_mm": 4.0,
+            "area_mm2": 69.23522,
+            "Imin_mm4": 84.67743,
+            "Imax_mm4": 8631.82576
+          },
+          "J_over_C": {
+            "width_mm": 1.1318,
+            "depth_mm": 1.12676,
+            "area_mm2": 1.85304,
+            "Imin_mm4": 3.16908,
+            "Imax_mm4": 2.31328
+          }
+        },
+        "0.4": {
+          "C": {
+            "width_mm": 31.16647,
+            "depth_mm": 3.55,
+            "area_mm2": 48.05423,
+            "Imin_mm4": 44.34197,
+            "Imax_mm4": 5305.61024
+          },
+          "J": {
+            "width_mm": 34.92271,
+            "depth_mm": 4.0,
+            "area_mm2": 54.50954,
+            "Imin_mm4": 53.93594,
+            "Imax_mm4": 7571.79622
+          },
+          "J_over_C": {
+            "width_mm": 1.12052,
+            "depth_mm": 1.12676,
+            "area_mm2": 1.13433,
+            "Imin_mm4": 1.21636,
+            "Imax_mm4": 1.42713
+          }
+        },
+        "0.45": {
+          "C": {
+            "width_mm": 31.87545,
+            "depth_mm": 3.55,
+            "area_mm2": 49.93004,
+            "Imin_mm4": 49.43989,
+            "Imax_mm4": 4847.62883
+          },
+          "J": {
+            "width_mm": 35.39915,
+            "depth_mm": 4.0,
+            "area_mm2": 68.25214,
+            "Imin_mm4": 81.77921,
+            "Imax_mm4": 9551.27361
+          },
+          "J_over_C": {
+            "width_mm": 1.11055,
+            "depth_mm": 1.12676,
+            "area_mm2": 1.36696,
+            "Imin_mm4": 1.65411,
+            "Imax_mm4": 1.9703
+          }
+        },
+        "0.5": {
+          "C": {
+            "width_mm": 32.15784,
+            "depth_mm": 3.55,
+            "area_mm2": 49.82652,
+            "Imin_mm4": 48.73663,
+            "Imax_mm4": 6290.9045
+          },
+          "J": {
+            "width_mm": 35.48734,
+            "depth_mm": 4.0,
+            "area_mm2": 69.96567,
+            "Imin_mm4": 89.36731,
+            "Imax_mm4": 8126.68157
+          },
+          "J_over_C": {
+            "width_mm": 1.10354,
+            "depth_mm": 1.12676,
+            "area_mm2": 1.40419,
+            "Imin_mm4": 1.83368,
+            "Imax_mm4": 1.29181
+          }
+        },
+        "0.55": {
+          "C": {
+            "width_mm": 32.07741,
+            "depth_mm": 3.55,
+            "area_mm2": 40.71669,
+            "Imin_mm4": 27.03239,
+            "Imax_mm4": 4398.46607
+          },
+          "J": {
+            "width_mm": 35.24488,
+            "depth_mm": 4.0,
+            "area_mm2": 70.45519,
+            "Imin_mm4": 90.46337,
+            "Imax_mm4": 10110.97379
+          },
+          "J_over_C": {
+            "width_mm": 1.09874,
+            "depth_mm": 1.12676,
+            "area_mm2": 1.73038,
+            "Imin_mm4": 3.34648,
+            "Imax_mm4": 2.29875
+          }
+        },
+        "0.6": {
+          "C": {
+            "width_mm": 31.7468,
+            "depth_mm": 3.55,
+            "area_mm2": 38.48009,
+            "Imin_mm4": 20.35582,
+            "Imax_mm4": 3808.96763
+          },
+          "J": {
+            "width_mm": 34.7519,
+            "depth_mm": 4.0,
+            "area_mm2": 52.1655,
+            "Imin_mm4": 42.88148,
+            "Imax_mm4": 6611.5104
+          },
+          "J_over_C": {
+            "width_mm": 1.09466,
+            "depth_mm": 1.12676,
+            "area_mm2": 1.35565,
+            "Imin_mm4": 2.1066,
+            "Imax_mm4": 1.73577
+          }
+        },
+        "0.65": {
+          "C": {
+            "width_mm": 31.22482,
+            "depth_mm": 3.55,
+            "area_mm2": 47.73559,
+            "Imin_mm4": 32.29937,
+            "Imax_mm4": 4092.0772
+          },
+          "J": {
+            "width_mm": 34.08093,
+            "depth_mm": 4.0,
+            "area_mm2": 64.71216,
+            "Imin_mm4": 64.83178,
+            "Imax_mm4": 6971.31689
+          },
+          "J_over_C": {
+            "width_mm": 1.09147,
+            "depth_mm": 1.12676,
+            "area_mm2": 1.35564,
+            "Imin_mm4": 2.00722,
+            "Imax_mm4": 1.70361
+          }
+        }
+      },
+      "band_mean": {
+        "C": {
+          "width_mm": 31.62726,
+          "depth_mm": 3.55,
+          "area_mm2": 43.53307,
+          "Imin_mm4": 34.19366,
+          "Imax_mm4": 4554.27983
+        },
+        "J": {
+          "width_mm": 34.99476,
+          "depth_mm": 4.0,
+          "area_mm2": 61.40406,
+          "Imin_mm4": 67.86974,
+          "Imax_mm4": 8016.30845
+        },
+        "J_over_C": {
+          "width_mm": 1.10647,
+          "depth_mm": 1.12676,
+          "area_mm2": 1.41052,
+          "Imin_mm4": 1.98486,
+          "Imax_mm4": 1.76017
+        }
+      },
+      "band_min_by_property": {
+        "C": {
+          "width_mm": 30.07276,
+          "depth_mm": 3.55,
+          "area_mm2": 37.3418,
+          "Imin_mm4": 17.69265,
+          "Imax_mm4": 3567.77341
+        },
+        "J": {
+          "width_mm": 34.03628,
+          "depth_mm": 4.0,
+          "area_mm2": 50.92129,
+          "Imin_mm4": 39.73591,
+          "Imax_mm4": 6264.77229
+        },
+        "J_over_C": {
+          "width_mm": 1.1318,
+          "depth_mm": 1.12676,
+          "area_mm2": 1.36365,
+          "Imin_mm4": 2.2459,
+          "Imax_mm4": 1.75593
+        }
+      },
+      "minimum_I_station": {
+        "C": 0.6225,
+        "J": 0.6200000000000001
+      },
+      "minimum_paired_J_over_C_ratio": {
+        "width_mm": 1.09147,
+        "depth_mm": 1.12676,
+        "area_mm2": 1.0814,
+        "Imin_mm4": 1.13859,
+        "Imax_mm4": 1.23106
+      }
+    }
+  }
+}

@@ -1,0 +1,2441 @@
+{
+ "scope": "Isolated SolidCraft pilot parts. Front is the screw entry. Back only for through taps. Insert checks use a straight approach gauge and stepped bore. No installed assembly, heat tool, torque, shrinkage, chip pocket, fixture or cable model.",
+ "assumptions": {
+  "wrench_swept_radius_mm": 55.0,
+  "tip_to_wrench_projection_mm": 40.0,
+  "minimum_wrench_clearance_mm": 1.0,
+  "shank_envelope_diameter_mm": {
+   "3": 4.0
+  },
+  "entry_probe_length_mm": 85.0,
+  "lead_pitches_through": 4,
+  "lead_pitches_blind": 1.25,
+  "pilot_probe_radius_relief_mm": 0.05,
+  "front_short": "Thread only to screw engagement plus 1.25 pitches of lead when a full 4-pitch through pass touches material at the outlet."
+ },
+ "preferred_max_wrench_clearance_projection_mm": 29.5,
+ "through_count": 37,
+ "sha256": {
+  "leg-pilot.json": "2f0dbc9162f2e47237be24f7f5b1aaff4fea00880f13aeab16cf98128aff1e82",
+  "leg-tap.json": "e0664ae5a980ba26b020d4d487a43c0871258ccc9beb320717abea5d8b5ed150"
+ },
+ "counts": {
+  "M3": 46
+ },
+ "count": 42,
+ "insert_count": 4,
+ "sockets": [
+  {
+   "key": "MountL1",
+   "part": "P01_Dock",
+   "kind": "insert",
+   "metric": "M3",
+   "through": true,
+   "socket_diameter_mm": 4.0,
+   "socket_depth_mm": 6.0,
+   "tip_relief_mm": 3.4,
+   "approach_diameter_mm": 4.3,
+   "approach_length_mm": 30.0,
+   "gauge_error_mm3": {
+    "approach": 0.0,
+    "socket": 0.0,
+    "relief": 0.0,
+    "stock": 0.0,
+    "shoulder": 0.0,
+    "far_end": 0.0
+   },
+   "accessible": true,
+   "face": [
+    -48.0,
+    -37.0,
+    -23.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "key": "MountL2",
+   "part": "P01_Dock",
+   "kind": "insert",
+   "metric": "M3",
+   "through": true,
+   "socket_diameter_mm": 4.0,
+   "socket_depth_mm": 6.0,
+   "tip_relief_mm": 3.4,
+   "approach_diameter_mm": 4.3,
+   "approach_length_mm": 30.0,
+   "gauge_error_mm3": {
+    "approach": 0.0,
+    "socket": 0.0,
+    "relief": 0.0,
+    "stock": 0.0,
+    "shoulder": 0.0,
+    "far_end": 0.0
+   },
+   "accessible": true,
+   "face": [
+    -48.0,
+    -18.0,
+    -23.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "key": "MountR1",
+   "part": "P01_Dock",
+   "kind": "insert",
+   "metric": "M3",
+   "through": true,
+   "socket_diameter_mm": 4.0,
+   "socket_depth_mm": 6.0,
+   "tip_relief_mm": 3.4,
+   "approach_diameter_mm": 4.3,
+   "approach_length_mm": 30.0,
+   "gauge_error_mm3": {
+    "approach": 0.0,
+    "socket": 0.0,
+    "relief": 0.0,
+    "stock": 0.0,
+    "shoulder": 0.0,
+    "far_end": 0.0
+   },
+   "accessible": true,
+   "face": [
+    34.0,
+    -37.0,
+    -23.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "key": "MountR2",
+   "part": "P01_Dock",
+   "kind": "insert",
+   "metric": "M3",
+   "through": true,
+   "socket_diameter_mm": 4.0,
+   "socket_depth_mm": 6.0,
+   "tip_relief_mm": 3.4,
+   "approach_diameter_mm": 4.3,
+   "approach_length_mm": 30.0,
+   "gauge_error_mm3": {
+    "approach": 0.0,
+    "socket": 0.0,
+    "relief": 0.0,
+    "stock": 0.0,
+    "shoulder": 0.0,
+    "far_end": 0.0
+   },
+   "accessible": true,
+   "face": [
+    34.0,
+    -18.0,
+    -23.4
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  }
+ ],
+ "prefer_back": [
+  "HEar1",
+  "HEar2",
+  "HEar3",
+  "HEar4",
+  "KEar1",
+  "KEar2",
+  "KEar3",
+  "KEar4",
+  "BAxle"
+ ],
+ "short_lead_through": [
+  "RTie"
+ ],
+ "obstructions": [],
+ "records": [
+  {
+   "key": "Flank1",
+   "part": "P03_Flank",
+   "kind": "tap",
+   "metric": "M3",
+   "through": false,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     62.5,
+     -37.4,
+     -19.65
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 0.625,
+    "penetration_with_lead_mm": 6.935,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": 0.215,
+    "wrench_clearance_projection_mm": 8.0,
+    "accessible": true
+   },
+   "back": null,
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "Flank2",
+   "part": "P03_Flank",
+   "kind": "tap",
+   "metric": "M3",
+   "through": false,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     62.5,
+     -18.2,
+     -19.65
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 0.625,
+    "penetration_with_lead_mm": 6.935,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": 0.215,
+    "wrench_clearance_projection_mm": 8.0,
+    "accessible": true
+   },
+   "back": null,
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "RDPivot",
+   "part": "P03_Flank",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     68.5,
+     -72.0,
+     0.0
+    ],
+    "axis": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.65,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.7,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     60.85,
+     -72.0,
+     0.0
+    ],
+    "axis": [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.65,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 14.9,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "RSPivot",
+   "part": "P01_Dock",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -60.5,
+     -72.0,
+     0.0
+    ],
+    "axis": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.65,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.7,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -52.85,
+     -72.0,
+     0.0
+    ],
+    "axis": [
+     -1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.65,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 133.4,
+    "accessible": false
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "RTie",
+   "part": "P01_Dock",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -60.5,
+     -14.0,
+     -12.0
+    ],
+    "axis": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0347543,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": [
+     7.51,
+     7.55
+    ],
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.5,
+    "accessible": false
+   },
+   "back": {
+    "face": [
+     -53.0,
+     -14.0,
+     -12.0
+    ],
+    "axis": [
+     -1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 3.8349212,
+    "nominal_thread_obstruction_mm3": 0.0173781,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 133.4,
+    "accessible": false
+   },
+   "front_short": {
+    "face": [
+     -60.5,
+     -14.0,
+     -12.0
+    ],
+    "axis": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 0.625,
+    "penetration_with_lead_mm": 6.625,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": 0.875,
+    "wrench_clearance_projection_mm": 7.7,
+    "accessible": true
+   },
+   "preferred": "front_short"
+  },
+  {
+   "key": "REar1",
+   "part": "P01_Dock",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     50.9,
+     -32.8,
+     -14.150000000000002
+    ],
+    "axis": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 29.5,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     43.4,
+     -32.8,
+     -14.150000000000002
+    ],
+    "axis": [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 28.7692959,
+    "nominal_thread_obstruction_mm3": 16.8889451,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 114.4,
+    "accessible": false
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "REar2",
+   "part": "P01_Dock",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     50.9,
+     -22.8,
+     -14.150000000000002
+    ],
+    "axis": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 29.5,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     43.4,
+     -22.8,
+     -14.150000000000002
+    ],
+    "axis": [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 17.6929702,
+    "nominal_thread_obstruction_mm3": 8.8194961,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 114.4,
+    "accessible": false
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "REar3",
+   "part": "P01_Dock",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     50.9,
+     -32.8,
+     35.05
+    ],
+    "axis": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 29.5,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     43.4,
+     -32.8,
+     35.05
+    ],
+    "axis": [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 114.4,
+    "accessible": false
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "REar4",
+   "part": "P01_Dock",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     50.9,
+     -22.8,
+     35.05
+    ],
+    "axis": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 29.5,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     43.4,
+     -22.8,
+     35.05
+    ],
+    "axis": [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 114.4,
+    "accessible": false
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "HEar1",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -22.5,
+     -70.5,
+     39.738083163847975
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 31.4,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -22.5,
+     -63.0,
+     39.738083163847975
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.5,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "back"
+  },
+  {
+   "key": "HEar2",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -12.5,
+     -70.5,
+     39.738083163847975
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 31.4,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -12.5,
+     -63.0,
+     39.738083163847975
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.5,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "back"
+  },
+  {
+   "key": "HEar3",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -22.5,
+     -70.5,
+     -9.461916836152028
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 31.4,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -22.5,
+     -63.0,
+     -9.461916836152028
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.5,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "back"
+  },
+  {
+   "key": "HEar4",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -12.5,
+     -70.5,
+     -9.461916836152028
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 31.4,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -12.5,
+     -63.0,
+     -9.461916836152028
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.5,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "back"
+  },
+  {
+   "key": "KEar1",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     12.5,
+     -70.5,
+     39.738083163847975
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 27.6,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     12.5,
+     -63.0,
+     39.738083163847975
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.5,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "back"
+  },
+  {
+   "key": "KEar2",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     22.5,
+     -70.5,
+     39.738083163847975
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 31.4,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     22.5,
+     -63.0,
+     39.738083163847975
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.5,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "back"
+  },
+  {
+   "key": "KEar3",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     12.5,
+     -70.5,
+     -9.461916836152028
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 31.4,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     12.5,
+     -63.0,
+     -9.461916836152028
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.5,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "back"
+  },
+  {
+   "key": "KEar4",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     22.5,
+     -70.5,
+     -9.461916836152028
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 31.4,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     22.5,
+     -63.0,
+     -9.461916836152028
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.5,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "back"
+  },
+  {
+   "key": "Roof1",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": false,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -34.0,
+     -69.05,
+     48.87
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 0.625,
+    "penetration_with_lead_mm": 6.475,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": 0.675,
+    "wrench_clearance_projection_mm": 7.5,
+    "accessible": true
+   },
+   "back": null,
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "Roof2",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": false,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     48.0,
+     -69.05,
+     48.87
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 0.625,
+    "penetration_with_lead_mm": 6.475,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": 0.675,
+    "wrench_clearance_projection_mm": 7.5,
+    "accessible": true
+   },
+   "back": null,
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "RS1",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -61.0,
+     -87.0,
+     -9.0
+    ],
+    "axis": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.5,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -52.5,
+     -87.0,
+     -9.0
+    ],
+    "axis": [
+     -1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 133.0,
+    "accessible": false
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "RS2",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -61.0,
+     -87.0,
+     9.0
+    ],
+    "axis": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.5,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -52.5,
+     -87.0,
+     9.0
+    ],
+    "axis": [
+     -1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 133.0,
+    "accessible": false
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "RD1",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     69.0,
+     -71.7,
+     -14.0
+    ],
+    "axis": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 14.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 15.5,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     56.5,
+     -71.7,
+     -14.0
+    ],
+    "axis": [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 6.5214014,
+    "nominal_thread_obstruction_mm3": 0.0316594,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 14.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 133.0,
+    "accessible": false
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "RD2",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     69.0,
+     -87.0,
+     9.0
+    ],
+    "axis": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.5,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     60.5,
+     -87.0,
+     9.0
+    ],
+    "axis": [
+     1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 133.0,
+    "accessible": false
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "HPivot",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     0.0,
+     -87.6,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.35,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 15.2,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     0.0,
+     -79.25,
+     0.0
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.35,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 27.6,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "KPivot",
+   "part": "P02_Cradle",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     43.0,
+     -87.6,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.35,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 15.2,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     43.0,
+     -79.25,
+     0.0
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.35,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 27.6,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "HDisc1",
+   "part": "G_HSector",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     8.2,
+     -96.6,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 12.8,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     8.2,
+     -87.86,
+     0.0
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "HDisc2",
+   "part": "G_HSector",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     0.0,
+     -96.6,
+     8.2
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 12.8,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     0.0,
+     -87.86,
+     8.2
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "HDisc3",
+   "part": "G_HSector",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -8.2,
+     -96.6,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 12.8,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -8.2,
+     -87.86,
+     0.0
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "HDisc4",
+   "part": "G_HSector",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     0.0,
+     -96.6,
+     -8.2
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 12.8,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     0.0,
+     -87.86,
+     -8.2
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "HTie",
+   "part": "G_HSector",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -24.0,
+     -88.1,
+     -45.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -24.0,
+     -96.6,
+     -45.0
+    ],
+    "axis": [
+     -0.0,
+     1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 12.6,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "KDisc1",
+   "part": "G_KSector",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     50.101408311032394,
+     -96.6,
+     4.099999999999999
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     50.101408311032394,
+     -87.86,
+     4.099999999999999
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "KDisc2",
+   "part": "G_KSector",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     38.900000000000006,
+     -96.6,
+     7.1014083110323964
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     38.900000000000006,
+     -87.86,
+     7.1014083110323964
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "KDisc3",
+   "part": "G_KSector",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     35.898591688967606,
+     -96.6,
+     -4.1000000000000005
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     35.898591688967606,
+     -87.86,
+     -4.1000000000000005
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "KDisc4",
+   "part": "G_KSector",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     47.1,
+     -96.6,
+     -7.101408311032396
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     47.1,
+     -87.86,
+     -7.101408311032396
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.74,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "KTie",
+   "part": "G_KSector",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     57.5,
+     -88.1,
+     -15.0
+    ],
+    "axis": [
+     0.0,
+     -1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.8,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     57.5,
+     -96.6,
+     -15.0
+    ],
+    "axis": [
+     -0.0,
+     1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.5,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.5,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "RLever",
+   "part": "P04_Idler",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -68.45,
+     -72.0,
+     -22.0
+    ],
+    "axis": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.45,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.5,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -61.0,
+     -72.0,
+     -22.0
+    ],
+    "axis": [
+     -1.0,
+     -0.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 9.45,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 10.5,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "NAxle",
+   "part": "P05_Thigh",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -57.0,
+     -118.6,
+     -99.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 12.0,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 13.0,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -57.0,
+     -108.6,
+     -99.0
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 12.0,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 13.0,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "AAxle",
+   "part": "P15_Crank",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     43.0,
+     -108.1,
+     17.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 11.6,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 12.6,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     43.0,
+     -98.5,
+     17.0
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 11.6,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 14.5,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "UAxle",
+   "part": "P07_Rocker",
+   "kind": "tap",
+   "metric": "M3",
+   "through": false,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -27.0,
+     -127.1,
+     20.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 0.625,
+    "penetration_with_lead_mm": 9.625,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": 2.375,
+    "wrench_clearance_projection_mm": 10.7,
+    "accessible": true
+   },
+   "back": null,
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "BAxle",
+   "part": "P07_Rocker",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     17.0,
+     -108.1,
+     26.0
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.0,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 30.0,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     17.0,
+     -100.1,
+     26.0
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.0,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 12.3,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "back"
+  },
+  {
+   "key": "LAxle",
+   "part": "P06_Shin",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     -78.0,
+     -127.1,
+     -76.33275663033837
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.0,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.0,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     -78.0,
+     -119.1,
+     -76.33275663033837
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.0,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.0,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  },
+  {
+   "key": "Toe",
+   "part": "P06_Shin",
+   "kind": "tap",
+   "metric": "M3",
+   "through": true,
+   "nominal_pilot_mm": 2.5,
+   "clear_pilot_gauge_overlap_mm3": 0.0,
+   "far_end_matches_type": true,
+   "front": {
+    "face": [
+     52.47692307692307,
+     -127.1,
+     -147.6846153846154
+    ],
+    "axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.0,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.0,
+    "accessible": true
+   },
+   "back": {
+    "face": [
+     52.47692307692307,
+     -119.1,
+     -147.6846153846154
+    ],
+    "axis": [
+     -0.0,
+     -1.0,
+     -0.0
+    ],
+    "shaft_diameter_mm": 4.0,
+    "axial_shaft_obstruction_mm3": 0.0,
+    "nominal_thread_obstruction_mm3": 0.0,
+    "lead_clearance_overlap_mm3": 0.0,
+    "lead_mm": 2.0,
+    "penetration_with_lead_mm": 10.0,
+    "outlet_contact_depth_range_mm": null,
+    "bottom_remaining_mm": null,
+    "wrench_clearance_projection_mm": 11.0,
+    "accessible": true
+   },
+   "front_short": null,
+   "preferred": "front"
+  }
+ ]
+}

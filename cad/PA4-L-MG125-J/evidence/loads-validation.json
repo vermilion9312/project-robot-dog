@@ -1,0 +1,55 @@
+{
+  "reference": "PA4-L-MG125-M",
+  "pathsCompared": 21,
+  "maxLiftDeviationMm": 1.4210854715202004e-14,
+  "maxProjectedSlipMm": 3.843926251830888e-08,
+  "kg": 2.5031176735918064,
+  "modes": 33,
+  "samples": 2818,
+  "groundSamples": 1714,
+  "edgeCases": 22136,
+  "maxForceResidualN": 3.552713678800501e-14,
+  "invalid": 0,
+  "edgeInvalid": 0,
+  "minSupportMm": 4.685363680353992,
+  "minMarginNm": 0.03240373485503112,
+  "minEdgeMarginNm": 0.03626892433747603,
+  "minExtremeMarginNm": 0.03413983659182457,
+  "minExtreme105MarginNm": 0.027642356904175214,
+  "minExtreme110MarginNm": 0.0032779275774399985,
+  "maxReactionFraction": 0.5681081036811017,
+  "minRSpareMm": 1.6775480992108278,
+  "minHKSpareMm": 6.815759994127596,
+  "dynamicSamples": 388,
+  "dynamicOutsideStatic": 350,
+  "dynamicScreens": {
+    "gaitTrot": {
+      "peak": 0.27297719684312194,
+      "gap": 0.050642253156878037,
+      "maxUnloadedPeak": 0.27297719684312194,
+      "maxContactJigFraction": 0.0,
+      "exceeded": 0
+    },
+    "gaitPace": {
+      "peak": 0.2659035518054242,
+      "gap": 0.05771589819457579,
+      "maxUnloadedPeak": 0.2659035518054242,
+      "maxContactJigFraction": 0.0,
+      "exceeded": 0
+    },
+    "bound": {
+      "peak": 0.2726788363010413,
+      "gap": 0.05094061369895869,
+      "maxUnloadedPeak": 0.2726788363010413,
+      "maxContactJigFraction": 0.0,
+      "exceeded": 0
+    },
+    "gallop": {
+      "peak": 0.6473090076902117,
+      "gap": -0.32368955769021174,
+      "maxUnloadedPeak": 0.27253752671862436,
+      "maxContactJigFraction": 0.36987647809163127,
+      "exceeded": 19
+    }
+  }
+}

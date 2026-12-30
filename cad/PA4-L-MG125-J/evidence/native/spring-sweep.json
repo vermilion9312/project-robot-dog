@@ -1,0 +1,169 @@
+{
+ "scope": "Installed springs and attachment hardware against leg solids. Excludes pairs internal to one spring. Identical modules and mirror images share the same local audit.",
+ "method": "Analytic axisymmetric fits at pins. Affine coil envelope and rigid display meshes in hip coordinates. Linear joint interpolation, angular displacement bounds, axial separation and adaptive minimum-gap checks. Nominal geometry only. Frame and other legs checked separately.",
+ "skip_touch_mm": 1e-06,
+ "rigid_volume_threshold_mm3": 0.001,
+ "sha256": {
+  "poses.json": "c08ac985929ad5fcc77f31468acce02e18df7c5092317917cd69b41b24934422",
+  "leg-meta.json": "780e1acf5df849b2d61c4dd80be7c67fdfbe2e781645761bdd22d13a90189148",
+  "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
+  "leg-fasteners.json": "c3f9302a69cd68a7d6ff735455d57033dd4058a718fded9d4350e0236dbee337",
+  "elastic.py": "36775c769cebbc78830419778881e52bddd4278c752daec4e7f4ea8c32b18e44",
+  "pose.py": "fc3fe64da3c056035aac7bfa6b63c4e53008682a77c550846a3d457cb9a4aca1"
+ },
+ "modes": {
+  "sit": 64,
+  "walk": 96,
+  "wave": 96,
+  "bow": 80,
+  "scrape": 96,
+  "look": 96,
+  "pushup": 96,
+  "sway": 96,
+  "orbit": 96,
+  "dance": 144,
+  "back": 96,
+  "left": 96,
+  "right": 96,
+  "turnleft": 96,
+  "turnright": 96,
+  "crawl": 96,
+  "gaitCrawl": 96,
+  "gaitTrot": 96,
+  "gaitPace": 96,
+  "bound": 96,
+  "gallop": 96
+ },
+ "leg_intervals": 8064,
+ "unique_segments_inc_neutral": 3838,
+ "components_tested": 30,
+ "leg_bodies": 189,
+ "mounts": {
+  "RTie": {
+   "parent": "P01_Dock",
+   "pin_center_mm": [
+    -73.0,
+    -14.0,
+    -12.0
+   ],
+   "eye_center_neutral_mm": [
+    -73.0,
+    -14.886914104169913,
+    -12.152916224856881
+   ],
+   "eye_id_mm": 7.799999987234181,
+   "eye_od_mm": 10.000000012765813,
+   "eye_thickness_mm": 1.1000000000000227,
+   "pin_od_mm": 6.000000000000006,
+   "loaded_eye_offset_mm": 0.8999999999999999,
+   "axial_clearance_per_side_mm": 0.45000000000000284,
+   "retaining_washer_radial_overlap_mm": 1.1000000063829112,
+   "lift_mm": 11.000000000000021,
+   "bolt_mm": 20,
+   "grip_mm": 14.0,
+   "thread_engagement_mm": 6.000000000000007
+  },
+  "RLever": {
+   "parent": "P04_Idler",
+   "pin_center_mm": [
+    -73.0,
+    -72.0,
+    -22.0
+   ],
+   "eye_center_neutral_mm": [
+    -73.0,
+    -71.11308589583008,
+    -21.84708377514312
+   ],
+   "eye_id_mm": 7.799999987234194,
+   "eye_od_mm": 10.000000012765842,
+   "eye_thickness_mm": 1.1000000000000227,
+   "pin_od_mm": 6.000000000000036,
+   "loaded_eye_offset_mm": 0.8999999999999999,
+   "axial_clearance_per_side_mm": 0.45000000000000284,
+   "retaining_washer_radial_overlap_mm": 1.1000000063829174,
+   "lift_mm": 3.0500000000000256,
+   "bolt_mm": 14,
+   "grip_mm": 6.05,
+   "thread_engagement_mm": 7.45
+  },
+  "HTie": {
+   "parent": "G_HSector",
+   "pin_center_mm": [
+    -24.0,
+    -81.5,
+    -45.0
+   ],
+   "eye_center_neutral_mm": [
+    -22.498493800948733,
+    -81.5,
+    -44.44729833163757
+   ],
+   "eye_id_mm": 9.199999996220429,
+   "eye_od_mm": 12.00000000378075,
+   "eye_thickness_mm": 1.400000000000034,
+   "pin_od_mm": 6.000000000000019,
+   "loaded_eye_offset_mm": 1.5999999999999996,
+   "axial_clearance_per_side_mm": 0.29999999999999716,
+   "retaining_washer_radial_overlap_mm": 1.4000000018897936,
+   "lift_mm": 5.100000000000023,
+   "bolt_mm": 16,
+   "grip_mm": 8.1,
+   "thread_engagement_mm": 7.90000000000002
+  },
+  "KTie": {
+   "parent": "G_KSector",
+   "pin_center_mm": [
+    57.5,
+    -81.5,
+    -15.0
+   ],
+   "eye_center_neutral_mm": [
+    55.99849380094873,
+    -81.5,
+    -15.55270166836243
+   ],
+   "eye_id_mm": 9.199999996220416,
+   "eye_od_mm": 12.000000003780743,
+   "eye_thickness_mm": 1.400000000000034,
+   "pin_od_mm": 6.000000000000029,
+   "loaded_eye_offset_mm": 1.5999999999999996,
+   "axial_clearance_per_side_mm": 0.29999999999999716,
+   "retaining_washer_radial_overlap_mm": 1.4000000018897998,
+   "lift_mm": 5.100000000000023,
+   "bolt_mm": 16,
+   "grip_mm": 8.1,
+   "thread_engagement_mm": 7.900000000000006
+  }
+ },
+ "sections": {
+  "Roll": {
+   "od_mm": 10.000000000000057,
+   "coil_end_inset_mm": 6.999999999999982,
+   "span_lower_bound_mm": 56.7028147307805,
+   "span_upper_bound_mm": 60.433604166290614
+  },
+  "Knee": {
+   "od_mm": 12.000000000000085,
+   "coil_end_inset_mm": 8.999999999999988,
+   "span_lower_bound_mm": 77.64975215875405,
+   "span_upper_bound_mm": 101.98933786120186
+  }
+ },
+ "analytical_eye_contacts": {
+  "Roll_Eye0": "RTie_Pin",
+  "Roll_Eye1": "RLever_Pin",
+  "Knee_Eye0": "HTie_Pin",
+  "Knee_Eye1": "KTie_Pin"
+ },
+ "checks": {
+  "pairs": 5185,
+  "axisymmetric_fit_checks": 100,
+  "candidates": 62,
+  "rigid_pairs": 27,
+  "gap_queries": 1427,
+  "booleans": 0,
+  "bisected": 0
+ },
+ "findings": {}
+}

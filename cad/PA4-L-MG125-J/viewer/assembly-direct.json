@@ -1,0 +1,28 @@
+{
+  "sha256": "d8972bd7f3d46d47743036a0e75f33181e01e591df233053e00c0aff8351bda2",
+  "1440": {
+    "steps": 31,
+    "parts": 954,
+    "receivers": {
+      "frame": 44,
+      "leg": 46
+    },
+    "totalReceivers": 228,
+    "totalTaps": 188,
+    "inserts": 40,
+    "guide": "PA4-L MG125 J · M3 손탭과 인서트 위치"
+  },
+  "390": {
+    "steps": 31,
+    "parts": 954,
+    "receivers": {
+      "frame": 44,
+      "leg": 46
+    },
+    "totalReceivers": 228,
+    "totalTaps": 188,
+    "inserts": 40,
+    "guide": "PA4-L MG125 J · M3 손탭과 인서트 위치"
+  },
+  "webgl": false
+}

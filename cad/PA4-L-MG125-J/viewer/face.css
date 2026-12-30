@@ -1,0 +1,6 @@
+/* Match the viewer's transport controls on desktop and touch displays. */
+#face{font-weight:600;font-size:13px;line-height:1.5;min-width:88px;max-width:132px;white-space:nowrap}
+#face:focus-visible{outline-offset:2px}
+@media(max-width:870px){
+ #face{min-width:75px;max-width:110px;font-size:12px}
+}

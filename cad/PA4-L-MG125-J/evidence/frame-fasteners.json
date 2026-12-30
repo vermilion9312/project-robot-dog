@@ -1,0 +1,1291 @@
+{
+ "bolts": [
+  {
+   "id": "B_DockR1",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -160.0,
+    -28.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "RR_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "RR_I_MountL2"
+  },
+  {
+   "id": "B_DockR2",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -160.0,
+    -47.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "RR_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "RR_I_MountL1"
+  },
+  {
+   "id": "B_DockR3",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -160.0,
+    28.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "RL_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "RL_I_MountL2"
+  },
+  {
+   "id": "B_DockR4",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -160.0,
+    47.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "RL_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "RL_I_MountL1"
+  },
+  {
+   "id": "B_DockR5",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -78.0,
+    -28.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "RR_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "RR_I_MountR2"
+  },
+  {
+   "id": "B_DockR6",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -78.0,
+    -47.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "RR_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "RR_I_MountR1"
+  },
+  {
+   "id": "B_DockR7",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -78.0,
+    28.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "RL_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "RL_I_MountR2"
+  },
+  {
+   "id": "B_DockR8",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -78.0,
+    47.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "RL_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "RL_I_MountR1"
+  },
+  {
+   "id": "B_SpliceR1",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -15,
+    -14,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F19_Keel",
+   "grip": 2.1,
+   "insert_id": "I_SpliceR1",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_SpliceR2",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -15,
+    14,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F19_Keel",
+   "grip": 2.1,
+   "insert_id": "I_SpliceR2",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_SpliceR3",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -15,
+    -38,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F19_Keel",
+   "grip": 2.1,
+   "insert_id": "I_SpliceR3",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_SpliceR4",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -15,
+    38,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F19_Keel",
+   "grip": 2.1,
+   "insert_id": "I_SpliceR4",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_WingR1",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -14,
+    -54,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F03_Right",
+   "grip": 2.1,
+   "insert_id": "I_WingR1",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_WingR2",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -14,
+    54,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F04_Left",
+   "grip": 2.1,
+   "insert_id": "I_WingR2",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_EndR1",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -191.35,
+    -6.5,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F08_Stern",
+   "grip": 2.1,
+   "insert_id": "I_EndR1",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_EndR2",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    -191.35,
+    6.5,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F08_Stern",
+   "grip": 2.1,
+   "insert_id": "I_EndR2",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_CrownR1",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -51.5,
+    -10,
+    55.67
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 6.22,
+   "insert_id": "I_CrownR1",
+   "penetration": 7.78,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_CrownR2",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -51.5,
+    10,
+    55.67
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 6.22,
+   "insert_id": "I_CrownR2",
+   "penetration": 7.78,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_CrownR3",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -182.5,
+    -12.5,
+    55.67
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 6.22,
+   "insert_id": "I_CrownR3",
+   "penetration": 7.78,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_CrownR4",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -182.5,
+    12.5,
+    55.67
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 6.22,
+   "insert_id": "I_CrownR4",
+   "penetration": 7.78,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_PCBPower1",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -171.5,
+    -15,
+    24.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBPower2",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -171.5,
+    15,
+    24.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBPower3",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -110.5,
+    -17.5,
+    24.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBPower4",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -110.5,
+    17.5,
+    24.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_DockF1",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    64.0,
+    -28.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "FR_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "FR_I_MountL2"
+  },
+  {
+   "id": "B_DockF2",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    64.0,
+    -47.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "FR_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "FR_I_MountL1"
+  },
+  {
+   "id": "B_DockF3",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    64.0,
+    28.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "FL_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "FL_I_MountL2"
+  },
+  {
+   "id": "B_DockF4",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    64.0,
+    47.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "FL_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "FL_I_MountL1"
+  },
+  {
+   "id": "B_DockF5",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    146.0,
+    -28.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "FR_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "FR_I_MountR2"
+  },
+  {
+   "id": "B_DockF6",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    146.0,
+    -47.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "FR_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "FR_I_MountR1"
+  },
+  {
+   "id": "B_DockF7",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    146.0,
+    28.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "FL_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "FL_I_MountR2"
+  },
+  {
+   "id": "B_DockF8",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    146.0,
+    47.0,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "FL_P01_Dock",
+   "grip": 2.1,
+   "penetration": 5.9,
+   "engagement": 5.0,
+   "insert_id": "FL_I_MountR1"
+  },
+  {
+   "id": "B_SpliceF1",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    15,
+    -14,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F19_Keel",
+   "grip": 2.1,
+   "insert_id": "I_SpliceF1",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_SpliceF2",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    15,
+    14,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F19_Keel",
+   "grip": 2.1,
+   "insert_id": "I_SpliceF2",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_SpliceF3",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    15,
+    -38,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F19_Keel",
+   "grip": 2.1,
+   "insert_id": "I_SpliceF3",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_SpliceF4",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    15,
+    38,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F19_Keel",
+   "grip": 2.1,
+   "insert_id": "I_SpliceF4",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_WingF1",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    14,
+    -54,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F03_Right",
+   "grip": 2.1,
+   "insert_id": "I_WingF1",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_WingF2",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    14,
+    54,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F04_Left",
+   "grip": 2.1,
+   "insert_id": "I_WingF2",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_EndF1",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    192,
+    -20,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F07_Bow",
+   "grip": 2.1,
+   "insert_id": "I_EndF1",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_EndF2",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    192,
+    20,
+    -27.15
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F07_Bow",
+   "grip": 2.1,
+   "insert_id": "I_EndF2",
+   "penetration": 5.9,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_CrownF1",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    51.5,
+    -10,
+    55.67
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 6.22,
+   "insert_id": "I_CrownF1",
+   "penetration": 7.78,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_CrownF2",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    51.5,
+    10,
+    55.67
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 6.22,
+   "insert_id": "I_CrownF2",
+   "penetration": 7.78,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_CrownF3",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    183,
+    -10,
+    55.67
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 6.22,
+   "insert_id": "I_CrownF3",
+   "penetration": 7.78,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_CrownF4",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    183,
+    10,
+    55.67
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 6.22,
+   "insert_id": "I_CrownF4",
+   "penetration": 7.78,
+   "engagement": 5.0
+  },
+  {
+   "id": "B_PCBHead1",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    64.5,
+    -15.5,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBHead2",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    64.5,
+    15.5,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBHead3",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    115.5,
+    -15.5,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBHead4",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    115.5,
+    15.5,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBMain1",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -25,
+    -40.5,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBMain2",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -25,
+    40.5,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBMain3",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    35,
+    -14,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBMain4",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    35,
+    14,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_SpineR1",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -14,
+    -54,
+    53.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F03_Right",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_SpineR2",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -14,
+    54,
+    53.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F04_Left",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_SpineF1",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    14,
+    -54,
+    53.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F03_Right",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_SpineF2",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    14,
+    54,
+    53.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F04_Left",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_HatchRR",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -31,
+    -44.8,
+    56.8
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F13_Spine",
+   "grip": 1.45,
+   "penetration": 6.55,
+   "engagement": 6.55
+  },
+  {
+   "id": "B_HatchRL",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -31,
+    44.8,
+    56.8
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F13_Spine",
+   "grip": 1.45,
+   "penetration": 6.55,
+   "engagement": 6.55
+  },
+  {
+   "id": "B_HatchFR",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    31,
+    -44.8,
+    56.8
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F13_Spine",
+   "grip": 1.45,
+   "penetration": 6.55,
+   "engagement": 6.55
+  },
+  {
+   "id": "B_HatchFL",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    31,
+    44.8,
+    56.8
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F13_Spine",
+   "grip": 1.45,
+   "penetration": 6.55,
+   "engagement": 6.55
+  }
+ ],
+ "nuts": [],
+ "tapped": {
+  "PCBPower1": "F02_Rear",
+  "PCBPower2": "F02_Rear",
+  "PCBPower3": "F02_Rear",
+  "PCBPower4": "F02_Rear",
+  "PCBMain1": "F02_Rear",
+  "PCBMain2": "F02_Rear",
+  "CrownR1": "F02_Rear",
+  "CrownR2": "F02_Rear",
+  "CrownR3": "F02_Rear",
+  "CrownR4": "F02_Rear",
+  "WingR1": "F03_Right",
+  "SpineR1": "F03_Right",
+  "WingF1": "F03_Right",
+  "SpineF1": "F03_Right",
+  "EndR1": "F08_Stern",
+  "EndR2": "F08_Stern",
+  "PCBHead1": "F01_Front",
+  "PCBHead2": "F01_Front",
+  "PCBHead3": "F01_Front",
+  "PCBHead4": "F01_Front",
+  "PCBMain3": "F01_Front",
+  "PCBMain4": "F01_Front",
+  "CrownF1": "F01_Front",
+  "CrownF2": "F01_Front",
+  "CrownF3": "F01_Front",
+  "CrownF4": "F01_Front",
+  "WingR2": "F04_Left",
+  "SpineR2": "F04_Left",
+  "WingF2": "F04_Left",
+  "SpineF2": "F04_Left",
+  "EndF1": "F07_Bow",
+  "EndF2": "F07_Bow",
+  "SpliceR1": "F19_Keel",
+  "SpliceR2": "F19_Keel",
+  "SpliceR3": "F19_Keel",
+  "SpliceR4": "F19_Keel",
+  "SpliceF1": "F19_Keel",
+  "SpliceF2": "F19_Keel",
+  "SpliceF3": "F19_Keel",
+  "SpliceF4": "F19_Keel",
+  "HatchRR": "F13_Spine",
+  "HatchRL": "F13_Spine",
+  "HatchFR": "F13_Spine",
+  "HatchFL": "F13_Spine"
+ }
+}

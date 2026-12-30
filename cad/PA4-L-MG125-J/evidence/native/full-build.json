@@ -1,0 +1,1026 @@
+{
+ "features": 1920,
+ "sketches": 467,
+ "bodies": 954,
+ "closed": true,
+ "warnings": 0,
+ "errors": 0,
+ "groups": 41,
+ "joints": 48,
+ "motion_links": 12,
+ "drive_axes": 12,
+ "step_breps": 954,
+ "step_closed_shells": 954,
+ "step_advanced_faces": 22424,
+ "verification": "Native regeneration and STEP export in partitions, all 41 occurrences and every joint in each leg partition. The full SC container was verified structurally, not re-opened monolithically.",
+ "step_children": [
+  {
+   "name": "AftDeck",
+   "entities": 70518,
+   "sha256": "fdea2541a7a2858741cfb2dec68989a6210fd880b61e6a437b87c1ce8a47947e"
+  },
+  {
+   "name": "AftShell_RightWaist",
+   "entities": 42838,
+   "sha256": "4313d1490811173f76656d7dc8b5e758abade956e78fed435e6fa93a41f84401"
+  },
+  {
+   "name": "FrontDeck",
+   "entities": 67250,
+   "sha256": "1006aad8a5faf4f62371f6dddb7ef08fdd5447757898f64ade02695ee655be69"
+  },
+  {
+   "name": "FrontShell_LeftWaist",
+   "entities": 45282,
+   "sha256": "2a383c1216fccdb70f0aa308bddbb2530c8bd8787829c6b43afb1cae537045c9"
+  },
+  {
+   "name": "SpineAndElectronics",
+   "entities": 22869,
+   "sha256": "d8c6abc9c21b98b9e4407ecb4524e4a420f42791b7f03697f138b789b49da413"
+  },
+  {
+   "name": "LegSet00",
+   "entities": 25959,
+   "sha256": "9191c23682b3f3561fdfef267c84db88cd126fae7ea812bffc7afe378801494b"
+  },
+  {
+   "name": "LegSet01",
+   "entities": 44508,
+   "sha256": "9b96aa83fbd2ee06757b0c336e20562e6fb8ebe5a8062b7ff0419ece490b36c8"
+  },
+  {
+   "name": "LegSet02",
+   "entities": 101151,
+   "sha256": "25cb10e7253d3a7386290480694e52a18153c6008bae9abd8a154ddfc7e51832"
+  },
+  {
+   "name": "LegSet03",
+   "entities": 25805,
+   "sha256": "c2bd702f3e00847cf3ded2aa882bcf6345ecb0a78d71e8277289a119bbf5136e"
+  },
+  {
+   "name": "LegSet04",
+   "entities": 39874,
+   "sha256": "cde396c6c68df0f6f8490331d10a902e602753c02528b00801f82cc8371b464c"
+  },
+  {
+   "name": "LegSet05",
+   "entities": 46444,
+   "sha256": "ddc750d891d3971815836840b6887bf96ec98f6f1839cea0fd13707351208119"
+  },
+  {
+   "name": "LegSet06",
+   "entities": 33444,
+   "sha256": "aeaa080d92eb5d2e8a65e7a97b0e92f6eaa11e03e9b348873f40ad941b5732d0"
+  },
+  {
+   "name": "LegSet07",
+   "entities": 101376,
+   "sha256": "3161119a410831b4c9647b012ea9e922c81131f1381a684cc303ab41ee2d7041"
+  },
+  {
+   "name": "LegSet08",
+   "entities": 46023,
+   "sha256": "2ea8a5ee033c85dfb8f74f745144e0a0711ab1a4e6865508e53be58beeb193c8"
+  },
+  {
+   "name": "LegSet09",
+   "entities": 69623,
+   "sha256": "77e840f7834c66b68ee5bd8902357d17258253bb459f8533a7e2c43d0324f219"
+  },
+  {
+   "name": "LegSet10",
+   "entities": 83132,
+   "sha256": "4b28a1ae96b8fa02f452808c28b4b50a510d2199da485054015fa6b8beacecda"
+  },
+  {
+   "name": "LegSet11",
+   "entities": 26128,
+   "sha256": "4831da7bc5cf75974a04f85e1c50453e368e667e5cef66b5fae98bec64377836"
+  }
+ ],
+ "unposed_dimensions_mm": [
+  405.10000000000014,
+  291.80000000000007,
+  226.28104510999998
+ ],
+ "volume_delta_mm3": 6.151387424324639e-06,
+ "bounds_delta_mm": 5.684341886080802e-14,
+ "motion_samples": {
+  "Crawl": 97,
+  "Walk": 97,
+  "Trot": 97,
+  "Pace": 97,
+  "Bound": 97,
+  "Gallop": 97,
+  "LowCrawl": 97,
+  "Sit": 65,
+  "Wave": 97,
+  "Bow": 81,
+  "Scrape": 97,
+  "Look": 97,
+  "PushUp": 97,
+  "Sway": 97,
+  "Orbit": 97,
+  "Dance": 145,
+  "Back": 97,
+  "Left": 97,
+  "Right": 97,
+  "TurnLeft": 97,
+  "TurnRight": 97
+ },
+ "motion_checks": {
+  "Crawl": {
+   "samples": 97,
+   "max_FK_delta": 1.5629629146474144e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      56.74138339527809,
+      58.499413809828646
+     ],
+     "inside_hook_mm": [
+      62.74138339527809,
+      64.49941380982864
+     ],
+     "min_leg_step": [
+      "FL",
+      13
+     ],
+     "max_leg_step": [
+      "FR",
+      36
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      87.20047371034609,
+      98.53026053752845
+     ],
+     "inside_hook_mm": [
+      93.20047371034609,
+      104.53026053752845
+     ],
+     "min_leg_step": [
+      "RL",
+      54
+     ],
+     "max_leg_step": [
+      "FR",
+      57
+     ]
+    }
+   }
+  },
+  "Walk": {
+   "samples": 97,
+   "max_FK_delta": 7.563670661347999e-06,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      56.71287454277421,
+      57.8355245301738
+     ],
+     "inside_hook_mm": [
+      62.71287454277421,
+      63.8355245301738
+     ],
+     "min_leg_step": [
+      "FL",
+      13
+     ],
+     "max_leg_step": [
+      "FR",
+      36
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      85.24661615202393,
+      95.90935365668696
+     ],
+     "inside_hook_mm": [
+      91.24661615202393,
+      101.90935365668696
+     ],
+     "min_leg_step": [
+      "RL",
+      76
+     ],
+     "max_leg_step": [
+      "FR",
+      58
+     ]
+    }
+   }
+  },
+  "Trot": {
+   "samples": 97,
+   "max_FK_delta": 1.5061645797231904e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      57.47678330752579,
+      57.711350134592244
+     ],
+     "inside_hook_mm": [
+      63.47678330752579,
+      63.711350134592244
+     ],
+     "min_leg_step": [
+      "FL",
+      28
+     ],
+     "max_leg_step": [
+      "RR",
+      96
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      89.92050476569614,
+      97.4104506540507
+     ],
+     "inside_hook_mm": [
+      95.92050476569614,
+      103.4104506540507
+     ],
+     "min_leg_step": [
+      "RL",
+      50
+     ],
+     "max_leg_step": [
+      "FR",
+      77
+     ]
+    }
+   }
+  },
+  "Pace": {
+   "samples": 97,
+   "max_FK_delta": 1.4438445550268852e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      57.31346035891855,
+      57.88241876624559
+     ],
+     "inside_hook_mm": [
+      63.31346035891855,
+      63.88241876624559
+     ],
+     "min_leg_step": [
+      "FL",
+      72
+     ],
+     "max_leg_step": [
+      "FR",
+      72
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      89.09027591582073,
+      95.5272203131611
+     ],
+     "inside_hook_mm": [
+      95.09027591582073,
+      101.5272203131611
+     ],
+     "min_leg_step": [
+      "RL",
+      9
+     ],
+     "max_leg_step": [
+      "FR",
+      77
+     ]
+    }
+   }
+  },
+  "Bound": {
+   "samples": 97,
+   "max_FK_delta": 1.609404414182336e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      57.48942483554334,
+      57.70759509277286
+     ],
+     "inside_hook_mm": [
+      63.48942483554334,
+      63.70759509277286
+     ],
+     "min_leg_step": [
+      "FL",
+      22
+     ],
+     "max_leg_step": [
+      "RR",
+      95
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      90.05808099650352,
+      96.9896230359309
+     ],
+     "inside_hook_mm": [
+      96.05808099650352,
+      102.9896230359309
+     ],
+     "min_leg_step": [
+      "RL",
+      46
+     ],
+     "max_leg_step": [
+      "FR",
+      23
+     ]
+    }
+   }
+  },
+  "Gallop": {
+   "samples": 97,
+   "max_FK_delta": 1.5536640063373852e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      57.48942483554334,
+      57.71244833899009
+     ],
+     "inside_hook_mm": [
+      63.48942483554334,
+      63.71244833899009
+     ],
+     "min_leg_step": [
+      "FL",
+      22
+     ],
+     "max_leg_step": [
+      "RL",
+      49
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      89.88332497084843,
+      96.98947483316242
+     ],
+     "inside_hook_mm": [
+      95.88332497084843,
+      102.98947483316242
+     ],
+     "min_leg_step": [
+      "RL",
+      50
+     ],
+     "max_leg_step": [
+      "FL",
+      24
+     ]
+    }
+   }
+  },
+  "LowCrawl": {
+   "samples": 97,
+   "max_FK_delta": 1.4653286140031696e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      56.814198334297465,
+      59.43457732741535
+     ],
+     "inside_hook_mm": [
+      62.814198334297465,
+      65.43457732741535
+     ],
+     "min_leg_step": [
+      "FL",
+      14
+     ],
+     "max_leg_step": [
+      "FR",
+      36
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      89.46874053942292,
+      101.51638803421189
+     ],
+     "inside_hook_mm": [
+      95.46874053942292,
+      107.51638803421189
+     ],
+     "min_leg_step": [
+      "RL",
+      53
+     ],
+     "max_leg_step": [
+      "FR",
+      61
+     ]
+    }
+   }
+  },
+  "Sit": {
+   "samples": 65,
+   "max_FK_delta": 8.525910999424013e-08,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      58.855755878248644,
+      58.855755878248644
+     ],
+     "inside_hook_mm": [
+      64.85575587824864,
+      64.85575587824864
+     ],
+     "min_leg_step": [
+      "FL",
+      0
+     ],
+     "max_leg_step": [
+      "RR",
+      64
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      77.6553536418381,
+      100.16885849119916
+     ],
+     "inside_hook_mm": [
+      83.6553536418381,
+      106.16885849119916
+     ],
+     "min_leg_step": [
+      "FL",
+      64
+     ],
+     "max_leg_step": [
+      "RR",
+      64
+     ]
+    }
+   }
+  },
+  "Wave": {
+   "samples": 97,
+   "max_FK_delta": 1.5081353737400605e-05,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      57.136923204647246,
+      57.753516013630104
+     ],
+     "inside_hook_mm": [
+      63.136923204647246,
+      63.753516013630104
+     ],
+     "min_leg_step": [
+      "RL",
+      22
+     ],
+     "max_leg_step": [
+      "RR",
+      74
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      87.32284075914048,
+      97.6437578916493
+     ],
+     "inside_hook_mm": [
+      93.32284075914048,
+      103.6437578916493
+     ],
+     "min_leg_step": [
+      "FR",
+      16
+     ],
+     "max_leg_step": [
+      "FR",
+      41
+     ]
+    }
+   }
+  },
+  "Bow": {
+   "samples": 81,
+   "max_FK_delta": 2.0547568535533856e-05,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      58.855755878248644,
+      58.855755878248644
+     ],
+     "inside_hook_mm": [
+      64.85575587824864,
+      64.85575587824864
+     ],
+     "min_leg_step": [
+      "FL",
+      0
+     ],
+     "max_leg_step": [
+      "RR",
+      80
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      87.84008853472618,
+      100.77032764360303
+     ],
+     "inside_hook_mm": [
+      93.84008853472618,
+      106.77032764360303
+     ],
+     "min_leg_step": [
+      "RL",
+      32
+     ],
+     "max_leg_step": [
+      "FR",
+      51
+     ]
+    }
+   }
+  },
+  "Scrape": {
+   "samples": 97,
+   "max_FK_delta": 1.856700444591297e-05,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      57.23323419418609,
+      57.760156572286576
+     ],
+     "inside_hook_mm": [
+      63.23323419418609,
+      63.760156572286576
+     ],
+     "min_leg_step": [
+      "FL",
+      22
+     ],
+     "max_leg_step": [
+      "FR",
+      48
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      86.03170257449393,
+      94.97053753206676
+     ],
+     "inside_hook_mm": [
+      92.03170257449393,
+      100.97053753206676
+     ],
+     "min_leg_step": [
+      "RR",
+      22
+     ],
+     "max_leg_step": [
+      "FR",
+      62
+     ]
+    }
+   }
+  },
+  "Look": {
+   "samples": 97,
+   "max_FK_delta": 1.682509100930929e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      57.5154432683894,
+      60.06475708668627
+     ],
+     "inside_hook_mm": [
+      63.5154432683894,
+      66.06475708668627
+     ],
+     "min_leg_step": [
+      "FL",
+      25
+     ],
+     "max_leg_step": [
+      "FR",
+      25
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      83.7272088163836,
+      91.44634882684421
+     ],
+     "inside_hook_mm": [
+      89.7272088163836,
+      97.44634882684421
+     ],
+     "min_leg_step": [
+      "FL",
+      77
+     ],
+     "max_leg_step": [
+      "RR",
+      18
+     ]
+    }
+   }
+  },
+  "PushUp": {
+   "samples": 97,
+   "max_FK_delta": 1.535279174902371e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      58.855755878248644,
+      58.855755878248644
+     ],
+     "inside_hook_mm": [
+      64.85575587824864,
+      64.85575587824864
+     ],
+     "min_leg_step": [
+      "FL",
+      0
+     ],
+     "max_leg_step": [
+      "RR",
+      96
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      90.01366177856254,
+      101.97422620145458
+     ],
+     "inside_hook_mm": [
+      96.01366177856254,
+      107.97422620145458
+     ],
+     "min_leg_step": [
+      "FL",
+      0
+     ],
+     "max_leg_step": [
+      "FR",
+      72
+     ]
+    }
+   }
+  },
+  "Sway": {
+   "samples": 97,
+   "max_FK_delta": 1.6054160312251042e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      56.88862887243211,
+      60.410443982434685
+     ],
+     "inside_hook_mm": [
+      62.88862887243211,
+      66.41044398243469
+     ],
+     "min_leg_step": [
+      "FL",
+      60
+     ],
+     "max_leg_step": [
+      "RR",
+      60
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      88.1129443264992,
+      96.26684606324548
+     ],
+     "inside_hook_mm": [
+      94.1129443264992,
+      102.26684606324548
+     ],
+     "min_leg_step": [
+      "FL",
+      36
+     ],
+     "max_leg_step": [
+      "RR",
+      36
+     ]
+    }
+   }
+  },
+  "Orbit": {
+   "samples": 97,
+   "max_FK_delta": 1.560900440011892e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      57.38853500507211,
+      60.24555608085324
+     ],
+     "inside_hook_mm": [
+      63.38853500507211,
+      66.24555608085325
+     ],
+     "min_leg_step": [
+      "RL",
+      61
+     ],
+     "max_leg_step": [
+      "RR",
+      61
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      82.59067826172542,
+      96.2199097878213
+     ],
+     "inside_hook_mm": [
+      88.59067826172542,
+      102.2199097878213
+     ],
+     "min_leg_step": [
+      "RL",
+      47
+     ],
+     "max_leg_step": [
+      "RR",
+      73
+     ]
+    }
+   }
+  },
+  "Dance": {
+   "samples": 145,
+   "max_FK_delta": 1.4315204843740048e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      57.73243120941947,
+      59.707098466938234
+     ],
+     "inside_hook_mm": [
+      63.73243120941947,
+      65.70709846693823
+     ],
+     "min_leg_step": [
+      "FL",
+      56
+     ],
+     "max_leg_step": [
+      "FR",
+      103
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      85.98304130624425,
+      98.13037726745743
+     ],
+     "inside_hook_mm": [
+      91.98304130624425,
+      104.13037726745743
+     ],
+     "min_leg_step": [
+      "FL",
+      75
+     ],
+     "max_leg_step": [
+      "FL",
+      105
+     ]
+    }
+   }
+  },
+  "Back": {
+   "samples": 97,
+   "max_FK_delta": 7.563670661347999e-06,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      56.71287454277421,
+      57.8355245301738
+     ],
+     "inside_hook_mm": [
+      62.71287454277421,
+      63.8355245301738
+     ],
+     "min_leg_step": [
+      "FL",
+      83
+     ],
+     "max_leg_step": [
+      "FR",
+      60
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      85.24661615202393,
+      95.90935365668696
+     ],
+     "inside_hook_mm": [
+      91.24661615202393,
+      101.90935365668696
+     ],
+     "min_leg_step": [
+      "RL",
+      20
+     ],
+     "max_leg_step": [
+      "FR",
+      38
+     ]
+    }
+   }
+  },
+  "Left": {
+   "samples": 97,
+   "max_FK_delta": 1.770295376957165e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      56.79524600928765,
+      58.62662831339582
+     ],
+     "inside_hook_mm": [
+      62.79524600928765,
+      64.62662831339583
+     ],
+     "min_leg_step": [
+      "FR",
+      4
+     ],
+     "max_leg_step": [
+      "FR",
+      77
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      84.53315645876165,
+      93.43100274654381
+     ],
+     "inside_hook_mm": [
+      90.53315645876165,
+      99.43100274654381
+     ],
+     "min_leg_step": [
+      "RL",
+      21
+     ],
+     "max_leg_step": [
+      "FR",
+      32
+     ]
+    }
+   }
+  },
+  "Right": {
+   "samples": 97,
+   "max_FK_delta": 1.770295376957165e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      56.79524600928765,
+      58.62662831339582
+     ],
+     "inside_hook_mm": [
+      62.79524600928765,
+      64.62662831339583
+     ],
+     "min_leg_step": [
+      "FL",
+      4
+     ],
+     "max_leg_step": [
+      "FL",
+      77
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      84.53315645876165,
+      93.43100274654381
+     ],
+     "inside_hook_mm": [
+      90.53315645876165,
+      99.43100274654381
+     ],
+     "min_leg_step": [
+      "RR",
+      21
+     ],
+     "max_leg_step": [
+      "FL",
+      32
+     ]
+    }
+   }
+  },
+  "TurnLeft": {
+   "samples": 97,
+   "max_FK_delta": 1.7698039656011133e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      56.71774527042826,
+      58.26895206992653
+     ],
+     "inside_hook_mm": [
+      62.71774527042826,
+      64.26895206992653
+     ],
+     "min_leg_step": [
+      "FR",
+      5
+     ],
+     "max_leg_step": [
+      "FL",
+      43
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      84.25661027082239,
+      94.39950165331717
+     ],
+     "inside_hook_mm": [
+      90.25661027082239,
+      100.39950165331717
+     ],
+     "min_leg_step": [
+      "RR",
+      69
+     ],
+     "max_leg_step": [
+      "FR",
+      33
+     ]
+    }
+   }
+  },
+  "TurnRight": {
+   "samples": 97,
+   "max_FK_delta": 1.7698039656011133e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      56.71774527042826,
+      58.26895206992653
+     ],
+     "inside_hook_mm": [
+      62.71774527042826,
+      64.26895206992653
+     ],
+     "min_leg_step": [
+      "FL",
+      5
+     ],
+     "max_leg_step": [
+      "FR",
+      43
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      84.25661027082239,
+      94.39950165331717
+     ],
+     "inside_hook_mm": [
+      90.25661027082239,
+      100.39950165331717
+     ],
+     "min_leg_step": [
+      "RL",
+      69
+     ],
+     "max_leg_step": [
+      "FL",
+      33
+     ]
+    }
+   }
+  }
+ },
+ "max_FK_delta": 2.0547568535533856e-05,
+ "spring_motion": "Native springs are neutral installation references. Spring deformation is modeled in HTML and mesh checks.",
+ "sha256": {
+  "leg.sc": "a0a18cc9161fc916fbf04989b980106a3130cf0d0a74c1ff83f2e0655f23d53a",
+  "frame.sc": "5c2de20bd5b1a9f5be044899b426e87e7a0e65d72567e246e0292fc685f78a75",
+  "poses.json": "c08ac985929ad5fcc77f31468acce02e18df7c5092317917cd69b41b24934422",
+  "PA4-L-MG125-J.sc": "26bb3c3b3fa18e22f3da150409cc2c36376d506b23e5851db6fe17764af611b1",
+  "PA4-L-MG125-J.step": "9cecb2c25ef583d6dbfbc1f040059c093cc44793834e8bd25f8bd38bc7334863"
+ }
+}

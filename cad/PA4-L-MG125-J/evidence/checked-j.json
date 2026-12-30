@@ -1,0 +1,35 @@
+{
+  "kg": 2.5031176735918064,
+  "increase_from_H_g": 23.494971593865266,
+  "solid_count": 954,
+  "poses": 2038,
+  "frame_pairs": 387,
+  "spring_intervals": 8064,
+  "leg_poses": 231,
+  "leg_pairs": 57588,
+  "unchanged_contact_pairs": 15,
+  "max_contact_volume_mm3": 0.00889,
+  "new_overlap_pairs": 0,
+  "min_ground_margin_Nm": {
+    "minExtremeMarginNm": 0.03413983659182457,
+    "minExtreme105MarginNm": 0.027642356904175214,
+    "minExtreme110MarginNm": 0.0032779275774399985
+  },
+  "unchanged_paths": [
+    "poses",
+    "routines",
+    "torque-paths"
+  ],
+  "files": {
+    "Robot.html": "d8972bd7f3d46d47743036a0e75f33181e01e591df233053e00c0aff8351bda2",
+    "BOM.csv": "690b0a4edc8aa036763d31e7ca87da1ce0db03df57630862f4ddd926ce21718a",
+    "Taps.csv": "e82d35d9bc271f0d3fc8a779fe06208a46e83d074b5f97ca03826bcdf5fdd83e",
+    "Taps.html": "546845eee6b9c2725632b6fab9d4ac911c81a1ff217b1a9d4c1ba6d126fc0433",
+    "TORQUE.md": "55f8ea13a477a89aded0a1800012302866e6a3d4040723a45115455ee9056b75",
+    "ASSEMBLY.md": "3d99489e834231dc24d47be0551e1968af9d548e947a44947d2ab9cdb729f9e1",
+    "leg-pilot.sc": "8afc1adbd49f83ad6624a7a909ed6b1f4bef009bf957003f26b5acafff423d76",
+    "frame-pilot.sc": "38db1adcd1e6c92ef0d77f8bc7ba6855b91495f495f393079f33b3030023f6dc",
+    "PA4-L-MG125-J.sc": "26bb3c3b3fa18e22f3da150409cc2c36376d506b23e5851db6fe17764af611b1",
+    "PA4-L-MG125-J.step": "9cecb2c25ef583d6dbfbc1f040059c093cc44793834e8bd25f8bd38bc7334863"
+  }
+}

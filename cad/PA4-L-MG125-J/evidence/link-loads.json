@@ -1,0 +1,486 @@
+{
+  "kg": 2.5031176735918064,
+  "source": {
+    "mass-method.json": "f9e1c99f9491fa8b058e4257c4885edf461db925761271cabbb07ff2e1fb065f",
+    "leg-meta.json": "780e1acf5df849b2d61c4dd80be7c67fdfbe2e781645761bdd22d13a90189148",
+    "leg-grams.json": "b432591b4116cb5345456ec6851c674753e6d6ee29c430587219b5e0de0599cc",
+    "left-grams.json": "b432591b4116cb5345456ec6851c674753e6d6ee29c430587219b5e0de0599cc",
+    "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
+    "frame-meta.json": "541a46f38e3ea23c0d24a30171fbaaed0aea371f2e06023adfcac1040f7ce365",
+    "frame-grams.json": "d4e7ec93d7e27696c8fe4580a4e9e9fc569fd1075239ee98400a27d4e9ddfd03",
+    "frame.json": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
+    "routines.json": "db368a373e0aeec78c790b26321af19b9b73c7d6ab784ff8d4fbe40fcb65ff7d",
+    "torque-paths.json": "b796a9999aaf0746c5436d0deb53f96d92c02818a464bef719f7e784b7c38942"
+  },
+  "assumptions": "P08 tension from the free body of the shin. Positive values are tension.\nBearing centres are P and Q. Put half the long link's small weight on each axle.\nThese are static screens, not strength / endurance tests.\n",
+  "modes": {
+    "wave": {
+      "normal": {
+        "N": 38.503884003728416,
+        "station": "RR",
+        "frame": 85,
+        "arm_mm": 30.38592320179094
+      },
+      "biased": {
+        "N": 44.826720763347566,
+        "station": "RL",
+        "frame": 12,
+        "arm_mm": 30.81214687896129
+      },
+      "reaction105": {
+        "N": 47.081357865284374,
+        "station": "RL",
+        "frame": 12,
+        "arm_mm": 30.81214687896129
+      },
+      "compression": {
+        "N": 0.2865122789464315,
+        "station": "FR",
+        "frame": 41,
+        "arm_mm": 30.886532714465403
+      }
+    },
+    "bow": {
+      "normal": {
+        "N": 21.799348222133688,
+        "station": "RR",
+        "frame": 0,
+        "arm_mm": 30.267831390053715
+      },
+      "biased": {
+        "N": 42.24930788640682,
+        "station": "FR",
+        "frame": 32,
+        "arm_mm": 30.406955178922786
+      },
+      "reaction105": {
+        "N": 44.37538320029474,
+        "station": "FL",
+        "frame": 32,
+        "arm_mm": 30.406955178922786
+      },
+      "compression": {
+        "N": 0.27219839135148677,
+        "station": "FR",
+        "frame": 32,
+        "arm_mm": 30.406955178922786
+      }
+    },
+    "scrape": {
+      "normal": {
+        "N": 37.81030010289351,
+        "station": "RR",
+        "frame": 82,
+        "arm_mm": 29.455455025990663
+      },
+      "biased": {
+        "N": 45.56105927431301,
+        "station": "RL",
+        "frame": 48,
+        "arm_mm": 30.359375246082408
+      },
+      "reaction105": {
+        "N": 47.85242787015219,
+        "station": "RL",
+        "frame": 48,
+        "arm_mm": 30.359375246082408
+      },
+      "compression": {
+        "N": 0.2837011527853559,
+        "station": "FR",
+        "frame": 24,
+        "arm_mm": 30.70309356518309
+      }
+    },
+    "look": {
+      "normal": {
+        "N": 22.96697286167643,
+        "station": "RR",
+        "frame": 76,
+        "arm_mm": 30.260764361181614
+      },
+      "biased": {
+        "N": 43.36718572140286,
+        "station": "RR",
+        "frame": 69,
+        "arm_mm": 29.84647547803713
+      },
+      "reaction105": {
+        "N": 45.5490208803643,
+        "station": "RR",
+        "frame": 69,
+        "arm_mm": 29.84647547803713
+      },
+      "compression": {
+        "N": 0.2712802155198988,
+        "station": "FL",
+        "frame": 20,
+        "arm_mm": 28.57961529590427
+      }
+    },
+    "pushup": {
+      "normal": {
+        "N": 22.600928431067064,
+        "station": "RR",
+        "frame": 24,
+        "arm_mm": 30.71154542933021
+      },
+      "biased": {
+        "N": 44.38786146686987,
+        "station": "RR",
+        "frame": 24,
+        "arm_mm": 30.71154542933021
+      },
+      "reaction105": {
+        "N": 46.62084923134242,
+        "station": "RR",
+        "frame": 24,
+        "arm_mm": 30.71154542933021
+      },
+      "compression": {
+        "N": 0.28555803442272315,
+        "station": "FR",
+        "frame": 24,
+        "arm_mm": 29.942630500380297
+      }
+    },
+    "sway": {
+      "normal": {
+        "N": 26.180405778967437,
+        "station": "RR",
+        "frame": 36,
+        "arm_mm": 30.878347581785427
+      },
+      "biased": {
+        "N": 46.01335844749216,
+        "station": "RR",
+        "frame": 36,
+        "arm_mm": 30.878347581785427
+      },
+      "reaction105": {
+        "N": 48.3273561662434,
+        "station": "RR",
+        "frame": 36,
+        "arm_mm": 30.878347581785427
+      },
+      "compression": {
+        "N": 0.2662404626877823,
+        "station": "FL",
+        "frame": 58,
+        "arm_mm": 30.888746963864143
+      }
+    },
+    "orbit": {
+      "normal": {
+        "N": 24.655915783616447,
+        "station": "RR",
+        "frame": 26,
+        "arm_mm": 30.853858489077254
+      },
+      "biased": {
+        "N": 45.374111339378835,
+        "station": "RR",
+        "frame": 27,
+        "arm_mm": 30.859707495250777
+      },
+      "reaction105": {
+        "N": 47.656405605316806,
+        "station": "RR",
+        "frame": 27,
+        "arm_mm": 30.859707495250777
+      },
+      "compression": {
+        "N": 0.26690321948505896,
+        "station": "FL",
+        "frame": 30,
+        "arm_mm": 30.328204771076923
+      }
+    },
+    "dance": {
+      "normal": {
+        "N": 26.21832166988195,
+        "station": "RR",
+        "frame": 82,
+        "arm_mm": 30.76524693348161
+      },
+      "biased": {
+        "N": 48.030081617320306,
+        "station": "RR",
+        "frame": 78,
+        "arm_mm": 30.877989912138606
+      },
+      "reaction105": {
+        "N": 50.44516679199166,
+        "station": "RR",
+        "frame": 78,
+        "arm_mm": 30.877989912138606
+      },
+      "compression": {
+        "N": 0.2726114263079931,
+        "station": "FL",
+        "frame": 57,
+        "arm_mm": 30.7525072785903
+      }
+    },
+    "back": {
+      "normal": {
+        "N": 37.27535730727092,
+        "station": "RR",
+        "frame": 44,
+        "arm_mm": 30.849421512038912
+      },
+      "biased": {
+        "N": 41.822772734096915,
+        "station": "FL",
+        "frame": 93,
+        "arm_mm": 30.89179555719276
+      },
+      "reaction105": {
+        "N": 43.92720766442075,
+        "station": "FL",
+        "frame": 93,
+        "arm_mm": 30.89179555719276
+      },
+      "compression": {
+        "N": 0.26803008839539344,
+        "station": "FL",
+        "frame": 5,
+        "arm_mm": 29.527363898924886
+      }
+    },
+    "left": {
+      "normal": {
+        "N": 36.99779570000858,
+        "station": "FL",
+        "frame": 76,
+        "arm_mm": 30.824089753691677
+      },
+      "biased": {
+        "N": 38.23527193143133,
+        "station": "FR",
+        "frame": 21,
+        "arm_mm": 30.811219014893688
+      },
+      "reaction105": {
+        "N": 40.15893175248076,
+        "station": "FR",
+        "frame": 21,
+        "arm_mm": 30.811219014893688
+      },
+      "compression": {
+        "N": 0.2555769503991359,
+        "station": "FR",
+        "frame": 85,
+        "arm_mm": 30.337233870563402
+      }
+    },
+    "right": {
+      "normal": {
+        "N": 36.997213902472495,
+        "station": "FR",
+        "frame": 76,
+        "arm_mm": 30.824089753691677
+      },
+      "biased": {
+        "N": 38.2338042661252,
+        "station": "FL",
+        "frame": 21,
+        "arm_mm": 30.811219014893688
+      },
+      "reaction105": {
+        "N": 40.157390703909336,
+        "station": "FL",
+        "frame": 21,
+        "arm_mm": 30.811219014893688
+      },
+      "compression": {
+        "N": 0.2555769503991359,
+        "station": "FL",
+        "frame": 85,
+        "arm_mm": 30.337233870563402
+      }
+    },
+    "turnleft": {
+      "normal": {
+        "N": 37.825043190305074,
+        "station": "FR",
+        "frame": 28,
+        "arm_mm": 30.888683063911927
+      },
+      "biased": {
+        "N": 38.92727359117282,
+        "station": "FR",
+        "frame": 21,
+        "arm_mm": 30.88442763993841
+      },
+      "reaction105": {
+        "N": 40.88587687117562,
+        "station": "FR",
+        "frame": 21,
+        "arm_mm": 30.88442763993841
+      },
+      "compression": {
+        "N": 0.25736436400146556,
+        "station": "FL",
+        "frame": 32,
+        "arm_mm": 29.904194993654976
+      }
+    },
+    "turnright": {
+      "normal": {
+        "N": 37.828940744716725,
+        "station": "FL",
+        "frame": 28,
+        "arm_mm": 30.888683063911927
+      },
+      "biased": {
+        "N": 38.902645300480216,
+        "station": "FL",
+        "frame": 21,
+        "arm_mm": 30.88442763993841
+      },
+      "reaction105": {
+        "N": 40.86001716594837,
+        "station": "FL",
+        "frame": 21,
+        "arm_mm": 30.88442763993841
+      },
+      "compression": {
+        "N": 0.25736436400146556,
+        "station": "FR",
+        "frame": 32,
+        "arm_mm": 29.904194993654976
+      }
+    },
+    "crawl": {
+      "normal": {
+        "N": 37.75875541739116,
+        "station": "FR",
+        "frame": 92,
+        "arm_mm": 30.401710545188447
+      },
+      "biased": {
+        "N": 45.77409025549631,
+        "station": "FL",
+        "frame": 3,
+        "arm_mm": 30.32662082862487
+      },
+      "reaction105": {
+        "N": 48.076809730591044,
+        "station": "FL",
+        "frame": 3,
+        "arm_mm": 30.32662082862487
+      },
+      "compression": {
+        "N": 0.27909189208254537,
+        "station": "FL",
+        "frame": 1,
+        "arm_mm": 30.70674473906324
+      }
+    },
+    "gaitCrawl": {
+      "normal": {
+        "N": 37.21476328743423,
+        "station": "FR",
+        "frame": 89,
+        "arm_mm": 30.76754766683983
+      },
+      "biased": {
+        "N": 43.92906749969462,
+        "station": "FL",
+        "frame": 6,
+        "arm_mm": 30.707064371755834
+      },
+      "reaction105": {
+        "N": 46.139040329295405,
+        "station": "FL",
+        "frame": 6,
+        "arm_mm": 30.707064371755834
+      },
+      "compression": {
+        "N": 0.27350029505199447,
+        "station": "FL",
+        "frame": 89,
+        "arm_mm": 30.090587158471305
+      }
+    },
+    "sit": {
+      "normal": {
+        "N": 37.010009000902706,
+        "station": "RR",
+        "frame": 64,
+        "arm_mm": 30.366969592931344
+      },
+      "biased": {
+        "N": 51.077633409847074,
+        "station": "RR",
+        "frame": 64,
+        "arm_mm": 30.366969592931344
+      },
+      "reaction105": {
+        "N": 53.646096026979194,
+        "station": "RR",
+        "frame": 64,
+        "arm_mm": 30.366969592931344
+      },
+      "compression": {
+        "N": 0.3412976632529537,
+        "station": "FR",
+        "frame": 64,
+        "arm_mm": 23.53227265346252
+      }
+    },
+    "walk": {
+      "normal": {
+        "N": 37.27535730727092,
+        "station": "RR",
+        "frame": 52,
+        "arm_mm": 30.849421512038912
+      },
+      "biased": {
+        "N": 41.822772734096915,
+        "station": "FL",
+        "frame": 3,
+        "arm_mm": 30.89179555719276
+      },
+      "reaction105": {
+        "N": 43.92720766442075,
+        "station": "FL",
+        "frame": 3,
+        "arm_mm": 30.89179555719276
+      },
+      "compression": {
+        "N": 0.26803008839539344,
+        "station": "FR",
+        "frame": 43,
+        "arm_mm": 29.527363898924886
+      }
+    },
+    "squat": {
+      "normal": {
+        "N": 31.617872679950164,
+        "station": "RR",
+        "frame": 0,
+        "arm_mm": 29.165296340273844
+      },
+      "biased": {
+        "N": 48.62988969199141,
+        "station": "RR",
+        "frame": 32,
+        "arm_mm": 30.850916486178185
+      },
+      "reaction105": {
+        "N": 51.07567388406235,
+        "station": "RR",
+        "frame": 32,
+        "arm_mm": 30.850916486178185
+      },
+      "compression": {
+        "N": 0.2890105600503739,
+        "station": "FR",
+        "frame": 0,
+        "arm_mm": 29.165296340273844
+      }
+    }
+  }
+}

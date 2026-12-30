@@ -1,0 +1,69 @@
+{
+ "R": {
+  "module_mm": 1.1,
+  "samples": 241,
+  "step_deg": 0.05,
+  "output_deg": [
+   -6,
+   6
+  ],
+  "mesh": "external",
+  "ratio": 3.0,
+  "signed_motor_per_output": -3.0,
+  "motor_sweep_deg": 36.0,
+  "center_mm": 44.2,
+  "min_gap_mm": 0.17297504021063284,
+  "max_gap_mm": 0.18020855518308468,
+  "penetration_mm2": 0.0,
+  "involute_contact_ratio": 1.493677582352033,
+  "bidirectional_contact_probe_pinion_deg": 1.25,
+  "missed_flank_probes": 0
+ },
+ "H": {
+  "module_mm": 1.2,
+  "samples": 781,
+  "step_deg": 0.05,
+  "output_deg": [
+   -7,
+   32
+  ],
+  "mesh": "internal",
+  "ratio": 3.6,
+  "signed_motor_per_output": 3.6,
+  "motor_sweep_deg": 140.4,
+  "center_mm": 31.0,
+  "min_gap_mm": 0.1645154404258142,
+  "max_gap_mm": 0.17126742814250254,
+  "penetration_mm2": 0.0,
+  "involute_contact_ratio": 1.738746709224176,
+  "bidirectional_contact_probe_pinion_deg": 1.25,
+  "missed_flank_probes": 0,
+  "other_pinion_envelope_gap_mm": 5.5565002569227335,
+  "teeth": 13,
+  "equivalent_teeth": 72,
+  "outer_radius_mm": 48.0,
+  "tip_radius_mm": 42.0,
+  "root_radius_mm": 44.699999999999996
+ },
+ "K": {
+  "module_mm": 1.056611286364026,
+  "samples": 1265,
+  "step_deg": 0.05,
+  "output_deg": [
+   -24,
+   39.2
+  ],
+  "mesh": "external",
+  "ratio": 2.4,
+  "signed_motor_per_output": -2.4,
+  "motor_sweep_deg": 151.68,
+  "center_mm": 36.12478373637689,
+  "min_gap_mm": 0.17590503484926542,
+  "max_gap_mm": 0.17977423913783452,
+  "penetration_mm2": 0.0,
+  "involute_contact_ratio": 1.176797068301264,
+  "bidirectional_contact_probe_pinion_deg": 1.25,
+  "missed_flank_probes": 0,
+  "other_pinion_envelope_gap_mm": 26.453030294051
+ }
+}

@@ -1,0 +1,2920 @@
+{
+ "conflicts": [],
+ "dof": [
+  {
+   "dof": 0,
+   "occurrence": 0
+  },
+  {
+   "dof": 0,
+   "occurrence": 30004
+  },
+  {
+   "dof": 1,
+   "occurrence": 30007
+  },
+  {
+   "dof": 1,
+   "occurrence": 30010
+  },
+  {
+   "dof": 2,
+   "occurrence": 30013
+  },
+  {
+   "dof": 2,
+   "occurrence": 30016
+  },
+  {
+   "dof": 2,
+   "occurrence": 30019
+  },
+  {
+   "dof": 2,
+   "occurrence": 30022
+  },
+  {
+   "dof": 2,
+   "occurrence": 30025
+  },
+  {
+   "dof": 3,
+   "occurrence": 30028
+  },
+  {
+   "dof": 3,
+   "occurrence": 30031
+  },
+  {
+   "dof": 1,
+   "occurrence": 30034
+  },
+  {
+   "dof": 1,
+   "occurrence": 30037
+  },
+  {
+   "dof": 2,
+   "occurrence": 30040
+  },
+  {
+   "dof": 2,
+   "occurrence": 30043
+  },
+  {
+   "dof": 2,
+   "occurrence": 30046
+  },
+  {
+   "dof": 2,
+   "occurrence": 30049
+  },
+  {
+   "dof": 2,
+   "occurrence": 30052
+  },
+  {
+   "dof": 3,
+   "occurrence": 30055
+  },
+  {
+   "dof": 3,
+   "occurrence": 30058
+  },
+  {
+   "dof": 1,
+   "occurrence": 30061
+  },
+  {
+   "dof": 1,
+   "occurrence": 30064
+  },
+  {
+   "dof": 2,
+   "occurrence": 30067
+  },
+  {
+   "dof": 2,
+   "occurrence": 30070
+  },
+  {
+   "dof": 2,
+   "occurrence": 30073
+  },
+  {
+   "dof": 2,
+   "occurrence": 30076
+  },
+  {
+   "dof": 2,
+   "occurrence": 30079
+  },
+  {
+   "dof": 3,
+   "occurrence": 30082
+  },
+  {
+   "dof": 3,
+   "occurrence": 30085
+  },
+  {
+   "dof": 1,
+   "occurrence": 30088
+  },
+  {
+   "dof": 1,
+   "occurrence": 30091
+  },
+  {
+   "dof": 2,
+   "occurrence": 30094
+  },
+  {
+   "dof": 2,
+   "occurrence": 30097
+  },
+  {
+   "dof": 2,
+   "occurrence": 30100
+  },
+  {
+   "dof": 2,
+   "occurrence": 30103
+  },
+  {
+   "dof": 2,
+   "occurrence": 30106
+  },
+  {
+   "dof": 3,
+   "occurrence": 30109
+  },
+  {
+   "dof": 3,
+   "occurrence": 30112
+  },
+  {
+   "dof": 2,
+   "occurrence": 30115
+  },
+  {
+   "dof": 2,
+   "occurrence": 30117
+  },
+  {
+   "dof": 2,
+   "occurrence": 30119
+  },
+  {
+   "dof": 2,
+   "occurrence": 30121
+  }
+ ],
+ "errors": [],
+ "fixed": [
+  0,
+  30004
+ ],
+ "floating": [],
+ "joints": [
+  {
+   "a": 30004,
+   "angle": 0.0,
+   "b": 30007,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     112.0,
+     -82.0,
+     0.0
+    ],
+    "z": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     112.0,
+     -82.0,
+     0.0
+    ],
+    "z": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "id": 30122,
+   "name": "FR_HAA",
+   "offset": 0.0,
+   "offset_axis_world": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -6.0,
+      6.0
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30007,
+   "angle": 0.0,
+   "b": 30019,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     112.0,
+     -106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     112.0,
+     -106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30123,
+   "name": "FR_HFE",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -7.0,
+      32.0
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30007,
+   "angle": 0.0,
+   "b": 30022,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     155.0,
+     -106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     155.0,
+     -106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30124,
+   "name": "FR_KFE",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -24.0,
+      39.2
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30019,
+   "angle": 0.0,
+   "b": 30028,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     55.0,
+     -132.0,
+     -99.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     55.0,
+     -132.0,
+     -99.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30125,
+   "name": "FR_Knee",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30007,
+   "angle": 0.0,
+   "b": 30025,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     112.0,
+     -114.0,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     112.0,
+     -114.0,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30126,
+   "name": "FR_RockerHub",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30022,
+   "angle": 0.0,
+   "b": 30115,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     155.0,
+     -122.0,
+     17.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     155.0,
+     -122.0,
+     17.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30127,
+   "name": "FR_FollowerA",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30025,
+   "angle": 0.0,
+   "b": 30115,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     129.0,
+     -122.0,
+     26.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     129.0,
+     -122.0,
+     26.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30128,
+   "name": "FR_FollowerB",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30025,
+   "angle": 0.0,
+   "b": 30031,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     85.0,
+     -141.85,
+     20.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     85.0,
+     -141.85,
+     20.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30129,
+   "name": "FR_RodTop",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30028,
+   "angle": 0.0,
+   "b": 30031,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     34.0,
+     -141.85,
+     -76.33275663033837
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     34.0,
+     -141.85,
+     -76.33275663033837
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30130,
+   "name": "FR_RodEnd",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30004,
+   "angle": 0.0,
+   "b": 30010,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     181.0,
+     -37.8,
+     0.0
+    ],
+    "z": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     181.0,
+     -37.8,
+     0.0
+    ],
+    "z": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "id": 30131,
+   "name": "FR_RMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30007,
+   "angle": 0.0,
+   "b": 30013,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     94.5,
+     -98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     94.5,
+     -98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30132,
+   "name": "FR_HMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30007,
+   "angle": 0.0,
+   "b": 30016,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     129.5,
+     -98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     129.5,
+     -98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30133,
+   "name": "FR_KMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30004,
+   "angle": 0.0,
+   "b": 30034,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -112.0,
+     -82.0,
+     0.0
+    ],
+    "z": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -112.0,
+     -82.0,
+     0.0
+    ],
+    "z": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "id": 30134,
+   "name": "RR_HAA",
+   "offset": 0.0,
+   "offset_axis_world": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -6.0,
+      6.0
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30034,
+   "angle": 0.0,
+   "b": 30046,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -112.0,
+     -106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -112.0,
+     -106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30135,
+   "name": "RR_HFE",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -7.0,
+      32.0
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30034,
+   "angle": 0.0,
+   "b": 30049,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -69.0,
+     -106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -69.0,
+     -106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30136,
+   "name": "RR_KFE",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -24.0,
+      39.2
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30046,
+   "angle": 0.0,
+   "b": 30055,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -169.0,
+     -132.0,
+     -99.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -169.0,
+     -132.0,
+     -99.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30137,
+   "name": "RR_Knee",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30034,
+   "angle": 0.0,
+   "b": 30052,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -112.0,
+     -114.0,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -112.0,
+     -114.0,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30138,
+   "name": "RR_RockerHub",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30049,
+   "angle": 0.0,
+   "b": 30117,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -69.0,
+     -122.0,
+     17.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -69.0,
+     -122.0,
+     17.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30139,
+   "name": "RR_FollowerA",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30052,
+   "angle": 0.0,
+   "b": 30117,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -95.0,
+     -122.0,
+     26.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -95.0,
+     -122.0,
+     26.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30140,
+   "name": "RR_FollowerB",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30052,
+   "angle": 0.0,
+   "b": 30058,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -139.0,
+     -141.85,
+     20.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -139.0,
+     -141.85,
+     20.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30141,
+   "name": "RR_RodTop",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30055,
+   "angle": 0.0,
+   "b": 30058,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -190.0,
+     -141.85,
+     -76.33275663033837
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -190.0,
+     -141.85,
+     -76.33275663033837
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30142,
+   "name": "RR_RodEnd",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30004,
+   "angle": 0.0,
+   "b": 30037,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -43.0,
+     -37.8,
+     0.0
+    ],
+    "z": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -43.0,
+     -37.8,
+     0.0
+    ],
+    "z": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "id": 30143,
+   "name": "RR_RMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30034,
+   "angle": 0.0,
+   "b": 30040,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -129.5,
+     -98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -129.5,
+     -98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30144,
+   "name": "RR_HMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30034,
+   "angle": 0.0,
+   "b": 30043,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -94.5,
+     -98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -94.5,
+     -98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30145,
+   "name": "RR_KMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30004,
+   "angle": 0.0,
+   "b": 30061,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     112.0,
+     82.0,
+     0.0
+    ],
+    "z": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     112.0,
+     82.0,
+     0.0
+    ],
+    "z": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "id": 30146,
+   "name": "FL_HAA",
+   "offset": 0.0,
+   "offset_axis_world": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -6.0,
+      6.0
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30061,
+   "angle": 0.0,
+   "b": 30073,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     112.0,
+     106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     112.0,
+     106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30147,
+   "name": "FL_HFE",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -7.0,
+      32.0
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30061,
+   "angle": 0.0,
+   "b": 30076,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     155.0,
+     106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     155.0,
+     106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30148,
+   "name": "FL_KFE",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -24.0,
+      39.2
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30073,
+   "angle": 0.0,
+   "b": 30082,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     55.0,
+     132.0,
+     -99.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     55.0,
+     132.0,
+     -99.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30149,
+   "name": "FL_Knee",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30061,
+   "angle": 0.0,
+   "b": 30079,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     112.0,
+     114.0,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     112.0,
+     114.0,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30150,
+   "name": "FL_RockerHub",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30076,
+   "angle": 0.0,
+   "b": 30119,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     155.0,
+     122.0,
+     17.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     155.0,
+     122.0,
+     17.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30151,
+   "name": "FL_FollowerA",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30079,
+   "angle": 0.0,
+   "b": 30119,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     129.0,
+     122.0,
+     26.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     129.0,
+     122.0,
+     26.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30152,
+   "name": "FL_FollowerB",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30079,
+   "angle": 0.0,
+   "b": 30085,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     85.0,
+     141.85,
+     20.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     85.0,
+     141.85,
+     20.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30153,
+   "name": "FL_RodTop",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30082,
+   "angle": 0.0,
+   "b": 30085,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     34.0,
+     141.85,
+     -76.33275663033837
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     34.0,
+     141.85,
+     -76.33275663033837
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30154,
+   "name": "FL_RodEnd",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30004,
+   "angle": 0.0,
+   "b": 30064,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     181.0,
+     37.8,
+     0.0
+    ],
+    "z": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     181.0,
+     37.8,
+     0.0
+    ],
+    "z": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "id": 30155,
+   "name": "FL_RMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30061,
+   "angle": 0.0,
+   "b": 30067,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     94.5,
+     98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     94.5,
+     98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30156,
+   "name": "FL_HMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30061,
+   "angle": 0.0,
+   "b": 30070,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     129.5,
+     98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     129.5,
+     98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30157,
+   "name": "FL_KMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30004,
+   "angle": 0.0,
+   "b": 30088,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -112.0,
+     82.0,
+     0.0
+    ],
+    "z": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -112.0,
+     82.0,
+     0.0
+    ],
+    "z": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "id": 30158,
+   "name": "RL_HAA",
+   "offset": 0.0,
+   "offset_axis_world": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -6.0,
+      6.0
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30088,
+   "angle": 0.0,
+   "b": 30100,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -112.0,
+     106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -112.0,
+     106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30159,
+   "name": "RL_HFE",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -7.0,
+      32.0
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30088,
+   "angle": 0.0,
+   "b": 30103,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -69.0,
+     106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -69.0,
+     106.6,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30160,
+   "name": "RL_KFE",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": [
+      -24.0,
+      39.2
+     ],
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30100,
+   "angle": 0.0,
+   "b": 30109,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -169.0,
+     132.0,
+     -99.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -169.0,
+     132.0,
+     -99.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30161,
+   "name": "RL_Knee",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30088,
+   "angle": 0.0,
+   "b": 30106,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -112.0,
+     114.0,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -112.0,
+     114.0,
+     0.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30162,
+   "name": "RL_RockerHub",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30103,
+   "angle": 0.0,
+   "b": 30121,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -69.0,
+     122.0,
+     17.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -69.0,
+     122.0,
+     17.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30163,
+   "name": "RL_FollowerA",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30106,
+   "angle": 0.0,
+   "b": 30121,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -95.0,
+     122.0,
+     26.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -95.0,
+     122.0,
+     26.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30164,
+   "name": "RL_FollowerB",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30106,
+   "angle": 0.0,
+   "b": 30112,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -139.0,
+     141.85,
+     20.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -139.0,
+     141.85,
+     20.0
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30165,
+   "name": "RL_RodTop",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30109,
+   "angle": 0.0,
+   "b": 30112,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -190.0,
+     141.85,
+     -76.33275663033837
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -190.0,
+     141.85,
+     -76.33275663033837
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30166,
+   "name": "RL_RodEnd",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30004,
+   "angle": 0.0,
+   "b": 30091,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -43.0,
+     37.8,
+     0.0
+    ],
+    "z": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -43.0,
+     37.8,
+     0.0
+    ],
+    "z": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "id": 30167,
+   "name": "RL_RMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30088,
+   "angle": 0.0,
+   "b": 30094,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -129.5,
+     98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -129.5,
+     98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30168,
+   "name": "RL_HMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  },
+  {
+   "a": 30088,
+   "angle": 0.0,
+   "b": 30097,
+   "flip": true,
+   "frame_a": {
+    "origin": [
+     -94.5,
+     98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "frame_b": {
+    "origin": [
+     -94.5,
+     98.6,
+     25.588083163847973
+    ],
+    "z": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "id": 30169,
+   "name": "RL_KMotor",
+   "offset": 0.0,
+   "offset_axis_world": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "offset_xy": [
+    0.0,
+    0.0
+   ],
+   "suppressed": false,
+   "type": "revolute",
+   "values": [
+    {
+     "dynamics": null,
+     "limits": null,
+     "name": "angle",
+     "unit": "deg",
+     "value": 0.0
+    }
+   ],
+   "visible": true
+  }
+ ],
+ "links": [
+  {
+   "a": 30122,
+   "b": 30131,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": -3.0,
+   "unit": "deg"
+  },
+  {
+   "a": 30123,
+   "b": 30132,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": 3.6,
+   "unit": "deg"
+  },
+  {
+   "a": 30124,
+   "b": 30133,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": -2.4,
+   "unit": "deg"
+  },
+  {
+   "a": 30134,
+   "b": 30143,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": -3.0,
+   "unit": "deg"
+  },
+  {
+   "a": 30135,
+   "b": 30144,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": 3.6,
+   "unit": "deg"
+  },
+  {
+   "a": 30136,
+   "b": 30145,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": -2.4,
+   "unit": "deg"
+  },
+  {
+   "a": 30146,
+   "b": 30155,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": -3.0,
+   "unit": "deg"
+  },
+  {
+   "a": 30147,
+   "b": 30156,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": 3.6,
+   "unit": "deg"
+  },
+  {
+   "a": 30148,
+   "b": 30157,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": -2.4,
+   "unit": "deg"
+  },
+  {
+   "a": 30158,
+   "b": 30167,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": -3.0,
+   "unit": "deg"
+  },
+  {
+   "a": 30159,
+   "b": 30168,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": 3.6,
+   "unit": "deg"
+  },
+  {
+   "a": 30160,
+   "b": 30169,
+   "ia": 0,
+   "ib": 0,
+   "offset": 0.0,
+   "ratio": -2.4,
+   "unit": "deg"
+  }
+ ],
+ "origins": []
+}

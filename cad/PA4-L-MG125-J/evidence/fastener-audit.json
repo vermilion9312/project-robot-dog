@@ -1,0 +1,1843 @@
+{
+  "bolt_count": 276,
+  "M3": {
+    "8": 184,
+    "16": 28,
+    "14": 44,
+    "20": 20
+  },
+  "inserts": 40,
+  "hand_taps": 188,
+  "metal_horn_taps": 48,
+  "separate_OEM_center_screws": 12,
+  "gear_disc_screws": 32,
+  "assembly_groups": 31,
+  "assembly_bodies": 954,
+  "inserts_g": 11.6,
+  "locations": {
+    "B_DockF2": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "FR_I_MountL1",
+      "engagement_mm": 5.0
+    },
+    "B_DockF1": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "FR_I_MountL2",
+      "engagement_mm": 5.0
+    },
+    "B_DockF6": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "FR_I_MountR1",
+      "engagement_mm": 5.0
+    },
+    "B_DockF5": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "FR_I_MountR2",
+      "engagement_mm": 5.0
+    },
+    "FR_B_RSPivot": {
+      "step": 7,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "FR_B_RTie": {
+      "step": 10,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 6.0
+    },
+    "FR_B_REar1": {
+      "step": 2,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_REar2": {
+      "step": 2,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_REar3": {
+      "step": 2,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_REar4": {
+      "step": 2,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_HEar1": {
+      "step": 5,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_HEar2": {
+      "step": 5,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_HEar3": {
+      "step": 5,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_HEar4": {
+      "step": 5,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_KEar1": {
+      "step": 5,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_KEar2": {
+      "step": 5,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_KEar3": {
+      "step": 5,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_KEar4": {
+      "step": 5,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_Roof1": {
+      "step": 11,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.85
+    },
+    "FR_B_Roof2": {
+      "step": 11,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.85
+    },
+    "FR_B_RS1": {
+      "step": 7,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_RS2": {
+      "step": 7,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_RD1": {
+      "step": 7,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_RD2": {
+      "step": 7,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FR_B_HPivot": {
+      "step": 8,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 6.8
+    },
+    "FR_B_KPivot": {
+      "step": 8,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 6.8
+    },
+    "FR_B_Flank1": {
+      "step": 3,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 6.31
+    },
+    "FR_B_Flank2": {
+      "step": 3,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 6.31
+    },
+    "FR_B_RDPivot": {
+      "step": 7,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "FR_B_HDisc1": {
+      "step": 12,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "FR_B_HDisc2": {
+      "step": 12,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "FR_B_HDisc3": {
+      "step": 12,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "FR_B_HDisc4": {
+      "step": 12,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "FR_B_HTie": {
+      "step": 9,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.9
+    },
+    "FR_B_KDisc1": {
+      "step": 13,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "FR_B_KDisc2": {
+      "step": 13,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "FR_B_KDisc3": {
+      "step": 13,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "FR_B_KDisc4": {
+      "step": 13,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "FR_B_KTie": {
+      "step": 9,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 7.9
+    },
+    "FR_B_RLever": {
+      "step": 10,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P04_Idler",
+      "insert": "",
+      "engagement_mm": 7.45
+    },
+    "FR_B_NAxle": {
+      "step": 15,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P05_Thigh",
+      "insert": "",
+      "engagement_mm": 9.3
+    },
+    "FR_B_LAxle": {
+      "step": 16,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P06_Shin",
+      "insert": "",
+      "engagement_mm": 5.0
+    },
+    "FR_B_Toe": {
+      "step": 17,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P06_Shin",
+      "insert": "",
+      "engagement_mm": 5.2
+    },
+    "FR_B_UAxle": {
+      "step": 16,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P07_Rocker",
+      "insert": "",
+      "engagement_mm": 9.0
+    },
+    "FR_B_BAxle": {
+      "step": 14,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P07_Rocker",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "FR_B_AAxle": {
+      "step": 14,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P15_Crank",
+      "insert": "",
+      "engagement_mm": 9.0
+    },
+    "B_DockF4": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "FL_I_MountL1",
+      "engagement_mm": 5.0
+    },
+    "B_DockF3": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "FL_I_MountL2",
+      "engagement_mm": 5.0
+    },
+    "B_DockF8": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "FL_I_MountR1",
+      "engagement_mm": 5.0
+    },
+    "B_DockF7": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "FL_I_MountR2",
+      "engagement_mm": 5.0
+    },
+    "FL_B_RSPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "FL_B_RTie": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 6.0
+    },
+    "FL_B_REar1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_REar2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_REar3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_REar4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_HEar1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_HEar2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_HEar3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_HEar4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_KEar1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_KEar2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_KEar3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_KEar4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_Roof1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.85
+    },
+    "FL_B_Roof2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.85
+    },
+    "FL_B_RS1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_RS2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_RD1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_RD2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "FL_B_HPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 6.8
+    },
+    "FL_B_KPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 6.8
+    },
+    "FL_B_Flank1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 6.31
+    },
+    "FL_B_Flank2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 6.31
+    },
+    "FL_B_RDPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "FL_B_HDisc1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "FL_B_HDisc2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "FL_B_HDisc3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "FL_B_HDisc4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "FL_B_HTie": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.9
+    },
+    "FL_B_KDisc1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "FL_B_KDisc2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "FL_B_KDisc3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "FL_B_KDisc4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "FL_B_KTie": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 7.9
+    },
+    "FL_B_RLever": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P04_Idler",
+      "insert": "",
+      "engagement_mm": 7.45
+    },
+    "FL_B_NAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P05_Thigh",
+      "insert": "",
+      "engagement_mm": 9.3
+    },
+    "FL_B_LAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P06_Shin",
+      "insert": "",
+      "engagement_mm": 5.0
+    },
+    "FL_B_Toe": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P06_Shin",
+      "insert": "",
+      "engagement_mm": 5.2
+    },
+    "FL_B_UAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P07_Rocker",
+      "insert": "",
+      "engagement_mm": 9.0
+    },
+    "FL_B_BAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P07_Rocker",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "FL_B_AAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P15_Crank",
+      "insert": "",
+      "engagement_mm": 9.0
+    },
+    "B_DockR2": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "RR_I_MountL1",
+      "engagement_mm": 5.0
+    },
+    "B_DockR1": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "RR_I_MountL2",
+      "engagement_mm": 5.0
+    },
+    "B_DockR6": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "RR_I_MountR1",
+      "engagement_mm": 5.0
+    },
+    "B_DockR5": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "RR_I_MountR2",
+      "engagement_mm": 5.0
+    },
+    "RR_B_RSPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "RR_B_RTie": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 6.0
+    },
+    "RR_B_REar1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_REar2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_REar3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_REar4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_HEar1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_HEar2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_HEar3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_HEar4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_KEar1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_KEar2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_KEar3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_KEar4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_Roof1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.85
+    },
+    "RR_B_Roof2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.85
+    },
+    "RR_B_RS1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_RS2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_RD1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_RD2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RR_B_HPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 6.8
+    },
+    "RR_B_KPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 6.8
+    },
+    "RR_B_Flank1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 6.31
+    },
+    "RR_B_Flank2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 6.31
+    },
+    "RR_B_RDPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "RR_B_HDisc1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "RR_B_HDisc2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "RR_B_HDisc3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "RR_B_HDisc4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "RR_B_HTie": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.9
+    },
+    "RR_B_KDisc1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "RR_B_KDisc2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "RR_B_KDisc3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "RR_B_KDisc4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "RR_B_KTie": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 7.9
+    },
+    "RR_B_RLever": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P04_Idler",
+      "insert": "",
+      "engagement_mm": 7.45
+    },
+    "RR_B_NAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P05_Thigh",
+      "insert": "",
+      "engagement_mm": 9.3
+    },
+    "RR_B_LAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P06_Shin",
+      "insert": "",
+      "engagement_mm": 5.0
+    },
+    "RR_B_Toe": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P06_Shin",
+      "insert": "",
+      "engagement_mm": 5.2
+    },
+    "RR_B_UAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P07_Rocker",
+      "insert": "",
+      "engagement_mm": 9.0
+    },
+    "RR_B_BAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P07_Rocker",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "RR_B_AAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P15_Crank",
+      "insert": "",
+      "engagement_mm": 9.0
+    },
+    "B_DockR4": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "RL_I_MountL1",
+      "engagement_mm": 5.0
+    },
+    "B_DockR3": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "RL_I_MountL2",
+      "engagement_mm": 5.0
+    },
+    "B_DockR8": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "RL_I_MountR1",
+      "engagement_mm": 5.0
+    },
+    "B_DockR7": {
+      "step": 22,
+      "process": "인서트",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "RL_I_MountR2",
+      "engagement_mm": 5.0
+    },
+    "RL_B_RSPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "RL_B_RTie": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 6.0
+    },
+    "RL_B_REar1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_REar2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_REar3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_REar4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P01_Dock",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_HEar1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_HEar2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_HEar3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_HEar4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_KEar1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_KEar2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_KEar3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_KEar4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_Roof1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.85
+    },
+    "RL_B_Roof2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.85
+    },
+    "RL_B_RS1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_RS2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_RD1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_RD2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 5.4
+    },
+    "RL_B_HPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 6.8
+    },
+    "RL_B_KPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P02_Cradle",
+      "insert": "",
+      "engagement_mm": 6.8
+    },
+    "RL_B_Flank1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 6.31
+    },
+    "RL_B_Flank2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 6.31
+    },
+    "RL_B_RDPivot": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P03_Flank",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "RL_B_HDisc1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "RL_B_HDisc2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "RL_B_HDisc3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "RL_B_HDisc4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 20,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.5
+    },
+    "RL_B_HTie": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "G_HSector",
+      "insert": "",
+      "engagement_mm": 7.9
+    },
+    "RL_B_KDisc1": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "RL_B_KDisc2": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "RL_B_KDisc3": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "RL_B_KDisc4": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 8.0
+    },
+    "RL_B_KTie": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "G_KSector",
+      "insert": "",
+      "engagement_mm": 7.9
+    },
+    "RL_B_RLever": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P04_Idler",
+      "insert": "",
+      "engagement_mm": 7.45
+    },
+    "RL_B_NAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P05_Thigh",
+      "insert": "",
+      "engagement_mm": 9.3
+    },
+    "RL_B_LAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P06_Shin",
+      "insert": "",
+      "engagement_mm": 5.0
+    },
+    "RL_B_Toe": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "P06_Shin",
+      "insert": "",
+      "engagement_mm": 5.2
+    },
+    "RL_B_UAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P07_Rocker",
+      "insert": "",
+      "engagement_mm": 9.0
+    },
+    "RL_B_BAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 14,
+      "part": "P07_Rocker",
+      "insert": "",
+      "engagement_mm": 7.0
+    },
+    "RL_B_AAxle": {
+      "step": 20,
+      "process": "직접 손탭",
+      "length": 16,
+      "part": "P15_Crank",
+      "insert": "",
+      "engagement_mm": 9.0
+    },
+    "B_PCBHead1": {
+      "step": 27,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F01_Front",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_PCBHead2": {
+      "step": 27,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F01_Front",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_PCBHead3": {
+      "step": 27,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F01_Front",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_PCBHead4": {
+      "step": 27,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F01_Front",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_PCBMain3": {
+      "step": 27,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F01_Front",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_PCBMain4": {
+      "step": 27,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F01_Front",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_CrownF1": {
+      "step": 29,
+      "process": "인서트",
+      "length": 14,
+      "part": "F01_Front",
+      "insert": "I_CrownF1",
+      "engagement_mm": 5.0
+    },
+    "B_CrownF2": {
+      "step": 29,
+      "process": "인서트",
+      "length": 14,
+      "part": "F01_Front",
+      "insert": "I_CrownF2",
+      "engagement_mm": 5.0
+    },
+    "B_CrownF3": {
+      "step": 29,
+      "process": "인서트",
+      "length": 14,
+      "part": "F01_Front",
+      "insert": "I_CrownF3",
+      "engagement_mm": 5.0
+    },
+    "B_CrownF4": {
+      "step": 29,
+      "process": "인서트",
+      "length": 14,
+      "part": "F01_Front",
+      "insert": "I_CrownF4",
+      "engagement_mm": 5.0
+    },
+    "B_PCBPower1": {
+      "step": 26,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F02_Rear",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_PCBPower2": {
+      "step": 26,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F02_Rear",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_PCBPower3": {
+      "step": 26,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F02_Rear",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_PCBPower4": {
+      "step": 26,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F02_Rear",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_PCBMain1": {
+      "step": 27,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F02_Rear",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_PCBMain2": {
+      "step": 27,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F02_Rear",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_CrownR1": {
+      "step": 29,
+      "process": "인서트",
+      "length": 14,
+      "part": "F02_Rear",
+      "insert": "I_CrownR1",
+      "engagement_mm": 5.0
+    },
+    "B_CrownR2": {
+      "step": 29,
+      "process": "인서트",
+      "length": 14,
+      "part": "F02_Rear",
+      "insert": "I_CrownR2",
+      "engagement_mm": 5.0
+    },
+    "B_CrownR3": {
+      "step": 29,
+      "process": "인서트",
+      "length": 14,
+      "part": "F02_Rear",
+      "insert": "I_CrownR3",
+      "engagement_mm": 5.0
+    },
+    "B_CrownR4": {
+      "step": 29,
+      "process": "인서트",
+      "length": 14,
+      "part": "F02_Rear",
+      "insert": "I_CrownR4",
+      "engagement_mm": 5.0
+    },
+    "B_WingR1": {
+      "step": 23,
+      "process": "인서트",
+      "length": 8,
+      "part": "F03_Right",
+      "insert": "I_WingR1",
+      "engagement_mm": 5.0
+    },
+    "B_SpineR1": {
+      "step": 28,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F03_Right",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_WingF1": {
+      "step": 23,
+      "process": "인서트",
+      "length": 8,
+      "part": "F03_Right",
+      "insert": "I_WingF1",
+      "engagement_mm": 5.0
+    },
+    "B_SpineF1": {
+      "step": 28,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F03_Right",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_WingR2": {
+      "step": 23,
+      "process": "인서트",
+      "length": 8,
+      "part": "F04_Left",
+      "insert": "I_WingR2",
+      "engagement_mm": 5.0
+    },
+    "B_SpineR2": {
+      "step": 28,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F04_Left",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_WingF2": {
+      "step": 23,
+      "process": "인서트",
+      "length": 8,
+      "part": "F04_Left",
+      "insert": "I_WingF2",
+      "engagement_mm": 5.0
+    },
+    "B_SpineF2": {
+      "step": 28,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F04_Left",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_EndF1": {
+      "step": 25,
+      "process": "인서트",
+      "length": 8,
+      "part": "F07_Bow",
+      "insert": "I_EndF1",
+      "engagement_mm": 5.0
+    },
+    "B_EndF2": {
+      "step": 25,
+      "process": "인서트",
+      "length": 8,
+      "part": "F07_Bow",
+      "insert": "I_EndF2",
+      "engagement_mm": 5.0
+    },
+    "B_EndR1": {
+      "step": 25,
+      "process": "인서트",
+      "length": 8,
+      "part": "F08_Stern",
+      "insert": "I_EndR1",
+      "engagement_mm": 5.0
+    },
+    "B_EndR2": {
+      "step": 25,
+      "process": "인서트",
+      "length": 8,
+      "part": "F08_Stern",
+      "insert": "I_EndR2",
+      "engagement_mm": 5.0
+    },
+    "B_HatchRR": {
+      "step": 31,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F13_Spine",
+      "insert": "",
+      "engagement_mm": 6.55
+    },
+    "B_HatchRL": {
+      "step": 31,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F13_Spine",
+      "insert": "",
+      "engagement_mm": 6.55
+    },
+    "B_HatchFR": {
+      "step": 31,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F13_Spine",
+      "insert": "",
+      "engagement_mm": 6.55
+    },
+    "B_HatchFL": {
+      "step": 31,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F13_Spine",
+      "insert": "",
+      "engagement_mm": 6.55
+    },
+    "B_SpliceR1": {
+      "step": 21,
+      "process": "인서트",
+      "length": 8,
+      "part": "F19_Keel",
+      "insert": "I_SpliceR1",
+      "engagement_mm": 5.0
+    },
+    "B_SpliceR2": {
+      "step": 21,
+      "process": "인서트",
+      "length": 8,
+      "part": "F19_Keel",
+      "insert": "I_SpliceR2",
+      "engagement_mm": 5.0
+    },
+    "B_SpliceR3": {
+      "step": 21,
+      "process": "인서트",
+      "length": 8,
+      "part": "F19_Keel",
+      "insert": "I_SpliceR3",
+      "engagement_mm": 5.0
+    },
+    "B_SpliceR4": {
+      "step": 21,
+      "process": "인서트",
+      "length": 8,
+      "part": "F19_Keel",
+      "insert": "I_SpliceR4",
+      "engagement_mm": 5.0
+    },
+    "B_SpliceF1": {
+      "step": 21,
+      "process": "인서트",
+      "length": 8,
+      "part": "F19_Keel",
+      "insert": "I_SpliceF1",
+      "engagement_mm": 5.0
+    },
+    "B_SpliceF2": {
+      "step": 21,
+      "process": "인서트",
+      "length": 8,
+      "part": "F19_Keel",
+      "insert": "I_SpliceF2",
+      "engagement_mm": 5.0
+    },
+    "B_SpliceF3": {
+      "step": 21,
+      "process": "인서트",
+      "length": 8,
+      "part": "F19_Keel",
+      "insert": "I_SpliceF3",
+      "engagement_mm": 5.0
+    },
+    "B_SpliceF4": {
+      "step": 21,
+      "process": "인서트",
+      "length": 8,
+      "part": "F19_Keel",
+      "insert": "I_SpliceF4",
+      "engagement_mm": 5.0
+    }
+  }
+}

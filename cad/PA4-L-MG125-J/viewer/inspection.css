@@ -1,0 +1,82 @@
+#springPanel{background:#1a1e21;color:#f5f8fb;flex:0 0 clamp(264px,23vw,320px);padding:20px;display:flex;flex-direction:column;gap:18px;overflow:auto;font-size:13px;line-height:1.58;font-variant-numeric:tabular-nums;scrollbar-width:thin}
+#springHead,#springStatus span,#springSpec div,#springActuator,#springActuator label,#springKey,#springKey span{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#springHead small{font:600 11.5px Consolas,monospace;letter-spacing:1px;color:#92dacf}
+#springPanel h2{font-size:19px;margin-top:2px}
+#springPanel button{border:1px solid #444d55;font-size:12px;background:#272d31;padding:7px 10px}
+#springPanel button:hover{background:#333c43}
+#springStatus{padding:11px 0;border-block:1px solid #43494d}
+#springStatus span{color:#ccd3d8;padding:3px 0}
+#springStatus b{font-size:19px;color:#fff}
+#springStatus span:last-child b{color:#8ee4d4}
+#springSpec{color:#b2bec7}
+#springSpec div{padding:4px 0}
+#springSpec b{color:#e7ecef}
+#springNotes{color:#c2cbd0;font-size:13px;word-break:keep-all}
+#springKey{font-size:12px;color:#d7dedf;flex-wrap:wrap}
+#springKey span{gap:6px}
+#springKey i{height:10px;width:10px;border-radius:50%}
+#springSection{margin-top:auto;color:#a8ebe2}
+body[data-tab=spring] #tools{gap:10px}
+body[data-tab=spring] main:has(#parts:not([hidden])) #springPanel{display:none}
+#springActuator label{font-size:13px;font-weight:600}
+#springActuator label span{white-space:nowrap}
+#springActuator #springAngle{font-size:15px}
+#springActuator input{vertical-align:middle}
+#springActuator #springPlay{min-width:86px}
+@media(max-width:1100px){body[data-tab=spring] #guide{display:none}}
+@media(max-width:920px),(max-height:620px){
+ body[data-tab=spring] main{flex-direction:column}
+ body[data-tab=spring] #workspace{min-height:92px}
+ body[data-tab=spring] #parts{position:absolute;right:0;top:102px;bottom:0;z-index:4;max-width:90vw}
+ #springPanel{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"head status cut" "notes notes notes";flex:0 0 auto;gap:7px 16px;padding:9px 12px}
+ #springHead{grid-area:head}#springStatus{grid-area:status}
+ #springSection{grid-area:cut;margin:0}#springNotes{grid-area:notes;font-size:12px}
+ #springKey,#springSpec{display:none}
+ #springStatus{display:flex;justify-content:space-around;gap:6px;border:0;padding:0}
+ #springStatus span{display:block;padding:0;font-size:11px}
+ #springStatus b{display:block;font-size:14px;white-space:nowrap}
+ #springPanel h2{font-size:16px}
+ #springPanel button{padding:5px 7px;font-size:11px}
+ #springActuator #springPlay{min-width:auto}
+ #springActuator label,#springActuator #springAngle{font-size:12px}
+}
+@media(max-width:680px){
+ #springPanel{grid-template-columns:1fr auto;grid-template-areas:"head cut" "status status" "notes notes";gap:7px 10px}
+ #springHead{justify-content:flex-start}
+ #springHead small{display:none}
+ #springPanel h2{font-size:14px}
+ #springNotes{font-size:11px;line-height:1.42}
+ #springStatus{justify-content:space-between}
+ #springStatus span{flex:1}
+ body[data-tab=spring] #tools{gap:6px}
+ body[data-tab=spring] #count{font-size:11px}
+ body[data-tab=spring] #reset{position:absolute;right:10px;top:10px}
+ body[data-tab=spring] footer{position:relative;padding:9px}
+ #springActuator{flex:1 0 100%;gap:4px}
+ #springActuator label{flex:1;gap:3px}
+ #springActuator #springRange{width:100%;min-width:42px}
+ #springActuator #springAngle{text-align:center;min-width:38px}
+ body[data-tab=spring] #tools>button,body[data-tab=spring] #tools select{font-size:11px;padding:6px}
+ #springActuator button{font-size:11px;padding:7px 6px}
+ body[data-tab=whole] #tools>button,body[data-tab=whole] #tools select{font-size:10.5px;padding-inline:4px}
+ body[data-tab=whole] #tools .cluster button{padding-inline:6px}
+}
+@media(max-height:535px) and (orientation:landscape){
+ body[data-tab=spring]{min-height:0}
+ #springPanel{grid-template-areas:"head status cut";padding-block:5px}
+ #springNotes{display:none}
+ body[data-tab=spring] footer{min-height:40px;padding:5px;max-height:24svh;overflow:auto}
+}
+
+#springLive{background:none;border:0;padding:0;font-size:12px;color:#90ded2}
+#springLive:hover{text-decoration:underline}
+#springStatus span:nth-child(3) b{color:#9bcdff}
+@media(max-height:920px) and (min-width:921px){#springPanel{padding:14px 17px;gap:10px}#springSpec div{padding:2px 0}#springStatus b{font-size:16px}}
+@media(max-width:920px){#springStatus span b{font-size:clamp(10px,2.8vw,13px)}}
+@media(max-width:850px){#springPanel{grid-template-columns:1fr auto;grid-template-areas:"head cut" "status status" "notes notes";gap:7px 10px}}
+@media(max-width:460px){#springActuator #springProgress{min-width:0;width:100%;flex:1}#springActuator label{min-width:0}#springAngle{font-size:11px!important}}
+@media(max-width:920px),(max-height:675px){#springLive{display:none}}
+
+body[data-tension=yes] #springStatus b{font-size:16px}body[data-tension=yes] #springStatus span:nth-child(3) b{color:#8ee4d4}body[data-tension=yes] #springStatus span:last-child b{color:#9bcdff}
+@media(max-width:920px),(max-height:620px){body[data-tension=yes] #springStatus b{font-size:12px}body[data-tension=yes] #springStatus span{white-space:nowrap}}
+@media(max-width:450px){body[data-tension=yes] #springStatus b{font-size:clamp(9px,2.8vw,11px)}}

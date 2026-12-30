@@ -1,0 +1,43 @@
+{
+  "width": 390,
+  "height": 840,
+  "samples": {
+    "underbody": {
+      "solids": "954",
+      "mesh": "full",
+      "triangles": "3583846",
+      "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "ok": true,
+      "count": "평면 바닥 1.2 mm  ·  볼트 32개 모두 0.85 mm 안쪽  ·  H 대비 전신 출력물 +0.55 g",
+      "overflow": false,
+      "heads": 32,
+      "section": {
+        "cuts": "5",
+        "insert": "FR_I_MountL2",
+        "recess": "0.850000190734864",
+        "diameter": "7.72",
+        "faceZ": "-28"
+      }
+    },
+    "splice": {
+      "solids": "954",
+      "mesh": "full",
+      "triangles": "3583846",
+      "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "ok": true,
+      "count": "F19 기본 판 두께 3.4 mm  ·  황동 인서트 8개  ·  H 대비 출력물 -0.47 g",
+      "overflow": false
+    },
+    "motorMounts": {
+      "solids": "954",
+      "mesh": "full",
+      "triangles": "3583846",
+      "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "ok": true,
+      "count": "P01 기둥 3.1 × 4.1 mm  ·  인서트 16개 · P02 손탭  ·  P01 4개 H 대비 -1.23 g",
+      "overflow": false
+    }
+  },
+  "errors": [],
+  "sha256": "d8972bd7f3d46d47743036a0e75f33181e01e591df233053e00c0aff8351bda2"
+}

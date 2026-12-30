@@ -1,6 +1,6 @@
 # 이전 기구 설계
 
-현재 작업은 [PA4-L MG125-H](../PA4-L-MG125-H/PROJECT.md)와 [오른쪽 앞다리 시험 세트](../PA4-L-MG125-H-FR-One/START.html)에서 진행한다.
+현재 작업은 [PA4-L MG125-J](../PA4-L-MG125-J/PROJECT.md)에서 진행한다. 아래 H의 한 판 시험 세트는 H 전용이다.
 
 이곳에는 실험안과 구판의 SolidCraft 원본, 모델링 코드와 현재 설계의 비교·재계산에 쓰는 기준 데이터를 모았다. [예전 배포본의 로컬 경로](LOCAL.md)에는 중복되는 인쇄물, 뷰어, 압축 파일과 작업 중간 결과도 포함된다. 이들은 기존 작업 폴더에 보존하며 Git에는 중복해서 올리지 않는다.
 
@@ -36,5 +36,7 @@
 |PA4-L-MG125-G|[PA4-L-MG125-G.sc](PA4-L-MG125-G/PA4-L-MG125-G.sc) · [frame.sc](PA4-L-MG125-G/frame.sc) · [leg.sc](PA4-L-MG125-G/leg.sc)|
 |PA4-L-MG125-G-FR|[생성 코드](PA4-L-MG125-G-FR/source/)|
 |PA4-L-MG125-G-FR-One|[생성 코드](PA4-L-MG125-G-FR-One/source/)|
+|PA4-L-MG125-H|[SolidCraft](PA4-L-MG125-H/PA4-L-MG125-H.sc) · [동작 검토](PA4-L-MG125-H/Robot.html) · [설계 기록](PA4-L-MG125-H/PROJECT.md)|
+|PA4-L-MG125-H-FR-One|[이전 오른쪽 앞다리 시험 세트](PA4-L-MG125-H-FR-One/START.html) · [부품표](PA4-L-MG125-H-FR-One/BOM-FR.csv)|
 |PA4-L-MG125-M|[PA4-L-MG125-M.sc](PA4-L-MG125-M/PA4-L-MG125-M.sc) · [frame.sc](PA4-L-MG125-M/frame.sc) · [leg.sc](PA4-L-MG125-M/leg.sc)|
 |R01|[R01.sc](R01/R01.sc)|
