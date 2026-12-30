@@ -206,7 +206,11 @@ def main():
                   const legs=[...document.querySelectorAll('#phaseRows [data-planted=true]')].map(r=>r.dataset.leg);
                   raw.push(legs);
                   const attitude=get('walkAttitude');
-                  if(attitude)pose.push(Object.fromEntries(Object.entries(attitude.dataset).map(([k,v])=>[k,+v])))
+                  if(attitude){
+                    const y=get('walkLateral'),value=parseFloat(y.textContent.split(' ')[1]);
+                    if(!(y.offsetWidth>0&&Math.abs(value-Number(attitude.dataset.lateral))<=.050001))throw Error('Lateral readout');
+                    pose.push(Object.fromEntries(Object.entries(attitude.dataset).map(([k,v])=>[k,+v])))
+                  }
                 }
                 const d=get('dynamics').dataset;
                 out[button.dataset.gait]={frames:raw,pose,period:get('periodLabel').textContent,
@@ -229,23 +233,30 @@ def main():
                 seq=paths[key]['frames'] if key!='walk' else walk
                 frames=record.pop('frames')
                 assert len(frames)==len(seq)==97 and all(sorted(f)==sorted(q['contacts']) for f,q in zip(frames,seq)),key
-                if key!='levelWalk':unique.add(json.dumps(frames))
+                unique.add(json.dumps(frames))
                 poses=record.pop('pose')
                 if key in ('walk','levelWalk'):
                     assert len(poses)==len(seq)
-                    for pose,sample in zip(poses,seq):
+                    for i,(pose,sample) in enumerate(zip(poses,seq)):
                         for axis in ('roll','pitch','yaw'):
                             assert abs(pose[axis]-sample[axis+'_deg'])<1.e-6,(key,pose,axis)
                         assert abs(pose['height']-168-sample['shift'][2])<1.e-6
                         assert abs(pose['lateral']-sample['shift'][1])<1.e-6
+                        assert abs(pose['trackingX']-sample['shift'][0]+52*i/(len(seq)-1))<1.e-6
                     bounds={k:[min(p[k] for p in poses),max(p[k] for p in poses)] for k in poses[0]}
                     record['body']=bounds
                     if key=='levelWalk':
                         assert max(abs(v) for k in ['roll','pitch','yaw'] for v in bounds[k])<1.e-6
                         assert max(abs(v-168) for v in bounds['height'])<1.e-6
-                        assert max(abs(v-goal) for v,goal in zip(bounds['lateral'],[-10.5,10.5]))<1.e-3
-                        assert all(sorted(a['contacts'])==sorted(b['contacts']) for a,b in zip(walk,seq))
-                        assert record['name']=='Level Walk · 수평 걷기'
+                        assert max(abs(v) for v in bounds['lateral'])<1.e-6
+                        assert max(abs(v-3.5) for v in bounds['trackingX'])<1.e-6
+                        lift={'RR':(13,23),'FR':(25,35),'RL':(61,71),'FL':(73,83)}
+                        for leg,(start,end) in lift.items():
+                            assert [i for i,feet in enumerate(frames) if leg not in feet]==list(range(start+1,end))
+                        record['touchdowns']={k:next(i for i in range(1,len(frames)) if k in frames[i] and k not in frames[i-1]) for k in lift}
+                        record['liftMm']=round(max(168+pt[2] for f in seq for pt in f['feet'].values()),6)
+                        assert record['liftMm']==12
+                        assert record['name']=='Level Walk · 수평 직진'
                     else:
                         assert bounds['roll'][0]<-5 and bounds['roll'][1]>5
                         record['pathSha256']=original
@@ -254,7 +265,7 @@ def main():
                 assert record['selected'] and record['noScroll'] and 0<record['stroke']<=70
                 assert record['dynamic']==(key in gait['dynamicIds'])
                 assert record['contact']==('screen' if record['dynamic'] else 'concentrated')
-            assert len(unique)==6
+            assert len(unique)==7
             return result
         def underbodyCheck(page,prefix=''):
             # Exercise the same bottom, connection and motor-support controls on

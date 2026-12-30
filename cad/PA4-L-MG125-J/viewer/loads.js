@@ -363,7 +363,8 @@ const loadUI=(()=>{
    const rows=axisNames.map((name,j)=>'<tr><td>'+name+'</td>'+['noSprings','spring090','axisPeaks','spring110'].map(key=>gapCell(t[key]?.[j])).join('')+'</tr>').join('');
    const base=t.fixture?'몸통을 고정한 다리 시험입니다.':'발 중앙에 하중이 실리는 경우와 안팎 모서리에 하중이 몰리는 경우를 나누어 계산했습니다.';
    const warn=t.invalid||e?.invalid?'<p class="warn">평형 불가 표본은 최대값에서 제외했습니다. 중앙 '+t.invalid+' / '+t.count+(e?' · 모서리 '+e.invalid+' / '+e.count+'조합':'')+'</p>':'';
-   return picker+springSheet(t)+'<h3>감속 전후의 축별 최대 부하</h3><p>'+base+' 기본 동작의 양의 여유는 기준 이내, 음수는 초과를 뜻합니다. 단위는 N·m입니다.</p>'+warn+
+   const footing=studyMotion==='levelWalk'?'<p class="warn">수평 직진은 접지 전환 시 지지 여유가 작습니다. '+t.count+'개 자세에서 모서리 접지의 최소 정적 여유는 '+round(e.minSupport,2)+' mm입니다. 자세 사이에서 더 줄어들 수 있으며 실제 지면 요철과 착지 충격은 계산에 포함하지 않았습니다.</p>':'';
+   return picker+footing+springSheet(t)+'<h3>감속 전후의 축별 최대 부하</h3><p>'+base+' 기본 동작의 양의 여유는 기준 이내, 음수는 초과를 뜻합니다. 단위는 N·m입니다.</p>'+warn+
      header(['축','출력축 필요','모터 필요','모터 여유','모서리 여유'],axisRows)+
      (e?reactionMargins([[studyMotion,motionNames[studyMotion]]]):'')+preloadRows(t,e)+travel+
      '<h3>장력 변화에 따른 모터축 여유 N·m</h3><p>중립 장력은 벌림축 '+round(data.spring.preload,2)+' N, 허벅지–크랭크 '+round(data.tension.preload,2)+' N으로 가정합니다. 기구 중량과 동작을 유지하고 두 스프링의 힘만 비례 조정했습니다. 모서리 편중은 제외한 값입니다.</p>'+

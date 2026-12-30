@@ -255,8 +255,12 @@ def build(preview=False):
     sequence=level['frames']
     assert len(sequence)==97 and level['seconds']==4
     assert dist([b-a for a,b in zip(sequence[0]['shift'],sequence[-1]['shift'])],(52,0,0))<1.e-6
-    for pose in sequence:
-        assert abs(pose['shift'][2]-sequence[0]['shift'][2])<1.e-6
+    for i,pose in enumerate(sequence):
+        assert dist(pose['shift'],(3.5+52*i/96,0,0))<1.e-6
+        for axle,span in (('F',282),('R',264)):
+            width=pose['feet'][axle+'L'][1]-pose['feet'][axle+'R'][1]
+            assert abs(width-span)<1.e-5
+        assert all(abs(pose['feet'][leg][2]+168)<1.e-5 for leg in pose['contacts'])
         assert max(abs(pose[k]) for k in ('roll_deg','pitch_deg','yaw_deg'))<1.e-7
     # Compare the browser's closed-loop FK, pinion phasing and spring extension with reference transforms.
     from pose import fk125

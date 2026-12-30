@@ -1,7 +1,7 @@
 // MG125. Solve the rocker and shin from two circle intersections, in mm.
 const referenceFrames=frames.slice(), axisNames=['벌림','허벅지','크랭크'];
 const strides=[
- ['gaitCrawl','Crawl','한 발씩 이동'],['walk','Walk','전진 걷기'],['levelWalk','Level Walk','수평 걷기'],
+ ['gaitCrawl','Crawl','한 발씩 이동'],['walk','Walk','전진 걷기'],['levelWalk','Level Walk','수평 직진'],
  ['gaitTrot','Trot','대각선 두 발씩'],['gaitPace','Pace','같은 쪽 두 발씩'],
  ['bound','Bound','앞·뒷발 교대'],['gallop','Gallop','앞뒤 순차 착지']
 ];
@@ -247,16 +247,19 @@ function manualReadout(q,alert=''){
  badge.title='반복 사용 신장 한계 R '+s.R.limit.toFixed(2)+' mm · H–K '+s.HK.limit.toFixed(2)+' mm. 허벅지 10°를 넘으면 크랭크 하한은 1°마다 0.4°씩 증가합니다.';
 }
 // Read the body transform used by the renderer, independent of the camera.
-const attitude=document.createElement('span');
+const attitude=document.createElement('span'),lateral=document.createElement('span');
 attitude.id='walkAttitude';
+lateral.id='walkLateral';
 function showAttitude(load){
  const m=frames[state.frame].Base.elements,deg=180/Math.PI;
  const roll=Math.atan2(m[6],m[10])*deg,pitch=Math.atan2(-m[2],Math.hypot(m[0],m[1]))*deg;
  const yaw=Math.atan2(m[1],m[0])*deg,height=168+m[14];
  const angle=a=>(Math.abs(a)<.05?0:a).toFixed(1)+'°';
- Object.assign(attitude.dataset,{roll,pitch,yaw,height,lateral:m[13]});
+ const y=Math.abs(m[13])<.05?0:m[13];
+ Object.assign(attitude.dataset,{roll,pitch,yaw,height,lateral:m[13],trackingX:m[12]});
+ lateral.textContent='좌우 '+(y>0?'+':'')+y.toFixed(1)+' mm';
  attitude.textContent='몸통 롤 '+angle(roll)+' · 피치 '+angle(pitch)+' · 높이 '+height.toFixed(1)+' mm';
- load.append(attitude)
+ load.append(lateral,attitude)
 }
 function readout(){
  const now=samples[state.frame];if(!now)return;

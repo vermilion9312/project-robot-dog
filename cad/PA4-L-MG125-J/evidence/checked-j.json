@@ -42,17 +42,18 @@
     "levelWalk"
   ],
   "levelWalk": {
+    "minTransitionSupportMm": 1.1520543673010857,
     "legPlacements": 388,
-    "support_mm": 4.946383304527547,
-    "extremeMarginNm": 0.0667478226533626,
-    "extreme110MarginNm": 0.022081451070684543
+    "support_mm": 1.6055767335647209,
+    "extremeMarginNm": 0.0647584613600996,
+    "extreme110MarginNm": 0.01870072833028419
   },
   "files": {
-    "Robot.html": "31cd9069f170fa01e3202a35ce5cbc42ddc89b93d8bc78c87fd8a42b88a5f7b0",
+    "Robot.html": "8546407aa27d8a0758c60e38fb0b11cd8db029ad503cb37f01a4ad12936c0442",
     "BOM.csv": "690b0a4edc8aa036763d31e7ca87da1ce0db03df57630862f4ddd926ce21718a",
     "Taps.csv": "e82d35d9bc271f0d3fc8a779fe06208a46e83d074b5f97ca03826bcdf5fdd83e",
     "Taps.html": "546845eee6b9c2725632b6fab9d4ac911c81a1ff217b1a9d4c1ba6d126fc0433",
-    "TORQUE.md": "d33620eebfab13831b35866ad75a8b80d0efec2c51ce2c4e3df1aa7ea7306f36",
+    "TORQUE.md": "f9dd10db7760263d2e73418ae9f91a5f3c5dfc2ebf2b9d36d22402d851bff01d",
     "ASSEMBLY.md": "3d99489e834231dc24d47be0551e1968af9d548e947a44947d2ab9cdb729f9e1",
     "leg-pilot.sc": "8afc1adbd49f83ad6624a7a909ed6b1f4bef009bf957003f26b5acafff423d76",
     "frame-pilot.sc": "38db1adcd1e6c92ef0d77f8bc7ba6855b91495f495f393079f33b3030023f6dc",

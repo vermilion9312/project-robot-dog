@@ -168,7 +168,7 @@ body[data-tab=boards] footer #tools{padding-right:40px}
 #tools #clock{width:62px;flex:none;white-space:nowrap}
 #tools #live{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:20px;flex:1 1 0;min-width:0;height:20px;letter-spacing:-.35px}
 #tools #repeat{min-width:50px;justify-content:center}
-#tools #routine{width:172px}
+#tools #routine{width:190px;padding-inline:9px}
 #tools #target{width:124px}
 body[data-tab=motion] footer{padding-right:18px}
 body[data-tab=motion] #tools{min-width:0}
@@ -184,7 +184,7 @@ body[data-tab=motion] #tools{min-width:0}
   body[data-tab=motion] #tools{gap:7px}
   body[data-tab=motion] #reset{top:9px;right:10px}
   #tools #play{width:75px}
-  #tools #routine{width:min(39vw,170px)}
+  #tools #routine{width:min(43vw,188px)}
   #tools #target{width:min(33vw,135px)}
   #camera #face,#camera #angle{width:min(26vw,118px);font-size:11px;padding:4px}
   #tools #live{height:18px;line-height:18px;font-size:11.5px;letter-spacing:-.65px}
@@ -206,7 +206,7 @@ body[data-tab=motion] #tools{min-width:0}
   #tools #live{font-size:clamp(10px,2.95vw,12px)}
   #tools #routine,#tools #target{padding-inline:4px;font-size:11.5px}
 }
-@media(max-width:355px){#tools #target{width:29vw}body[data-tab=motion] #reset{right:3px}}
+@media(max-width:355px){#tools #routine{width:46vw;font-size:11px}#tools #target{width:29vw}body[data-tab=motion] #reset{right:3px}}
 @media(max-height:545px) and (orientation:landscape){
   body[data-tab=motion]{height:100dvh;min-height:0}
   body[data-tab=motion] #tools{gap:4px}

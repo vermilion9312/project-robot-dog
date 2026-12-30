@@ -26,18 +26,20 @@ def check_paths():
         a=files['motions'][k]
         if k=='levelWalk':
             assert a['in_range'] and a['samples']==97 and len(seq)==97
-            assert a['cycles']==1 and a['priorLiftDeviationMm']<1.e-6
-            assert a['footfall']==files['motions']['walk']['footfall']
-            assert a['seconds']==files['motions']['walk']['seconds']
-            assert all(f['roll_deg']==f['pitch_deg']==f['yaw_deg']==f['shift'][2]==0 for f in seq)
+            assert a['cycles']==1 and a['seconds']==files['motions']['walk']['seconds']
+            assert a['footfall']['countHistogram']=={'0':0,'1':0,'2':0,'3':36,'4':60}
+            assert abs(a['footfall']['maxLiftMm']-12)<1.e-6
+            assert all(f['roll_deg']==f['pitch_deg']==f['yaw_deg']==0 for f in seq)
             assert all(np.array_equal(np.asarray(f['rotation']),np.eye(3)) for f in seq)
-            assert max(abs(f['shift'][1]) for f in seq)<=10.5
-            assert all(g['shift'][0]>f['shift'][0]for f,g in zip(seq,seq[1:]))
+            shifts=np.array([f['shift'] for f in seq])
+            assert np.all(shifts[:,1:]==0.) and np.max(abs(np.diff(shifts[:,0])*24.-13.))<1.e-9
             for j in KEYS:
                 pts=np.array([np.add(f['feet'][j],f['shift'])for f in seq])
-                old=np.array([np.add(f['feet'][j],f['shift'])for f in paths['walk']])
-                assert np.allclose(pts[:,[0,2]],old[:,[0,2]],rtol=0,atol=1e-6)
-                assert np.allclose(pts[:,1],132. if j[1]=='L' else -132.)
+                lat=(141 if j[0]=='F' else 132)*(1 if j[1]=='L' else -1)-.65
+                assert np.allclose(pts[:,1],lat) and np.min(np.diff(pts[:,0]))>=-1.e-7
+                assert abs(pts[-1,0]-pts[0,0]-52.)<1.e-6
+                assert all(np.linalg.norm(pts[t+1]-pts[t])<1.e-6
+                           for t in range(96) if j in seq[t]['contacts'] and j in seq[t+1]['contacts'])
             continue
         b=prior['modes'][k]
         assert len(seq)==a['samples']==b['samples']
@@ -51,7 +53,7 @@ def check_paths():
                 assert a['footfall'][t]==b['footfall'][t]
     expected={'gaitCrawl':[(18,'RR'),(42,'FR'),(66,'RL'),(90,'FL')],
               'walk':[(21,'RR'),(45,'FR'),(69,'RL'),(93,'FL')],
-              'levelWalk':[(21,'RR'),(45,'FR'),(69,'RL'),(93,'FL')],
+              'levelWalk':[(23,'RR'),(35,'FR'),(71,'RL'),(83,'FL')],
               'gaitTrot':[(0,'FR RL'),(48,'FL RR')],
               'gaitPace':[(0,'FR RR'),(48,'FL RL')],
               'bound':[(0,'RL RR'),(48,'FL FR')],
@@ -121,7 +123,7 @@ def validate(folder=OUT):
     for tag in ('spring','tension'):assert abs(d['grams'][tag]-4*d[tag]['g'])<1.e-8
     files=check_paths()
     report=dict(reference=files['reference'],pathsCompared=len(files['motions'])-1,totalPaths=len(files['motions']),extraPaths=['levelWalk'],
-                maxLiftDeviationMm=max(m['priorLiftDeviationMm'] for m in files['motions'].values()),
+                maxLiftDeviationMm=max(m['priorLiftDeviationMm'] for k,m in files['motions'].items() if k!='levelWalk'),
                 maxProjectedSlipMm=max(m['projected_contact_slip_mm'] for m in files['motions'].values()),
                 kg=d['kg'],modes=len(d['modes']),samples=0,groundSamples=0,edgeCases=0,
                 maxForceResidualN=0.,invalid=0,edgeInvalid=0,minSupportMm=1000.,

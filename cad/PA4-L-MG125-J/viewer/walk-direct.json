@@ -1,5 +1,5 @@
 {
-  "sha256": "31cd9069f170fa01e3202a35ce5cbc42ddc89b93d8bc78c87fd8a42b88a5f7b0",
+  "sha256": "8546407aa27d8a0758c60e38fb0b11cd8db029ad503cb37f01a4ad12936c0442",
   "1440": {
     "hashRoute": "levelWalk",
     "widths": [
@@ -8,7 +8,25 @@
       1150,
       1440
     ],
-    "loopMm": 943.5833333333333,
+    "at1_25s": {
+      "levelWalk": {
+        "roll": 0,
+        "pitch": 0,
+        "yaw": 0,
+        "height": 168,
+        "lateral": 0,
+        "trackingX": 3.5
+      },
+      "walk": {
+        "roll": -5.640803747652101,
+        "pitch": 1.4000000000201234,
+        "yaw": 0,
+        "height": 165.86131547612987,
+        "lateral": 16.997785140489395,
+        "trackingX": 7.330087963010097
+      }
+    },
+    "loopMm": 190.66666666666666,
     "errors": []
   },
   "390": {
@@ -18,7 +36,25 @@
       360,
       390
     ],
-    "loopMm": 690.625,
+    "at1_25s": {
+      "levelWalk": {
+        "roll": 0,
+        "pitch": 0,
+        "yaw": 0,
+        "height": 168,
+        "lateral": 0,
+        "trackingX": 3.5
+      },
+      "walk": {
+        "roll": -5.640803747652101,
+        "pitch": 1.4000000000201234,
+        "yaw": 0,
+        "height": 165.86131547612987,
+        "lateral": 16.997785140489395,
+        "trackingX": 7.330087963010097
+      }
+    },
+    "loopMm": 120.25,
     "errors": []
   }
 }

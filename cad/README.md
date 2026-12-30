@@ -5,7 +5,7 @@
 |목적|열 파일|
 |---|---|
 |전신 편집|[SolidCraft 원본](PA4-L-MG125-J/PA4-L-MG125-J.sc) · [STEP](PA4-L-MG125-J/PA4-L-MG125-J.step)|
-|동작과 조립|[Robot.html](PA4-L-MG125-J/Robot.html) · [수평 걷기](PA4-L-MG125-J/Robot.html#levelWalk) · [조립 31단계](PA4-L-MG125-J/ASSEMBLY.md)|
+|동작과 조립|[Robot.html](PA4-L-MG125-J/Robot.html) · [수평 직진](PA4-L-MG125-J/Robot.html#levelWalk) · [조립 31단계](PA4-L-MG125-J/ASSEMBLY.md)|
 |나사 가공|[손탭과 인서트 위치](PA4-L-MG125-J/Taps.html) · [가공표](PA4-L-MG125-J/Taps.csv)|
 |하부 확인|[평바닥](PA4-L-MG125-J/viewer/Underbody.png) · [볼트 단면](PA4-L-MG125-J/viewer/BellySection.png)|
 |설계 검토|[설계 기록](PA4-L-MG125-J/PROJECT.md) · [중량과 토크 계산](PA4-L-MG125-J/TORQUE.md)|

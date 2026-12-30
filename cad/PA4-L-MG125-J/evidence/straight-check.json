@@ -1,0 +1,34 @@
+{
+  "samples": 769,
+  "Hz": 192,
+  "edgeCases": 9840,
+  "contactSets": 777,
+  "kg": 2.5031176735918064,
+  "minCenterSupportMm": 5.2871698505154106,
+  "minEdgeSupportMm": 1.1520543673010857,
+  "criticalTimeSec": 2.5416666666666665,
+  "maxPlantedSlipMm": 2.3866530489884904e-09,
+  "maxPlantedZErrorMm": 1.7522552298032679e-09,
+  "maxServoDegS": [
+    3.830576256000029,
+    284.4691888895998,
+    281.0383225344001
+  ],
+  "maxIdealSpeedLoadRatio": 0.9346245458658035,
+  "minMarginsNm": [
+    0.06441729034914523,
+    0.04137947207426601,
+    0.018341653799386737
+  ],
+  "reactionPercent": [
+    100,
+    105,
+    110
+  ],
+  "source": {
+    "routines.json": "56cc5ac344a5cd3b799ca92a19479cec18b0dfa2e58242637d01d2fc1f5d73e7",
+    "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
+    "loads.json": "a08969c361478210d1cdadf0727e1cd8d8ebe163b51fb2c1393106f25cd48722"
+  },
+  "scope": "Analytic path and both contact limits at all eight switches. Quasi-static screening, no inertial or floor-disturbance model."
+}

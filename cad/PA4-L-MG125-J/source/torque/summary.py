@@ -2,7 +2,7 @@
 from load_math import *
 from kin import CENT
 import reference
-NAMES=dict(gaitCrawl='Crawl',walk='Walk',levelWalk='Level Walk · 수평 걷기',gaitTrot='Trot',gaitPace='Pace',bound='Bound',gallop='Gallop',
+NAMES=dict(gaitCrawl='Crawl',walk='Walk',levelWalk='Level Walk · 수평 직진',gaitTrot='Trot',gaitPace='Pace',bound='Bound',gallop='Gallop',
     crawl='낮은 포복',back='후진',left='왼쪽 옆걸음',right='오른쪽 옆걸음',
     turnleft='좌회전',turnright='우회전',sit='앉기·일어서기',squat='몸 낮추기',
     wave='앞발 인사',bow='기지개',scrape='땅 긁기',look='두리번거리기',pushup='팔굽혀펴기',
@@ -148,9 +148,9 @@ def write(d,details,root=ROOT):
 Crawl은 한 발의 스윙이 0.50초, Walk는 0.75초다. 같은 순서로 발을 디디되 Crawl에서 몸을 더 낮게 두고 네 발 지지 시간을 늘렸다. 기존 낮은 포복은 별도로 유지했다. Trot은 대각선, Pace는 같은 쪽, Bound는 앞뒤 한 쌍씩 교대한다. Gallop은 오른뒤부터 뒷발 두 번과 앞발 두 번의 착지를 시차로 분리했다. [4족 로봇의 상대 위상](https://pmc.ncbi.nlm.nih.gov/articles/PMC5428244/)과 [보행별 착지 순서](https://pmc.ncbi.nlm.nih.gov/articles/PMC4313093/)를 참고했으며 수치와 타이밍은 이 기체에 맞춰 정했다.
 """)
     section(f"""
-### [Level Walk · 수평 걷기](Robot.html#levelWalk)
+### [Level Walk · 수평 직진](Robot.html#levelWalk)
 
-몸통의 롤·피치·요를 모두 0°로 고정하고 원점 높이는 바닥에서 168 mm로 유지한다. Walk의 접지 순서, 16 mm 발 들기, 전후 방향 발자국은 그대로 두고 접지점 사이 폭을 264 mm로 조절했다. 지지하는 세 발 쪽으로 몸통을 옮기며 좌우 이동은 기존 ±17 mm에서 최대 ±10.5 mm로 줄였다. 12개 서보의 각도는 새 자세에서 다시 풀었다. 실물에서 지면 수평을 유지하는 센서 제어는 포함하지 않는다. MG125-M에는 이 동작이 없어 비교 칸을 비워 두었다.
+몸통의 롤·피치·요를 0°로, 원점 높이를 168 mm로 유지한다. 좌우 이동과 전후 속도 변화를 없애고 초당 13 mm로 직진한다. 기존 Walk와 같은 순서로 발을 놓되, 오른쪽 두 발과 왼쪽 두 발을 각각 연달아 옮긴다. 양쪽을 바꿀 때는 네 발을 모두 디딘다. 앞발 좌우 간격은 282 mm, 뒷발은 264 mm이며 고정된 발자국 중심선은 몸통 중심에서 오른쪽으로 0.65 mm 옮겼다. 발을 드는 높이는 16 mm에서 12 mm로 줄였다. 실물의 지면 요철과 자세 제어는 따로 확인해야 한다. 이 동작은 MG125-M에 없어 비교 칸을 비워 두었다.
 
 ## 준정적 하중과 편중 한계
 

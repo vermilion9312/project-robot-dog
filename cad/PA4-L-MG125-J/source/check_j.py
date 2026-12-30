@@ -114,6 +114,10 @@ def checks():
     lvl=w['modes']['levelWalk']
     assert lvl['count']==97 and not (lvl['dynamic'] or lvl['fixture'] or lvl['invalid'] or lvl['edge']['invalid'])
     assert lvl['edge']['extreme110']<w['target'] and lvl['edge']['minSupport']>0
+    dense=r('straight-check')
+    assert dense['samples']==769 and dense['contactSets']==777 and abs(w['kg']-dense['kg'])<1.e-8
+    assert dense['minEdgeSupportMm']>0 and min(dense['minMarginsNm'])>0
+    assert all(sha(E/n)==v for n,v in dense['source'].items())
     verified=r('mass-torque-j')
     assert now['kg']==verified['kg']==w['kg']
     for k in ('inputs','results','geometry'):
@@ -129,7 +133,8 @@ def checks():
             assert level['selected'] and level['period']==original['period']=='52 mm / 4.0 s'
             body=level['body']
             assert body['roll']==body['pitch']==body['yaw']==[0,0] and body['height']==[168,168]
-            assert 0 < max(body['lateral']) <= 10.5 < max(original['body']['lateral'])
+            assert body['lateral']==[0,0] and max(original['body']['lateral'])>16.9
+            assert max(abs(x-3.5) for x in body['trackingX'])<1.e-5
             assert min(original['body']['roll']) < -5 and max(original['body']['roll']) > 5
         assert qa['assembly']==qa['mobileAssembly'] and qa['assembly']['steps']==31
         assert qa['assembly']['inserts']==40 and qa['assembly']['totalTaps']==188
@@ -147,7 +152,7 @@ def checks():
       frame_pairs=frame['pairs'],spring_intervals=sweep['leg_intervals'],leg_poses=len(a['poses']),leg_pairs=a['pairs'],
       unchanged_contact_pairs=len(pairs(a)),max_contact_volume_mm3=max(pairs(a).values()),
       new_overlap_pairs=0,min_ground_margin_Nm={k:v for k,v in now.items()if k.startswith('minExtreme')},
-      unchanged_paths=list(r('native/poses')),added_paths=['levelWalk'],levelWalk=dict(legPlacements=clear['station_placements'],support_mm=lvl['edge']['minSupport'],extremeMarginNm=w['target']-lvl['edge']['extreme'],extreme110MarginNm=w['target']-lvl['edge']['extreme110']),files={n:sha(D/n)for n in ['Robot.html','BOM.csv','Taps.csv','Taps.html','TORQUE.md','ASSEMBLY.md','leg-pilot.sc','frame-pilot.sc','PA4-L-MG125-J.sc','PA4-L-MG125-J.step']})
+      unchanged_paths=list(r('native/poses')),added_paths=['levelWalk'],levelWalk=dict(minTransitionSupportMm=dense['minEdgeSupportMm'],legPlacements=clear['station_placements'],support_mm=lvl['edge']['minSupport'],extremeMarginNm=w['target']-lvl['edge']['extreme'],extreme110MarginNm=w['target']-lvl['edge']['extreme110']),files={n:sha(D/n)for n in ['Robot.html','BOM.csv','Taps.csv','Taps.html','TORQUE.md','ASSEMBLY.md','leg-pilot.sc','frame-pilot.sc','PA4-L-MG125-J.sc','PA4-L-MG125-J.step']})
     save('checked-j',results)
     print('J CAD, assembly, torque and motion checks passed',w['kg'],increase)
 if __name__=='__main__':

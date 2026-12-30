@@ -8,8 +8,11 @@ body[data-tab=motion] #viewport:has(#gaitPane:not([hidden])) #footnote,
 #gaitKeys [data-gait=levelWalk]{gap:5px;white-space:nowrap;color:#00645d;border-color:#7bb1a7;background:#f1faf7}
 #gaitKeys button[aria-pressed=true]{color:#fff;background:#b42323;border-color:#b42323}
 #gaitKeys button:hover{border-color:#b42323;box-shadow:0 0 0 1px #b42323}
-#walkAttitude{display:inline-block;padding-left:10px;margin-left:10px;border-left:1px solid #d0cabf}
-body[data-motion=levelWalk] #walkAttitude{color:#00645d}
+#walkLateral,#walkAttitude{display:inline-block;padding-left:9px;margin-left:9px;border-left:1px solid #d0cabf;white-space:nowrap}
+body[data-motion=levelWalk] :is(#walkLateral,#walkAttitude){color:#00645d}
+@media(min-width:871px) and (max-width:1100px) and (min-height:591px){
+ #viewport:has(#gaitPane:not([hidden])) #motionLoad:has(#walkLateral){top:77px;left:28px}
+}
 #phaseCaption{border-left:1px solid #cec9be;padding-left:22px;display:flex;flex-direction:column;gap:4px}
 #phaseCaption b{font-size:14px}
 #phaseCaption span,#periodLabel{font-size:12px;color:#5c5a55}
@@ -48,15 +51,24 @@ body[data-motion=levelWalk] #walkAttitude{color:#00645d}
 }
 @media(max-width:800px){
  #walkAttitude{display:block;margin:1px 0 0;border-left:0;padding-left:0}
+ #walkLateral{padding-left:5px;margin-left:5px}
 }
 @media(max-width:585px){
  #viewport:has(#gaitPane:not([hidden])) #motionLoad{padding:2px 5px;max-width:calc(100% - 150px)}
+ #viewport:has(#gaitPane:not([hidden])) #motionLoad:has(#walkLateral){max-width:calc(100% - min(26vw,118px) - 65px)}
  body[data-tab=motion] #title{font-size:clamp(12px,3.4vw,17px)}
+}
+@media(max-width:420px){
+ #viewport:has(#gaitPane:not([hidden])) #motionLoad:has(#walkLateral){font-size:clamp(9.5px,2.61vw,10.5px);letter-spacing:-.25px}
 }
 @media(max-width:380px){
  #gaitChoices #gaitKeys{gap:3px}
  #gaitKeys button{font-size:10px;letter-spacing:-.15px}
- #walkAttitude{font-size:9.5px;letter-spacing:-.35px}
+ #viewport:has(#gaitPane:not([hidden])) #motionLoad:has(#walkLateral){font-size:9.5px;letter-spacing:-.35px}
+ #walkLateral{padding-left:3px;margin-left:3px}
+}
+@media(max-width:340px){
+ #walkAttitude{letter-spacing:-.52px}
 }
 @media(max-height:740px) and (max-width:800px),(orientation:landscape) and (max-height:545px){
  #gaitPane{display:block;padding-block:4px}
@@ -65,8 +77,8 @@ body[data-motion=levelWalk] #walkAttitude{color:#00645d}
  #gaitKeys button{padding-block:4px}
 }
 @media(max-height:550px) and (orientation:landscape){#gaitPane{display:none}}
-@media(min-width:921px) and (max-width:1110px){
- #tools #routine{width:160px}#tools #target{width:108px}
+@media(min-width:801px) and (max-width:1110px){
+ #tools #target{width:108px}
  body[data-tab=motion] footer{gap:7px;padding:9px 10px}
  body[data-tab=motion] #transport{flex:1;gap:4px;min-width:0}
  body[data-tab=motion] #transport button,body[data-tab=motion] #transport select{padding-inline:8px}

@@ -42,21 +42,21 @@
     "levelWalk": {
       "mode": "levelWalk",
       "contact": "concentrated",
-      "peak": "0.2568716273466374",
-      "criticalFrame": "12",
+      "peak": "0.25886098863990037",
+      "criticalFrame": "46",
       "fixture": "false",
       "invalid": "0",
       "totalKg": "2.5031176735918064",
-      "strokePercent": "60.2364948667935",
-      "signs": "inner,inner,off,inner",
-      "hkLength": "87.63639732376282",
-      "springLength": "59.74205987670573",
-      "hkExtension": "13.636397323762822",
-      "springExtension": "15.742059876705724",
-      "frame": "12",
-      "torque": "0.2568716273466374",
-      "margin": "20.62540513351796",
-      "pathError": 2.0107117214839697e-09
+      "strokePercent": "59.655061119433405",
+      "signs": "inner,inner,outer,inner",
+      "hkLength": "87.89149010847217",
+      "springLength": "59.62565566050778",
+      "hkExtension": "13.89149010847217",
+      "springExtension": "15.625655660507789",
+      "frame": "46",
+      "torque": "0.25886098863990037",
+      "margin": "20.010682720120688",
+      "pathError": 1.9710998740831413e-09
     },
     "gaitTrot": {
       "mode": "gaitTrot",
@@ -714,14 +714,14 @@
     "repeat": true,
     "traces": false,
     "started": true,
-    "advancedMm": 357.5
+    "advancedMm": 398.6666666666667
   },
   "solids": 954,
-  "sha256": "31cd9069f170fa01e3202a35ce5cbc42ddc89b93d8bc78c87fd8a42b88a5f7b0",
+  "sha256": "8546407aa27d8a0758c60e38fb0b11cd8db029ad503cb37f01a4ad12936c0442",
   "sources": {
     "frame.json": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
     "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-    "loads.json": "5333d1e8865bbcf37d9e9a7cecf81d7ed4a23ccf3cfe88c262850e8a87fb1efa"
+    "loads.json": "a08969c361478210d1cdadf0727e1cd8d8ebe163b51fb2c1393106f25cd48722"
   },
   "manualMaxAbsNm": 5.10867737002485e-11,
   "springCrosscheck": {
@@ -981,14 +981,18 @@
         "lateral": [
           -16.999546021312963,
           16.99954602131298
+        ],
+        "trackingX": [
+          7.306294782425319,
+          8.693705217574681
         ]
       },
       "pathSha256": "c1c76ee224b294995b29398ff0dc6f9673a84193ff6169443dcc6272720e9cdf"
     },
     "levelWalk": {
       "period": "52 mm / 4.0 s",
-      "name": "Level Walk · 수평 걷기",
-      "stroke": 60.2364948667935,
+      "name": "Level Walk · 수평 직진",
+      "stroke": 59.655061119433405,
       "contact": "concentrated",
       "dynamic": false,
       "selected": true,
@@ -1012,10 +1016,21 @@
           168
         ],
         "lateral": [
-          -10.499952533189743,
-          10.499952533189743
+          0,
+          0
+        ],
+        "trackingX": [
+          3.4999999999999964,
+          3.5000000000000036
         ]
-      }
+      },
+      "touchdowns": {
+        "RR": 23,
+        "FR": 35,
+        "RL": 71,
+        "FL": 83
+      },
+      "liftMm": 12.0
     },
     "gaitTrot": {
       "period": "52 mm / 4.0 s",
@@ -1087,6 +1102,11 @@
       0.0424,
       0.0185
     ],
+    "levelWalk": [
+      0.0648,
+      0.0417,
+      0.0187
+    ],
     "turnleft": [
       0.0654,
       0.0427,
@@ -1096,11 +1116,6 @@
       0.0542,
       0.0435,
       0.0196
-    ],
-    "levelWalk": [
-      0.0667,
-      0.045,
-      0.0221
     ],
     "look": [
       0.0723,
@@ -1271,14 +1286,14 @@
     "repeat": true,
     "traces": false,
     "started": true,
-    "advancedMm": 397.0416666666667
+    "advancedMm": 219.375
   },
   "mobile": {
     "layout": "whole",
     "solids": "954",
     "frameSha256": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
     "legSha256": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-    "loadsSha256": "5333d1e8865bbcf37d9e9a7cecf81d7ed4a23ccf3cfe88c262850e8a87fb1efa",
+    "loadsSha256": "a08969c361478210d1cdadf0727e1cd8d8ebe163b51fb2c1393106f25cd48722",
     "fkError": "4.999799185778642e-12",
     "tab": "motion",
     "motion": "walk",
@@ -1324,14 +1339,18 @@
         "lateral": [
           -16.999546021312963,
           16.99954602131298
+        ],
+        "trackingX": [
+          7.306294782425319,
+          8.693705217574681
         ]
       },
       "pathSha256": "c1c76ee224b294995b29398ff0dc6f9673a84193ff6169443dcc6272720e9cdf"
     },
     "levelWalk": {
       "period": "52 mm / 4.0 s",
-      "name": "Level Walk · 수평 걷기",
-      "stroke": 60.2364948667935,
+      "name": "Level Walk · 수평 직진",
+      "stroke": 59.655061119433405,
       "contact": "concentrated",
       "dynamic": false,
       "selected": true,
@@ -1355,10 +1374,21 @@
           168
         ],
         "lateral": [
-          -10.499952533189743,
-          10.499952533189743
+          0,
+          0
+        ],
+        "trackingX": [
+          3.4999999999999964,
+          3.5000000000000036
         ]
-      }
+      },
+      "touchdowns": {
+        "RR": 23,
+        "FR": 35,
+        "RL": 71,
+        "FL": 83
+      },
+      "liftMm": 12.0
     },
     "gaitTrot": {
       "period": "52 mm / 4.0 s",
