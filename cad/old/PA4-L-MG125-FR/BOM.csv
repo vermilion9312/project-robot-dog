@@ -1,0 +1,52 @@
+﻿분류,명칭,규격 또는 위치,개수,부품 ID / 주의사항
+출력,H 20T 모듈 1.1 피니언,FR-02 · Hyper PLA,1,G_HPinion · 1.658 g
+출력,H 부채꼴 기어 72T 환산,FR-03 · Hyper PLA,1,G_HSector · 7.208 g
+출력,K 20T 모듈 1.1 피니언,FR-02 · Hyper PLA,1,G_KPinion · 1.653 g
+출력,K 부채꼴 기어 48T 환산,FR-01 · Hyper PLA,1,G_KSector · 5.193 g
+출력,R 20T 모듈 1.1 피니언,FR-02 · Hyper PLA,1,G_RPinion · 1.659 g
+출력,R · 60T 환산 부채꼴,FR-03 · Hyper PLA,1,G_RSector · 3.873 g
+출력,차체 하부 레일과 양단 피벗,FR-05 · Hyper PLA,1,P01_Dock · 12.496 g
+출력,어깨 일체형 경량 트러스,FR-05 · Hyper PLA,1,P02_Cradle · 15.397 g
+출력,분리형 벌림 전방 지지대,FR-05 · Hyper PLA,1,P03_Flank · 4.524 g
+출력,R · 외측 지지 암,FR-05 · Hyper PLA,1,P04_Idler · 3.093 g
+출력,일체형 리브 허벅지,FR-06 · Hyper PLA,1,P05_Thigh · 9.654 g
+출력,곡선 종아리와 발판,FR-06 · Hyper PLA,1,P06_Shin · 9.277 g
+출력,삼각 보강 동축 로커,FR-07 · Hyper PLA,1,P07_Rocker · 4.421 g
+출력,109 mm 일체형 무릎 링크,FR-06 · Hyper PLA,1,P08_Link109 · 3.485 g
+출력,허벅지 곡선 띠,FR-12 · Hyper PLA,1,P09_ThighInlay · 0.361 g
+출력,적색 상부 브리지,FR-11 · Hyper PLA,1,P11_Bridge · 2.640 g
+출력,무릎과 레버의 빨간 베젤,FR-12 · Hyper PLA,1,P12_Bezel · 0.691 g
+출력,종아리 빨간 인레이,FR-12 · Hyper PLA,1,P13_Inlay · 0.328 g
+출력,동축 로커 슬리브,FR-08 · Hyper PLA,1,P14_Hub · 3.650 g
+출력,K 편심 구동 레버,FR-04 · Hyper PLA,1,P15_Crank · 2.661 g
+출력,검은 연결 링크,FR-04 · Hyper PLA,1,P16_Coupler · 2.010 g
+출력,어깨 아치와 기어 가드,FR-10 · Hyper PLA,1,P17_Cowl · 17.568 g
+출력,둥근 탄성 패드와 고정 탭,FR-14 · TPU 95A,1,P19_Sole · 3.107 g
+출력,허벅지 출력축 캡,FR-13 · Hyper PLA,1,P20_HCover · 0.450 g
+출력,무릎 출력축 캡,FR-09 · Hyper PLA,1,P21_KCover · 0.280 g
+서보,TowerPro MG996R,6 V 위치제어형,3,"중립·회전 범위·외함 및 장착 귀 확인, 중앙 나사 포함"
+혼,알루미늄 원판 혼,25T 가정 · Ø20 × 2.5 · PCD14 M3 4홀,3,기어 장착면과 보스까지의 배면 이격 확인
+인서트,M3 관통형 황동,Ø4.6 × L5.7 · Ø4.0 × 7.2 포켓,38,P01 바닥 고정용 4개 포함
+인서트,M2 관통형 황동,L4 · 권장 홀 Ø3.22 · 포켓 깊이 4.42,8,H·K 각 4. 널링 외경은 홀보다 커야 함. CAD는 삽입 후 코어만 표현
+베어링,MR105ZZ,5×10×4,8,"H·K 각 2, A·B·U·L 각 1"
+베어링,625ZZ,5×16×5,3,"R 전후, 무릎 N"
+부싱,황동 또는 강,3×5×8,2,H·K 내륜용
+부싱,황동 또는 강,3×5×4,3,"R 전후, N"
+부싱,황동 또는 강,3×5×3,4,A·B·U·L
+와셔,심,3×6×1.5,8,A·B·U·L 각 2
+와셔,심,3×6×1,2,H·K 내측
+와셔,심,3×6×0.2,3,H·K·N 바깥쪽
+와셔,M3 평와셔,3.2×7×0.5,12,"R 8, N 3, 발탭 1"
+스프링,R 인장 스프링,중립 눈 중심 58.86 mm · 약 16.8 N,1,목표치. 실물 선정 전. 외경 10 이하
+스프링,H–K 인장 스프링,중립 눈 중심 74.22 mm · 약 12.06 N,1,목표치. 실물 선정 전. 외경 10 이하
+와셔,스프링 이탈 방지,3.2×10×0.5,8,스프링을 거는 4곳 각 2
+부싱,스프링 핀,3×6×2,4,스프링 고리 안지름 6.3 이상
+부싱,스프링 스페이서,"3×6, L11 / 3.05 / 4.6 / 4.6",4,RTie / RLever / HTie / KTie. 표준 심과 스페이서 적층
+부자재,얇은 양면테이프·고정용 심,인레이와 캡 국부 고정,1,필요량. 기구 회전면에는 적용하지 않음
+볼트,M2×10 둥근머리,M3 머리 Ø5.7×1.65 이하 또는 M2 머리 Ø3.8×1.05 이하,4,B_KDisc1 B_KDisc2 B_KDisc3 B_KDisc4
+볼트,M2×16 둥근머리,M3 머리 Ø5.7×1.65 이하 또는 M2 머리 Ø3.8×1.05 이하,4,B_HDisc1 B_HDisc2 B_HDisc3 B_HDisc4
+볼트,M3×10 둥근머리,M3 머리 Ø5.7×1.65 이하 또는 M2 머리 Ø3.8×1.05 이하,1,B_RLever
+볼트,M3×12 둥근머리,M3 머리 Ø5.7×1.65 이하 또는 M2 머리 Ø3.8×1.05 이하,9,B_RDPivot B_RSPivot B_AAxle B_BAxle B_NAxle B_UAxle B_LAxle B_HTie B_KTie
+볼트,M3×14 둥근머리,M3 머리 Ø5.7×1.65 이하 또는 M2 머리 Ø3.8×1.05 이하,2,B_HPivot B_KPivot
+볼트,M3×18 둥근머리,M3 머리 Ø5.7×1.65 이하 또는 M2 머리 Ø3.8×1.05 이하,1,B_RTie
+볼트,M3×8 둥근머리,M3 머리 Ø5.7×1.65 이하 또는 M2 머리 Ø3.8×1.05 이하,33,B_Flank1 B_Flank2 B_Roof1 B_Roof2 B_REar1 B_REar2 B_REar3 B_REar4 B_RPin1 B_RPin2 B_RPin3 B_RPin4 B_HEar1 B_HEar2 B_HEar3 B_HEar4 B_HPin1 B_HPin2 B_HPin3 B_HPin4 B_KEar1 B_KEar2 B_KEar3 B_KEar4 B_KPin1 B_KPin2 B_KPin3 B_KPin4 B_RD1 B_RD2 B_RS1 B_RS2 B_Toe

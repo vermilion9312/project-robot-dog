@@ -1,0 +1,194 @@
+{
+  "as_of": "2026-12-27 KST",
+  "basis": "B05 BOM 1대. 주문 전 수량과 배송지 적용 확인. 진열 정보와 팩 옵션을 대조했다. 실제 주문과 운임 조회는 수행하지 않았다.",
+  "groups": [
+    {
+      "seller": "굿나잇몰",
+      "group": "일반 택배",
+      "shipping": 3500,
+      "fees": 0,
+      "source": "https://goodnightmall.com/product/detail.html?product_no=223",
+      "note": "일반 3,500원, 5만원 이상 무료. 판매 페이지 각 옵션의 공개 KRW 가격을 사용했다. 부가세 별도 표시는 없었다. 재고 있음 표시를 확인했으나 잔량은 미확인. 상품번호 223에서 스텐 유두 렌치볼트 선택.",
+      "items": [
+        {
+          "sku": "SC-8",
+          "name": "스텐 유두 렌치볼트 M3×8",
+          "option": "스텐 유두 렌치볼트 → M3x8mm(33ea)",
+          "url": "https://goodnightmall.com/product/%EC%8A%A4%ED%85%90scm-%EB%A0%8C%EC%B9%98%EB%B3%BC%ED%8A%B8-%EB%AA%A8%EC%9D%8C/223/?item_code=P00000IP00GY",
+          "build": 92,
+          "pack": 33,
+          "min_qty": 33,
+          "pack_price": 990,
+          "unit": "개",
+          "note": "옵션 P00000IP00GY. 원통형 머리 Ø5.5, 높이 3, 소켓 2.5 및 완전나사 길이 실측."
+        },
+        {
+          "sku": "SC-10",
+          "name": "스텐 유두 렌치볼트 M3×10",
+          "option": "스텐 유두 렌치볼트 → M3x10mm(25ea)",
+          "url": "https://goodnightmall.com/product/%EC%8A%A4%ED%85%90scm-%EB%A0%8C%EC%B9%98%EB%B3%BC%ED%8A%B8-%EB%AA%A8%EC%9D%8C/223/?item_code=P00000IP00GZ",
+          "build": 32,
+          "pack": 25,
+          "min_qty": 25,
+          "pack_price": 1000,
+          "unit": "개",
+          "note": "옵션 P00000IP00GZ. 원통형 머리 Ø5.5, 높이 3, 소켓 2.5 및 완전나사 길이 실측."
+        },
+        {
+          "sku": "SC-12",
+          "name": "스텐 유두 렌치볼트 M3×12",
+          "option": "스텐 유두 렌치볼트 → M3x12mm(25ea)",
+          "url": "https://goodnightmall.com/product/%EC%8A%A4%ED%85%90scm-%EB%A0%8C%EC%B9%98%EB%B3%BC%ED%8A%B8-%EB%AA%A8%EC%9D%8C/223/?item_code=P00000IP00HA",
+          "build": 52,
+          "pack": 25,
+          "min_qty": 25,
+          "pack_price": 1000,
+          "unit": "개",
+          "note": "옵션 P00000IP00HA. 원통형 머리 Ø5.5, 높이 3, 소켓 2.5 및 완전나사 길이 실측."
+        },
+        {
+          "sku": "SC-20",
+          "name": "스텐 유두 렌치볼트 M3×20",
+          "option": "스텐 유두 렌치볼트 → M3x20mm(20ea)",
+          "url": "https://goodnightmall.com/product/%EC%8A%A4%ED%85%90scm-%EB%A0%8C%EC%B9%98%EB%B3%BC%ED%8A%B8-%EB%AA%A8%EC%9D%8C/223/?item_code=P00000IP00HC",
+          "build": 16,
+          "pack": 20,
+          "min_qty": 20,
+          "pack_price": 1200,
+          "unit": "개",
+          "note": "옵션 P00000IP00HC. 원통형 머리 Ø5.5, 높이 3, 소켓 2.5 및 완전나사 길이 실측."
+        }
+      ],
+      "subtotal": 9170,
+      "delivered": 12670
+    },
+    {
+      "seller": "한국미스미",
+      "group": "일반 배송",
+      "shipping": 0,
+      "fees": 1775,
+      "source": "https://kr.misumi-ec.com/vona2/detail/110100141750/?bid=bid_exct_kr_m_press_44932_2351",
+      "shipping_url": "https://kr.misumi-ec.com/pr/misumi_evolution/pr/new_feature/free_shipping/",
+      "note": "세전 단가. 볼트 공급액 7,552원 + 잠정 와셔 공급액 10,200원에 VAT 10%를 원 단위 반올림하여 기타비 1,775원으로 1회 반영했다. 와셔 제외 시 볼트만 VAT 755원. 수량 할인 적용 전 형번표 기준. 일반 주문 금액·수량 무관 무료배송 정책.",
+      "items": [
+        {
+          "sku": "SC-14",
+          "name": "육각 홀 붙이 볼트 M3×14",
+          "option": "CB3-14 · 크롬몰리브덴강 · 표준 머리",
+          "url": "https://kr.misumi-ec.com/vona2/detail/110100141750/?HissuCode=CB3-14",
+          "build": 16,
+          "pack": 1,
+          "min_qty": 1,
+          "pack_price": 211,
+          "unit": "개",
+          "note": "형번표에 재고품 1일째 출하로 표시. 수량 구간·잔량·판촉가와 머리 치수 확인. 세전 개당 211원."
+        },
+        {
+          "sku": "SC-16",
+          "name": "육각 홀 붙이 볼트 M3×16",
+          "option": "CB3-16 · 크롬몰리브덴강 · 표준 머리",
+          "url": "https://kr.misumi-ec.com/vona2/detail/110100141750/?HissuCode=CB3-16",
+          "build": 16,
+          "pack": 1,
+          "min_qty": 1,
+          "pack_price": 261,
+          "unit": "개",
+          "note": "형번표에 재고품 1일째 출하로 표시. 수량 구간·잔량·판촉가와 머리 치수 확인. 세전 개당 261원."
+        },
+        {
+          "sku": "W-ISO",
+          "name": "기판 상부 나일론 와셔 후보",
+          "option": "NN-0306-08 · 내경 3.3 × 외경 6 × 두께 0.8 mm",
+          "url": "https://kr.misumi-ec.com/vona2/detail/221006204917/?HissuCode=NN-0306-08",
+          "build": 12,
+          "pack": 1,
+          "min_qty": 50,
+          "pack_price": 204,
+          "unit": "개",
+          "note": "잠정 예산이다. B05 요구 내경 3.2보다 0.1 mm 크다. 주문 전 지지면과 기판 절연 여유 실측. 한국 상세 단가는 미확인으로 같은 NN 시리즈 0.8T 공급가 204원, 50개 기준을 적용. VAT 포함 11,220원. 맞지 않으면 내경 3.2 규격을 별도 조달.",
+          "evidence_url": "https://kr.misumi-ec.com/vona2/detail/221006204917/?HissuCode=NN-2608-02",
+          "dimension_url": "https://th.misumi-ec.com/en/vona2/detail/221006204917/?HissuCode=NN-0306-08",
+          "estimated": true
+        }
+      ],
+      "subtotal": 17752,
+      "delivered": 19527
+    },
+    {
+      "seller": "디바이스마트",
+      "group": "일반 택배",
+      "shipping": 0,
+      "fees": 0,
+      "note": "본체 서보 등 같은 장바구니 기본 출고와 합산하는 조건. VAT 포함 66,000원 이상 무료, 단독은 2,700원. 전산볼트 길이 1m 별송 여부 확인. 합배송 실제 적용 및 재고는 주문 전에 확인.",
+      "items": [
+        {
+          "sku": "W-M3",
+          "name": "스텐 평와샤 M3",
+          "option": "10893364 · 10개 단위",
+          "url": "https://www.devicemart.co.kr/goods/view?no=10893364",
+          "build": 156,
+          "pack": 10,
+          "min_qty": 10,
+          "pack_price": 110,
+          "unit": "개",
+          "note": "VAT 포함. 외경 7 mm, 내경 3.2 mm, 두께 0.5 mm 실측 확인 후 구매. M3 호칭만 명시. 외경 8 mm는 컵 와셔와 간섭 우려.",
+          "dimension_url": "https://dkhitech.com/products/profile-nut-washer/55/"
+        },
+        {
+          "sku": "N-M3",
+          "name": "스텐 M3 육각 너트",
+          "option": "10893596 · 10개",
+          "url": "https://www.devicemart.co.kr/goods/view?no=10893596",
+          "build": 8,
+          "pack": 10,
+          "min_qty": 10,
+          "pack_price": 770,
+          "unit": "개",
+          "note": "VAT 포함. 대변 5.5 × 두께 2.4 확인. 2개는 정렬 지그용으로 사용 가능."
+        },
+        {
+          "sku": "R-M3",
+          "name": "스텐 M3 전산볼트",
+          "option": "1330773 · M3-1M 1본",
+          "url": "https://www.devicemart.co.kr/goods/view?no=1330773",
+          "build": 308,
+          "loss": 8,
+          "pack": 1000,
+          "min_qty": 1000,
+          "pack_price": 3300,
+          "unit": "mm",
+          "note": "VAT 포함. 피치 0.5 확인. 77mm 4개 절단, 절단 여유 각 2mm. 끝단 정리 후 링크 축간 109mm 확인."
+        }
+      ],
+      "subtotal": 5830,
+      "delivered": 5830
+    },
+    {
+      "seller": "옥션 · 쪼꾸만귤상점",
+      "group": "F457015476",
+      "shipping": 0,
+      "fees": 0,
+      "note": "기본 지역 CJ택배 무료. 제주 +5,000원, 기타 도서 +7,000원 표시. 판매자 할인가 17,340원. 할인 해제 시 17,700원/팩. 해외 출고 여부와 잔여 수량, 선택 옵션 금액은 결제 전 확인.",
+      "items": [
+        {
+          "sku": "I-M3",
+          "name": "M3 황동 열압입 인서트",
+          "option": "F457015476 · M3×5.7-OD4.6 · 100개",
+          "url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=F457015476",
+          "build": 184,
+          "loss": 10,
+          "pack": 100,
+          "min_qty": 100,
+          "pack_price": 17340,
+          "unit": "개",
+          "note": "시편 10개 포함 194개 필요, 2팩 200개 주문. 6개 잔량. CAD 호칭 치수 일치. 실제 외경과 널링 형상, Ø4.0 × 깊이 7.2 시험편에서 압입성 검증."
+        }
+      ],
+      "subtotal": 34680,
+      "delivered": 34680
+    }
+  ],
+  "total_with_provisional_washer": 72707,
+  "total_excluding_provisional_washer": 61487,
+  "alternative": "절단을 감수하면 굿나잇몰 20 mm를 총 3팩 구입하고 그중 각 16개를 14, 16 mm로 절단하여 CB3-14·16을 생략할 수 있다. 끝단과 물림 길이 확인이 필요하다. 원통머리 나사비만 운임 포함 15,070원."
+}

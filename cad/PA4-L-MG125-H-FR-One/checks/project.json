@@ -1,0 +1,298 @@
+{
+  "sha256": "45d0bc2b14ee3c32bf9546042ebf4e39e3a55ee74c962b696bd9466e8780a5da",
+  "solids": 24,
+  "plates": 1,
+  "size": [
+    280.02987974638125,
+    280.0523670029323,
+    62.150000000000006
+  ],
+  "minimum_gap": [
+    8.819423429211914,
+    "P13_Inlay",
+    "P16_Coupler"
+  ],
+  "motor_gap": [
+    9.245394868674687,
+    "G_KSector",
+    "P02_Cradle"
+  ],
+  "objects": {
+    "2": {
+      "name": "G_HPinion",
+      "extruder": "1",
+      "wall_loops": "4",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "top_shell_thickness": "0.8",
+      "bottom_shell_thickness": "0.8",
+      "sparse_infill_density": "25%",
+      "outer_wall_speed": "36",
+      "inner_wall_speed": "60",
+      "outer_wall_acceleration": "1000"
+    },
+    "4": {
+      "name": "G_HSector",
+      "extruder": "1",
+      "wall_loops": "4",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "top_shell_thickness": "0.8",
+      "bottom_shell_thickness": "0.8",
+      "sparse_infill_density": "25%",
+      "outer_wall_speed": "36",
+      "inner_wall_speed": "60",
+      "outer_wall_acceleration": "1000"
+    },
+    "6": {
+      "name": "G_KPinion",
+      "extruder": "1",
+      "wall_loops": "4",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "top_shell_thickness": "0.8",
+      "bottom_shell_thickness": "0.8",
+      "sparse_infill_density": "25%",
+      "outer_wall_speed": "36",
+      "inner_wall_speed": "60",
+      "outer_wall_acceleration": "1000"
+    },
+    "8": {
+      "name": "G_KSector",
+      "extruder": "1",
+      "wall_loops": "4",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "top_shell_thickness": "0.8",
+      "bottom_shell_thickness": "0.8",
+      "sparse_infill_density": "25%",
+      "outer_wall_speed": "36",
+      "inner_wall_speed": "60",
+      "outer_wall_acceleration": "1000"
+    },
+    "10": {
+      "name": "G_RPinion",
+      "extruder": "1",
+      "wall_loops": "4",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "top_shell_thickness": "0.8",
+      "bottom_shell_thickness": "0.8",
+      "sparse_infill_density": "25%",
+      "outer_wall_speed": "36",
+      "inner_wall_speed": "60",
+      "outer_wall_acceleration": "1000"
+    },
+    "12": {
+      "name": "G_RSector",
+      "extruder": "1",
+      "wall_loops": "4",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "top_shell_thickness": "0.8",
+      "bottom_shell_thickness": "0.8",
+      "sparse_infill_density": "25%",
+      "outer_wall_speed": "36",
+      "inner_wall_speed": "60",
+      "outer_wall_acceleration": "1000"
+    },
+    "14": {
+      "name": "P01_Dock",
+      "extruder": "1",
+      "wall_loops": "4",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "top_shell_thickness": "0.8",
+      "bottom_shell_thickness": "0.8",
+      "sparse_infill_density": "15%",
+      "brim_type": "outer_only",
+      "brim_width": "3",
+      "brim_object_gap": "0.15"
+    },
+    "16": {
+      "name": "P02_Cradle",
+      "extruder": "1",
+      "wall_loops": "4",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "top_shell_thickness": "0.8",
+      "bottom_shell_thickness": "0.8",
+      "sparse_infill_density": "15%",
+      "brim_type": "outer_only",
+      "brim_width": "3",
+      "brim_object_gap": "0.15"
+    },
+    "18": {
+      "name": "P03_Flank",
+      "extruder": "1",
+      "wall_loops": "4",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "top_shell_thickness": "0.8",
+      "bottom_shell_thickness": "0.8",
+      "sparse_infill_density": "15%",
+      "brim_type": "outer_only",
+      "brim_width": "3",
+      "brim_object_gap": "0.15"
+    },
+    "20": {
+      "name": "P04_Idler",
+      "extruder": "1",
+      "wall_loops": "3",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "10%"
+    },
+    "22": {
+      "name": "P05_Thigh",
+      "extruder": "1",
+      "wall_loops": "3",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "10%"
+    },
+    "24": {
+      "name": "P06_Shin",
+      "extruder": "1",
+      "wall_loops": "3",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "10%"
+    },
+    "26": {
+      "name": "P07_Rocker",
+      "extruder": "1",
+      "wall_loops": "5",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "5",
+      "top_shell_thickness": "1.0",
+      "bottom_shell_thickness": "1.0",
+      "sparse_infill_density": "30%",
+      "brim_type": "outer_only",
+      "brim_width": "3",
+      "brim_object_gap": "0.15"
+    },
+    "28": {
+      "name": "P08_Link109",
+      "extruder": "1",
+      "wall_loops": "5",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "5",
+      "top_shell_thickness": "1.0",
+      "bottom_shell_thickness": "1.0",
+      "sparse_infill_density": "30%",
+      "brim_type": "outer_only",
+      "brim_width": "3",
+      "brim_object_gap": "0.15"
+    },
+    "30": {
+      "name": "P09_ThighInlay",
+      "extruder": "1",
+      "wall_loops": "2",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "6%"
+    },
+    "32": {
+      "name": "P11_Bridge",
+      "extruder": "1",
+      "wall_loops": "2",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "6%"
+    },
+    "34": {
+      "name": "P12_Bezel",
+      "extruder": "1",
+      "wall_loops": "2",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "6%"
+    },
+    "36": {
+      "name": "P13_Inlay",
+      "extruder": "1",
+      "wall_loops": "2",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "6%"
+    },
+    "38": {
+      "name": "P14_Hub",
+      "extruder": "1",
+      "wall_loops": "3",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "10%"
+    },
+    "40": {
+      "name": "P15_Crank",
+      "extruder": "1",
+      "wall_loops": "3",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "10%"
+    },
+    "42": {
+      "name": "P16_Coupler",
+      "extruder": "1",
+      "wall_loops": "5",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "5",
+      "top_shell_thickness": "1.0",
+      "bottom_shell_thickness": "1.0",
+      "sparse_infill_density": "30%",
+      "brim_type": "outer_only",
+      "brim_width": "3",
+      "brim_object_gap": "0.15"
+    },
+    "44": {
+      "name": "P17_Cowl",
+      "extruder": "1",
+      "wall_loops": "2",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "6%"
+    },
+    "46": {
+      "name": "P20_HCover",
+      "extruder": "1",
+      "wall_loops": "2",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "6%"
+    },
+    "48": {
+      "name": "P21_KCover",
+      "extruder": "1",
+      "wall_loops": "2",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "top_shell_thickness": "0.6",
+      "bottom_shell_thickness": "0.6",
+      "sparse_infill_density": "6%"
+    }
+  }
+}

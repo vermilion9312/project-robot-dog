@@ -1,0 +1,1025 @@
+{
+ "bolts": [
+  {
+   "id": "B_Flank1",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    62.5,
+    -37.4,
+    -22.99
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P03_Flank",
+   "grip": null
+  },
+  {
+   "id": "B_Flank2",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "top": [
+    62.5,
+    -18.2,
+    -22.99
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P03_Flank",
+   "grip": null
+  },
+  {
+   "id": "B_REar1",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "top": [
+    55.15,
+    -32.8,
+    -14.150000000000002
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P01_Dock",
+   "grip": null
+  },
+  {
+   "id": "B_REar2",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "top": [
+    55.15,
+    -22.8,
+    -14.150000000000002
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P01_Dock",
+   "grip": null
+  },
+  {
+   "id": "B_REar3",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "top": [
+    55.15,
+    -32.8,
+    35.05
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P01_Dock",
+   "grip": null
+  },
+  {
+   "id": "B_REar4",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "top": [
+    55.15,
+    -22.8,
+    35.05
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P01_Dock",
+   "grip": null
+  },
+  {
+   "id": "B_RPin1",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "top": [
+    76.25,
+    -20.8,
+    0.0
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "R 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_RPin2",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "top": [
+    76.25,
+    -27.8,
+    7.0
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "R 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_RPin3",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "top": [
+    76.25,
+    -34.8,
+    0.0
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "R 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_RPin4",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "top": [
+    76.25,
+    -27.8,
+    -7.0
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "R 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_Roof1",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -34,
+    -69.05,
+    52.67
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_Roof2",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    48,
+    -69.05,
+    52.67
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_HEar1",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -22.5,
+    -74.75,
+    39.738083163847975
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_HEar2",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -12.5,
+    -74.75,
+    39.738083163847975
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_HEar3",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -22.5,
+    -74.75,
+    -9.461916836152025
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_HEar4",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -12.5,
+    -74.75,
+    -9.461916836152025
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_HPin1",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -10.5,
+    -95.85,
+    25.588083163847973
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "H 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_HPin2",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -17.5,
+    -95.85,
+    32.58808316384797
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "H 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_HPin3",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -24.5,
+    -95.85,
+    25.588083163847973
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "H 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_HPin4",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -17.5,
+    -95.85,
+    18.588083163847973
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "H 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_KEar1",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    12.5,
+    -74.75,
+    39.738083163847975
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_KEar2",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    22.5,
+    -74.75,
+    39.738083163847975
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_KEar3",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    12.5,
+    -74.75,
+    -9.461916836152025
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_KEar4",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    22.5,
+    -74.75,
+    -9.461916836152025
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_KPin1",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    24.5,
+    -95.85,
+    25.588083163847973
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "K 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_KPin2",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    17.5,
+    -95.85,
+    32.58808316384797
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "K 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_KPin3",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    10.5,
+    -95.85,
+    25.588083163847973
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "K 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_KPin4",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    17.5,
+    -95.85,
+    18.588083163847973
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "K 금속 혼",
+   "grip": null
+  },
+  {
+   "id": "B_HPivot",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    0,
+    -98.45,
+    0
+   ],
+   "length": 18,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_KPivot",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    43,
+    -98.45,
+    0
+   ],
+   "length": 18,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_RDPivot",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "top": [
+    77.15,
+    -72.0,
+    0.0
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P03_Flank",
+   "grip": null
+  },
+  {
+   "id": "B_RD1",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "top": [
+    73.25,
+    -71.7,
+    -14.0
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_RD2",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "top": [
+    73.25,
+    -87,
+    9
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_RSPivot",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "top": [
+    -69.15,
+    -72.0,
+    0.0
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P01_Dock",
+   "grip": null
+  },
+  {
+   "id": "B_RS1",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "top": [
+    -65.25,
+    -87,
+    -9
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_RS2",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "top": [
+    -65.25,
+    -87,
+    9
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P02_Cradle",
+   "grip": null
+  },
+  {
+   "id": "B_HDisc1",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    8,
+    -110.14999999999999,
+    0
+   ],
+   "length": 20,
+   "head_height": 1.05,
+   "receiver": "G_HSector",
+   "grip": 12.5,
+   "head_type": "M2 low button"
+  },
+  {
+   "id": "B_HDisc2",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    0,
+    -110.14999999999999,
+    8
+   ],
+   "length": 20,
+   "head_height": 1.05,
+   "receiver": "G_HSector",
+   "grip": 12.5,
+   "head_type": "M2 low button"
+  },
+  {
+   "id": "B_HDisc3",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -8,
+    -110.14999999999999,
+    0
+   ],
+   "length": 20,
+   "head_height": 1.05,
+   "receiver": "G_HSector",
+   "grip": 12.5,
+   "head_type": "M2 low button"
+  },
+  {
+   "id": "B_HDisc4",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    0,
+    -110.14999999999999,
+    -8
+   ],
+   "length": 20,
+   "head_height": 1.05,
+   "receiver": "G_HSector",
+   "grip": 12.5,
+   "head_type": "M2 low button"
+  },
+  {
+   "id": "B_KDisc1",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    51,
+    -104.14999999999999,
+    0
+   ],
+   "length": 14,
+   "head_height": 1.05,
+   "receiver": "G_KSector",
+   "grip": 6.5,
+   "head_type": "M2 low button"
+  },
+  {
+   "id": "B_KDisc2",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    43,
+    -104.14999999999999,
+    8
+   ],
+   "length": 14,
+   "head_height": 1.05,
+   "receiver": "G_KSector",
+   "grip": 6.5,
+   "head_type": "M2 low button"
+  },
+  {
+   "id": "B_KDisc3",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    35,
+    -104.14999999999999,
+    0
+   ],
+   "length": 14,
+   "head_height": 1.05,
+   "receiver": "G_KSector",
+   "grip": 6.5,
+   "head_type": "M2 low button"
+  },
+  {
+   "id": "B_KDisc4",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    43,
+    -104.14999999999999,
+    -8
+   ],
+   "length": 14,
+   "head_height": 1.05,
+   "receiver": "G_KSector",
+   "grip": 6.5,
+   "head_type": "M2 low button"
+  },
+  {
+   "id": "B_AAxle",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    43,
+    -116.75,
+    17
+   ],
+   "length": 16,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P15_Crank",
+   "grip": null
+  },
+  {
+   "id": "B_BAxle",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    17,
+    -116.75,
+    26
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P07_Rocker",
+   "grip": null
+  },
+  {
+   "id": "B_NAxle",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -57,
+    -126.94999999999999,
+    -99
+   ],
+   "length": 16,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P05_Thigh",
+   "grip": null
+  },
+  {
+   "id": "B_Toe",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    52.47692307692307,
+    -131.55,
+    -147.6846153846154
+   ],
+   "length": 10,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P06_Shin",
+   "grip": null
+  },
+  {
+   "id": "B_UAxle",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -27,
+    -135.75,
+    20
+   ],
+   "length": 16,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P07_Rocker",
+   "grip": null
+  },
+  {
+   "id": "B_LAxle",
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "top": [
+    -78,
+    -135.75,
+    -76.33275663033837
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P06_Shin",
+   "grip": null
+  },
+  {
+   "id": "B_RTie",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "top": [
+    -76.15,
+    -14,
+    -12
+   ],
+   "length": 20,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P01_Dock",
+   "grip": null
+  },
+  {
+   "id": "B_RLever",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "top": [
+    -76.15,
+    -72,
+    -22
+   ],
+   "length": 14,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "P04_Idler",
+   "grip": null
+  },
+  {
+   "id": "B_HTie",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "top": [
+    -24,
+    -78.35,
+    -45
+   ],
+   "length": 16,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "G_HSector",
+   "grip": null
+  },
+  {
+   "id": "B_KTie",
+   "axis": [
+    0,
+    -1,
+    0
+   ],
+   "top": [
+    57.5,
+    -78.35,
+    -15
+   ],
+   "length": 16,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "G_KSector",
+   "grip": null
+  }
+ ],
+ "nuts": [],
+ "tapped": {
+  "MountL1": "P01_Dock",
+  "MountL2": "P01_Dock",
+  "MountR1": "P01_Dock",
+  "MountR2": "P01_Dock",
+  "Flank1": "P03_Flank",
+  "Flank2": "P03_Flank",
+  "RDPivot": "P03_Flank",
+  "RSPivot": "P01_Dock",
+  "RTie": "P01_Dock",
+  "REar1": "P01_Dock",
+  "REar2": "P01_Dock",
+  "REar3": "P01_Dock",
+  "REar4": "P01_Dock",
+  "HEar1": "P02_Cradle",
+  "HEar2": "P02_Cradle",
+  "HEar3": "P02_Cradle",
+  "HEar4": "P02_Cradle",
+  "KEar1": "P02_Cradle",
+  "KEar2": "P02_Cradle",
+  "KEar3": "P02_Cradle",
+  "KEar4": "P02_Cradle",
+  "Roof1": "P02_Cradle",
+  "Roof2": "P02_Cradle",
+  "RS1": "P02_Cradle",
+  "RS2": "P02_Cradle",
+  "RD1": "P02_Cradle",
+  "RD2": "P02_Cradle",
+  "HPivot": "P02_Cradle",
+  "KPivot": "P02_Cradle",
+  "HDisc1": "G_HSector",
+  "HDisc2": "G_HSector",
+  "HDisc3": "G_HSector",
+  "HDisc4": "G_HSector",
+  "HTie": "G_HSector",
+  "KDisc1": "G_KSector",
+  "KDisc2": "G_KSector",
+  "KDisc3": "G_KSector",
+  "KDisc4": "G_KSector",
+  "KTie": "G_KSector",
+  "RLever": "P04_Idler",
+  "NAxle": "P05_Thigh",
+  "AAxle": "P15_Crank",
+  "UAxle": "P07_Rocker",
+  "BAxle": "P07_Rocker",
+  "LAxle": "P06_Shin",
+  "Toe": "P06_Shin"
+ }
+}

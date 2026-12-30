@@ -1,0 +1,766 @@
+{
+  "sha256": "0ca726468a27670cf38ea701373f2916e619eae95b083a3e9faa2000e53831e4",
+  "method": "Distance along drill path from modeled entry to any auxiliary road centerline. End planes inset 0.16 mm. Nominal diameter and half-diameter central cylinder. RD1 includes 4 mm rib runout. Support includes brim.",
+  "bores": {
+    "MountL1": {
+      "part": "P01_Dock",
+      "through": true,
+      "cut_mm": 9.9,
+      "depth": 9.9,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "MountL2": {
+      "part": "P01_Dock",
+      "through": true,
+      "cut_mm": 9.9,
+      "depth": 9.9,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "MountR1": {
+      "part": "P01_Dock",
+      "through": true,
+      "cut_mm": 9.9,
+      "depth": 9.9,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "MountR2": {
+      "part": "P01_Dock",
+      "through": true,
+      "cut_mm": 9.9,
+      "depth": 9.9,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "Flank1": {
+      "part": "P03_Flank",
+      "through": false,
+      "cut_mm": 7.15,
+      "depth": 7.15,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "Flank2": {
+      "part": "P03_Flank",
+      "through": false,
+      "cut_mm": 7.15,
+      "depth": 7.15,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "RDPivot": {
+      "part": "P03_Flank",
+      "through": true,
+      "cut_mm": 7.65,
+      "depth": 7.65,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 21,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "RSPivot": {
+      "part": "P01_Dock",
+      "through": true,
+      "cut_mm": 7.65,
+      "depth": 7.65,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "RTie": {
+      "part": "P01_Dock",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "REar1": {
+      "part": "P01_Dock",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 8,
+        "support_range_mm": [
+          5.9208,
+          7.34
+        ]
+      },
+      "nominal": {
+        "model": 16,
+        "removable": 18,
+        "support_range_mm": [
+          5.9208,
+          7.34
+        ]
+      }
+    },
+    "REar2": {
+      "part": "P01_Dock",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 12,
+        "support_range_mm": [
+          5.9208,
+          7.34
+        ]
+      },
+      "nominal": {
+        "model": 16,
+        "removable": 22,
+        "support_range_mm": [
+          5.9208,
+          7.34
+        ]
+      }
+    },
+    "REar3": {
+      "part": "P01_Dock",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 16,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "REar4": {
+      "part": "P01_Dock",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 16,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "HEar1": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "HEar2": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "HEar3": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "HEar4": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "KEar1": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "KEar2": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "KEar3": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "KEar4": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 7.5,
+      "depth": 7.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "Roof1": {
+      "part": "P02_Cradle",
+      "through": false,
+      "cut_mm": 7.15,
+      "depth": 7.15,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 20,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "Roof2": {
+      "part": "P02_Cradle",
+      "through": false,
+      "cut_mm": 7.15,
+      "depth": 7.15,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 20,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "RS1": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 8.5,
+      "depth": 8.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "RS2": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 8.5,
+      "depth": 8.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "RD1": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 12.5,
+      "depth": 8.5,
+      "core": {
+        "model": 0,
+        "removable": 135,
+        "support_range_mm": [
+          0.16,
+          10.336
+        ]
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 250,
+        "support_range_mm": [
+          0.16,
+          10.567
+        ]
+      }
+    },
+    "RD2": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 8.5,
+      "depth": 8.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "HPivot": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 8.35,
+      "depth": 8.35,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "KPivot": {
+      "part": "P02_Cradle",
+      "through": true,
+      "cut_mm": 8.35,
+      "depth": 8.35,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "HDisc1": {
+      "part": "G_HSector",
+      "through": true,
+      "cut_mm": 8.74,
+      "depth": 8.74,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "HDisc2": {
+      "part": "G_HSector",
+      "through": true,
+      "cut_mm": 8.74,
+      "depth": 8.74,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "HDisc3": {
+      "part": "G_HSector",
+      "through": true,
+      "cut_mm": 8.74,
+      "depth": 8.74,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "HDisc4": {
+      "part": "G_HSector",
+      "through": true,
+      "cut_mm": 8.74,
+      "depth": 8.74,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "HTie": {
+      "part": "G_HSector",
+      "through": true,
+      "cut_mm": 8.5,
+      "depth": 8.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "KDisc1": {
+      "part": "G_KSector",
+      "through": true,
+      "cut_mm": 8.74,
+      "depth": 8.74,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "KDisc2": {
+      "part": "G_KSector",
+      "through": true,
+      "cut_mm": 8.74,
+      "depth": 8.74,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "KDisc3": {
+      "part": "G_KSector",
+      "through": true,
+      "cut_mm": 8.74,
+      "depth": 8.74,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "KDisc4": {
+      "part": "G_KSector",
+      "through": true,
+      "cut_mm": 8.74,
+      "depth": 8.74,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "KTie": {
+      "part": "G_KSector",
+      "through": true,
+      "cut_mm": 8.5,
+      "depth": 8.5,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "RLever": {
+      "part": "P04_Idler",
+      "through": true,
+      "cut_mm": 7.45,
+      "depth": 7.45,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "NAxle": {
+      "part": "P05_Thigh",
+      "through": true,
+      "cut_mm": 10.0,
+      "depth": 10.0,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "AAxle": {
+      "part": "P15_Crank",
+      "through": true,
+      "cut_mm": 9.6,
+      "depth": 9.6,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "UAxle": {
+      "part": "P07_Rocker",
+      "through": false,
+      "cut_mm": 12.0,
+      "depth": 12.0,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "BAxle": {
+      "part": "P07_Rocker",
+      "through": true,
+      "cut_mm": 8.0,
+      "depth": 8.0,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    },
+    "LAxle": {
+      "part": "P06_Shin",
+      "through": true,
+      "cut_mm": 8.0,
+      "depth": 8.0,
+      "core": {
+        "model": 0,
+        "removable": 6,
+        "support_range_mm": [
+          1.3,
+          1.7
+        ]
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 121,
+        "support_range_mm": [
+          0.3,
+          1.7
+        ]
+      }
+    },
+    "Toe": {
+      "part": "P06_Shin",
+      "through": true,
+      "cut_mm": 8.0,
+      "depth": 8,
+      "core": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      },
+      "nominal": {
+        "model": 0,
+        "removable": 0,
+        "support_range_mm": []
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+﻿모델 ID,품목,전신 수량,사양 mm,위치 또는 비고
+F01_Front,전방 평바닥 · 5T · 둥근머리 매립,1,Hyper PLA,print/parts/F01_Front.stl
+F02_Rear,후방 평바닥 · 5T · 둥근머리 매립,1,Hyper PLA,print/parts/F02_Rear.stl
+F03_Right,우측 라운드 일체형 프레임,1,Hyper PLA,print/parts/F03_Right.stl
+F04_Left,좌측 라운드 일체형 프레임,1,Hyper PLA,print/parts/F04_Left.stl
+F05_FasciaR,볼록 매립 패널 · 0.25 mm 접착층,1,Hyper PLA,print/parts/F05_FasciaR.stl
+F06_FasciaL,볼록 매립 패널 · 0.25 mm 접착층,1,Hyper PLA,print/parts/F06_FasciaL.stl
+F07_Bow,A형 전면 일체형 곡면 범퍼,1,Hyper PLA,print/parts/F07_Bow.stl
+F08_Stern,유선형 뒤 범퍼,1,Hyper PLA,print/parts/F08_Stern.stl
+F10_Service,서비스 패널,1,Hyper PLA,print/parts/F10_Service.stl
+F11_Hood,아치형 전방 커버,1,Hyper PLA,print/parts/F11_Hood.stl
+F12_Trunk,아치형 전원부 커버,1,Hyper PLA,print/parts/F12_Trunk.stl
+F13_Spine,상부 배터리 받침 · 기존 네 기둥 체결,1,Hyper PLA,print/parts/F13_Spine.stl
+F14_TrussF,전면 곡면 브리지,1,Hyper PLA,print/parts/F14_TrussF.stl
+F15_TrussR,후면 곡면 브리지,1,Hyper PLA,print/parts/F15_TrussR.stl
+F16_Hatch,배터리 교환 덮개 · 전후 M3 두 곳,1,Hyper PLA,print/parts/F16_Hatch.stl
+F17_Grip,배터리 덮개 손잡이 테두리 · 접착,1,Hyper PLA,print/parts/F17_Grip.stl
+F18_Chin,전면 레드 립 · 접착식,1,Hyper PLA,print/parts/F18_Chin.stl
+L_P01_Dock,벌림 서보 고정대,2,Hyper PLA,print/parts/L_P01_Dock.stl
+L_P02_Cradle,두 서보용 어깨 프레임,2,Hyper PLA,print/parts/L_P02_Cradle.stl
+L_P03_Drive,벌림축 구동 브래킷,2,Hyper PLA,print/parts/L_P03_Drive.stl
+L_P04_Idler,벌림축 지지 브래킷,2,Hyper PLA,print/parts/L_P04_Idler.stl
+L_P05_Thigh,물방울형 개방 허벅지,2,Hyper PLA,print/parts/L_P05_Thigh.stl
+L_P06_Shin,곡선 종아리와 발판,2,Hyper PLA,print/parts/L_P06_Shin.stl
+L_P07_Rocker,초승달형 동축 로커,2,Hyper PLA,print/parts/L_P07_Rocker.stl
+L_P08_Link109,109 mm 일체형 무릎 링크,2,Hyper PLA,print/parts/L_P08_Link109.stl
+L_P10_Saddle,벌림축 어깨 연결 블록,2,Hyper PLA,print/parts/L_P10_Saddle.stl
+L_P11_Bridge,일체형 아치 브리지,2,Hyper PLA,print/parts/L_P11_Bridge.stl
+L_P12_Bezel,무릎과 레버의 빨간 베젤,2,Hyper PLA,print/parts/L_P12_Bezel.stl
+L_P13_Inlay,종아리 빨간 인레이,2,Hyper PLA,print/parts/L_P13_Inlay.stl
+L_P14_Hub,아이보리 동축 저널,2,Hyper PLA,print/parts/L_P14_Hub.stl
+L_P15_Crank,K 구동 크랭크,2,Hyper PLA,print/parts/L_P15_Crank.stl
+L_P16_Coupler,검은 연결 링크,2,Hyper PLA,print/parts/L_P16_Coupler.stl
+L_P17_Cowl,어깨 외곽 가드,2,Hyper PLA,print/parts/L_P17_Cowl.stl
+L_P19_Sole,둥근 탄성 패드와 고정 탭,2,TPU 95A,print/parts/L_P19_Sole.stl
+L_P20_HCover,탈착용 혼 캡 Thigh,2,Hyper PLA,print/parts/L_P20_HCover.stl
+L_P21_KCover,탈착용 혼 캡 Crank,2,Hyper PLA,print/parts/L_P21_KCover.stl
+L_P22_Liner,케이블 받침 일체형 검정 내피,2,Hyper PLA,print/parts/L_P22_Liner.stl
+R_P01_Dock,벌림 서보 고정대,2,Hyper PLA,print/parts/R_P01_Dock.stl
+R_P02_Cradle,두 서보용 어깨 프레임,2,Hyper PLA,print/parts/R_P02_Cradle.stl
+R_P03_Drive,벌림축 구동 브래킷,2,Hyper PLA,print/parts/R_P03_Drive.stl
+R_P04_Idler,벌림축 지지 브래킷,2,Hyper PLA,print/parts/R_P04_Idler.stl
+R_P05_Thigh,물방울형 개방 허벅지,2,Hyper PLA,print/parts/R_P05_Thigh.stl
+R_P06_Shin,곡선 종아리와 발판,2,Hyper PLA,print/parts/R_P06_Shin.stl
+R_P07_Rocker,초승달형 동축 로커,2,Hyper PLA,print/parts/R_P07_Rocker.stl
+R_P08_Link109,109 mm 일체형 무릎 링크,2,Hyper PLA,print/parts/R_P08_Link109.stl
+R_P10_Saddle,벌림축 어깨 연결 블록,2,Hyper PLA,print/parts/R_P10_Saddle.stl
+R_P11_Bridge,일체형 아치 브리지,2,Hyper PLA,print/parts/R_P11_Bridge.stl
+R_P12_Bezel,무릎과 레버의 빨간 베젤,2,Hyper PLA,print/parts/R_P12_Bezel.stl
+R_P13_Inlay,종아리 빨간 인레이,2,Hyper PLA,print/parts/R_P13_Inlay.stl
+R_P14_Hub,아이보리 동축 저널,2,Hyper PLA,print/parts/R_P14_Hub.stl
+R_P15_Crank,K 구동 크랭크,2,Hyper PLA,print/parts/R_P15_Crank.stl
+R_P16_Coupler,검은 연결 링크,2,Hyper PLA,print/parts/R_P16_Coupler.stl
+R_P17_Cowl,어깨 외곽 가드,2,Hyper PLA,print/parts/R_P17_Cowl.stl
+R_P19_Sole,둥근 탄성 패드와 고정 탭,2,TPU 95A,print/parts/R_P19_Sole.stl
+R_P20_HCover,탈착용 혼 캡 Thigh,2,Hyper PLA,print/parts/R_P20_HCover.stl
+R_P21_KCover,탈착용 혼 캡 Crank,2,Hyper PLA,print/parts/R_P21_KCover.stl
+R_P22_Liner,케이블 받침 일체형 검정 내피,2,Hyper PLA,print/parts/R_P22_Liner.stl
+B_* 둥근머리,M3×6 육각구멍 둥근머리,8,ISO 7380-1 · 대변 2 · 머리 Ø5.7 × 1.65 이하,P17 가드 고정
+B_* 둥근머리,M3×8 육각구멍 둥근머리,64,ISO 7380-1 · 대변 2 · 머리 Ø5.7 × 1.65 이하,하부 28곳 · 벌림과 크랭크 혼 · 발 패드
+B_* 둥근머리,M3×12 육각구멍 둥근머리,40,ISO 7380-1 · 대변 2 · 머리 Ø5.7 × 1.65 이하,상부 브리지와 관절축
+B_* 둥근머리,M3×20 육각구멍 둥근머리,16,ISO 7380-1 · 대변 2 · 머리 Ø5.7 × 1.65 이하,허벅지 혼
+B_* 기타,M3×8,78,육각구멍 원통머리 · 대변 2.5,evidence/bolts.csv
+B_* 기타,M3×10,4,육각구멍 원통머리 · 대변 2.5,evidence/bolts.csv
+B_* 기타,M3×14,16,육각구멍 원통머리 · 대변 2.5,evidence/bolts.csv
+W_* 및 R/N/U/L_Shim 1~3,평와셔,202,7 × 3.2 × 0.5,일반 체결부와 베어링 뒤 48개
+W_NAxle,무릎 외측 심 링,4,DIN 988 · 3 × 6 × 0.2,625ZZ 내륜과 볼트 머리 사이 한 개씩
+W_Main/Head/Power,절연 와셔,12,6 × 3.2 × 0.8,기판 상부
+I_*,M3 황동 열압입 인서트,178,Ø4.6 L5.7 · 포켓 Ø4.0 깊이 7.2,시편 소모분 별도
+R/H/K_Servo,위치제어형 MG996R,12,25T 가정,받은 로트 전수 실측
+R/H/K_Horn,25T 원판 금속 혼,12,Ø20 · PCD14 · 4×M3 암나사 · 2.5T,일반 십자혼과 호환되지 않음
+R/H/K_OEM,서보 동봉 중앙 나사,12,실물 혼과 스플라인 확인,M3 볼트와 별도
+R/N/U/L_Outer + Inner,625ZZ,16,5 × 16 × 5,내외륜 한 쌍이 한 개
+R/N/U/L_Sleeve,BS-d3*D5*L4,16,기성 황동 부싱 3 × 5 × 4,625ZZ 안쪽
+A/B_Outer + Inner,MR105ZZ,8,5 × 10 × 4,P16 양쪽
+A/B_Sleeve,BS-d3*D5*L3,8,기성 황동 부싱 3 × 5 × 3,MR105ZZ 안쪽
+A/B_Thin1 + Thin2,ZC-A3615,16,알루미늄 심 3 × 6 × 1.5,MR105ZZ 양쪽 각 1개
+Main,메인 기판,1,75 × 90 × 1.6 가정,프로젝트 실장 데이터
+Head,헤드 기판 자리,1,60 × 56 × 1.6,제안 치수
+Power,전원 기판 자리,1,60 × 70 × 1.6,제안 치수
+F05/06/09/10 + P12/13/20/21,양면 접착재,1,0.2~0.3 · 표면 적합성 시험,임시 조립 후 설치
+BAT_Pack,CNHL S220403BK,1,3S 2200mAh XT60 · 79×33×26 기준,제품 외형과 배선 확인
+BAT_Strap,배터리 고정띠,1,폭 15 · 모델 두께 1 · 경로 약 144,겹침 길이 별도 확보 · 덮개와 간격 실측
+F09_Optic,FFB433 투명검정 PVC,1,0.3T,발광량은 실물 확인
+Vision,"카메라 1, OLED 2, VL53L1X 3",1,실물 배치 검토용,모듈별 사양 미확정
+Harness,배선과 분기·타이,1,실물 커넥터에 맞춤,전력계통과 별개로 준비

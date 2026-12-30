@@ -1,0 +1,24 @@
+{
+  "sha256": "ca4052e347b9c1aa8da90ca6c46adb23612016fb35d67f5df7f827566b2d87b2",
+  "1440": {
+    "steps": 31,
+    "parts": 914,
+    "taps": {
+      "frame": 44,
+      "leg": 46
+    },
+    "totalTaps": 228,
+    "guide": "PA4-L H · 손탭 위치와 깊이"
+  },
+  "390": {
+    "steps": 31,
+    "parts": 914,
+    "taps": {
+      "frame": 44,
+      "leg": 46
+    },
+    "totalTaps": 228,
+    "guide": "PA4-L H · 손탭 위치와 깊이"
+  },
+  "webgl": false
+}

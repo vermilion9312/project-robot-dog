@@ -1,0 +1,91 @@
+{
+ "PLA_g_cm3": 1.24,
+ "parts": {
+  "F02_Rear": {
+   "G_mm3": 54052.254320246924,
+   "H_mm3": 60850.2062351869,
+   "added_mm3": 6797.951914939978,
+   "added_g": 8.429460374525574,
+   "added_center_mm": [
+    -112.46359774726417,
+    -0.030965631340832724,
+    -11.454304776992783
+   ]
+  },
+  "F01_Front": {
+   "G_mm3": 54229.495856484325,
+   "H_mm3": 58904.552175507866,
+   "added_mm3": 4675.056319023541,
+   "added_g": 5.79706983558919,
+   "added_center_mm": [
+    61.39879776246598,
+    -0.13029041909982528,
+    -21.349519249136364
+   ]
+  },
+  "F19_Keel": {
+   "G_mm3": 9190.173350738822,
+   "H_mm3": 10117.4604311264,
+   "added_mm3": 927.2870803875776,
+   "added_g": 1.1498359796805961,
+   "added_center_mm": [
+    4.1186459786695655e-15,
+    3.4531015232559495e-14,
+    -18.57844680384851
+   ]
+  }
+ },
+ "hardware_changes_g": {
+  "Spacer_PCBPower1": -0.9,
+  "B_PCBPower1": -1.8900000000000001,
+  "N_PCBPower1": -0.34,
+  "Spacer_PCBPower2": -0.9,
+  "B_PCBPower2": -1.8900000000000001,
+  "N_PCBPower2": -0.34,
+  "Spacer_PCBPower3": -0.9,
+  "B_PCBPower3": -1.8900000000000001,
+  "N_PCBPower3": -0.34,
+  "Spacer_PCBPower4": -0.9,
+  "B_PCBPower4": -1.8900000000000001,
+  "N_PCBPower4": -0.34,
+  "Spacer_PCBHead1": -0.55,
+  "B_PCBHead1": -1.2149999999999999,
+  "N_PCBHead1": -0.34,
+  "Spacer_PCBHead2": -0.55,
+  "B_PCBHead2": -1.2149999999999999,
+  "N_PCBHead2": -0.34,
+  "Spacer_PCBHead3": -0.55,
+  "B_PCBHead3": -1.2149999999999999,
+  "N_PCBHead3": -0.34,
+  "Spacer_PCBHead4": -0.55,
+  "B_PCBHead4": -1.2149999999999999,
+  "N_PCBHead4": -0.34,
+  "N_SpliceR1": -0.34,
+  "N_SpliceR2": -0.34,
+  "N_SpliceR3": -0.34,
+  "N_SpliceR4": -0.34,
+  "N_SpliceF1": -0.34,
+  "N_SpliceF2": -0.34,
+  "N_SpliceF3": -0.34,
+  "N_SpliceF4": -0.34,
+  "Spacer_PCBMain1": -0.55,
+  "B_PCBMain1": -1.2149999999999999,
+  "N_PCBMain1": -0.34,
+  "Spacer_PCBMain2": -0.55,
+  "B_PCBMain2": -1.2149999999999999,
+  "N_PCBMain2": -0.34,
+  "Spacer_PCBMain3": -0.55,
+  "B_PCBMain3": -1.2149999999999999,
+  "N_PCBMain3": -0.34,
+  "Spacer_PCBMain4": -0.55,
+  "B_PCBMain4": -1.2149999999999999,
+  "N_PCBMain4": -0.34
+ },
+ "total_added_g": 15.37636618979536,
+ "delta_hardware_g": -32.08,
+ "overall_delta_g": -16.703633810204636,
+ "sources": {
+  "G": "8d85158545b55887d0644bf842080edd29fd8439d811b32c9e955f1289425a3b",
+  "H": "849c95d6935d811bf2b7403affd91857dd8e56f9251ce57b110c91786929da30"
+ }
+}

@@ -1,0 +1,306 @@
+{
+ "keyframes_inc_neutral": 2038,
+ "per_mode": {
+  "sit": 65,
+  "walk": 97,
+  "wave": 97,
+  "bow": 81,
+  "scrape": 97,
+  "look": 97,
+  "pushup": 97,
+  "sway": 97,
+  "orbit": 97,
+  "dance": 145,
+  "back": 97,
+  "left": 97,
+  "right": 97,
+  "turnleft": 97,
+  "turnright": 97,
+  "crawl": 97,
+  "gaitCrawl": 97,
+  "gaitTrot": 97,
+  "gaitPace": 97,
+  "bound": 97,
+  "gallop": 97
+ },
+ "dock_alignment": {
+  "B_DockR1": {
+   "receiver": "RR_P01_Dock",
+   "hole": "MountL2",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockR2": {
+   "receiver": "RR_P01_Dock",
+   "hole": "MountL1",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockR3": {
+   "receiver": "RL_P01_Dock",
+   "hole": "MountL2",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockR4": {
+   "receiver": "RL_P01_Dock",
+   "hole": "MountL1",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockR5": {
+   "receiver": "RR_P01_Dock",
+   "hole": "MountR2",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockR6": {
+   "receiver": "RR_P01_Dock",
+   "hole": "MountR1",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockR7": {
+   "receiver": "RL_P01_Dock",
+   "hole": "MountR2",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockR8": {
+   "receiver": "RL_P01_Dock",
+   "hole": "MountR1",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockF1": {
+   "receiver": "FR_P01_Dock",
+   "hole": "MountL2",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockF2": {
+   "receiver": "FR_P01_Dock",
+   "hole": "MountL1",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockF3": {
+   "receiver": "FL_P01_Dock",
+   "hole": "MountL2",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockF4": {
+   "receiver": "FL_P01_Dock",
+   "hole": "MountL1",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockF5": {
+   "receiver": "FR_P01_Dock",
+   "hole": "MountR2",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockF6": {
+   "receiver": "FR_P01_Dock",
+   "hole": "MountR1",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockF7": {
+   "receiver": "FL_P01_Dock",
+   "hole": "MountR2",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  },
+  "B_DockF8": {
+   "receiver": "FL_P01_Dock",
+   "hole": "MountR1",
+   "lateral_offset_mm": 0.0,
+   "grip_mm": 2.1,
+   "engagement_mm": 9.9
+  }
+ },
+ "roll_to_frame": {
+  "haa_deg": [
+   -6.0,
+   6.0
+  ],
+  "samples": 49,
+  "installation_bodies_per_leg": 15,
+  "max_between_sample_deviation_mm": 0.05890486225480862,
+  "search_limit_mm": 2.0,
+  "min_lower_bound_mm": 1.7782914863820154,
+  "stations": {
+   "FR": {
+    "min_sampled_gap_mm": 1.9890595392971857,
+    "closest_leg_body_frame_body_angle_deg": [
+     "FR_Roll_Spring",
+     "F01_Front",
+     6.0
+    ],
+    "lower_bound_mm": 1.9301546770423772
+   },
+   "RR": {
+    "min_sampled_gap_mm": 1.8371963486368241,
+    "closest_leg_body_frame_body_angle_deg": [
+     "RR_Roll_Spring",
+     "F08_Stern",
+     -1.25
+    ],
+    "lower_bound_mm": 1.7782914863820154
+   },
+   "FL": {
+    "min_sampled_gap_mm": 1.9890595392971857,
+    "closest_leg_body_frame_body_angle_deg": [
+     "FL_Roll_Spring",
+     "F01_Front",
+     6.0
+    ],
+    "lower_bound_mm": 1.9301546770423772
+   },
+   "RL": {
+    "min_sampled_gap_mm": 1.8371963486368241,
+    "closest_leg_body_frame_body_angle_deg": [
+     "RL_Roll_Spring",
+     "F08_Stern",
+     -1.25
+    ],
+    "lower_bound_mm": 1.7782914863820154
+   }
+  }
+ },
+ "method": "Discrete transformed SolidCraft display meshes. Flexible spring path follows FK. Equivalent and conservatively bounded placements share Boolean evaluations. No continuous sweep, wiring, elastic deflection or as-printed tolerance check.",
+ "skip_touch_mm": 1e-06,
+ "min_volume_mm3": 0.001,
+ "sha256": {
+  "poses.json": "c08ac985929ad5fcc77f31468acce02e18df7c5092317917cd69b41b24934422",
+  "leg-meta.json": "654611a684abe4ae87155cacf130cc1cd429b8dadacf14fe2d2c642cdde8719b",
+  "leg.json": "f8f7bc88d0f30bb4731a8f68e752fa32dde480d3af95d7754330675560abb515",
+  "frame.json": "d94f28a801483a1ddcbe9cf1de3d113c25093e2e9d0e3ff0e92c3e32e6025bea",
+  "leg-fasteners.json": "cc67baa7ba224072c2428a200801a53fac699d4729420310c233bfc1509ab426",
+  "frame-fasteners.json": "0ec67c01c5101869d1179268a6860c3e66bb386afa17b92d7b31fc8a0f0aeaa9"
+ },
+ "candidate_placements": 386098,
+ "unique_placements": 118760,
+ "boolean_checks": 467,
+ "module_pairs": {
+  "FR-RR": {
+   "candidate_pairs": 0,
+   "candidate_placements": 0,
+   "unique_placements": 0,
+   "boolean_checks": 0,
+   "covered_by_displacement_bound": 0,
+   "swept_aabb_separation_lower_bound_mm": 6.699544360779896,
+   "worst_mesh_intersection_mm3": 0.0,
+   "intersections": {}
+  },
+  "FR-FL": {
+   "candidate_pairs": 0,
+   "candidate_placements": 0,
+   "unique_placements": 0,
+   "boolean_checks": 0,
+   "covered_by_displacement_bound": 0,
+   "swept_aabb_separation_lower_bound_mm": 38.0,
+   "worst_mesh_intersection_mm3": 0.0,
+   "intersections": {}
+  },
+  "FR-RL": {
+   "candidate_pairs": 0,
+   "candidate_placements": 0,
+   "unique_placements": 0,
+   "boolean_checks": 0,
+   "covered_by_displacement_bound": 0,
+   "swept_aabb_separation_lower_bound_mm": 85.52478311043573,
+   "worst_mesh_intersection_mm3": 0.0,
+   "intersections": {}
+  },
+  "FR-frame": {
+   "candidate_pairs": 47,
+   "candidate_placements": 93739,
+   "unique_placements": 35101,
+   "boolean_checks": 164,
+   "covered_by_displacement_bound": 34937,
+   "swept_aabb_separation_lower_bound_mm": 0.0,
+   "worst_mesh_intersection_mm3": 0.0,
+   "intersections": {}
+  },
+  "RR-FL": {
+   "candidate_pairs": 0,
+   "candidate_placements": 0,
+   "unique_placements": 0,
+   "boolean_checks": 0,
+   "covered_by_displacement_bound": 0,
+   "swept_aabb_separation_lower_bound_mm": 85.52478311043573,
+   "worst_mesh_intersection_mm3": 0.0,
+   "intersections": {}
+  },
+  "RR-RL": {
+   "candidate_pairs": 0,
+   "candidate_placements": 0,
+   "unique_placements": 0,
+   "boolean_checks": 0,
+   "covered_by_displacement_bound": 0,
+   "swept_aabb_separation_lower_bound_mm": 38.0,
+   "worst_mesh_intersection_mm3": 0.0,
+   "intersections": {}
+  },
+  "RR-frame": {
+   "candidate_pairs": 49,
+   "candidate_placements": 99260,
+   "unique_placements": 26085,
+   "boolean_checks": 71,
+   "covered_by_displacement_bound": 26014,
+   "swept_aabb_separation_lower_bound_mm": 0.0,
+   "worst_mesh_intersection_mm3": 0.0,
+   "intersections": {}
+  },
+  "FL-RL": {
+   "candidate_pairs": 0,
+   "candidate_placements": 0,
+   "unique_placements": 0,
+   "boolean_checks": 0,
+   "covered_by_displacement_bound": 0,
+   "swept_aabb_separation_lower_bound_mm": 6.699544360779896,
+   "worst_mesh_intersection_mm3": 0.0,
+   "intersections": {}
+  },
+  "FL-frame": {
+   "candidate_pairs": 47,
+   "candidate_placements": 93839,
+   "unique_placements": 31503,
+   "boolean_checks": 161,
+   "covered_by_displacement_bound": 31342,
+   "swept_aabb_separation_lower_bound_mm": 0.0,
+   "worst_mesh_intersection_mm3": 0.0,
+   "intersections": {}
+  },
+  "RL-frame": {
+   "candidate_pairs": 49,
+   "candidate_placements": 99260,
+   "unique_placements": 26071,
+   "boolean_checks": 71,
+   "covered_by_displacement_bound": 26000,
+   "swept_aabb_separation_lower_bound_mm": 0.0,
+   "worst_mesh_intersection_mm3": 0.0,
+   "intersections": {}
+  }
+ },
+ "overlapping_pairs": 0
+}

@@ -1,0 +1,2583 @@
+{
+ "P01_Dock": {
+  "id": "P01_Dock",
+  "group": "Base",
+  "name": "차체 하부 레일과 양단 피벗",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   0,
+   35,
+   -25
+  ],
+  "step": 1,
+  "print_class": "structure",
+  "axis": [
+   "Z",
+   1
+  ]
+ },
+ "P03_Flank": {
+  "id": "P03_Flank",
+  "group": "Base",
+  "name": "분리형 벌림 전방 지지대",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   34,
+   0,
+   4
+  ],
+  "step": 1,
+  "print_class": "structure",
+  "axis": [
+   "Z",
+   1
+  ]
+ },
+ "B_Flank1": {
+  "id": "B_Flank1",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · R 전방 지지대",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 8
+ },
+ "B_Flank2": {
+  "id": "B_Flank2",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · R 전방 지지대",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 8
+ },
+ "P02_Cradle": {
+  "id": "P02_Cradle",
+  "group": "Hip",
+  "name": "세로형 이중 서보 케이지",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   0,
+   25,
+   20
+  ],
+  "step": 1,
+  "print_class": "structure",
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "R_Servo": {
+  "id": "R_Servo",
+  "group": "Base",
+  "name": "R · MG996R 6V",
+  "color": "#181e25",
+  "category": "servo",
+  "explode": [
+   40,
+   0,
+   0
+  ],
+  "step": 2
+ },
+ "R_Ear1": {
+  "id": "R_Ear1",
+  "group": "Base",
+  "name": "R · 체결 귀",
+  "color": "#36393e",
+  "category": "servo",
+  "explode": [
+   40,
+   0,
+   0
+  ],
+  "step": 2
+ },
+ "B_REar1": {
+  "id": "B_REar1",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "B_REar2": {
+  "id": "B_REar2",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "R_Ear2": {
+  "id": "R_Ear2",
+  "group": "Base",
+  "name": "R · 체결 귀",
+  "color": "#36393e",
+  "category": "servo",
+  "explode": [
+   40,
+   0,
+   0
+  ],
+  "step": 2
+ },
+ "B_REar3": {
+  "id": "B_REar3",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "B_REar4": {
+  "id": "B_REar4",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "R_Boss": {
+  "id": "R_Boss",
+  "group": "Base",
+  "name": "R · 보스",
+  "color": "#36393e",
+  "category": "servo",
+  "explode": [
+   40,
+   0,
+   0
+  ],
+  "step": 2
+ },
+ "R_Spline": {
+  "id": "R_Spline",
+  "group": "RInput",
+  "name": "R · 25T",
+  "color": "#eaa940",
+  "category": "horn",
+  "explode": [
+   40,
+   0,
+   0
+  ],
+  "step": 2
+ },
+ "R_Neck": {
+  "id": "R_Neck",
+  "group": "RInput",
+  "name": "R · 혼 목",
+  "color": "#829498",
+  "category": "horn",
+  "explode": [
+   40,
+   0,
+   0
+  ],
+  "step": 2
+ },
+ "R_Horn": {
+  "id": "R_Horn",
+  "group": "RInput",
+  "name": "R · Ø20 PCD14 M3 금속 혼",
+  "color": "#cfd9df",
+  "category": "horn",
+  "explode": [
+   40,
+   0,
+   0
+  ],
+  "step": 2
+ },
+ "R_OEM": {
+  "id": "R_OEM",
+  "group": "RInput",
+  "name": "R · 동봉 중앙 나사",
+  "color": "#829498",
+  "category": "horn",
+  "explode": [
+   40,
+   0,
+   0
+  ],
+  "step": 2
+ },
+ "G_RPinion": {
+  "id": "G_RPinion",
+  "group": "RInput",
+  "name": "R 20T 모듈 1.1 피니언",
+  "color": "#cecfca",
+  "category": "print",
+  "explode": [
+   50,
+   0,
+   0
+  ],
+  "step": 2,
+  "print_class": "gear",
+  "axis": [
+   "X",
+   1
+  ]
+ },
+ "B_RPin1": {
+  "id": "B_RPin1",
+  "group": "RInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "B_RPin2": {
+  "id": "B_RPin2",
+  "group": "RInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "B_RPin3": {
+  "id": "B_RPin3",
+  "group": "RInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "B_RPin4": {
+  "id": "B_RPin4",
+  "group": "RInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "P17_Cowl": {
+  "id": "P17_Cowl",
+  "group": "Hip",
+  "name": "어깨 아치와 기어 가드",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   0,
+   -55,
+   26
+  ],
+  "step": 8,
+  "print_class": "shell",
+  "axis": [
+   "Y",
+   1
+  ]
+ },
+ "P11_Bridge": {
+  "id": "P11_Bridge",
+  "group": "Hip",
+  "name": "적색 상부 브리지",
+  "color": "#d71924",
+  "category": "print",
+  "explode": [
+   0,
+   0,
+   48
+  ],
+  "step": 8,
+  "print_class": "shell",
+  "axis": [
+   "Z",
+   1
+  ]
+ },
+ "B_Roof1": {
+  "id": "B_Roof1",
+  "group": "Hip",
+  "name": "M3×8 둥근머리 · 상부 브리지",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 8,
+  "length": 8
+ },
+ "B_Roof2": {
+  "id": "B_Roof2",
+  "group": "Hip",
+  "name": "M3×8 둥근머리 · 상부 브리지",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 8,
+  "length": 8
+ },
+ "H_Servo": {
+  "id": "H_Servo",
+  "group": "Hip",
+  "name": "H · MG996R 6V",
+  "color": "#181e25",
+  "category": "servo",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "H_Ear1": {
+  "id": "H_Ear1",
+  "group": "Hip",
+  "name": "H · 체결 귀",
+  "color": "#36393e",
+  "category": "servo",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "B_HEar1": {
+  "id": "B_HEar1",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "B_HEar2": {
+  "id": "B_HEar2",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "H_Ear2": {
+  "id": "H_Ear2",
+  "group": "Hip",
+  "name": "H · 체결 귀",
+  "color": "#36393e",
+  "category": "servo",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "B_HEar3": {
+  "id": "B_HEar3",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "B_HEar4": {
+  "id": "B_HEar4",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "H_Boss": {
+  "id": "H_Boss",
+  "group": "Hip",
+  "name": "H · 보스",
+  "color": "#36393e",
+  "category": "servo",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "H_Spline": {
+  "id": "H_Spline",
+  "group": "HInput",
+  "name": "H · 25T",
+  "color": "#eaa940",
+  "category": "horn",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "H_Neck": {
+  "id": "H_Neck",
+  "group": "HInput",
+  "name": "H · 혼 목",
+  "color": "#829498",
+  "category": "horn",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "H_Horn": {
+  "id": "H_Horn",
+  "group": "HInput",
+  "name": "H · Ø20 PCD14 M3 금속 혼",
+  "color": "#cfd9df",
+  "category": "horn",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "H_OEM": {
+  "id": "H_OEM",
+  "group": "HInput",
+  "name": "H · 동봉 중앙 나사",
+  "color": "#829498",
+  "category": "horn",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "G_HPinion": {
+  "id": "G_HPinion",
+  "group": "HInput",
+  "name": "H 20T 모듈 1.2 피니언",
+  "color": "#cecfca",
+  "category": "print",
+  "explode": [
+   0,
+   -50,
+   0
+  ],
+  "step": 2,
+  "print_class": "gear",
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "B_HPin1": {
+  "id": "B_HPin1",
+  "group": "HInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "B_HPin2": {
+  "id": "B_HPin2",
+  "group": "HInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "B_HPin3": {
+  "id": "B_HPin3",
+  "group": "HInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "B_HPin4": {
+  "id": "B_HPin4",
+  "group": "HInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "K_Servo": {
+  "id": "K_Servo",
+  "group": "Hip",
+  "name": "K · MG996R 6V",
+  "color": "#181e25",
+  "category": "servo",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "K_Ear1": {
+  "id": "K_Ear1",
+  "group": "Hip",
+  "name": "K · 체결 귀",
+  "color": "#36393e",
+  "category": "servo",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "B_KEar1": {
+  "id": "B_KEar1",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "B_KEar2": {
+  "id": "B_KEar2",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "K_Ear2": {
+  "id": "K_Ear2",
+  "group": "Hip",
+  "name": "K · 체결 귀",
+  "color": "#36393e",
+  "category": "servo",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "B_KEar3": {
+  "id": "B_KEar3",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "B_KEar4": {
+  "id": "B_KEar4",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 서보 장착",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 10
+ },
+ "K_Boss": {
+  "id": "K_Boss",
+  "group": "Hip",
+  "name": "K · 보스",
+  "color": "#36393e",
+  "category": "servo",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "K_Spline": {
+  "id": "K_Spline",
+  "group": "KInput",
+  "name": "K · 25T",
+  "color": "#eaa940",
+  "category": "horn",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "K_Neck": {
+  "id": "K_Neck",
+  "group": "KInput",
+  "name": "K · 혼 목",
+  "color": "#829498",
+  "category": "horn",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "K_Horn": {
+  "id": "K_Horn",
+  "group": "KInput",
+  "name": "K · Ø20 PCD14 M3 금속 혼",
+  "color": "#cfd9df",
+  "category": "horn",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "K_OEM": {
+  "id": "K_OEM",
+  "group": "KInput",
+  "name": "K · 동봉 중앙 나사",
+  "color": "#829498",
+  "category": "horn",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 2
+ },
+ "G_KPinion": {
+  "id": "G_KPinion",
+  "group": "KInput",
+  "name": "K 20T 모듈 1.0566 피니언",
+  "color": "#cecfca",
+  "category": "print",
+  "explode": [
+   0,
+   -50,
+   0
+  ],
+  "step": 2,
+  "print_class": "gear",
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "B_KPin1": {
+  "id": "B_KPin1",
+  "group": "KInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "B_KPin2": {
+  "id": "B_KPin2",
+  "group": "KInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "B_KPin3": {
+  "id": "B_KPin3",
+  "group": "KInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "B_KPin4": {
+  "id": "B_KPin4",
+  "group": "KInput",
+  "name": "M3×8 둥근머리 · 피니언 → 금속 혼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 2,
+  "length": 8
+ },
+ "G_HSector": {
+  "id": "G_HSector",
+  "group": "Thigh",
+  "name": "H 부채꼴 기어 72T 내접 환산",
+  "color": "#d71924",
+  "category": "print",
+  "explode": [
+   0,
+   -45,
+   6
+  ],
+  "step": 4,
+  "print_class": "gear",
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "H_Outer0": {
+  "id": "H_Outer0",
+  "group": "Thigh",
+  "name": "MR105ZZ 외륜",
+  "color": "#829498",
+  "category": "bearing",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "H_Inner0": {
+  "id": "H_Inner0",
+  "group": "Hip",
+  "name": "MR105ZZ 내륜",
+  "color": "#cfd9df",
+  "category": "bearing",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "H_Outer1": {
+  "id": "H_Outer1",
+  "group": "Thigh",
+  "name": "MR105ZZ 외륜",
+  "color": "#829498",
+  "category": "bearing",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "H_Inner1": {
+  "id": "H_Inner1",
+  "group": "Hip",
+  "name": "MR105ZZ 내륜",
+  "color": "#cfd9df",
+  "category": "bearing",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "H_Sleeve": {
+  "id": "H_Sleeve",
+  "group": "Hip",
+  "name": "3×5×8 부싱",
+  "color": "#eaa940",
+  "category": "bearing",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "H_Shim": {
+  "id": "H_Shim",
+  "group": "Hip",
+  "name": "3×6×1 심",
+  "color": "#cfd9df",
+  "category": "washer",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "H_Shim2": {
+  "id": "H_Shim2",
+  "group": "Hip",
+  "name": "3×6×0.2 심",
+  "color": "#cfd9df",
+  "category": "washer",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "B_HPivot": {
+  "id": "B_HPivot",
+  "group": "Hip",
+  "name": "M3×18 둥근머리 · 감속 출력축",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 4,
+  "length": 18
+ },
+ "G_KSector": {
+  "id": "G_KSector",
+  "group": "Crank",
+  "name": "K 부채꼴 기어 48T 외접 환산",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   0,
+   -45,
+   6
+  ],
+  "step": 4,
+  "print_class": "gear",
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "K_Outer0": {
+  "id": "K_Outer0",
+  "group": "Crank",
+  "name": "MR105ZZ 외륜",
+  "color": "#829498",
+  "category": "bearing",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "K_Inner0": {
+  "id": "K_Inner0",
+  "group": "Hip",
+  "name": "MR105ZZ 내륜",
+  "color": "#cfd9df",
+  "category": "bearing",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "K_Outer1": {
+  "id": "K_Outer1",
+  "group": "Crank",
+  "name": "MR105ZZ 외륜",
+  "color": "#829498",
+  "category": "bearing",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "K_Inner1": {
+  "id": "K_Inner1",
+  "group": "Hip",
+  "name": "MR105ZZ 내륜",
+  "color": "#cfd9df",
+  "category": "bearing",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "K_Sleeve": {
+  "id": "K_Sleeve",
+  "group": "Hip",
+  "name": "3×5×8 부싱",
+  "color": "#eaa940",
+  "category": "bearing",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "K_Shim": {
+  "id": "K_Shim",
+  "group": "Hip",
+  "name": "3×6×1 심",
+  "color": "#cfd9df",
+  "category": "washer",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "K_Shim2": {
+  "id": "K_Shim2",
+  "group": "Hip",
+  "name": "3×6×0.2 심",
+  "color": "#cfd9df",
+  "category": "washer",
+  "explode": [
+   0,
+   -33,
+   0
+  ],
+  "step": 4
+ },
+ "B_KPivot": {
+  "id": "B_KPivot",
+  "group": "Hip",
+  "name": "M3×18 둥근머리 · 감속 출력축",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 4,
+  "length": 18
+ },
+ "G_RSector": {
+  "id": "G_RSector",
+  "group": "Hip",
+  "name": "R · 60T 환산 부채꼴",
+  "color": "#d71924",
+  "category": "print",
+  "explode": [
+   36,
+   0,
+   0
+  ],
+  "step": 3,
+  "print_class": "gear",
+  "axis": [
+   "X",
+   1
+  ]
+ },
+ "RD_Outer": {
+  "id": "RD_Outer",
+  "group": "Hip",
+  "name": "625ZZ 외륜",
+  "color": "#829498",
+  "category": "bearing",
+  "explode": [
+   33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "RD_Inner": {
+  "id": "RD_Inner",
+  "group": "Base",
+  "name": "625ZZ 내륜",
+  "color": "#cfd9df",
+  "category": "bearing",
+  "explode": [
+   33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "RD_Sleeve": {
+  "id": "RD_Sleeve",
+  "group": "Base",
+  "name": "3×5×4 부싱",
+  "color": "#eaa940",
+  "category": "bearing",
+  "explode": [
+   33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "RD_Shim0": {
+  "id": "RD_Shim0",
+  "group": "Base",
+  "name": "3×7×0.5 심",
+  "color": "#cfd9df",
+  "category": "washer",
+  "explode": [
+   33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "RD_Shim1": {
+  "id": "RD_Shim1",
+  "group": "Base",
+  "name": "3×7×0.5 심",
+  "color": "#cfd9df",
+  "category": "washer",
+  "explode": [
+   33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "RD_Shim2": {
+  "id": "RD_Shim2",
+  "group": "Base",
+  "name": "3×7×0.5 심",
+  "color": "#cfd9df",
+  "category": "washer",
+  "explode": [
+   33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "W_RDPivot": {
+  "id": "W_RDPivot",
+  "group": "Base",
+  "name": "M3 평와셔 · 벌림축 피벗",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   52,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "B_RDPivot": {
+  "id": "B_RDPivot",
+  "group": "Base",
+  "name": "M3×14 둥근머리 · 벌림축 피벗",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 3,
+  "length": 14
+ },
+ "B_RD1": {
+  "id": "B_RD1",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 어깨 양단",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 3,
+  "length": 10
+ },
+ "B_RD2": {
+  "id": "B_RD2",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 어깨 양단",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 3,
+  "length": 10
+ },
+ "P04_Idler": {
+  "id": "P04_Idler",
+  "group": "Hip",
+  "name": "R · 외측 지지 암",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   -36,
+   0,
+   0
+  ],
+  "step": 3,
+  "print_class": "structure",
+  "axis": [
+   "X",
+   -1
+  ]
+ },
+ "RS_Outer": {
+  "id": "RS_Outer",
+  "group": "Hip",
+  "name": "625ZZ 외륜",
+  "color": "#829498",
+  "category": "bearing",
+  "explode": [
+   -33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "RS_Inner": {
+  "id": "RS_Inner",
+  "group": "Base",
+  "name": "625ZZ 내륜",
+  "color": "#cfd9df",
+  "category": "bearing",
+  "explode": [
+   -33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "RS_Sleeve": {
+  "id": "RS_Sleeve",
+  "group": "Base",
+  "name": "3×5×4 부싱",
+  "color": "#eaa940",
+  "category": "bearing",
+  "explode": [
+   -33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "RS_Shim0": {
+  "id": "RS_Shim0",
+  "group": "Base",
+  "name": "3×7×0.5 심",
+  "color": "#cfd9df",
+  "category": "washer",
+  "explode": [
+   -33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "RS_Shim1": {
+  "id": "RS_Shim1",
+  "group": "Base",
+  "name": "3×7×0.5 심",
+  "color": "#cfd9df",
+  "category": "washer",
+  "explode": [
+   -33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "RS_Shim2": {
+  "id": "RS_Shim2",
+  "group": "Base",
+  "name": "3×7×0.5 심",
+  "color": "#cfd9df",
+  "category": "washer",
+  "explode": [
+   -33,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "W_RSPivot": {
+  "id": "W_RSPivot",
+  "group": "Base",
+  "name": "M3 평와셔 · 벌림축 피벗",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   -52,
+   0,
+   0
+  ],
+  "step": 3
+ },
+ "B_RSPivot": {
+  "id": "B_RSPivot",
+  "group": "Base",
+  "name": "M3×14 둥근머리 · 벌림축 피벗",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   -77,
+   0,
+   0
+  ],
+  "step": 3,
+  "length": 14
+ },
+ "B_RS1": {
+  "id": "B_RS1",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 어깨 양단",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   -77,
+   0,
+   0
+  ],
+  "step": 3,
+  "length": 10
+ },
+ "B_RS2": {
+  "id": "B_RS2",
+  "group": "Hip",
+  "name": "M3×10 둥근머리 · 어깨 양단",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   -77,
+   0,
+   0
+  ],
+  "step": 3,
+  "length": 10
+ },
+ "P14_Hub": {
+  "id": "P14_Hub",
+  "group": "Thigh",
+  "name": "동축 로커 슬리브",
+  "color": "#e7e8dc",
+  "category": "print",
+  "explode": [
+   0,
+   -25,
+   0
+  ],
+  "step": 6,
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "P05_Thigh": {
+  "id": "P05_Thigh",
+  "group": "Thigh",
+  "name": "광폭 3리브 허벅지",
+  "color": "#48484b",
+  "category": "print",
+  "explode": [
+   0,
+   -49,
+   0
+  ],
+  "step": 6,
+  "axis": [
+   "Y",
+   1
+  ]
+ },
+ "B_HDisc1": {
+  "id": "B_HDisc1",
+  "group": "Thigh",
+  "name": "M2×20 둥근머리 · 허벅지 출력 기어",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -74,
+   0
+  ],
+  "step": 6,
+  "length": 20
+ },
+ "B_HDisc2": {
+  "id": "B_HDisc2",
+  "group": "Thigh",
+  "name": "M2×20 둥근머리 · 허벅지 출력 기어",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -74,
+   0
+  ],
+  "step": 6,
+  "length": 20
+ },
+ "B_HDisc3": {
+  "id": "B_HDisc3",
+  "group": "Thigh",
+  "name": "M2×20 둥근머리 · 허벅지 출력 기어",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -74,
+   0
+  ],
+  "step": 6,
+  "length": 20
+ },
+ "B_HDisc4": {
+  "id": "B_HDisc4",
+  "group": "Thigh",
+  "name": "M2×20 둥근머리 · 허벅지 출력 기어",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -74,
+   0
+  ],
+  "step": 6,
+  "length": 20
+ },
+ "P09_ThighInlay": {
+  "id": "P09_ThighInlay",
+  "group": "Thigh",
+  "name": "허벅지 곡선 띠",
+  "color": "#d71d23",
+  "category": "print",
+  "explode": [
+   0,
+   -62,
+   0
+  ],
+  "step": 6,
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "P15_Crank": {
+  "id": "P15_Crank",
+  "group": "Crank",
+  "name": "K 편심 구동 레버",
+  "color": "#181e25",
+  "category": "print",
+  "explode": [
+   28,
+   -32,
+   10
+  ],
+  "step": 6,
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "B_KDisc1": {
+  "id": "B_KDisc1",
+  "group": "Crank",
+  "name": "M2×14 둥근머리 · 크랭크 출력 기어",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -74,
+   0
+  ],
+  "step": 6,
+  "length": 14
+ },
+ "B_KDisc2": {
+  "id": "B_KDisc2",
+  "group": "Crank",
+  "name": "M2×14 둥근머리 · 크랭크 출력 기어",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -74,
+   0
+  ],
+  "step": 6,
+  "length": 14
+ },
+ "B_KDisc3": {
+  "id": "B_KDisc3",
+  "group": "Crank",
+  "name": "M2×14 둥근머리 · 크랭크 출력 기어",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -74,
+   0
+  ],
+  "step": 6,
+  "length": 14
+ },
+ "B_KDisc4": {
+  "id": "B_KDisc4",
+  "group": "Crank",
+  "name": "M2×14 둥근머리 · 크랭크 출력 기어",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -74,
+   0
+  ],
+  "step": 6,
+  "length": 14
+ },
+ "P07_Rocker": {
+  "id": "P07_Rocker",
+  "group": "Rocker",
+  "name": "Ø11 받침 일체형 삼각 로커",
+  "color": "#d71d23",
+  "category": "print",
+  "explode": [
+   -12,
+   -37,
+   20
+  ],
+  "step": 6,
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "P16_Coupler": {
+  "id": "P16_Coupler",
+  "group": "Coupler",
+  "name": "검은 연결 링크",
+  "color": "#181e25",
+  "category": "print",
+  "explode": [
+   23,
+   -65,
+   19
+  ],
+  "step": 7,
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "A_Outer": {
+  "id": "A_Outer",
+  "group": "Coupler",
+  "name": "MR105ZZ 외륜",
+  "color": "#829498",
+  "category": "bearing",
+  "explode": [
+   0,
+   -70,
+   0
+  ],
+  "step": 7
+ },
+ "A_Inner": {
+  "id": "A_Inner",
+  "group": "Crank",
+  "name": "MR105ZZ 내륜",
+  "color": "#cfd9df",
+  "category": "bearing",
+  "explode": [
+   0,
+   -70,
+   0
+  ],
+  "step": 7
+ },
+ "A_Sleeve": {
+  "id": "A_Sleeve",
+  "group": "Crank",
+  "name": "기성 부싱 d3 D5 L3",
+  "color": "#eaa940",
+  "category": "bearing",
+  "explode": [
+   0,
+   -66,
+   0
+  ],
+  "step": 7
+ },
+ "A_Thin1": {
+  "id": "A_Thin1",
+  "group": "Crank",
+  "name": "ZC-A3615 알루미늄 심 Ø6×1.5",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -23,
+   0
+  ],
+  "step": 7
+ },
+ "A_Thin2": {
+  "id": "A_Thin2",
+  "group": "Crank",
+  "name": "ZC-A3615 알루미늄 심 Ø6×1.5",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -52,
+   0
+  ],
+  "step": 7
+ },
+ "B_AAxle": {
+  "id": "B_AAxle",
+  "group": "Crank",
+  "name": "M3×16 둥근머리 · 짧은 링크 축",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 7,
+  "length": 16
+ },
+ "B_Outer": {
+  "id": "B_Outer",
+  "group": "Coupler",
+  "name": "MR105ZZ 외륜",
+  "color": "#829498",
+  "category": "bearing",
+  "explode": [
+   0,
+   -70,
+   0
+  ],
+  "step": 7
+ },
+ "B_Inner": {
+  "id": "B_Inner",
+  "group": "Rocker",
+  "name": "MR105ZZ 내륜",
+  "color": "#cfd9df",
+  "category": "bearing",
+  "explode": [
+   0,
+   -70,
+   0
+  ],
+  "step": 7
+ },
+ "B_Sleeve": {
+  "id": "B_Sleeve",
+  "group": "Rocker",
+  "name": "기성 부싱 d3 D5 L3",
+  "color": "#eaa940",
+  "category": "bearing",
+  "explode": [
+   0,
+   -66,
+   0
+  ],
+  "step": 7
+ },
+ "B_Thin1": {
+  "id": "B_Thin1",
+  "group": "Rocker",
+  "name": "ZC-A3615 알루미늄 심 Ø6×1.5",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -23,
+   0
+  ],
+  "step": 7
+ },
+ "B_Thin2": {
+  "id": "B_Thin2",
+  "group": "Rocker",
+  "name": "ZC-A3615 알루미늄 심 Ø6×1.5",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -52,
+   0
+  ],
+  "step": 7
+ },
+ "B_BAxle": {
+  "id": "B_BAxle",
+  "group": "Rocker",
+  "name": "M3×14 둥근머리 · 짧은 링크 축",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 7,
+  "length": 14
+ },
+ "P06_Shin": {
+  "id": "P06_Shin",
+  "group": "Shin",
+  "name": "광폭 3리브 종아리와 발판",
+  "color": "#48484b",
+  "category": "print",
+  "explode": [
+   0,
+   -54,
+   -24
+  ],
+  "step": 7,
+  "axis": [
+   "Y",
+   1
+  ]
+ },
+ "N_Outer": {
+  "id": "N_Outer",
+  "group": "Shin",
+  "name": "무릎 외륜",
+  "color": "#829498",
+  "category": "bearing",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 7
+ },
+ "N_Inner": {
+  "id": "N_Inner",
+  "group": "Thigh",
+  "name": "무릎 내륜",
+  "color": "#cfd9df",
+  "category": "bearing",
+  "explode": [
+   0,
+   -40,
+   0
+  ],
+  "step": 7
+ },
+ "N_Sleeve": {
+  "id": "N_Sleeve",
+  "group": "Thigh",
+  "name": "무릎 기성 부싱 d3 D5 L4",
+  "color": "#eaa940",
+  "category": "bearing",
+  "explode": [
+   0,
+   -46,
+   0
+  ],
+  "step": 7
+ },
+ "N_Shim1": {
+  "id": "N_Shim1",
+  "group": "Thigh",
+  "name": "무릎 평와셔 Ø7 1/3",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -13,
+   0
+  ],
+  "step": 7
+ },
+ "N_Shim2": {
+  "id": "N_Shim2",
+  "group": "Thigh",
+  "name": "무릎 평와셔 Ø7 2/3",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -19,
+   0
+  ],
+  "step": 7
+ },
+ "N_Shim3": {
+  "id": "N_Shim3",
+  "group": "Thigh",
+  "name": "무릎 평와셔 Ø7 3/3",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -25,
+   0
+  ],
+  "step": 7
+ },
+ "W_NAxle": {
+  "id": "W_NAxle",
+  "group": "Thigh",
+  "name": "무릎 외측 심 Ø3×6×0.2",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -52,
+   0
+  ],
+  "step": 7
+ },
+ "B_NAxle": {
+  "id": "B_NAxle",
+  "group": "Thigh",
+  "name": "M3×16 둥근머리 · 무릎 피벗",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 7,
+  "length": 16
+ },
+ "P12_Bezel": {
+  "id": "P12_Bezel",
+  "group": "Shin",
+  "name": "무릎과 레버의 빨간 베젤",
+  "color": "#d71d23",
+  "category": "print",
+  "explode": [
+   -15,
+   -68,
+   -20
+  ],
+  "step": 8,
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "P13_Inlay": {
+  "id": "P13_Inlay",
+  "group": "Shin",
+  "name": "종아리 빨간 인레이",
+  "color": "#d71d23",
+  "category": "print",
+  "explode": [
+   8,
+   -68,
+   -16
+  ],
+  "step": 8,
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "P19_Sole": {
+  "id": "P19_Sole",
+  "group": "Shin",
+  "name": "둥근 탄성 패드와 고정 탭",
+  "color": "#26282d",
+  "category": "print",
+  "explode": [
+   0,
+   0,
+   -30
+  ],
+  "step": 8,
+  "axis": [
+   "Y",
+   1
+  ]
+ },
+ "W_Toe": {
+  "id": "W_Toe",
+  "group": "Shin",
+  "name": "M3 평와셔 · 발 패드 탭",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -52,
+   0
+  ],
+  "step": 8
+ },
+ "B_Toe": {
+  "id": "B_Toe",
+  "group": "Shin",
+  "name": "M3×10 둥근머리 · 발 패드 탭",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 8,
+  "length": 10
+ },
+ "P08_Link109": {
+  "id": "P08_Link109",
+  "group": "Link",
+  "name": "109 mm 무릎 링크 · 8×6 보강형",
+  "color": "#48484b",
+  "category": "print",
+  "explode": [
+   -28,
+   -72,
+   0
+  ],
+  "step": 9,
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "U_Outer": {
+  "id": "U_Outer",
+  "group": "Link",
+  "name": "MR105ZZ 외륜",
+  "color": "#829498",
+  "category": "bearing",
+  "explode": [
+   0,
+   -70,
+   0
+  ],
+  "step": 9
+ },
+ "U_Inner": {
+  "id": "U_Inner",
+  "group": "Rocker",
+  "name": "MR105ZZ 내륜",
+  "color": "#cfd9df",
+  "category": "bearing",
+  "explode": [
+   0,
+   -70,
+   0
+  ],
+  "step": 9
+ },
+ "U_Sleeve": {
+  "id": "U_Sleeve",
+  "group": "Rocker",
+  "name": "기성 부싱 d3 D5 L3",
+  "color": "#eaa940",
+  "category": "bearing",
+  "explode": [
+   0,
+   -66,
+   0
+  ],
+  "step": 9
+ },
+ "U_Thin1": {
+  "id": "U_Thin1",
+  "group": "Rocker",
+  "name": "ZC-A3615 알루미늄 심 Ø6×1.5",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -23,
+   0
+  ],
+  "step": 9
+ },
+ "U_Thin2": {
+  "id": "U_Thin2",
+  "group": "Rocker",
+  "name": "ZC-A3615 알루미늄 심 Ø6×1.5",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -52,
+   0
+  ],
+  "step": 9
+ },
+ "B_UAxle": {
+  "id": "B_UAxle",
+  "group": "Rocker",
+  "name": "M3×16 둥근머리 · 긴 링크 축",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 9,
+  "length": 16
+ },
+ "L_Outer": {
+  "id": "L_Outer",
+  "group": "Link",
+  "name": "MR105ZZ 외륜",
+  "color": "#829498",
+  "category": "bearing",
+  "explode": [
+   0,
+   -70,
+   0
+  ],
+  "step": 9
+ },
+ "L_Inner": {
+  "id": "L_Inner",
+  "group": "Shin",
+  "name": "MR105ZZ 내륜",
+  "color": "#cfd9df",
+  "category": "bearing",
+  "explode": [
+   0,
+   -70,
+   0
+  ],
+  "step": 9
+ },
+ "L_Sleeve": {
+  "id": "L_Sleeve",
+  "group": "Shin",
+  "name": "기성 부싱 d3 D5 L3",
+  "color": "#eaa940",
+  "category": "bearing",
+  "explode": [
+   0,
+   -66,
+   0
+  ],
+  "step": 9
+ },
+ "L_Thin1": {
+  "id": "L_Thin1",
+  "group": "Shin",
+  "name": "ZC-A3615 알루미늄 심 Ø6×1.5",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -23,
+   0
+  ],
+  "step": 9
+ },
+ "L_Thin2": {
+  "id": "L_Thin2",
+  "group": "Shin",
+  "name": "ZC-A3615 알루미늄 심 Ø6×1.5",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   -52,
+   0
+  ],
+  "step": 9
+ },
+ "B_LAxle": {
+  "id": "B_LAxle",
+  "group": "Shin",
+  "name": "M3×14 둥근머리 · 긴 링크 축",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   -77,
+   0
+  ],
+  "step": 9,
+  "length": 14
+ },
+ "P20_HCover": {
+  "id": "P20_HCover",
+  "group": "Thigh",
+  "name": "허벅지 출력축 캡",
+  "color": "#e7e8dc",
+  "category": "print",
+  "explode": [
+   0,
+   -94,
+   0
+  ],
+  "step": 10,
+  "axis": [
+   "Y",
+   1
+  ]
+ },
+ "P21_KCover": {
+  "id": "P21_KCover",
+  "group": "Crank",
+  "name": "무릎 출력축 캡",
+  "color": "#181e25",
+  "category": "print",
+  "explode": [
+   0,
+   -94,
+   0
+  ],
+  "step": 10,
+  "axis": [
+   "Y",
+   1
+  ]
+ },
+ "RTie_Lift": {
+  "id": "RTie_Lift",
+  "group": "Base",
+  "name": "높이 조절 부싱",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   -32,
+   0,
+   0
+  ],
+  "step": 10
+ },
+ "RTie_Lower": {
+  "id": "RTie_Lower",
+  "group": "Base",
+  "name": "스프링 이탈 방지 와셔",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   -32,
+   0,
+   0
+  ],
+  "step": 10
+ },
+ "RTie_Pin": {
+  "id": "RTie_Pin",
+  "group": "Base",
+  "name": "스프링 걸이 부싱",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   -32,
+   0,
+   0
+  ],
+  "step": 10
+ },
+ "RTie_Upper": {
+  "id": "RTie_Upper",
+  "group": "Base",
+  "name": "스프링 이탈 방지 와셔",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   -32,
+   0,
+   0
+  ],
+  "step": 10
+ },
+ "B_RTie": {
+  "id": "B_RTie",
+  "group": "Base",
+  "name": "M3×20 둥근머리 · 탄성 보조 핀",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   -77,
+   0,
+   0
+  ],
+  "step": 10,
+  "length": 20
+ },
+ "RLever_Lift": {
+  "id": "RLever_Lift",
+  "group": "Hip",
+  "name": "높이 조절 부싱",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   -32,
+   0,
+   0
+  ],
+  "step": 10
+ },
+ "RLever_Lower": {
+  "id": "RLever_Lower",
+  "group": "Hip",
+  "name": "스프링 이탈 방지 와셔",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   -32,
+   0,
+   0
+  ],
+  "step": 10
+ },
+ "RLever_Pin": {
+  "id": "RLever_Pin",
+  "group": "Hip",
+  "name": "스프링 걸이 부싱",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   -32,
+   0,
+   0
+  ],
+  "step": 10
+ },
+ "RLever_Upper": {
+  "id": "RLever_Upper",
+  "group": "Hip",
+  "name": "스프링 이탈 방지 와셔",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   -32,
+   0,
+   0
+  ],
+  "step": 10
+ },
+ "B_RLever": {
+  "id": "B_RLever",
+  "group": "Hip",
+  "name": "M3×14 둥근머리 · 탄성 보조 핀",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   -77,
+   0,
+   0
+  ],
+  "step": 10,
+  "length": 14
+ },
+ "Roll_Eye0": {
+  "id": "Roll_Eye0",
+  "group": "Base",
+  "name": "인장 스프링 고리",
+  "color": "#829498",
+  "category": "spring",
+  "explode": [
+   -30,
+   0,
+   0
+  ],
+  "step": 10,
+  "anim": "Roll_Eye0"
+ },
+ "Roll_Eye1": {
+  "id": "Roll_Eye1",
+  "group": "Base",
+  "name": "인장 스프링 고리",
+  "color": "#829498",
+  "category": "spring",
+  "explode": [
+   -30,
+   0,
+   0
+  ],
+  "step": 10,
+  "anim": "Roll_Eye1"
+ },
+ "Roll_Spring": {
+  "id": "Roll_Spring",
+  "group": "Base",
+  "name": "AWU10-50 인장 스프링 · 외경 한계",
+  "color": "#829498",
+  "category": "spring",
+  "explode": [
+   -35,
+   0,
+   0
+  ],
+  "step": 10,
+  "anim": "Roll_Spring"
+ },
+ "Roll_SpringEnd0": {
+  "id": "Roll_SpringEnd0",
+  "group": "Base",
+  "name": "인장 스프링 후크 목",
+  "color": "#829498",
+  "category": "spring",
+  "explode": [
+   -35,
+   0,
+   0
+  ],
+  "step": 10,
+  "anim": "Roll_SpringEnd0"
+ },
+ "Roll_SpringEnd1": {
+  "id": "Roll_SpringEnd1",
+  "group": "Base",
+  "name": "인장 스프링 후크 목",
+  "color": "#829498",
+  "category": "spring",
+  "explode": [
+   -35,
+   0,
+   0
+  ],
+  "step": 10,
+  "anim": "Roll_SpringEnd1"
+ },
+ "HTie_Lift": {
+  "id": "HTie_Lift",
+  "group": "Thigh",
+  "name": "높이 조절 부싱",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   32,
+   0
+  ],
+  "step": 10
+ },
+ "HTie_Lower": {
+  "id": "HTie_Lower",
+  "group": "Thigh",
+  "name": "스프링 이탈 방지 와셔",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   32,
+   0
+  ],
+  "step": 10
+ },
+ "HTie_Pin": {
+  "id": "HTie_Pin",
+  "group": "Thigh",
+  "name": "스프링 걸이 부싱",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   32,
+   0
+  ],
+  "step": 10
+ },
+ "HTie_Upper": {
+  "id": "HTie_Upper",
+  "group": "Thigh",
+  "name": "스프링 이탈 방지 와셔",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   32,
+   0
+  ],
+  "step": 10
+ },
+ "B_HTie": {
+  "id": "B_HTie",
+  "group": "Thigh",
+  "name": "M3×16 둥근머리 · 탄성 보조 핀",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   77,
+   0
+  ],
+  "step": 10,
+  "length": 16
+ },
+ "KTie_Lift": {
+  "id": "KTie_Lift",
+  "group": "Crank",
+  "name": "높이 조절 부싱",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   32,
+   0
+  ],
+  "step": 10
+ },
+ "KTie_Lower": {
+  "id": "KTie_Lower",
+  "group": "Crank",
+  "name": "스프링 이탈 방지 와셔",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   32,
+   0
+  ],
+  "step": 10
+ },
+ "KTie_Pin": {
+  "id": "KTie_Pin",
+  "group": "Crank",
+  "name": "스프링 걸이 부싱",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   32,
+   0
+  ],
+  "step": 10
+ },
+ "KTie_Upper": {
+  "id": "KTie_Upper",
+  "group": "Crank",
+  "name": "스프링 이탈 방지 와셔",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   32,
+   0
+  ],
+  "step": 10
+ },
+ "B_KTie": {
+  "id": "B_KTie",
+  "group": "Crank",
+  "name": "M3×16 둥근머리 · 탄성 보조 핀",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   77,
+   0
+  ],
+  "step": 10,
+  "length": 16
+ },
+ "Knee_Eye0": {
+  "id": "Knee_Eye0",
+  "group": "Thigh",
+  "name": "인장 스프링 고리",
+  "color": "#829498",
+  "category": "spring",
+  "explode": [
+   0,
+   30,
+   0
+  ],
+  "step": 10,
+  "anim": "Knee_Eye0"
+ },
+ "Knee_Eye1": {
+  "id": "Knee_Eye1",
+  "group": "Thigh",
+  "name": "인장 스프링 고리",
+  "color": "#829498",
+  "category": "spring",
+  "explode": [
+   0,
+   30,
+   0
+  ],
+  "step": 10,
+  "anim": "Knee_Eye1"
+ },
+ "Knee_Spring": {
+  "id": "Knee_Spring",
+  "group": "Thigh",
+  "name": "AWU12-80 인장 스프링 · 외경 한계",
+  "color": "#829498",
+  "category": "spring",
+  "explode": [
+   0,
+   35,
+   0
+  ],
+  "step": 10,
+  "anim": "Knee_Spring"
+ },
+ "Knee_SpringEnd0": {
+  "id": "Knee_SpringEnd0",
+  "group": "Thigh",
+  "name": "인장 스프링 후크 목",
+  "color": "#829498",
+  "category": "spring",
+  "explode": [
+   0,
+   35,
+   0
+  ],
+  "step": 10,
+  "anim": "Knee_SpringEnd0"
+ },
+ "Knee_SpringEnd1": {
+  "id": "Knee_SpringEnd1",
+  "group": "Thigh",
+  "name": "인장 스프링 후크 목",
+  "color": "#829498",
+  "category": "spring",
+  "explode": [
+   0,
+   35,
+   0
+  ],
+  "step": 10,
+  "anim": "Knee_SpringEnd1"
+ }
+}

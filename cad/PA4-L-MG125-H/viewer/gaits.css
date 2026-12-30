@@ -1,0 +1,64 @@
+body:not([data-tab=motion]) #gaitPane,.studio #gaitPane,
+body[data-tab=motion] #viewport:has(#gaitPane:not([hidden])) #footnote,
+#viewport:has(#choice:not([hidden])) #gaitPane{display:none}
+#gaitPane{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;gap:22px;padding:12px 30px 13px;background:linear-gradient(0deg,#faf7f1 18%,#faf7f1e6 76%,#faf7f100);font-size:12px;font-variant-numeric:tabular-nums}
+#gaitChoices>div{display:flex;align-items:center;gap:5px}
+#gaitChoices>div:first-child{margin-bottom:6px;gap:10px}
+#gaitKeys button{border:1px solid #ccc8c1;background:#ffffffad;color:#363c40;font:600 13px/1.3 system-ui,sans-serif;padding:8px 12px;border-radius:6px}
+#gaitKeys button[aria-pressed=true]{color:#fff;background:#b42323;border-color:#b42323}
+#gaitKeys button:hover{border-color:#b42323;box-shadow:0 0 0 1px #b42323}
+#phaseCaption{border-left:1px solid #cec9be;padding-left:22px;display:flex;flex-direction:column;gap:4px}
+#phaseCaption b{font-size:14px}
+#phaseCaption span,#periodLabel{font-size:12px;color:#5c5a55}
+#strokeTag,#phaseCaption #strokeSmall{font-size:11px;color:#00645d;font-weight:600}
+#phaseCaption #strokeSmall{display:none}
+#gaitPane[data-over=true] :is(#strokeTag,#phaseCaption #strokeSmall){color:#a62a20}
+#phaseChart{--inset:25px;position:relative}
+#phaseRows{position:relative;display:grid;gap:3px;padding-left:var(--inset)}
+#phaseRows>div{height:12px;position:relative;display:flex;align-items:center}
+#phaseRows b{position:absolute;left:calc(-1 * var(--inset));color:#756d63;font:600 12px Consolas,monospace}
+#phaseRows [data-planted=true] b{color:#005e59}
+#phaseRows span,#phaseRows i{display:block;border-radius:2px;height:7px}
+#phaseRows span{position:relative;width:100%;background:#ddd9d1}
+#phaseRows i{position:absolute;background:#2d7d78}
+#phaseRows [data-planted=true] span:before{content:'';position:absolute;top:1px;left:-10px;width:5px;height:5px;border-radius:50%;background:#005e59}
+#phaseRows:after{position:absolute;content:'';left:calc(var(--inset) + (100% - var(--inset))*var(--phase));width:2px;top:-1px;bottom:-1px;background:#bd2323;box-shadow:0 0 0 1px #fff8;pointer-events:none}
+#phaseSeek{position:absolute;inset:0 0 0 var(--inset);width:calc(100% - var(--inset));height:100%;margin:0;padding:0;opacity:0}
+#phaseChart:focus-within{outline:2px solid #bd2323;outline-offset:3px}
+@media(max-width:1230px){#gaitPane{padding-inline:18px;gap:15px}#gaitKeys button{padding-inline:9px}#phaseCaption{padding-left:14px}}
+@media(max-width:1080px){#gaitPane{padding-inline:14px;gap:12px}#gaitKeys button{font-size:12px;padding-inline:7px}#phaseCaption{padding-left:10px}#phaseCaption span{font-size:11px}}
+@media(max-width:800px){
+ #gaitPane{padding:6px 12px 8px;gap:7px 12px;grid-template-columns:auto 1fr;grid-template-areas:"desc lanes" "keys keys"}
+ #gaitChoices{display:contents}
+ #gaitChoices>div:first-child{display:none}
+ #gaitKeys{grid-area:keys}
+ #gaitKeys button{flex:auto;min-width:0;padding:6px 2px;font-size:clamp(10px,2.9vw,12px)}
+ #phaseCaption{grid-area:desc;padding:0;border:0;gap:0}
+ #phaseChart{grid-area:lanes}
+ #phaseRows>div{height:9px}
+ #phaseRows b{font-size:10px}
+ #phaseRows span,#phaseRows i{height:6px}
+ #phaseCaption b{font-size:12px}
+ #phaseCaption span,#phaseCaption #strokeSmall{font-size:10px}
+ #phaseCaption #strokeSmall{display:inline}
+ #viewport:has(#gaitPane:not([hidden])) #motionLoad{top:63px;bottom:auto;left:14px;font-size:10.5px}
+}
+@media(max-width:585px){
+ #viewport:has(#gaitPane:not([hidden])) #motionLoad{padding:2px 5px;max-width:calc(100% - 150px)}
+ body[data-tab=motion] #title{font-size:clamp(12px,3.4vw,17px)}
+}
+@media(max-height:740px) and (max-width:800px),(orientation:landscape) and (max-height:545px){
+ #gaitPane{display:block;padding-block:4px}
+ #phaseCaption,#phaseChart,#gaitChoices>div:first-child{display:none}
+ #gaitKeys{justify-content:center}
+ #gaitKeys button{padding-block:4px}
+}
+@media(max-height:550px) and (orientation:landscape){#gaitPane{display:none}}
+@media(min-width:921px) and (max-width:1110px){
+ #tools #routine{width:160px}#tools #target{width:108px}
+ body[data-tab=motion] footer{gap:7px;padding:9px 10px}
+ body[data-tab=motion] #transport{flex:1;gap:4px;min-width:0}
+ body[data-tab=motion] #transport button,body[data-tab=motion] #transport select{padding-inline:8px}
+ #tools #slider{flex:1;width:100%;min-width:50px}
+ #tools #live{flex:1 1 0}
+}

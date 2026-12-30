@@ -1,0 +1,49 @@
+{
+  "kg": 2.479622701997941,
+  "geometry": {
+    "evidence/leg-inspect.json": "d7602bd2536c3785a1392b22ecd251e87b73da4a5bcbaf9594b5933ac4cf2466",
+    "evidence/frame-inspect.json": "849c95d6935d811bf2b7403affd91857dd8e56f9251ce57b110c91786929da30",
+    "source/mass_h.py": "597721b06fe38a1c6c642f1b16061990ca62ba74dfc3df47742979259f256f85",
+    "../PA4-L-MG125-H-FR-One/checks/net-grams.json": "9a1cce190b3298e4ba3a21a48b4fec88ae30cea6adf4f1388495ba600ae593ff"
+  },
+  "inputs": {
+    "evidence/leg-meta.json": "654611a684abe4ae87155cacf130cc1cd429b8dadacf14fe2d2c642cdde8719b",
+    "evidence/frame-meta.json": "d95edf357f9345c887d5d9bf60563a386488618783315de597783422c3f74b3b",
+    "evidence/leg-grams.json": "a593eb80cdaff84273965f7dd6dc1e518c23ee5bd599153b3cb1ee81beabcdbf",
+    "evidence/left-grams.json": "a593eb80cdaff84273965f7dd6dc1e518c23ee5bd599153b3cb1ee81beabcdbf",
+    "evidence/frame-grams.json": "e61e4e57d02675745b9d0a2dad8984bc602f495efb55f224299f8f6a9675b68b",
+    "evidence/mass-method.json": "9bb854fc688a00da830e0c3700876b7c0298cab0f28767c7f7ab9f1cc53f4363",
+    "evidence/leg.json": "f8f7bc88d0f30bb4731a8f68e752fa32dde480d3af95d7754330675560abb515",
+    "evidence/frame.json": "d94f28a801483a1ddcbe9cf1de3d113c25093e2e9d0e3ff0e92c3e32e6025bea",
+    "evidence/routines.json": "db368a373e0aeec78c790b26321af19b9b73c7d6ab784ff8d4fbe40fcb65ff7d",
+    "evidence/torque-paths.json": "b796a9999aaf0746c5436d0deb53f96d92c02818a464bef719f7e784b7c38942",
+    "source/torque/edge.py": "362b86ff9533fe02f2d27ac22ac3e572c855de0cb44e23e228d34df4042bf436",
+    "source/torque/elastic_load.py": "3a8ca043fb83080eaae84aded27f79506f69bdd5b5b6943a2a1ec2c8f74332cb",
+    "source/torque/kin.py": "e5431b736ba13641047e116bb12a317da4eeae37a08e484cfac114480008eac4",
+    "source/torque/link_check.py": "cd5a5fa66b08c635df3be88e904cd78b3a6904b2db991bbd69e09ced7b396fd7",
+    "source/torque/load_math.py": "058f54b5fb9e8b4dce42593dd619931f1ef5db8ee963d2ff5d6aa816fe25db57",
+    "source/torque/loads.py": "75119eed36a75031672ef9137a3a0aaaafd57a5cb51f60876b0c95fe8f997156",
+    "source/torque/mass.py": "0daadfc1b38d08ee02c932c861c1da3441a0e8bb6eedeeef649e285d4c2ba436",
+    "source/torque/motions.py": "1c78e9940dad972d136694026ee73a23c2c42024920b8facf10f4d79d48f16a8",
+    "source/torque/paths.py": "5729d0dcc9df3ddb0c502aea9e4c86dda7f6110e958999ab34b75cb316c65ce6",
+    "source/torque/reference.py": "606435995b26e6159c888664a63ee7a881c17cc7c4f74ab115897d0cd3e55585",
+    "source/torque/robust_m.py": "6c1004bb8a21094a98381743eb142b9ebaf8880486125ed364d127aec9f4bc02",
+    "source/torque/spring_measure.py": "13dfe85654b05272ce4b796387f2b2e640d2e487e254f693fa9e2563246e0a5e",
+    "source/torque/summary.py": "2882b39d299b7b726b41c529bb27959f90cd85095e6e6110f6cbfac9eba38d1c",
+    "source/torque/travel.py": "1722014a8f22671b0f90331bf41bca8e6a51f657689623e0942baf7830bcc036",
+    "source/torque/verify.py": "c72c02c3df3e7cef0894a9edc59a6759d2fc96846d0d4d6482533c7c4732b589",
+    "source/member_check.py": "744947f38f8d81b5cc495d465a6e3c6204a915ef300dea3cbfea685bd411ddea"
+  },
+  "results": {
+    "evidence/loads.json": "d2d28d9a44a9495001fd838651f0a218de24e5bd55a5c515f0e7249036893868",
+    "evidence/loads-mass.json": "609995cddbe0c727817bb722e5281e7df8d92f47aa462d17b15565cf12d4cce0",
+    "evidence/loads-validation.json": "8a092356ae2b9a766e479963f0197534af149b623c0f8a901da275b9b4e43f2c",
+    "evidence/torque.csv": "1f0881303ae7ea8f19fc32841fc2dac576744443e73c8881afc31ecc1107fc07",
+    "evidence/robust-m.json": "b797ad155ec8b39becf16f57de653c4358da569b19cdfa635bd2307cc7706239",
+    "evidence/link-loads.json": "2da4aa0740794cec54a593a9f7054fd0a7cc013bcbdc73e9cd8c3d641f201988",
+    "evidence/member-check.json": "8b7a317279d68a21362293fedbd9d3498ebe8a1d7a959be9b40e02792610a292",
+    "TORQUE.md": "1a921dd02c03d72fb3306ed7de9e2eada7686164037ba1da88f5310065190f5d",
+    "Spring-Check.md": "12e1bf45f095343ba3c44615c8bdb27541c9f59731e35b81e099d413c4b98a8f",
+    "Spring-Test.html": "92f036291233bbd61cb1c05b9e330799cb5b0aa841afabcc94e8615e95472a4e"
+  }
+}

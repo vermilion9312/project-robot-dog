@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="820" viewBox="0 0 1240 820">
+<defs>
+ <style>text{font-family:"Malgun Gothic",sans-serif;fill:#16273a;font-size:17px} .title{font-size:31px;font-weight:700}.hd{font-size:21px;font-weight:700}.k{font-size:15px;fill:#486179}.red{fill:#ae2935;font-weight:700}.green{fill:#006458;font-weight:700}.dim{stroke:#72869b;stroke-width:1.5;fill:none}.leader{stroke:#1d3b50;stroke-width:1.7;fill:none}.ref{stroke:#97afc0;stroke-dasharray:7 5;fill:none;stroke-width:1.5}</style>
+ <g id="joint"><circle r="67" fill="#c8d4e0" stroke="#70859c" stroke-width="2"/><circle r="32" fill="#edf4f8" stroke="#73889b" stroke-width="3"/><circle r="16" fill="white" stroke="#6d8298" stroke-width="2"/><path d="M-22 0H22M0-22V22" class="dim"/><g fill="#476278"><circle cx="-48" r="6"/><circle cx="48" r="6"/><circle cy="-48" r="6"/><circle cy="48" r="6"/></g></g>
+ <g id="pin"><circle r="36" fill="#c4e8e3" stroke="#047469" stroke-width="2"/><circle r="18" fill="#fff" stroke="#047469" stroke-width="3"/><path d="M-23 0H23M0 -23V23" stroke="#008275" stroke-width="1.5"/></g>
+</defs>
+<rect width="1240" height="820" fill="#f3f7fa"/>
+<text x="42" y="54" class="title">PA4-L MG125-H　스프링 장착 기준</text>
+<text x="1195" y="51" text-anchor="end" class="k">오른쪽 앞다리　/　중립 자세　/　단위 mm</text>
+<rect x="32" y="85" rx="15" width="698" height="512" fill="white"/>
+<rect x="748" y="85" rx="15" width="460" height="512" fill="white"/>
+<text x="54" y="122" class="hd">01　H–K 측면</text><text x="707" y="121" text-anchor="end" class="k">X 전방 →　 Z 위쪽 ↑　 /　 Y = −81.5</text>
+<g transform="translate(0 38)">
+<path d="M116 200H605V290M116 200V470" class="ref"/>
+<path d="M260 200L116 470" stroke="#c03a43" stroke-linecap="round" stroke-width="57"/>
+<path d="M518 200L605 290" stroke="#344458" stroke-width="57" stroke-linecap="round"/>
+<use href="#joint" x="260" y="200"/><use href="#joint" x="518" y="200"/>
+<text x="165" y="165" text-anchor="end" class="red">H축</text><text x="165" y="187" text-anchor="end" class="k">(0, 0)</text>
+<text x="607" y="165" class="hd">K축</text><text x="607" y="187" class="k">(43, 0)</text>
+<path d="M260 123V106 M518 123V106 M260 112H518" class="dim"/>
+<text x="389" y="104" text-anchor="middle">43</text>
+<g transform="translate(116 470) rotate(-20.210)">
+ <path d="M0 0H521" stroke="#5d817b" stroke-width="7"/>
+ <rect x="54" y="-36" width="413" height="72" rx="8" fill="#e3f3f0" stroke="#006458" stroke-width="2"/>
+ <path d="M60 -33h401" stroke="#559e96" stroke-width="64" stroke-dasharray="6 6" transform="translate(0 33)"/>
+ <rect x="170" y="-19" width="181" height="38" fill="#fff" rx="6"/>
+ <text x="260" y="7" class="green" text-anchor="middle">AWU12-80</text>
+ <path d="M0 42V69M521 42V69M0 62H521" class="dim"/>
+ <rect x="166" y="47" width="190" height="28" fill="white"/>
+ <text x="261" y="68" text-anchor="middle">핀 중심 거리 86.85</text>
+</g>
+<use href="#pin" x="116" y="470"/><use href="#pin" x="605" y="290"/>
+<path d="M83 450L65 432V382H87" class="leader"/>
+<text x="65" y="370" class="green">HTie</text><text x="65" y="346">(−24, −45)</text>
+<path d="M644 290H674V346" class="leader"/>
+<text x="696" y="369" class="green" text-anchor="end">KTie</text><text x="696" y="394" text-anchor="end">(57.5, −15)</text>
+<text x="698" y="521" class="k" text-anchor="end">축과 핀 중심 기준도　·　기어 치형과 커버 생략</text>
+</g>
+<text x="772" y="122" class="hd">02　H·K 핀 단면</text>
+<text x="772" y="153" class="k">바깥쪽 섹터에서 안쪽 볼트 머리 방향 →</text>
+<g transform="translate(781,293)">
+ <path d="M0 -96H153V96H0Z" fill="#d4dde7" stroke="#5c7285"/>
+ <path d="M0 -27H153V27H0Z" fill="#f4f7fa"/> <path d="M153 -54H245V54H153Z" fill="#7b92a6" stroke="#27445d"/>
+ <path d="M245 -108H254V108H245Z M290 -108H299V108H290Z" fill="#426179" stroke="#29455c"/>
+ <path d="M254 -54H290V54H254Z" fill="#149480"/>
+ <g fill="#5fb4a4" stroke="#006458" stroke-width="2"><circle cx="272" cy="-67" r="12.6"/><circle cx="272" cy="67" r="12.6"/></g>
+ <path d="M11 -27H299V-51Q329 -49 329 -25V25Q329 49 299 51V27H11Z" fill="#dae4ec" stroke="#354e61" stroke-width="1.5"/>
+ <path d="M12 -27l5 -5M12 27l5 5 M21 -27l5 -5M21 27l5 5 M30 -27l5 -5M30 27l5 5 M39 -27l5 -5M39 27l5 5 M48 -27l5 -5M48 27l5 5 M57 -27l5 -5M57 27l5 5 M66 -27l5 -5M66 27l5 5 M75 -27l5 -5M75 27l5 5 M84 -27l5 -5M84 27l5 5 M93 -27l5 -5M93 27l5 5 M102 -27l5 -5M102 27l5 5 M111 -27l5 -5M111 27l5 5 M120 -27l5 -5M120 27l5 5 M129 -27l5 -5M129 27l5 5 M138 -27l5 -5M138 27l5 5 M147 -27l5 -5M147 27l5 5" stroke="#354e61" stroke-width="1.5"/>
+ <path d="M-5 0H353" class="ref"/>
+ <path d="M32 -31V-114H5 M199 -56V-99H164 M271 82V128H189 M318 49V98H372" class="leader"/>
+ <text x="2" y="-122" class="k">M3×0.5 탭</text>
+ <text x="125" y="-110" class="k">Ø6 × 5.1</text>
+ <text x="367" y="121" text-anchor="end" class="k">M3 × 16</text>
+ <text x="192" y="149" class="green">Ø6 × 2 핀</text>
+</g>
+<text x="772" y="482">와셔　Ø12 × 0.5　양쪽 각 1장</text>
+<text x="772" y="513">고리　선경 1.4　축 방향 여유 합계 0.6</text>
+<text x="772" y="551" class="k">실물 부싱은 5.0 + 0.1 심으로 조합 가능</text>
+<text x="772" y="575" class="k">조립 뒤 와셔가 고리를 조이지 않는지 확인</text>
+<rect x="32" y="615" width="1176" height="171" rx="15" fill="#e2edf2"/>
+<text x="55" y="653" class="hd">03　MG125-H 어깨 구동부</text>
+<text x="55" y="688">P02_Cradle　·　H·K 피니언 2개　·　H·K 섹터 2개</text>
+<text x="55" y="725">H·K 높이 25.59　 /　 중심거리 H 31.000, K 36.125</text>
+<text x="55" y="756" class="k">좌측은 Y를 반전한다. H·K 섹터에 각각 M3×0.5 탭을 낸다.</text>
+<path d="M804 642V759" stroke="#afc3d0"/>
+<text x="832" y="656" class="green">장력 측정 전 확인</text>
+<text x="832" y="692">Ø6 핀 두 개에 평행 고리 장착</text>
+<text x="832" y="724">신장량 = 핀 중심 거리 + 6 − 자유장</text>
+<text x="832" y="755" class="k">중립에서 약 20 N　/　H–K 기준</text>
+</svg>

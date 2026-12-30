@@ -1,0 +1,34 @@
+﻿모델 ID,품목,소요 수량,사양 mm,위치 또는 비고
+P01_Dock,벌림 서보 고정대,1,Hyper PLA,print/parts/P01_Dock.stl
+P02_Cradle,두 서보용 어깨 프레임,1,Hyper PLA,print/parts/P02_Cradle.stl
+P03_Drive,벌림축 구동 브래킷,1,Hyper PLA,print/parts/P03_Drive.stl
+P04_Idler,벌림축 지지 브래킷,1,Hyper PLA,print/parts/P04_Idler.stl
+P05_Thigh,개방형 허벅지,1,Hyper PLA,print/parts/P05_Thigh.stl
+P06_Shin,곡선 종아리 · 링크 레버,1,Hyper PLA,print/parts/P06_Shin.stl
+P07_Rocker,상단 벨크랭크,1,Hyper PLA,print/parts/P07_Rocker.stl
+P08_EyeA,상단 로드 엔드,1,Hyper PLA,print/parts/P08_EyeA.stl
+P09_EyeB,하단 로드 엔드,1,Hyper PLA,print/parts/P09_EyeB.stl
+P10_Saddle,벌림축 어깨 연결 블록,1,Hyper PLA,print/parts/P10_Saddle.stl
+P11_Bridge,벤트형 빨간 상부 브리지,1,Hyper PLA,print/parts/P11_Bridge.stl
+P12_Bezel,무릎 빨간 베젤,1,Hyper PLA,print/parts/P12_Bezel.stl
+P13_Inlay,종아리 빨간 인레이,1,Hyper PLA,print/parts/P13_Inlay.stl
+R/H/K_Servo,MG996R 위치형,3,25T · 연속회전형 제외,G01과 실측
+R/H/K_Horn,원판형 알루미늄 혼,3,25T · 외경20 · PCD14 · 4×M3 암나사 · t2.5 가정,G02와 실측
+R/H/K_OEM,서보 동봉 중앙 나사,3,동봉품 실측,혼 1개당 1
+R/N/U/L_Outer + Inner,625ZZ,4,5 × 16 × 5,G03 · 외륜과 내륜이 한 개
+R/N/U/L_Sleeve,황동 슬리브,4,4.98 × 3.2 × 4.90,buy/Stack.svg · 선삭
+R/N/U/L_Spacer,황동 내륜 칼라,4,6 × 3.2 × 1.50,buy/Stack.svg · 선삭
+B_*Ear* + B_*Disc*,M3×8,24,원통머리 육각홈 · 대변 2.5,귀에만 와셔
+B_Roof*,M3×10,2,원통머리 육각홈 · 대변 2.5,상부 브리지
+B_*Axle + B_RD? + B_RS?,M3×12,8,원통머리 육각홈 · 대변 2.5,피벗 4와 브래킷 4
+B_Back*,M3×16,4,원통머리 육각홈 · 대변 2.5,연결 블록 · 2개 J01 먼저 사용
+W_*,M3 평와셔,26,외경7 · 내경3.2 · 두께0.50,혼 12곳 제외
+I_*,M3 황동 열압입 인서트,28,CNC Kitchen 표준 Ø4.6 L5.7,G01 G04 G05 · 시험분 최대 10개 별도
+M3Rod,스테인리스 전산볼트,1,M3×0.5 · 길이 72,양 끝 5씩 삽입
+JamU + JamL,M3 육각너트,2,대변 5.5 · 두께 2.4,조정 후 고정 · J01용 너트 2개 별도
+AlTube,알루미늄 보호관,1,외경 6 · 내경 4 · 길이 56,옵션 · 축하중 전달 제외
+Grip,미끄럼방지 고무와 접착층,1,22 × 14 × 3 · R3.4,접착층 포함
+P12/P13,PLA 접착용 양면재 또는 접착제,1,완성 두께 0.2 목표,장식 부품과 함께 생략 가능
+외부 지그,M6 관통볼트 세트,2,수직판 두께에 맞게 선정,너트 2개 및 양면 와셔 4개 필요
+G01–G05,시편 세트,1,Hyper PLA 1판,print/fit/B01-FIT.3mf
+J01,104 mm 맞춤 지그 세트,1,선택 출력 · M3 너트 2개 포함,print/jig/J01.stl

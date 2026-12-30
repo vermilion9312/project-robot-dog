@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.log
+*.tmp
+*.part
+/*.zip
+/*/viewer/.cache/
+/*/evidence/leg-pilot-parts/
+/*/evidence/frame-pilot-parts/
+/*/evidence/frame-sections/
+/*/evidence/unit-geom/
+/*/evidence/native/parts/
+/*/evidence/interim.json
+/*/checks/*.npz
+/*/checks/*.3mf
+/*/checks/first.svg

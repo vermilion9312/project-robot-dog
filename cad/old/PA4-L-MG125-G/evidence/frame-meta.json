@@ -1,0 +1,3018 @@
+{
+ "F02_Rear": {
+  "id": "F02_Rear",
+  "group": "Base",
+  "name": "후방 일체형 하부 트러스",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   -36,
+   0,
+   -60
+  ],
+  "step": 1,
+  "print_class": "structure",
+  "axis": [
+   "Z",
+   -1
+  ]
+ },
+ "W_DockR1": {
+  "id": "W_DockR1",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockR1": {
+  "id": "B_DockR1",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockR2": {
+  "id": "W_DockR2",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockR2": {
+  "id": "B_DockR2",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockR3": {
+  "id": "W_DockR3",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockR3": {
+  "id": "B_DockR3",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockR4": {
+  "id": "W_DockR4",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockR4": {
+  "id": "B_DockR4",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockR5": {
+  "id": "W_DockR5",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockR5": {
+  "id": "B_DockR5",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockR6": {
+  "id": "W_DockR6",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockR6": {
+  "id": "B_DockR6",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockR7": {
+  "id": "W_DockR7",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockR7": {
+  "id": "B_DockR7",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockR8": {
+  "id": "W_DockR8",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockR8": {
+  "id": "B_DockR8",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_SpliceR1": {
+  "id": "W_SpliceR1",
+  "group": "Base",
+  "name": "M3 평와셔 · 좌우 보강판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_SpliceR1": {
+  "id": "B_SpliceR1",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 좌우 보강판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 8,
+  "g": 0.646
+ },
+ "W_SpliceR2": {
+  "id": "W_SpliceR2",
+  "group": "Base",
+  "name": "M3 평와셔 · 좌우 보강판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_SpliceR2": {
+  "id": "B_SpliceR2",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 좌우 보강판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 8,
+  "g": 0.646
+ },
+ "W_SpliceR3": {
+  "id": "W_SpliceR3",
+  "group": "Base",
+  "name": "M3 평와셔 · 좌우 보강판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_SpliceR3": {
+  "id": "B_SpliceR3",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 좌우 보강판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 8,
+  "g": 0.646
+ },
+ "W_SpliceR4": {
+  "id": "W_SpliceR4",
+  "group": "Base",
+  "name": "M3 평와셔 · 좌우 보강판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_SpliceR4": {
+  "id": "B_SpliceR4",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 좌우 보강판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 8,
+  "g": 0.646
+ },
+ "W_WingR1": {
+  "id": "W_WingR1",
+  "group": "Base",
+  "name": "M3 평와셔 · 옆구리",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_WingR1": {
+  "id": "B_WingR1",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 옆구리",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 10,
+  "g": 0.736
+ },
+ "W_WingR2": {
+  "id": "W_WingR2",
+  "group": "Base",
+  "name": "M3 평와셔 · 옆구리",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_WingR2": {
+  "id": "B_WingR2",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 옆구리",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 10,
+  "g": 0.736
+ },
+ "W_EndR1": {
+  "id": "W_EndR1",
+  "group": "Base",
+  "name": "M3 평와셔 · 범퍼",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_EndR1": {
+  "id": "B_EndR1",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 범퍼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 10,
+  "g": 0.736
+ },
+ "W_EndR2": {
+  "id": "W_EndR2",
+  "group": "Base",
+  "name": "M3 평와셔 · 범퍼",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_EndR2": {
+  "id": "B_EndR2",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 범퍼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 10,
+  "g": 0.736
+ },
+ "F12_Trunk": {
+  "id": "F12_Trunk",
+  "group": "Base",
+  "name": "후방 곡면 후드",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   -40,
+   0,
+   72
+  ],
+  "step": 5,
+  "print_class": "shell",
+  "axis": [
+   "Z",
+   -1
+  ]
+ },
+ "F15_TrussR": {
+  "id": "F15_TrussR",
+  "group": "Base",
+  "name": "적색 곡면 브리지 R",
+  "color": "#d71924",
+  "category": "print",
+  "explode": [
+   -42,
+   0,
+   95
+  ],
+  "step": 5,
+  "print_class": "shell",
+  "axis": [
+   "Z",
+   -1
+  ]
+ },
+ "W_CrownR1": {
+  "id": "W_CrownR1",
+  "group": "Base",
+  "name": "M3 평와셔 · 브리지와 상판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   52
+  ],
+  "step": 5,
+  "g": 0.12
+ },
+ "B_CrownR1": {
+  "id": "B_CrownR1",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 브리지와 상판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 5,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_CrownR2": {
+  "id": "W_CrownR2",
+  "group": "Base",
+  "name": "M3 평와셔 · 브리지와 상판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   52
+  ],
+  "step": 5,
+  "g": 0.12
+ },
+ "B_CrownR2": {
+  "id": "B_CrownR2",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 브리지와 상판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 5,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_CrownR3": {
+  "id": "W_CrownR3",
+  "group": "Base",
+  "name": "M3 평와셔 · 브리지와 상판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   52
+  ],
+  "step": 5,
+  "g": 0.12
+ },
+ "B_CrownR3": {
+  "id": "B_CrownR3",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 브리지와 상판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 5,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_CrownR4": {
+  "id": "W_CrownR4",
+  "group": "Base",
+  "name": "M3 평와셔 · 브리지와 상판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   52
+  ],
+  "step": 5,
+  "g": 0.12
+ },
+ "B_CrownR4": {
+  "id": "B_CrownR4",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 브리지와 상판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 5,
+  "length": 12,
+  "g": 0.826
+ },
+ "F03_Right": {
+  "id": "F03_Right",
+  "group": "Base",
+  "name": "허리 곡면 프레임 우",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   -10,
+   -54,
+   0
+  ],
+  "step": 3,
+  "print_class": "shell",
+  "axis": [
+   "X",
+   1
+  ]
+ },
+ "F05_FasciaR": {
+  "id": "F05_FasciaR",
+  "group": "Base",
+  "name": "탈착식 허리 패널",
+  "color": "#181e25",
+  "category": "print",
+  "explode": [
+   0,
+   -83,
+   0
+  ],
+  "step": 3,
+  "print_class": "shell",
+  "axis": [
+   "Y",
+   -1
+  ]
+ },
+ "F08_Stern": {
+  "id": "F08_Stern",
+  "group": "Base",
+  "name": "곡면 후방 범퍼",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   -73,
+   0,
+   0
+  ],
+  "step": 2,
+  "print_class": "shell",
+  "axis": [
+   "X",
+   -1
+  ]
+ },
+ "F10_Service": {
+  "id": "F10_Service",
+  "group": "Base",
+  "name": "후방 통풍 그릴",
+  "color": "#181e25",
+  "category": "print",
+  "explode": [
+   -96,
+   0,
+   0
+  ],
+  "step": 2,
+  "print_class": "shell",
+  "axis": [
+   "X",
+   -1
+  ]
+ },
+ "PCB_Power": {
+  "id": "PCB_Power",
+  "group": "Base",
+  "name": "전원 분배 및 6V 변환 · 가정 외형",
+  "color": "#126156",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   64
+  ],
+  "step": 4,
+  "g": 75
+ },
+ "Spacer_PCBPower1": {
+  "id": "Spacer_PCBPower1",
+  "group": "Base",
+  "name": "나일론 스페이서 43.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.9
+ },
+ "B_PCBPower1": {
+  "id": "B_PCBPower1",
+  "group": "Base",
+  "name": "M3×50 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 50,
+  "g": 2.536
+ },
+ "N_PCBPower1": {
+  "id": "N_PCBPower1",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "Spacer_PCBPower2": {
+  "id": "Spacer_PCBPower2",
+  "group": "Base",
+  "name": "나일론 스페이서 43.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.9
+ },
+ "B_PCBPower2": {
+  "id": "B_PCBPower2",
+  "group": "Base",
+  "name": "M3×50 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 50,
+  "g": 2.536
+ },
+ "N_PCBPower2": {
+  "id": "N_PCBPower2",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "Spacer_PCBPower3": {
+  "id": "Spacer_PCBPower3",
+  "group": "Base",
+  "name": "나일론 스페이서 43.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.9
+ },
+ "B_PCBPower3": {
+  "id": "B_PCBPower3",
+  "group": "Base",
+  "name": "M3×50 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 50,
+  "g": 2.536
+ },
+ "N_PCBPower3": {
+  "id": "N_PCBPower3",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "Spacer_PCBPower4": {
+  "id": "Spacer_PCBPower4",
+  "group": "Base",
+  "name": "나일론 스페이서 43.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.9
+ },
+ "B_PCBPower4": {
+  "id": "B_PCBPower4",
+  "group": "Base",
+  "name": "M3×50 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 50,
+  "g": 2.536
+ },
+ "N_PCBPower4": {
+  "id": "N_PCBPower4",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "PCB_Fin1": {
+  "id": "PCB_Fin1",
+  "group": "Base",
+  "name": "Fin1 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin2": {
+  "id": "PCB_Fin2",
+  "group": "Base",
+  "name": "Fin2 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin3": {
+  "id": "PCB_Fin3",
+  "group": "Base",
+  "name": "Fin3 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin4": {
+  "id": "PCB_Fin4",
+  "group": "Base",
+  "name": "Fin4 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin5": {
+  "id": "PCB_Fin5",
+  "group": "Base",
+  "name": "Fin5 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin6": {
+  "id": "PCB_Fin6",
+  "group": "Base",
+  "name": "Fin6 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin21": {
+  "id": "PCB_Fin21",
+  "group": "Base",
+  "name": "Fin21 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin22": {
+  "id": "PCB_Fin22",
+  "group": "Base",
+  "name": "Fin22 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin23": {
+  "id": "PCB_Fin23",
+  "group": "Base",
+  "name": "Fin23 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin24": {
+  "id": "PCB_Fin24",
+  "group": "Base",
+  "name": "Fin24 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin25": {
+  "id": "PCB_Fin25",
+  "group": "Base",
+  "name": "Fin25 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin26": {
+  "id": "PCB_Fin26",
+  "group": "Base",
+  "name": "Fin26 · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Bus": {
+  "id": "PCB_Bus",
+  "group": "Base",
+  "name": "Bus · 부품 공간",
+  "color": "#bb563f",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "F01_Front": {
+  "id": "F01_Front",
+  "group": "Base",
+  "name": "전방 일체형 하부 트러스",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   36,
+   0,
+   -60
+  ],
+  "step": 1,
+  "print_class": "structure",
+  "axis": [
+   "Z",
+   -1
+  ]
+ },
+ "W_DockF1": {
+  "id": "W_DockF1",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockF1": {
+  "id": "B_DockF1",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockF2": {
+  "id": "W_DockF2",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockF2": {
+  "id": "B_DockF2",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockF3": {
+  "id": "W_DockF3",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockF3": {
+  "id": "B_DockF3",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockF4": {
+  "id": "W_DockF4",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockF4": {
+  "id": "B_DockF4",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockF5": {
+  "id": "W_DockF5",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockF5": {
+  "id": "B_DockF5",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockF6": {
+  "id": "W_DockF6",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockF6": {
+  "id": "B_DockF6",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockF7": {
+  "id": "W_DockF7",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockF7": {
+  "id": "B_DockF7",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_DockF8": {
+  "id": "W_DockF8",
+  "group": "Base",
+  "name": "M3 평와셔 · 어깨 하중점",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_DockF8": {
+  "id": "B_DockF8",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 어깨 하중점",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_SpliceF1": {
+  "id": "W_SpliceF1",
+  "group": "Base",
+  "name": "M3 평와셔 · 좌우 보강판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_SpliceF1": {
+  "id": "B_SpliceF1",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 좌우 보강판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 8,
+  "g": 0.646
+ },
+ "W_SpliceF2": {
+  "id": "W_SpliceF2",
+  "group": "Base",
+  "name": "M3 평와셔 · 좌우 보강판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_SpliceF2": {
+  "id": "B_SpliceF2",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 좌우 보강판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 8,
+  "g": 0.646
+ },
+ "W_SpliceF3": {
+  "id": "W_SpliceF3",
+  "group": "Base",
+  "name": "M3 평와셔 · 좌우 보강판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_SpliceF3": {
+  "id": "B_SpliceF3",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 좌우 보강판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 8,
+  "g": 0.646
+ },
+ "W_SpliceF4": {
+  "id": "W_SpliceF4",
+  "group": "Base",
+  "name": "M3 평와셔 · 좌우 보강판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_SpliceF4": {
+  "id": "B_SpliceF4",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 좌우 보강판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 8,
+  "g": 0.646
+ },
+ "W_WingF1": {
+  "id": "W_WingF1",
+  "group": "Base",
+  "name": "M3 평와셔 · 옆구리",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_WingF1": {
+  "id": "B_WingF1",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 옆구리",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 10,
+  "g": 0.736
+ },
+ "W_WingF2": {
+  "id": "W_WingF2",
+  "group": "Base",
+  "name": "M3 평와셔 · 옆구리",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_WingF2": {
+  "id": "B_WingF2",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 옆구리",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 10,
+  "g": 0.736
+ },
+ "W_EndF1": {
+  "id": "W_EndF1",
+  "group": "Base",
+  "name": "M3 평와셔 · 범퍼",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_EndF1": {
+  "id": "B_EndF1",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 범퍼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 10,
+  "g": 0.736
+ },
+ "W_EndF2": {
+  "id": "W_EndF2",
+  "group": "Base",
+  "name": "M3 평와셔 · 범퍼",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   -52
+  ],
+  "step": 1,
+  "g": 0.12
+ },
+ "B_EndF2": {
+  "id": "B_EndF2",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 범퍼",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 1,
+  "length": 10,
+  "g": 0.736
+ },
+ "F11_Hood": {
+  "id": "F11_Hood",
+  "group": "Base",
+  "name": "전방 곡면 후드",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   40,
+   0,
+   72
+  ],
+  "step": 5,
+  "print_class": "shell",
+  "axis": [
+   "Z",
+   -1
+  ]
+ },
+ "F14_TrussF": {
+  "id": "F14_TrussF",
+  "group": "Base",
+  "name": "적색 곡면 브리지 F",
+  "color": "#d71924",
+  "category": "print",
+  "explode": [
+   42,
+   0,
+   95
+  ],
+  "step": 5,
+  "print_class": "shell",
+  "axis": [
+   "Z",
+   -1
+  ]
+ },
+ "W_CrownF1": {
+  "id": "W_CrownF1",
+  "group": "Base",
+  "name": "M3 평와셔 · 브리지와 상판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   52
+  ],
+  "step": 5,
+  "g": 0.12
+ },
+ "B_CrownF1": {
+  "id": "B_CrownF1",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 브리지와 상판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 5,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_CrownF2": {
+  "id": "W_CrownF2",
+  "group": "Base",
+  "name": "M3 평와셔 · 브리지와 상판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   52
+  ],
+  "step": 5,
+  "g": 0.12
+ },
+ "B_CrownF2": {
+  "id": "B_CrownF2",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 브리지와 상판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 5,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_CrownF3": {
+  "id": "W_CrownF3",
+  "group": "Base",
+  "name": "M3 평와셔 · 브리지와 상판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   52
+  ],
+  "step": 5,
+  "g": 0.12
+ },
+ "B_CrownF3": {
+  "id": "B_CrownF3",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 브리지와 상판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 5,
+  "length": 12,
+  "g": 0.826
+ },
+ "W_CrownF4": {
+  "id": "W_CrownF4",
+  "group": "Base",
+  "name": "M3 평와셔 · 브리지와 상판",
+  "color": "#829498",
+  "category": "washer",
+  "explode": [
+   0,
+   0,
+   52
+  ],
+  "step": 5,
+  "g": 0.12
+ },
+ "B_CrownF4": {
+  "id": "B_CrownF4",
+  "group": "Base",
+  "name": "M3×12 둥근머리 · 브리지와 상판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 5,
+  "length": 12,
+  "g": 0.826
+ },
+ "F04_Left": {
+  "id": "F04_Left",
+  "group": "Base",
+  "name": "허리 곡면 프레임 좌",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   -10,
+   54,
+   0
+  ],
+  "step": 3,
+  "print_class": "shell",
+  "axis": [
+   "X",
+   1
+  ]
+ },
+ "F06_FasciaL": {
+  "id": "F06_FasciaL",
+  "group": "Base",
+  "name": "탈착식 허리 패널",
+  "color": "#181e25",
+  "category": "print",
+  "explode": [
+   0,
+   83,
+   0
+  ],
+  "step": 3,
+  "print_class": "shell",
+  "axis": [
+   "Y",
+   1
+  ]
+ },
+ "F07_Bow": {
+  "id": "F07_Bow",
+  "group": "Base",
+  "name": "복합 곡면 센서 범퍼",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   73,
+   0,
+   0
+  ],
+  "step": 2,
+  "print_class": "shell",
+  "axis": [
+   "X",
+   1
+  ]
+ },
+ "F18_Chin": {
+  "id": "F18_Chin",
+  "group": "Base",
+  "name": "전면 레드 립 · 접착식",
+  "color": "#d71924",
+  "category": "print",
+  "explode": [
+   100,
+   0,
+   -23
+  ],
+  "step": 2,
+  "print_class": "shell",
+  "axis": [
+   "Z",
+   1
+  ]
+ },
+ "PCB_OLED_R": {
+  "id": "PCB_OLED_R",
+  "group": "Base",
+  "name": "OLED R · 28×27 장착 가정",
+  "color": "#175452",
+  "category": "pcb",
+  "explode": [
+   41,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 6
+ },
+ "PCB_OLEDglass_R": {
+  "id": "PCB_OLEDglass_R",
+  "group": "Base",
+  "name": "OLED R · 표시 영역",
+  "color": "#0a0f17",
+  "category": "pcb",
+  "explode": [
+   56,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0
+ },
+ "PCB_OLED_L": {
+  "id": "PCB_OLED_L",
+  "group": "Base",
+  "name": "OLED L · 28×27 장착 가정",
+  "color": "#175452",
+  "category": "pcb",
+  "explode": [
+   41,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 6
+ },
+ "PCB_OLEDglass_L": {
+  "id": "PCB_OLEDglass_L",
+  "group": "Base",
+  "name": "OLED L · 표시 영역",
+  "color": "#0a0f17",
+  "category": "pcb",
+  "explode": [
+   56,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0
+ },
+ "PCB_ToF_R": {
+  "id": "PCB_ToF_R",
+  "group": "Base",
+  "name": "VL53L1X R · 모듈 외곽 가정",
+  "color": "#165870",
+  "category": "pcb",
+  "explode": [
+   36,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 3
+ },
+ "PCB_Range_R": {
+  "id": "PCB_Range_R",
+  "group": "Base",
+  "name": "거리 센서 R · 차광창",
+  "color": "#0a0f17",
+  "category": "pcb",
+  "explode": [
+   60,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0
+ },
+ "PCB_ToF_F": {
+  "id": "PCB_ToF_F",
+  "group": "Base",
+  "name": "VL53L1X F · 모듈 외곽 가정",
+  "color": "#165870",
+  "category": "pcb",
+  "explode": [
+   36,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 3
+ },
+ "PCB_Range_F": {
+  "id": "PCB_Range_F",
+  "group": "Base",
+  "name": "거리 센서 F · 차광창",
+  "color": "#0a0f17",
+  "category": "pcb",
+  "explode": [
+   60,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0
+ },
+ "PCB_ToF_L": {
+  "id": "PCB_ToF_L",
+  "group": "Base",
+  "name": "VL53L1X L · 모듈 외곽 가정",
+  "color": "#165870",
+  "category": "pcb",
+  "explode": [
+   36,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 3
+ },
+ "PCB_Range_L": {
+  "id": "PCB_Range_L",
+  "group": "Base",
+  "name": "거리 센서 L · 차광창",
+  "color": "#0a0f17",
+  "category": "pcb",
+  "explode": [
+   60,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0
+ },
+ "PCB_Camera": {
+  "id": "PCB_Camera",
+  "group": "Base",
+  "name": "카메라 마운트 · 25×25 가정",
+  "color": "#153338",
+  "category": "pcb",
+  "explode": [
+   34,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 12
+ },
+ "PCB_Barrel": {
+  "id": "PCB_Barrel",
+  "group": "Base",
+  "name": "카메라 · 렌즈 경통",
+  "color": "#181e25",
+  "category": "pcb",
+  "explode": [
+   73,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0
+ },
+ "PCB_Rim": {
+  "id": "PCB_Rim",
+  "group": "Base",
+  "name": "카메라 · 렌즈 링",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   77,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0
+ },
+ "PCB_Lens": {
+  "id": "PCB_Lens",
+  "group": "Base",
+  "name": "카메라 · 광학부",
+  "color": "#132743",
+  "category": "pcb",
+  "explode": [
+   82,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0
+ },
+ "PCB_Pupil": {
+  "id": "PCB_Pupil",
+  "group": "Base",
+  "name": "카메라 · 렌즈 중앙",
+  "color": "#0a0f17",
+  "category": "pcb",
+  "explode": [
+   86,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0
+ },
+ "F09_Optic": {
+  "id": "F09_Optic",
+  "group": "Base",
+  "name": "흑투명 PVC 0.30T · 카메라 구멍 Ø22.8",
+  "color": "#0a0f17",
+  "category": "pcb",
+  "explode": [
+   120,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 3
+ },
+ "PCB_Pixels_R": {
+  "id": "PCB_Pixels_R",
+  "group": "Base",
+  "name": "OLED R · 점등 표현",
+  "color": "#e0f6ff",
+  "category": "pcb",
+  "explode": [
+   122,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0
+ },
+ "PCB_Pixels_L": {
+  "id": "PCB_Pixels_L",
+  "group": "Base",
+  "name": "OLED L · 점등 표현",
+  "color": "#e0f6ff",
+  "category": "pcb",
+  "explode": [
+   122,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0
+ },
+ "PCB_Head": {
+  "id": "PCB_Head",
+  "group": "Base",
+  "name": "헤드 인터페이스 · 가정 외형",
+  "color": "#126156",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   64
+  ],
+  "step": 4,
+  "g": 22
+ },
+ "Spacer_PCBHead1": {
+  "id": "Spacer_PCBHead1",
+  "group": "Base",
+  "name": "나일론 스페이서 26.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.55
+ },
+ "B_PCBHead1": {
+  "id": "B_PCBHead1",
+  "group": "Base",
+  "name": "M3×35 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 35,
+  "g": 1.861
+ },
+ "N_PCBHead1": {
+  "id": "N_PCBHead1",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "Spacer_PCBHead2": {
+  "id": "Spacer_PCBHead2",
+  "group": "Base",
+  "name": "나일론 스페이서 26.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.55
+ },
+ "B_PCBHead2": {
+  "id": "B_PCBHead2",
+  "group": "Base",
+  "name": "M3×35 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 35,
+  "g": 1.861
+ },
+ "N_PCBHead2": {
+  "id": "N_PCBHead2",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "Spacer_PCBHead3": {
+  "id": "Spacer_PCBHead3",
+  "group": "Base",
+  "name": "나일론 스페이서 26.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.55
+ },
+ "B_PCBHead3": {
+  "id": "B_PCBHead3",
+  "group": "Base",
+  "name": "M3×35 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 35,
+  "g": 1.861
+ },
+ "N_PCBHead3": {
+  "id": "N_PCBHead3",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "Spacer_PCBHead4": {
+  "id": "Spacer_PCBHead4",
+  "group": "Base",
+  "name": "나일론 스페이서 26.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.55
+ },
+ "B_PCBHead4": {
+  "id": "B_PCBHead4",
+  "group": "Base",
+  "name": "M3×35 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 35,
+  "g": 1.861
+ },
+ "N_PCBHead4": {
+  "id": "N_PCBHead4",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "PCB_Vision": {
+  "id": "PCB_Vision",
+  "group": "Base",
+  "name": "Vision · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_FFC1": {
+  "id": "PCB_FFC1",
+  "group": "Base",
+  "name": "FFC1 · 부품 공간",
+  "color": "#cecfca",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_FFC3": {
+  "id": "PCB_FFC3",
+  "group": "Base",
+  "name": "FFC3 · 부품 공간",
+  "color": "#cecfca",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "F19_Keel": {
+  "id": "F19_Keel",
+  "group": "Base",
+  "name": "하부 중앙 연결 보강판",
+  "color": "#36393e",
+  "category": "print",
+  "explode": [
+   0,
+   0,
+   22
+  ],
+  "step": 4,
+  "print_class": "structure",
+  "axis": [
+   "Z",
+   1
+  ]
+ },
+ "N_SpliceR1": {
+  "id": "N_SpliceR1",
+  "group": "Base",
+  "name": "M3 육각너트 · 중앙 연결",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   34
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "N_SpliceR2": {
+  "id": "N_SpliceR2",
+  "group": "Base",
+  "name": "M3 육각너트 · 중앙 연결",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   34
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "N_SpliceR3": {
+  "id": "N_SpliceR3",
+  "group": "Base",
+  "name": "M3 육각너트 · 중앙 연결",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   34
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "N_SpliceR4": {
+  "id": "N_SpliceR4",
+  "group": "Base",
+  "name": "M3 육각너트 · 중앙 연결",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   34
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "N_SpliceF1": {
+  "id": "N_SpliceF1",
+  "group": "Base",
+  "name": "M3 육각너트 · 중앙 연결",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   34
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "N_SpliceF2": {
+  "id": "N_SpliceF2",
+  "group": "Base",
+  "name": "M3 육각너트 · 중앙 연결",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   34
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "N_SpliceF3": {
+  "id": "N_SpliceF3",
+  "group": "Base",
+  "name": "M3 육각너트 · 중앙 연결",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   34
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "N_SpliceF4": {
+  "id": "N_SpliceF4",
+  "group": "Base",
+  "name": "M3 육각너트 · 중앙 연결",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   34
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "PCB_Main": {
+  "id": "PCB_Main",
+  "group": "Base",
+  "name": "주 제어 및 PWM 보드 · 가정 외형",
+  "color": "#126156",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   64
+  ],
+  "step": 4,
+  "g": 32
+ },
+ "Spacer_PCBMain1": {
+  "id": "Spacer_PCBMain1",
+  "group": "Base",
+  "name": "나일론 스페이서 26.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.55
+ },
+ "B_PCBMain1": {
+  "id": "B_PCBMain1",
+  "group": "Base",
+  "name": "M3×35 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 35,
+  "g": 1.861
+ },
+ "N_PCBMain1": {
+  "id": "N_PCBMain1",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "Spacer_PCBMain2": {
+  "id": "Spacer_PCBMain2",
+  "group": "Base",
+  "name": "나일론 스페이서 26.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.55
+ },
+ "B_PCBMain2": {
+  "id": "B_PCBMain2",
+  "group": "Base",
+  "name": "M3×35 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 35,
+  "g": 1.861
+ },
+ "N_PCBMain2": {
+  "id": "N_PCBMain2",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "Spacer_PCBMain3": {
+  "id": "Spacer_PCBMain3",
+  "group": "Base",
+  "name": "나일론 스페이서 26.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.55
+ },
+ "B_PCBMain3": {
+  "id": "B_PCBMain3",
+  "group": "Base",
+  "name": "M3×35 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 35,
+  "g": 1.861
+ },
+ "N_PCBMain3": {
+  "id": "N_PCBMain3",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "Spacer_PCBMain4": {
+  "id": "Spacer_PCBMain4",
+  "group": "Base",
+  "name": "나일론 스페이서 26.0 mm",
+  "color": "#cecfca",
+  "category": "spacer",
+  "explode": [
+   0,
+   0,
+   32
+  ],
+  "step": 4,
+  "g": 0.55
+ },
+ "B_PCBMain4": {
+  "id": "B_PCBMain4",
+  "group": "Base",
+  "name": "M3×35 둥근머리 · 기판 관통",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   -77
+  ],
+  "step": 4,
+  "length": 35,
+  "g": 1.861
+ },
+ "N_PCBMain4": {
+  "id": "N_PCBMain4",
+  "group": "Base",
+  "name": "기판 M3 육각너트",
+  "color": "#829498",
+  "category": "nut",
+  "explode": [
+   0,
+   0,
+   82
+  ],
+  "step": 4,
+  "g": 0.34
+ },
+ "PCB_CPU": {
+  "id": "PCB_CPU",
+  "group": "Base",
+  "name": "CPU · 부품 공간",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_PWM": {
+  "id": "PCB_PWM",
+  "group": "Base",
+  "name": "PWM · 부품 공간",
+  "color": "#181e25",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port1": {
+  "id": "PCB_Port1",
+  "group": "Base",
+  "name": "Port1 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port2": {
+  "id": "PCB_Port2",
+  "group": "Base",
+  "name": "Port2 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port3": {
+  "id": "PCB_Port3",
+  "group": "Base",
+  "name": "Port3 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port4": {
+  "id": "PCB_Port4",
+  "group": "Base",
+  "name": "Port4 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port5": {
+  "id": "PCB_Port5",
+  "group": "Base",
+  "name": "Port5 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port6": {
+  "id": "PCB_Port6",
+  "group": "Base",
+  "name": "Port6 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port21": {
+  "id": "PCB_Port21",
+  "group": "Base",
+  "name": "Port21 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port22": {
+  "id": "PCB_Port22",
+  "group": "Base",
+  "name": "Port22 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port23": {
+  "id": "PCB_Port23",
+  "group": "Base",
+  "name": "Port23 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port24": {
+  "id": "PCB_Port24",
+  "group": "Base",
+  "name": "Port24 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port25": {
+  "id": "PCB_Port25",
+  "group": "Base",
+  "name": "Port25 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Port26": {
+  "id": "PCB_Port26",
+  "group": "Base",
+  "name": "Port26 · 부품 공간",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Loom": {
+  "id": "PCB_Loom",
+  "group": "Base",
+  "name": "Loom · 부품 공간",
+  "color": "#b53929",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 70
+ },
+ "F13_Spine": {
+  "id": "F13_Spine",
+  "group": "Base",
+  "name": "상부 연결재와 배터리 트레이",
+  "color": "#48484b",
+  "category": "print",
+  "explode": [
+   0,
+   0,
+   80
+  ],
+  "step": 6,
+  "print_class": "structure",
+  "axis": [
+   "Z",
+   -1
+  ]
+ },
+ "B_SpineR1": {
+  "id": "B_SpineR1",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 중앙 상부 연결재",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 6,
+  "length": 10,
+  "g": 0.736
+ },
+ "B_SpineR2": {
+  "id": "B_SpineR2",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 중앙 상부 연결재",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 6,
+  "length": 10,
+  "g": 0.736
+ },
+ "B_SpineF1": {
+  "id": "B_SpineF1",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 중앙 상부 연결재",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 6,
+  "length": 10,
+  "g": 0.736
+ },
+ "B_SpineF2": {
+  "id": "B_SpineF2",
+  "group": "Base",
+  "name": "M3×10 둥근머리 · 중앙 상부 연결재",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 6,
+  "length": 10,
+  "g": 0.736
+ },
+ "F16_Hatch": {
+  "id": "F16_Hatch",
+  "group": "Base",
+  "name": "배터리 정비 해치",
+  "color": "#181e25",
+  "category": "print",
+  "explode": [
+   0,
+   0,
+   125
+  ],
+  "step": 6,
+  "print_class": "shell",
+  "axis": [
+   "Z",
+   -1
+  ]
+ },
+ "B_HatchRR": {
+  "id": "B_HatchRR",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 정비 해치",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 6,
+  "length": 8,
+  "g": 0.646
+ },
+ "B_HatchRL": {
+  "id": "B_HatchRL",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 정비 해치",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 6,
+  "length": 8,
+  "g": 0.646
+ },
+ "B_HatchFR": {
+  "id": "B_HatchFR",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 정비 해치",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 6,
+  "length": 8,
+  "g": 0.646
+ },
+ "B_HatchFL": {
+  "id": "B_HatchFL",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 정비 해치",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 6,
+  "length": 8,
+  "g": 0.646
+ },
+ "F17_Grip": {
+  "id": "F17_Grip",
+  "group": "Base",
+  "name": "해치 마커",
+  "color": "#d71924",
+  "category": "print",
+  "explode": [
+   0,
+   0,
+   141
+  ],
+  "step": 6,
+  "print_class": "shell",
+  "axis": [
+   "Z",
+   1
+  ]
+ },
+ "BAT_Pack": {
+  "id": "BAT_Pack",
+  "group": "Base",
+  "name": "3S 배터리 · 79×33×26",
+  "color": "#39424a",
+  "category": "battery",
+  "explode": [
+   0,
+   0,
+   112
+  ],
+  "step": 6,
+  "g": 145
+ },
+ "BAT_Strap": {
+  "id": "BAT_Strap",
+  "group": "Base",
+  "name": "15 mm 벨크로 스트랩",
+  "color": "#181e25",
+  "category": "battery",
+  "explode": [
+   0,
+   0,
+   112
+  ],
+  "step": 6,
+  "g": 5
+ },
+ "BAT_XT60": {
+  "id": "BAT_XT60",
+  "group": "Base",
+  "name": "배터리 연결부",
+  "color": "#eaa940",
+  "category": "battery",
+  "explode": [
+   0,
+   0,
+   112
+  ],
+  "step": 6,
+  "g": 7
+ },
+ "BAT_XH": {
+  "id": "BAT_XH",
+  "group": "Base",
+  "name": "밸런스 플러그",
+  "color": "#e7e8dc",
+  "category": "battery",
+  "explode": [
+   0,
+   0,
+   112
+  ],
+  "step": 6,
+  "g": 1
+ }
+}

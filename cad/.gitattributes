@@ -1,0 +1,10 @@
+# Preserve the exact artifact and input bytes used by the validation reports.
+** -text
+*.sc binary
+*.png binary
+*.3mf binary
+*.zip binary
+*.step -text -diff
+*.gcode -text -diff
+**/Robot.html -text -diff
+**/evidence/*.json -text -diff

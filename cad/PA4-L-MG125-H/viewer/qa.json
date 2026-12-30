@@ -1,0 +1,1196 @@
+{
+  "fkError": 4.999799185778642e-12,
+  "motions": {
+    "gaitCrawl": {
+      "mode": "gaitCrawl",
+      "contact": "concentrated",
+      "peak": "0.26944609574679024",
+      "criticalFrame": "45",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "55.130853256382075",
+      "signs": "inner,inner,inner,outer",
+      "hkLength": "90.72266735431768",
+      "springLength": "58.272595590957536",
+      "hkExtension": "16.72266735431768",
+      "springExtension": "14.272595590957536",
+      "frame": "45",
+      "torque": "0.26944609574679024",
+      "margin": "16.73983261921054",
+      "pathError": 2.0216039798577494e-09
+    },
+    "walk": {
+      "mode": "walk",
+      "contact": "concentrated",
+      "peak": "0.2566265029214587",
+      "criticalFrame": "47",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "52.60655763507116",
+      "signs": "inner,inner,inner,outer",
+      "hkLength": "90.20110285497512",
+      "springLength": "57.51379910895939",
+      "hkExtension": "16.20110285497512",
+      "springExtension": "13.51379910895939",
+      "frame": "47",
+      "torque": "0.2566265029214587",
+      "margin": "20.701149785200258",
+      "pathError": 2.0433228823955712e-09
+    },
+    "gaitTrot": {
+      "mode": "gaitTrot",
+      "contact": "screen",
+      "peak": "0.27300953051396626",
+      "criticalFrame": "23",
+      "fixture": "false",
+      "invalid": "78",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "52.13441115932041",
+      "signs": "",
+      "hkLength": "93.02953799276706",
+      "springLength": "57.63142749470168",
+      "hkExtension": "19.02953799276706",
+      "springExtension": "13.631427494701683",
+      "frame": "23",
+      "torque": "0.27300953051396626",
+      "margin": "15.638713768913991",
+      "pathError": 2.0213400005311368e-09
+    },
+    "gaitPace": {
+      "mode": "gaitPace",
+      "contact": "screen",
+      "peak": "0.26593624010467215",
+      "criticalFrame": "24",
+      "fixture": "false",
+      "invalid": "78",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "52.784862243451215",
+      "signs": "",
+      "hkLength": "94.90033799624916",
+      "springLength": "57.31346035891854",
+      "hkExtension": "20.900337996249164",
+      "springExtension": "13.31346035891854",
+      "frame": "24",
+      "torque": "0.26593624010467215",
+      "margin": "17.824395256628677",
+      "pathError": 2.118802553942593e-09
+    },
+    "bound": {
+      "mode": "bound",
+      "contact": "screen",
+      "peak": "0.27271176989077345",
+      "criticalFrame": "18",
+      "fixture": "false",
+      "invalid": "97",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "52.12013344592473",
+      "signs": "",
+      "hkLength": "96.34789183286978",
+      "springLength": "57.503651556927856",
+      "hkExtension": "22.347891832869777",
+      "springExtension": "13.503651556927856",
+      "frame": "18",
+      "torque": "0.27271176989077345",
+      "margin": "15.730723264385539",
+      "pathError": 2.042962518354692e-09
+    },
+    "gallop": {
+      "mode": "gallop",
+      "contact": "screen",
+      "peak": "0.6390584518251983",
+      "criticalFrame": "90",
+      "fixture": "false",
+      "invalid": "97",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "52.138586866707534",
+      "signs": "",
+      "hkLength": "92.84652320983488",
+      "springLength": "57.62476032221511",
+      "hkExtension": "18.846523209834885",
+      "springExtension": "13.62476032221511",
+      "frame": "90",
+      "torque": "0.6390584518251983",
+      "margin": "-97.47220132325123",
+      "pathError": 2.0057227669247e-09
+    },
+    "wave": {
+      "mode": "wave",
+      "contact": "concentrated",
+      "peak": "0.28737936527655783",
+      "criticalFrame": "41",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "52.29473808563107",
+      "signs": "off,inner,inner,inner",
+      "hkLength": "97.64375789164929",
+      "springLength": "57.47210652346763",
+      "hkExtension": "23.643757891649287",
+      "springExtension": "13.47210652346763",
+      "frame": "41",
+      "torque": "0.28737936527655783",
+      "margin": "11.198364227935665",
+      "pathError": 2.0666711362003595e-09
+    },
+    "bow": {
+      "mode": "bow",
+      "contact": "concentrated",
+      "peak": "0.27474400296044826",
+      "criticalFrame": "32",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "56.485763795622226",
+      "signs": "inner,inner,inner,outer",
+      "hkLength": "100.77032764360305",
+      "springLength": "58.85575587824865",
+      "hkExtension": "26.770327643603054",
+      "springExtension": "14.855755878248658",
+      "frame": "32",
+      "torque": "0.27474400296044826",
+      "margin": "15.102753261446955",
+      "pathError": 1.300767545968314e-09
+    },
+    "scrape": {
+      "mode": "scrape",
+      "contact": "concentrated",
+      "peak": "0.2853413548559059",
+      "criticalFrame": "60",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "52.319987062638276",
+      "signs": "off,inner,inner,inner",
+      "hkLength": "94.53895025848807",
+      "springLength": "57.52878719728923",
+      "hkExtension": "20.53895025848807",
+      "springExtension": "13.528787197289233",
+      "frame": "60",
+      "torque": "0.2853413548559059",
+      "margin": "11.82811946071044",
+      "pathError": 2.151901445343155e-09
+    },
+    "look": {
+      "mode": "look",
+      "contact": "concentrated",
+      "peak": "0.24677378851374013",
+      "criticalFrame": "69",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "61.08272672924039",
+      "signs": "inner,outer,inner,outer",
+      "hkLength": "86.78071180107877",
+      "springLength": "57.52627484682953",
+      "hkExtension": "12.780711801078766",
+      "springExtension": "13.52627484682953",
+      "frame": "69",
+      "torque": "0.24677378851374013",
+      "margin": "23.745686943803857",
+      "pathError": 2.1043684922655314e-09
+    },
+    "pushup": {
+      "mode": "pushup",
+      "contact": "concentrated",
+      "peak": "0.262014165261159",
+      "criticalFrame": "15",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "56.485763795622226",
+      "signs": "inner,inner,inner,inner",
+      "hkLength": "98.48083335820098",
+      "springLength": "58.85575587824865",
+      "hkExtension": "24.480833358200982",
+      "springExtension": "14.855755878248658",
+      "frame": "15",
+      "torque": "0.262014165261159",
+      "margin": "19.036335652520563",
+      "pathError": 1.3387243212888439e-09
+    },
+    "sway": {
+      "mode": "sway",
+      "contact": "concentrated",
+      "peak": "0.26186349020113836",
+      "criticalFrame": "59",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "62.39713004893134",
+      "signs": "inner,inner,inner,outer",
+      "hkLength": "88.11373765430838",
+      "springLength": "60.39619846964639",
+      "hkExtension": "14.11373765430838",
+      "springExtension": "16.396198469646393",
+      "frame": "59",
+      "torque": "0.26186349020113836",
+      "margin": "19.082894986337074",
+      "pathError": 1.8458407804208574e-09
+    },
+    "orbit": {
+      "mode": "orbit",
+      "contact": "concentrated",
+      "peak": "0.24350301375888636",
+      "criticalFrame": "28",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "61.77017875311726",
+      "signs": "inner,inner,inner,inner",
+      "hkLength": "90.5334867928766",
+      "springLength": "58.74212578100451",
+      "hkExtension": "16.5334867928766",
+      "springExtension": "14.742125781004518",
+      "frame": "28",
+      "torque": "0.24350301375888636",
+      "margin": "24.75637241244728",
+      "pathError": 1.9784135324452214e-09
+    },
+    "dance": {
+      "mode": "dance",
+      "contact": "concentrated",
+      "peak": "0.2681871179954736",
+      "criticalFrame": "52",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "59.72281128511837",
+      "signs": "inner,inner,inner,inner",
+      "hkLength": "91.61703841170677",
+      "springLength": "59.62755859651281",
+      "hkExtension": "17.617038411706773",
+      "springExtension": "15.627558596512813",
+      "frame": "52",
+      "torque": "0.2681871179954736",
+      "margin": "17.128862929754796",
+      "pathError": 1.8642126148858378e-09
+    },
+    "crawl": {
+      "mode": "crawl",
+      "contact": "concentrated",
+      "peak": "0.2772373536471386",
+      "criticalFrame": "47",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "58.686607423808226",
+      "signs": "inner,inner,inner,inner",
+      "hkLength": "96.04200574842937",
+      "springLength": "58.68769137724047",
+      "hkExtension": "22.042005748429375",
+      "springExtension": "14.68769137724047",
+      "frame": "47",
+      "torque": "0.2772373536471386",
+      "margin": "14.332295649368842",
+      "pathError": 2.137849542268969e-09
+    },
+    "back": {
+      "mode": "back",
+      "contact": "concentrated",
+      "peak": "0.2566265029214587",
+      "criticalFrame": "1",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "52.60655763507116",
+      "signs": "inner,inner,outer,inner",
+      "hkLength": "92.47163013246015",
+      "springLength": "57.21542149385591",
+      "hkExtension": "18.47163013246015",
+      "springExtension": "13.215421493855906",
+      "frame": "1",
+      "torque": "0.2566265029214587",
+      "margin": "20.701149785200258",
+      "pathError": 2.043331175334679e-09
+    },
+    "left": {
+      "mode": "left",
+      "contact": "concentrated",
+      "peak": "0.26626283256636524",
+      "criticalFrame": "51",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "55.614559304402235",
+      "signs": "outer,inner,outer,outer",
+      "hkLength": "86.83965374002312",
+      "springLength": "58.10976399176523",
+      "hkExtension": "12.839653740023124",
+      "springExtension": "14.10976399176522",
+      "frame": "51",
+      "torque": "0.26626283256636524",
+      "margin": "17.723476581409038",
+      "pathError": 1.944500266551882e-09
+    },
+    "right": {
+      "mode": "right",
+      "contact": "concentrated",
+      "peak": "0.26626285464403077",
+      "criticalFrame": "51",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "55.614559304402235",
+      "signs": "inner,inner,outer,outer",
+      "hkLength": "91.24486800667168",
+      "springLength": "58.268344142964395",
+      "hkExtension": "17.24486800667168",
+      "springExtension": "14.268344142964395",
+      "frame": "51",
+      "torque": "0.26626285464403077",
+      "margin": "17.723469759301924",
+      "pathError": 1.944500266551882e-09
+    },
+    "turnleft": {
+      "mode": "turnleft",
+      "contact": "concentrated",
+      "peak": "0.25825983281104503",
+      "criticalFrame": "93",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "54.254572257040024",
+      "signs": "inner,inner,inner,outer",
+      "hkLength": "87.79108211265907",
+      "springLength": "57.06196437512647",
+      "hkExtension": "13.791082112659069",
+      "springExtension": "13.061964375126472",
+      "frame": "93",
+      "torque": "0.25825983281104503",
+      "margin": "20.196442824729765",
+      "pathError": 2.0972277716995497e-09
+    },
+    "turnright": {
+      "mode": "turnright",
+      "contact": "concentrated",
+      "peak": "0.25825983281104503",
+      "criticalFrame": "93",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "54.254572257040024",
+      "signs": "inner,inner,outer,inner",
+      "hkLength": "93.35825132665552",
+      "springLength": "57.161195580153816",
+      "hkExtension": "19.35825132665552",
+      "springExtension": "13.161195580153816",
+      "frame": "93",
+      "torque": "0.25825983281104503",
+      "margin": "20.196442824729765",
+      "pathError": 2.0972277716995497e-09
+    },
+    "sit": {
+      "mode": "sit",
+      "contact": "concentrated",
+      "peak": "0.24449646362421684",
+      "criticalFrame": "0",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "56.485763795622226",
+      "signs": "inner,inner,inner,inner",
+      "hkLength": "86.84612829596952",
+      "springLength": "58.85575587824865",
+      "hkExtension": "12.846128295969521",
+      "springExtension": "14.855755878248658",
+      "frame": "0",
+      "torque": "0.24449646362421684",
+      "margin": "24.44939152321751",
+      "pathError": 1.1748710310893619e-09
+    },
+    "trot": {
+      "mode": "trot",
+      "contact": "center",
+      "peak": "0.2912457963492226",
+      "criticalFrame": "16",
+      "fixture": "true",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "60.782352484390145",
+      "signs": "",
+      "hkLength": "99.21677359254123",
+      "springLength": "59.98570634727558",
+      "hkExtension": "25.21677359254123",
+      "springExtension": "15.985706347275581",
+      "frame": "16",
+      "torque": "0.2912457963492226",
+      "margin": "10.00361803061509",
+      "pathError": 1.1748710310893619e-09
+    },
+    "cycle": {
+      "mode": "cycle",
+      "contact": "center",
+      "peak": "0.2912457963492226",
+      "criticalFrame": "16",
+      "fixture": "true",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "60.782352484390145",
+      "signs": "",
+      "hkLength": "99.21677359254123",
+      "springLength": "59.98570634727558",
+      "hkExtension": "25.21677359254123",
+      "springExtension": "15.985706347275581",
+      "frame": "16",
+      "torque": "0.2912457963492226",
+      "margin": "10.00361803061509",
+      "pathError": 1.1748710310893619e-09
+    },
+    "pace": {
+      "mode": "pace",
+      "contact": "center",
+      "peak": "0.2912457963492226",
+      "criticalFrame": "16",
+      "fixture": "true",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "60.782352484390145",
+      "signs": "",
+      "hkLength": "99.21677359254123",
+      "springLength": "59.98570634727558",
+      "hkExtension": "25.21677359254123",
+      "springExtension": "15.985706347275581",
+      "frame": "16",
+      "torque": "0.2912457963492226",
+      "margin": "10.00361803061509",
+      "pathError": 1.1748710310893619e-09
+    },
+    "front": {
+      "mode": "front",
+      "contact": "center",
+      "peak": "0.2912457963492226",
+      "criticalFrame": "16",
+      "fixture": "true",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "60.782352484390145",
+      "signs": "",
+      "hkLength": "99.21677359254123",
+      "springLength": "59.98570634727558",
+      "hkExtension": "25.21677359254123",
+      "springExtension": "15.985706347275581",
+      "frame": "16",
+      "torque": "0.2912457963492226",
+      "margin": "10.00361803061509",
+      "pathError": 1.1748710310893619e-09
+    },
+    "lift": {
+      "mode": "lift",
+      "contact": "center",
+      "peak": "0.2912457963492226",
+      "criticalFrame": "32",
+      "fixture": "true",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "60.78220317986823",
+      "signs": "",
+      "hkLength": "99.21677359254123",
+      "springLength": "59.98570634727558",
+      "hkExtension": "25.21677359254123",
+      "springExtension": "15.985706347275581",
+      "frame": "32",
+      "torque": "0.2912457963492226",
+      "margin": "10.00361803061509",
+      "pathError": 1.1748710310893619e-09
+    },
+    "squat": {
+      "mode": "squat",
+      "contact": "concentrated",
+      "peak": "0.28950985483741526",
+      "criticalFrame": "32",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "56.485763795622226",
+      "signs": "inner,inner,inner,inner",
+      "hkLength": "98.48221049294813",
+      "springLength": "58.85575587824865",
+      "hkExtension": "24.482210492948127",
+      "springExtension": "14.855755878248658",
+      "frame": "32",
+      "torque": "0.28950985483741526",
+      "margin": "10.540032486485195",
+      "pathError": 1.1748710310893619e-09
+    },
+    "trim": {
+      "mode": "trim",
+      "contact": "center",
+      "peak": "0.24970733141136417",
+      "criticalFrame": "22",
+      "fixture": "true",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "56.485764257209205",
+      "signs": "",
+      "hkLength": "90.03478379949182",
+      "springLength": "57.3771110460394",
+      "hkExtension": "16.03478379949182",
+      "springExtension": "13.377111046039403",
+      "frame": "22",
+      "torque": "0.24970733141136417",
+      "margin": "22.839207775872495",
+      "pathError": 1.1748710310893619e-09
+    },
+    "single": {
+      "mode": "single",
+      "contact": "center",
+      "peak": "0.2912457963492226",
+      "criticalFrame": "32",
+      "fixture": "true",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "60.78220317986823",
+      "signs": "",
+      "hkLength": "99.21677359254123",
+      "springLength": "59.98570634727558",
+      "hkExtension": "25.21677359254123",
+      "springExtension": "15.985706347275581",
+      "frame": "32",
+      "torque": "0.2912457963492226",
+      "margin": "10.00361803061509",
+      "pathError": 1.1748710310893619e-09
+    },
+    "roll": {
+      "mode": "roll",
+      "contact": "center",
+      "peak": "0.24449646362421684",
+      "criticalFrame": "0",
+      "fixture": "true",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "63.621490117069094",
+      "signs": "",
+      "hkLength": "86.84612829596952",
+      "springLength": "58.85575587824865",
+      "hkExtension": "12.846128295969521",
+      "springExtension": "14.855755878248658",
+      "frame": "0",
+      "torque": "0.24449646362421684",
+      "margin": "24.44939152321751",
+      "pathError": 1.1748710310893619e-09
+    },
+    "hip": {
+      "mode": "hip",
+      "contact": "center",
+      "peak": "0.26298610854527127",
+      "criticalFrame": "16",
+      "fixture": "true",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "56.485763795622226",
+      "signs": "",
+      "hkLength": "92.4363831999812",
+      "springLength": "58.85575587824865",
+      "hkExtension": "18.436383199981194",
+      "springExtension": "14.855755878248658",
+      "frame": "16",
+      "torque": "0.26298610854527127",
+      "margin": "18.736000402549568",
+      "pathError": 1.1748710310893619e-09
+    },
+    "knee": {
+      "mode": "knee",
+      "contact": "center",
+      "peak": "0.28041763327674146",
+      "criticalFrame": "16",
+      "fixture": "true",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "strokePercent": "56.485763795622226",
+      "signs": "",
+      "hkLength": "92.3992307896336",
+      "springLength": "58.85575587824865",
+      "hkExtension": "18.399230789633606",
+      "springExtension": "14.855755878248658",
+      "frame": "16",
+      "torque": "0.28041763327674146",
+      "margin": "13.34957361903264",
+      "pathError": 1.1748710310893619e-09
+    },
+    "manual": {
+      "mode": "manual",
+      "contact": "center",
+      "peak": "0.24449646362457292",
+      "criticalFrame": "0",
+      "fixture": "true",
+      "invalid": "0",
+      "totalKg": "2.479622701997941",
+      "signs": "",
+      "hkLength": "86.84612829596952",
+      "springLength": "58.85575587824865",
+      "hkExtension": "12.846128295969521",
+      "springExtension": "14.855755878248658",
+      "frame": "0",
+      "torque": "0.24449646362457292",
+      "margin": "24.44939152310749",
+      "pathError": 1.1748710310893619e-09
+    }
+  },
+  "sections": {
+    "R": [
+      12,
+      10
+    ],
+    "RP": [
+      13,
+      6
+    ],
+    "RS": [
+      11,
+      5
+    ],
+    "H": [
+      16,
+      14
+    ],
+    "HP": [
+      15,
+      15
+    ],
+    "K": [
+      14,
+      14
+    ],
+    "KP": [
+      13,
+      15
+    ],
+    "S": [
+      8,
+      7
+    ],
+    "TH": [
+      7,
+      7
+    ],
+    "TK": [
+      6,
+      7
+    ],
+    "B": [
+      10,
+      8
+    ],
+    "A": [
+      8,
+      5
+    ],
+    "N": [
+      11,
+      5
+    ],
+    "U": [
+      8,
+      5
+    ],
+    "L": [
+      8,
+      5
+    ]
+  },
+  "playback": {
+    "mode": "walk",
+    "repeat": true,
+    "traces": false,
+    "started": true,
+    "advancedMm": 294.6666666666667
+  },
+  "solids": 914,
+  "sha256": "ca4052e347b9c1aa8da90ca6c46adb23612016fb35d67f5df7f827566b2d87b2",
+  "manualMaxAbsNm": 5.0704357379416365e-11,
+  "springCrosscheck": {
+    "delta": 5.0704357379416365e-11,
+    "who": [
+      "squat",
+      26
+    ],
+    "maxMm": 4.263256414560601e-14,
+    "maxN": 3.197442310920451e-14,
+    "ticks": 14664,
+    "maxPinionShiftMm": 2.2760361841805757e-08,
+    "maxMeshAngleErrorDeg": 5.088887490341627e-14,
+    "pinionSamples": 43992
+  },
+  "headlessSoftwareMode": false,
+  "layout": {
+    "underbody": {
+      "faceZ": -28.0,
+      "recess": 0.85,
+      "bore": 7.72,
+      "headCount": 32,
+      "skin": 1.2,
+      "splice": 3.4,
+      "dockRadius": 5.65,
+      "deck": -23.4,
+      "columnWidth": 3.1,
+      "columnDepth": 4.1,
+      "earWeb": 0.55,
+      "earWidth": 18.400000000000002,
+      "earLand": 7.44,
+      "earRadius": 2.3
+    },
+    "mounts": {
+      "FR": [
+        112.0,
+        -10.0,
+        0.0
+      ],
+      "FL": [
+        112.0,
+        10.0,
+        0.0
+      ],
+      "RR": [
+        -112.0,
+        -10.0,
+        0.0
+      ],
+      "RL": [
+        -112.0,
+        10.0,
+        0.0
+      ]
+    },
+    "foot": [
+      50,
+      -126.1,
+      -168
+    ],
+    "pinions": {
+      "R": [
+        0,
+        -27.8,
+        0.0
+      ],
+      "H": [
+        -17.5,
+        0,
+        25.588083163847973
+      ],
+      "K": [
+        17.5,
+        0,
+        25.588083163847973
+      ]
+    },
+    "armInset": 5.0,
+    "cases": {
+      "R": [
+        [
+          24.1,
+          -37.8,
+          -10.0
+        ],
+        [
+          61.1,
+          -17.8,
+          30.9
+        ]
+      ],
+      "H": [
+        [
+          -27.5,
+          -80.7,
+          -5.31192
+        ],
+        [
+          -7.5,
+          -43.7,
+          35.58808
+        ]
+      ],
+      "K": [
+        [
+          7.5,
+          -80.7,
+          -5.31192
+        ],
+        [
+          27.5,
+          -43.7,
+          35.58808
+        ]
+      ]
+    },
+    "hkGap": 15.0,
+    "hkPost": {
+      "diameter": 13.1,
+      "side": 0.95
+    },
+    "hkPitch": {
+      "H": 31.0,
+      "K": 36.12478373637689
+    },
+    "gearModules": {
+      "H": 1.2,
+      "K": 1.056611286364026,
+      "R": 1.1
+    },
+    "earZ": {
+      "H": [
+        -11.86191684,
+        42.13808316
+      ],
+      "K": [
+        -11.86191684,
+        42.13808316000001
+      ],
+      "R": [
+        -16.55,
+        37.45
+      ]
+    },
+    "driveRatio": [
+      -3.0,
+      3.6,
+      -2.4
+    ],
+    "outputs": {
+      "H": [
+        0,
+        0
+      ],
+      "K": [
+        43,
+        0
+      ]
+    },
+    "rollPivot": [
+      -72.0,
+      0.0
+    ],
+    "optics": {
+      "OLEDglass_L": [
+        192.55,
+        53.0,
+        20.0
+      ],
+      "OLEDglass_R": [
+        192.55,
+        -53.0,
+        20.0
+      ],
+      "Range_F": [
+        194.4,
+        0.0,
+        -5.1
+      ],
+      "Range_L": [
+        192.4,
+        63.0,
+        -5.1
+      ],
+      "Range_R": [
+        192.4,
+        -63.0,
+        -5.1
+      ],
+      "Lens": [
+        202.1,
+        0.0,
+        20.0
+      ]
+    },
+    "roof": {
+      "F11_Hood": 53.05,
+      "F12_Trunk": 53.05,
+      "F14_TrussF": 56.05,
+      "F15_TrussR": 56.05
+    },
+    "ratios": [
+      3.0,
+      3.6,
+      2.4
+    ],
+    "dimensions": [
+      405.10000000000014,
+      291.80000000000007,
+      226.28104510999998
+    ],
+    "visor": {
+      "cx": -398.0,
+      "radius": 600.57,
+      "y": 53.0,
+      "z": 20.0
+    }
+  },
+  "gaitControls": {
+    "gaitCrawl": {
+      "period": "52 mm / 4.0 s",
+      "name": "Crawl · 한 발씩 이동",
+      "stroke": 55.130853256382075,
+      "contact": "concentrated",
+      "dynamic": false,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    },
+    "walk": {
+      "period": "52 mm / 4.0 s",
+      "name": "Walk · 전진 걷기",
+      "stroke": 52.60655763507116,
+      "contact": "concentrated",
+      "dynamic": false,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    },
+    "gaitTrot": {
+      "period": "52 mm / 4.0 s",
+      "name": "Trot · 대각선 두 발씩",
+      "stroke": 52.13441115932041,
+      "contact": "screen",
+      "dynamic": true,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    },
+    "gaitPace": {
+      "period": "52 mm / 4.0 s",
+      "name": "Pace · 같은 쪽 두 발씩",
+      "stroke": 52.784862243451215,
+      "contact": "screen",
+      "dynamic": true,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    },
+    "bound": {
+      "period": "52 mm / 4.0 s",
+      "name": "Bound · 앞·뒷발 교대",
+      "stroke": 52.12013344592473,
+      "contact": "screen",
+      "dynamic": true,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    },
+    "gallop": {
+      "period": "52 mm / 4.0 s",
+      "name": "Gallop · 앞뒤 순차 착지",
+      "stroke": 52.138586866707534,
+      "contact": "screen",
+      "dynamic": true,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    }
+  },
+  "edgeAxis": {
+    "roll": 0.15464846808109178,
+    "hip": 0.24163198178845643,
+    "knee": 0.25031673426544804,
+    "max-roll": 0.15472752905838463,
+    "max-hip": 0.2544989369822082,
+    "max-knee": 0.2566265029214587
+  },
+  "manual": [
+    {
+      "joint": 0,
+      "want": -6,
+      "angle": -6,
+      "blocked": false,
+      "message": "FR 신장 R 17.10 · H–K 18.96 mm",
+      "spring": 17.10359299995872,
+      "tension": 18.957857959432005
+    },
+    {
+      "joint": 1,
+      "want": 32,
+      "angle": 32,
+      "blocked": false,
+      "message": "FR 신장 R 17.10 · H–K 28.23 mm",
+      "spring": 17.10359299995872,
+      "tension": 28.23439674706016
+    },
+    {
+      "joint": 2,
+      "want": -24,
+      "angle": -15.2,
+      "blocked": true,
+      "message": "크랭크 연동 제한   -15.2° ~ +39.2° · 정지",
+      "spring": 17.10359299995872,
+      "tension": 32.15769776485523
+    },
+    {
+      "joint": 1,
+      "want": -7,
+      "angle": -7,
+      "blocked": false,
+      "message": "FR 신장 R 17.10 · H–K 13.44 mm",
+      "spring": 17.10359299995872,
+      "tension": 13.437637449804313
+    },
+    {
+      "joint": 2,
+      "want": 39.2,
+      "angle": 23.9,
+      "blocked": true,
+      "message": "H–K 자유장 미달 · 정지",
+      "spring": 17.10359299995872,
+      "tension": 0.0174131504189603
+    },
+    {
+      "joint": 0,
+      "want": 6,
+      "angle": 6,
+      "blocked": false,
+      "message": "FR 신장 R 12.57 · H–K 0.02 mm",
+      "spring": 12.569742804669886,
+      "tension": 0.0174131504189603
+    }
+  ],
+  "underbody": {
+    "underbody": {
+      "caption": "평면 바닥 1.2 mm  ·  볼트 32개 모두 0.85 mm 안쪽  ·  G 대비 전신 출력물 +38.61 g",
+      "parts": 302,
+      "heads": 32,
+      "section": {
+        "cuts": "4",
+        "recess": "0.850000190734864",
+        "diameter": "7.72",
+        "faceZ": "-28"
+      }
+    },
+    "splice": {
+      "caption": "바닥판 안쪽 연결판 3.4 mm  ·  M3 직접 탭 8곳  ·  G 대비 +1.15 g",
+      "parts": 17
+    },
+    "motorMounts": {
+      "caption": "P01 벌림축 기둥 3.1 × 4.1 mm  ·  P02 모터 장착부 M3 직접 탭  ·  네 다리 G 대비 +17.36 g",
+      "parts": 160
+    }
+  },
+  "gearAngles": {
+    "R": [
+      -10.8,
+      3.6
+    ],
+    "H": [
+      54,
+      15
+    ],
+    "K": [
+      -46.1,
+      19.2
+    ]
+  },
+  "assembly": {
+    "steps": 31,
+    "parts": 914,
+    "taps": {
+      "frame": 44,
+      "leg": 46
+    },
+    "totalTaps": 228
+  },
+  "mobilePlayback": {
+    "mode": "walk",
+    "repeat": true,
+    "traces": false,
+    "started": true,
+    "advancedMm": 228.58333333333331
+  },
+  "mobile": {
+    "layout": "whole",
+    "solids": "914",
+    "fkError": "4.999799185778642e-12",
+    "tab": "motion",
+    "motion": "walk",
+    "pathError": "2.0433228823955712e-9"
+  },
+  "mobileGaits": {
+    "gaitCrawl": {
+      "period": "52 mm / 4.0 s",
+      "name": "Crawl · 한 발씩 이동",
+      "stroke": 55.130853256382075,
+      "contact": "concentrated",
+      "dynamic": false,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    },
+    "walk": {
+      "period": "52 mm / 4.0 s",
+      "name": "Walk · 전진 걷기",
+      "stroke": 52.60655763507116,
+      "contact": "concentrated",
+      "dynamic": false,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    },
+    "gaitTrot": {
+      "period": "52 mm / 4.0 s",
+      "name": "Trot · 대각선 두 발씩",
+      "stroke": 52.13441115932041,
+      "contact": "screen",
+      "dynamic": true,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    },
+    "gaitPace": {
+      "period": "52 mm / 4.0 s",
+      "name": "Pace · 같은 쪽 두 발씩",
+      "stroke": 52.784862243451215,
+      "contact": "screen",
+      "dynamic": true,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    },
+    "bound": {
+      "period": "52 mm / 4.0 s",
+      "name": "Bound · 앞·뒷발 교대",
+      "stroke": 52.12013344592473,
+      "contact": "screen",
+      "dynamic": true,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    },
+    "gallop": {
+      "period": "52 mm / 4.0 s",
+      "name": "Gallop · 앞뒤 순차 착지",
+      "stroke": 52.138586866707534,
+      "contact": "screen",
+      "dynamic": true,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true
+    }
+  },
+  "mobileUnderbody": {
+    "underbody": {
+      "caption": "평면 바닥 1.2 mm  ·  볼트 32개 모두 0.85 mm 안쪽  ·  G 대비 전신 출력물 +38.61 g",
+      "parts": 302,
+      "heads": 32,
+      "section": {
+        "cuts": "4",
+        "recess": "0.850000190734864",
+        "diameter": "7.72",
+        "faceZ": "-28"
+      }
+    },
+    "splice": {
+      "caption": "바닥판 안쪽 연결판 3.4 mm  ·  M3 직접 탭 8곳  ·  G 대비 +1.15 g",
+      "parts": 17
+    },
+    "motorMounts": {
+      "caption": "P01 벌림축 기둥 3.1 × 4.1 mm  ·  P02 모터 장착부 M3 직접 탭  ·  네 다리 G 대비 +17.36 g",
+      "parts": 160
+    }
+  },
+  "mobileAssembly": {
+    "steps": 31,
+    "parts": 914,
+    "taps": {
+      "frame": 44,
+      "leg": 46
+    },
+    "totalTaps": 228
+  }
+}

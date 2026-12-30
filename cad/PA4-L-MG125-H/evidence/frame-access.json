@@ -1,0 +1,670 @@
+{
+ "skin": {
+  "F02_Rear": {
+   "bays": 50,
+   "outside_z": -28.0,
+   "skin_mm": 1.2,
+   "sections": {
+    "-27.997": {
+     "solid_mm2": 18746.676366231943,
+     "counterbores": 16,
+     "perimeter_diff_mm2": 3.762484527108341e-07
+    },
+    "-27.4": {
+     "solid_mm2": 18746.27597326827,
+     "counterbores": 16,
+     "perimeter_diff_mm2": 3.76013228879441e-07
+    },
+    "-26.803": {
+     "solid_mm2": 18745.292497347447,
+     "counterbores": 16,
+     "perimeter_diff_mm2": 3.7624719313929857e-07
+    }
+   }
+  },
+  "F01_Front": {
+   "bays": 46,
+   "outside_z": -28.0,
+   "skin_mm": 1.2,
+   "sections": {
+    "-27.997": {
+     "solid_mm2": 18832.62003330392,
+     "counterbores": 16,
+     "perimeter_diff_mm2": 3.4108674830838495e-07
+    },
+    "-27.4": {
+     "solid_mm2": 18832.219640340238,
+     "counterbores": 16,
+     "perimeter_diff_mm2": 3.405589909744933e-07
+    },
+    "-26.803": {
+     "solid_mm2": 18831.236164419384,
+     "counterbores": 16,
+     "perimeter_diff_mm2": 3.410871829344885e-07
+    }
+   }
+  }
+ },
+ "bottom_hardware": {
+  "B_DockR1": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockR2": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockR3": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockR4": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockR5": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockR6": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockR7": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockR8": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_SpliceR1": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_SpliceR2": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_SpliceR3": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_SpliceR4": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_WingR1": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_WingR2": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_EndR1": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_EndR2": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockF1": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockF2": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockF3": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockF4": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockF5": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockF6": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockF7": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_DockF8": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_SpliceF1": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_SpliceF2": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_SpliceF3": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_SpliceF4": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_WingF1": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_WingF2": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_EndF1": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  },
+  "B_EndF2": {
+   "seat_z": -25.0,
+   "head_recess_mm": 0.85,
+   "travel_probe_diameter": 7.2,
+   "overlap_mm3": 0.0
+  }
+ },
+ "board_screws": {
+  "B_PCBPower1": {
+   "seat_z": 22.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  },
+  "B_PCBPower2": {
+   "seat_z": 22.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  },
+  "B_PCBPower3": {
+   "seat_z": 22.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  },
+  "B_PCBPower4": {
+   "seat_z": 22.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  },
+  "B_PCBHead1": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  },
+  "B_PCBHead2": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  },
+  "B_PCBHead3": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  },
+  "B_PCBHead4": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  },
+  "B_PCBMain1": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  },
+  "B_PCBMain2": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  },
+  "B_PCBMain3": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  },
+  "B_PCBMain4": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 5.9,
+   "interference": []
+  }
+ },
+ "board_entry": {
+  "Power": {
+   "component_ids": [
+    "PCB_Power",
+    "PCB_Fin1",
+    "PCB_Fin2",
+    "PCB_Fin3",
+    "PCB_Fin4",
+    "PCB_Fin5",
+    "PCB_Fin6",
+    "PCB_Fin21",
+    "PCB_Fin22",
+    "PCB_Fin23",
+    "PCB_Fin24",
+    "PCB_Fin25",
+    "PCB_Fin26",
+    "PCB_Bus"
+   ],
+   "travel_mm": 75,
+   "interference": []
+  },
+  "Head": {
+   "component_ids": [
+    "PCB_Head",
+    "PCB_Vision",
+    "PCB_FFC1",
+    "PCB_FFC3"
+   ],
+   "travel_mm": 75,
+   "interference": []
+  },
+  "Main": {
+   "component_ids": [
+    "PCB_Main",
+    "PCB_CPU",
+    "PCB_PWM",
+    "PCB_Port1",
+    "PCB_Port2",
+    "PCB_Port3",
+    "PCB_Port4",
+    "PCB_Port5",
+    "PCB_Port6",
+    "PCB_Port21",
+    "PCB_Port22",
+    "PCB_Port23",
+    "PCB_Port24",
+    "PCB_Port25",
+    "PCB_Port26",
+    "PCB_Loom"
+   ],
+   "travel_mm": 75,
+   "interference": []
+  }
+ },
+ "tap_gauges": {
+  "PCBPower1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656241,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "PCBPower2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976562464,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "PCBPower3": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976562336,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "PCBPower4": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656235,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "PCBMain1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976562314,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "PCBMain2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656231,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "CrownR1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656155,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "CrownR2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656183,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "CrownR3": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.303238449765615,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "CrownR4": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656147,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "WingR1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpineR1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "WingF1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpineF1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "EndR1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976562414,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "EndR2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976562403,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "PCBHead1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976562353,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "PCBHead2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976562353,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "PCBHead3": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976562425,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "PCBHead4": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976562425,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "PCBMain3": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656244,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "PCBMain4": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656246,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "CrownF1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656156,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "CrownF2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656173,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "CrownF3": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656142,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "CrownF4": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656142,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "WingR2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpineR2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "WingF2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpineF2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "EndF1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656248,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "EndF2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656251,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpliceR1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpliceR2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpliceR3": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpliceR4": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpliceF1": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpliceF2": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpliceF3": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "SpliceF4": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.0,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "HatchRR": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656178,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "HatchRL": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976561787,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "HatchFR": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976561704,
+   "shank_volume_blocked_mm3": 0.0
+  },
+  "HatchFL": {
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976561676,
+   "shank_volume_blocked_mm3": 0.0
+  }
+ },
+ "snapshot": "d94f28a801483a1ddcbe9cf1de3d113c25093e2e9d0e3ff0e92c3e32e6025bea",
+ "taps_sha256": "ccab87fe3084f865b392181bafa65fd9b9ec710eef744b929670df4a0d3bee80"
+}

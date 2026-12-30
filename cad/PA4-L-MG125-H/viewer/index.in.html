@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KANGAL · PA4-L · MG125-H · 소형 차체와 전신 보행</title>
+<style>@@STYLE@@
+@@FACE_STYLE@@
+@@SECTION_STYLE@@
+@@METRICS_STYLE@@
+@@GAITS_STYLE@@
+@@SUSPENSION_STYLE@@
+@@TAP_STYLE@@
+@@BUILD_STYLE@@
+@@FLOOR_STYLE@@</style></head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 42 41"><path fill-rule="evenodd" d="M4 2h30a5 5 0 0 1 0 10H18l9 10a5 5 0 0 1-1 8L9 39l-5-8 13-7L1 9a4 4 0 0 1 3-7zm4 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm14 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" d="M34 14v5l-5 5"/></svg><b>KANGAL</b><strong>PA4-L · MG125-H</strong></div>
+  <nav id="tabs" aria-label="표시 모드">
+    <button data-tab="whole">조립체</button>
+    <button data-tab="assembly">조립 순서</button>
+    <button data-tab="boards">배터리 · 기판</button>
+    <button data-tab="explode">분해도</button>
+    <button data-tab="motion">동작 시험</button>
+    <button data-tab="section">관절 단면</button>
+    <button data-tab="compare">시안 비교</button>
+  </nav>
+  <button id="catalog" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 5h1m4 0h11M4 12h1m4 0h11M4 19h1m4 0h11"/></svg>부품 목록</button>
+</header>
+<main>
+ <section id="workspace">
+  <div id="drawing" hidden>
+    <img id="closed" alt="조립 시안" src="data:image/png;base64,@@CLOSED@@">
+    <img id="opened" hidden alt="">
+    <span>A 시안 · B05-P</span>
+  </div>
+  <div id="viewport">
+    <canvas id="floor"></canvas><div id="mount"></div><canvas id="annotations"></canvas>
+    <div id="heading"><div id="eyebrow"></div><h1 id="title"></h1></div>
+    <output id="motionLoad" hidden></output>
+    <div id="gaitPane" hidden>
+      <div id="gaitChoices">
+        <div><b>보행 패턴</b><span id="periodLabel"></span><span id="strokeTag"></span></div>
+        <div id="gaitKeys" role="group" aria-label="전진 보행 패턴 선택"></div>
+      </div>
+      <div id="phaseCaption">
+        <b id="stanceCount"></b><span>막대는 접지 구간</span><span id="strokeSmall"></span>
+      </div>
+      <div id="phaseChart">
+        <div id="phaseRows"></div>
+        <input type="range" id="phaseSeek" value="0" min="0" step="1" aria-label="접지 구간에서 자세 선택">
+      </div>
+    </div>
+    <div id="camera">
+      <select id="face" aria-label="로봇 표정"></select>
+      <select id="angle" aria-label="보는 방향"><option value="hero">앞 사선</option><option value="detail">어깨 확대</option><option value="leg">다리 확대</option><option value="rear">뒤 사선</option><option value="board">상부 사선</option><option value="top">윗면</option><option value="left">왼쪽</option><option value="right">오른쪽</option><option value="face">표정 확대</option><option value="front">정면</option><option value="back">후면</option><option value="base">바닥면</option>
+        <option value="underbody">하부 보강</option>
+        <option value="bottom">바닥 볼트 확대</option>
+        <option value="bridge">상부 덮개 확대</option>
+        <option value="joints">앞다리 관절 확대</option>
+        <option value="ankle">발목 확대</option>
+        <option value="orbit" disabled>자유 회전</option></select>
+      <button id="fit" title="화면에 맞춤" aria-label="화면에 맞춤"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></svg></button>
+    </div>
+    <div id="zoom"><button aria-label="확대" id="plus">＋</button><button aria-label="축소" id="minus">−</button></div>
+    <div id="tip" hidden></div>
+    <div id="choice" hidden>
+      <div><b id="part-name"></b><span id="part-code"></span></div><button id="closer">확대</button><button id="one">단독</button><button id="clear" aria-label="선택 해제">×</button>
+    </div>
+    <div id="footnote"><span id="count"></span><span id="guide">드래그로 회전　·　휠로 확대　·　오른쪽 버튼으로 이동</span></div>
+    <div id="tapSpec" hidden></div>
+    <div id="loading">조립 모델 준비 중…</div>
+  </div>
+ </section>
+ <section id="cut-view" hidden aria-label="오른쪽 앞다리 관절 단면">
+  <script id="cut-cameras" type="application/json">@@SECTION_CAMERAS@@</script>
+  <div id="cut-locator">
+   <div id="cut-locator-title"><div><span>LOCATION　/　FR</span><h2>전신 부감도</h2></div><b id="cut-map-name"></b></div>
+   <div id="cut-overview-wrap"><canvas id="cut-map" role="img" aria-label="오른쪽 앞다리의 절단 위치를 표시한 전신 부감도"></canvas></div>
+   <div id="cut-detail-title"><b>오른쪽 앞다리</b><span>기호를 눌러 관절 선택</span></div>
+   <div id="cut-detail-wrap">
+    <canvas id="cut-detail" role="img" aria-label="관절 중심과 현재 절단면의 위치 및 방향"></canvas>
+    <div id="cut-targets" role="group" aria-label="오른쪽 앞다리 관절 선택"></div>
+   </div>
+   <div id="cut-map-key"><span>관절 중심</span><span>절단면</span><output id="cut-map-pose"></output></div>
+  </div>
+  <div id="cut-stage">
+   <canvas id="cut-canvas" tabindex="0" aria-label="절단면. 드래그하여 이동, 휠로 확대, 방향키로 절단 위치와 각도 변경"></canvas>
+   <div id="cut-caption"><span>SECTION　/　FR</span><h1 id="cut-title"></h1></div>
+   <div id="cut-zoom"><button aria-label="단면 확대" id="cut-plus">＋</button><button aria-label="단면 축소" id="cut-minus">−</button><button id="cut-fit">맞춤</button></div>
+   <div id="cut-picked" hidden></div>
+   <div id="cut-readout"></div>
+  </div>
+  <div id="cut-panel">
+   <div id="cut-form">
+    <label for="cut-joint">오른쪽 앞다리 · 중립 자세</label>
+    <select id="cut-joint"></select>
+    <select id="cut-plane" aria-label="절단 방향"><option value="axial">종단면 · 축을 따라</option><option value="transverse">횡단면 · 축에 수직</option></select>
+   </div>
+   <p id="cut-info"></p>
+   <div id="cut-head">절단된 부품 <output id="cut-count"></output></div>
+   <div id="cut-list"></div>
+   <small id="cut-note">직접 탭부는 나사산 여유를 포함해 M3 Ø3.04, M2 Ø2.06 mm로 표시합니다. 출력 밑구멍은 Ø2.50, Ø1.60 mm입니다.</small>
+  </div>
+ </section>
+<aside id="assemblyPanel" aria-label="조립 순서" hidden>
+  <div id="assemblyHead"><div><b id="assemblyIndex"></b><span id="assemblyFraction"></span></div><progress id="assemblyProgress" aria-label="조립 단계"></progress></div>
+  <nav id="assemblyList" aria-label="조립 단계 선택"></nav>
+  <article id="assemblyDetail" aria-live="polite" tabindex="0">
+    <h2 id="assemblyTitle"></h2>
+    <p id="assemblyText"></p>
+    <p id="assemblyHardware"></p>
+    <p id="assemblyNote"></p>
+    <div id="assemblyLinks"><button id="stepTaps">탭 위치</button><a href="Taps.html" target="_blank" rel="noopener">탭 가공표 ↗</a></div>
+  </article>
+ </aside>
+<aside id="springPanel" hidden aria-label="관절 보조 스프링">
+  <div id="springHead"><div><small id="springSku"></small><h2 id="springTitle">인장 스프링</h2></div><button id="springCompare">감속비</button></div>
+  <div id="springStatus"></div>
+  <div id="springSpec"></div>
+  <div id="springNotes"></div>
+  <div id="springKey"></div>
+  <button id="springSection">중립 단면 열기 ↗</button>
+ </aside>
+@@METRICS_VIEW@@
+ <aside id="parts" hidden>
+   <div class="row"><h2>부품 목록</h2><button id="close" aria-label="닫기">×</button></div>
+   <input id="query" type="search" placeholder="부품명 또는 번호로 찾기" aria-label="부품 검색">
+   <div class="row"><select id="region" aria-label="위치"></select><select id="category" aria-label="종류"></select></div>
+   <div class="row"><span id="result"></span><button id="only-matches">검색 결과만</button></div>
+   <div id="list"></div>
+ </aside>
+</main>
+<dialog id="floorDialog" aria-labelledby="floorTitle">
+ <div class="floorTop"><div><small>FR　/　B_DockF1　·　M3 × 12</small><h2 id="floorTitle">오른쪽 앞 어깨 체결부 단면</h2></div><button id="floorClose" aria-label="바닥 단면 닫기">×</button></div>
+ <div class="floorKey"><span>F01 앞바닥</span><span>P01 받침</span><span>볼트</span><span>와셔</span></div>
+ <canvas id="floorGraph" aria-label="차체 바닥과 어깨 볼트의 CAD 단면. 볼트 머리는 바닥보다 0.85 mm 안에 있습니다."></canvas>
+ <p id="floorSummary"></p>
+</dialog>
+<footer><div id="tools"></div><button id="reset" title="현재 보기 초기화"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 8M4 4v6h6"/></svg>초기화</button></footer>
+<script>/*! @@LICENSE@@ */
+@@THREE@@</script>
+<script>
+"use strict";
+(async()=>{
+const DATA=@@DATA@@;
+let binary='@@BIN@@';
+
+@@RENDER@@
+@@SOFT@@
+@@FACE@@
+@@UI@@
+@@BELLY@@
+@@TAP@@
+@@ASSEMBLY@@
+@@MOTION@@
+@@GAITS@@
+@@INSPECT@@
+
+const loads=DATA.loadData;
+@@MANUAL@@
+@@METRICS@@
+@@SECTION@@
+@@FLOOR_CUT@@
+@@INPUT@@
+})().catch(e=>{console.error(e);document.getElementById('loading').textContent='모델을 열지 못했습니다. 최신 Edge나 Chrome에서 다시 여세요.'});
+</script></body></html>

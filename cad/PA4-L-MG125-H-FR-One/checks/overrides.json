@@ -1,0 +1,230 @@
+{
+  "G_HPinion": {
+    "wall_loops": "4",
+    "top_shell_layers": "4",
+    "bottom_shell_layers": "4",
+    "top_shell_thickness": "0.8",
+    "bottom_shell_thickness": "0.8",
+    "sparse_infill_density": "25%",
+    "outer_wall_speed": "36",
+    "inner_wall_speed": "60",
+    "outer_wall_acceleration": "1000"
+  },
+  "G_HSector": {
+    "wall_loops": "4",
+    "top_shell_layers": "4",
+    "bottom_shell_layers": "4",
+    "top_shell_thickness": "0.8",
+    "bottom_shell_thickness": "0.8",
+    "sparse_infill_density": "25%",
+    "outer_wall_speed": "36",
+    "inner_wall_speed": "60",
+    "outer_wall_acceleration": "1000"
+  },
+  "G_KPinion": {
+    "wall_loops": "4",
+    "top_shell_layers": "4",
+    "bottom_shell_layers": "4",
+    "top_shell_thickness": "0.8",
+    "bottom_shell_thickness": "0.8",
+    "sparse_infill_density": "25%",
+    "outer_wall_speed": "36",
+    "inner_wall_speed": "60",
+    "outer_wall_acceleration": "1000"
+  },
+  "G_KSector": {
+    "wall_loops": "4",
+    "top_shell_layers": "4",
+    "bottom_shell_layers": "4",
+    "top_shell_thickness": "0.8",
+    "bottom_shell_thickness": "0.8",
+    "sparse_infill_density": "25%",
+    "outer_wall_speed": "36",
+    "inner_wall_speed": "60",
+    "outer_wall_acceleration": "1000"
+  },
+  "G_RPinion": {
+    "wall_loops": "4",
+    "top_shell_layers": "4",
+    "bottom_shell_layers": "4",
+    "top_shell_thickness": "0.8",
+    "bottom_shell_thickness": "0.8",
+    "sparse_infill_density": "25%",
+    "outer_wall_speed": "36",
+    "inner_wall_speed": "60",
+    "outer_wall_acceleration": "1000"
+  },
+  "G_RSector": {
+    "wall_loops": "4",
+    "top_shell_layers": "4",
+    "bottom_shell_layers": "4",
+    "top_shell_thickness": "0.8",
+    "bottom_shell_thickness": "0.8",
+    "sparse_infill_density": "25%",
+    "outer_wall_speed": "36",
+    "inner_wall_speed": "60",
+    "outer_wall_acceleration": "1000"
+  },
+  "P01_Dock": {
+    "wall_loops": "4",
+    "top_shell_layers": "4",
+    "bottom_shell_layers": "4",
+    "top_shell_thickness": "0.8",
+    "bottom_shell_thickness": "0.8",
+    "sparse_infill_density": "15%",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "brim_object_gap": "0.15"
+  },
+  "P02_Cradle": {
+    "wall_loops": "4",
+    "top_shell_layers": "4",
+    "bottom_shell_layers": "4",
+    "top_shell_thickness": "0.8",
+    "bottom_shell_thickness": "0.8",
+    "sparse_infill_density": "15%",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "brim_object_gap": "0.15"
+  },
+  "P03_Flank": {
+    "wall_loops": "4",
+    "top_shell_layers": "4",
+    "bottom_shell_layers": "4",
+    "top_shell_thickness": "0.8",
+    "bottom_shell_thickness": "0.8",
+    "sparse_infill_density": "15%",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "brim_object_gap": "0.15"
+  },
+  "P04_Idler": {
+    "wall_loops": "3",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "10%"
+  },
+  "P05_Thigh": {
+    "wall_loops": "3",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "10%"
+  },
+  "P06_Shin": {
+    "wall_loops": "3",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "10%"
+  },
+  "P07_Rocker": {
+    "wall_loops": "5",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "5",
+    "top_shell_thickness": "1.0",
+    "bottom_shell_thickness": "1.0",
+    "sparse_infill_density": "30%",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "brim_object_gap": "0.15"
+  },
+  "P08_Link109": {
+    "wall_loops": "5",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "5",
+    "top_shell_thickness": "1.0",
+    "bottom_shell_thickness": "1.0",
+    "sparse_infill_density": "30%",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "brim_object_gap": "0.15"
+  },
+  "P09_ThighInlay": {
+    "wall_loops": "2",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "6%"
+  },
+  "P11_Bridge": {
+    "wall_loops": "2",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "6%"
+  },
+  "P12_Bezel": {
+    "wall_loops": "2",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "6%"
+  },
+  "P13_Inlay": {
+    "wall_loops": "2",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "6%"
+  },
+  "P14_Hub": {
+    "wall_loops": "3",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "10%"
+  },
+  "P15_Crank": {
+    "wall_loops": "3",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "10%"
+  },
+  "P16_Coupler": {
+    "wall_loops": "5",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "5",
+    "top_shell_thickness": "1.0",
+    "bottom_shell_thickness": "1.0",
+    "sparse_infill_density": "30%",
+    "brim_type": "outer_only",
+    "brim_width": "3",
+    "brim_object_gap": "0.15"
+  },
+  "P17_Cowl": {
+    "wall_loops": "2",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "6%"
+  },
+  "P20_HCover": {
+    "wall_loops": "2",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "6%"
+  },
+  "P21_KCover": {
+    "wall_loops": "2",
+    "top_shell_layers": "3",
+    "bottom_shell_layers": "3",
+    "top_shell_thickness": "0.6",
+    "bottom_shell_thickness": "0.6",
+    "sparse_infill_density": "6%"
+  }
+}

@@ -1,0 +1,217 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PA4-L | 하부 보강과 모터 배치</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4f6;color:#1c2938;font:15px/1.65 'Malgun Gothic',sans-serif;word-break:keep-all}main{max-width:1120px;margin:auto;padding:24px}
+header,nav,.row,.title,.legend{display:flex;align-items:center;justify-content:space-between;gap:12px}header{margin-bottom:20px}small{font-weight:bold;letter-spacing:1px;color:#a62536}h1{margin:0;font-size:clamp(25px,3vw,33px)}h2{margin:0;font-size:18px}p{margin:10px 0 0;color:#486075}.row{align-items:stretch;gap:16px}section{border-radius:15px;padding:20px;background:white;border:1px solid #d6dfe8;flex:1;min-width:0;margin-bottom:16px}nav{background:#dde4e9;border-radius:10px;gap:3px;padding:4px}button{flex:auto;border:0;font-size:14px;border-radius:7px;background:none;padding:10px 15px;color:#445665;font-weight:bold;cursor:pointer}button[aria-pressed=true]{background:#25394c;color:white}.tag{font-size:13px;border-radius:6px;background:#e1f3ef;color:#006357;font-weight:bold;padding:4px 9px}strong{font-size:21px}a{color:#076c64}svg{display:block;width:100%}#top{max-height:420px}#side{max-height:258px}.diagram{overflow:auto}svg text{font-family:inherit}th,td{text-align:right;padding:9px 4px;font-size:14px;border-bottom:1px solid #dce4eb;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{color:#597081}td.hot,th.hot{font-weight:bold;color:#016f63;background:#edf7f5}table{width:100%;border-collapse:collapse;margin-top:15px}footer,.legend{font-size:13px;color:#44596a}.legend{flex-wrap:wrap}.legend b{margin-right:8px}#lead{border-top:1px solid #dce4eb;padding-top:12px}
+@media(max-width:810px){header,.row{display:block}main{padding:12px}nav{margin-top:12px}section{padding:12px}body{font-size:14px}.title{flex-wrap:wrap}strong{font-size:17px}#top text{font-size:12px}th,td{font-size:12px}button{font-size:13px;padding:10px 4px}}
+.cut{display:grid;grid-template-columns:1fr 1.9fr;gap:36px;align-items:center;padding:12px}.cut input{width:100%;accent-color:#08796b}.cut b{font-size:20px;color:#08796b}select{padding:.5em 1em;border-radius:7px;color:#1c2938;border:1px solid #bdc9d4;font:inherit;background:#f6f9fa}#outline{max-height:310px}@media(max-width:650px){.cut{display:block;padding:6px 0}.cut b{font-size:16px}#outline{max-height:200px}#profile text{font-size:17px}}#travelBox[hidden]{display:none}#travelBox .axis{display:grid;grid-template-columns:110px 1fr 92px;align-items:center;gap:12px;margin:18px 0 4px}#travelBox input{width:100%;accent-color:#007966}#travelBox output{text-align:right;font-size:18px;font-weight:bold;color:#007966}#stops td,#stops th{text-align:left}#stops th:nth-child(1){width:18%}#stops small{letter-spacing:0;color:#536477;font-weight:400}#stops .track{height:6px;background:#e2eaf0;margin-top:6px;border-radius:5px;overflow:hidden}#stops i{display:block;height:100%;background:#007966}.warn{color:#af2738}#stops .warn i{background:#af2738}#travelBox .fine{font-size:13px;color:#516679}@media(max-width:620px){#stops td,#stops th{padding:8px 3px;font-size:12px}#stops th:nth-child(1){width:16%}#stops th:nth-child(2){width:32%}#stops td:nth-child(2){white-space:normal;overflow-wrap:anywhere}#travelBox input{min-width:0}#travelBox .axis{grid-template-columns:83px 1fr 72px;gap:7px}#travelBox output{font-size:15px}}
+.geargrid{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center}.geargrid input[type=range]{width:100%;accent-color:#08796b;margin:9px 0 18px}#resetG{margin-top:14px;padding:8px 12px;background:#e6ecf1}#gearArt{max-height:382px}@media(max-width:670px){.geargrid{display:block}.geargrid .legend{margin-bottom:17px}}#alignment .title{flex-wrap:wrap}#alignment .datum{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}#alignment #side{max-height:312px;min-width:0}#alignTable .hot{background:#e7f5f3}#alignment .previous{background:#f8eaec;color:#ae2635}#alignTable th,#alignTable td{font-size:14px;padding:7px 3px}#alignment .tag{font-size:16px}#alignment .legend{margin-top:14px}#alignment p{font-size:14px}#reducer h2{font-size:17px}#reducer .fine{font-size:13px}@media(max-width:800px){#alignment .datum{display:block}#alignment .tag{font-size:14px}#alignTable td,#alignTable th{font-size:12.5px}#alignTable{margin-top:3px}#alignment p{font-size:13px}#alignment #side{max-height:254px}nav button{font-size:12px;padding:10px 2px}}@media(max-width:410px){#tbl th,#tbl td{font-size:11.4px;padding:8px 2px}}
+#reinforce{padding:18px 20px}
+#reinforce .comparison{display:grid;grid-template-columns:1.03fr 1fr;gap:28px;align-items:center;margin-top:10px}
+#reinforce a{font-weight:bold;font-size:14px}
+#reinforce .topline{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;justify-content:space-between}
+#reinforce .mass{font-size:24px;font-weight:bold;color:#08796b}
+#reinforce .weight{display:flex;height:10px;margin:6px 0 10px;border-radius:6px;overflow:hidden;background:#e3e9ed}
+#frameBar{background:#08796b}
+#mountBar{background:#33475a;border-left:2px solid #fff}
+#reinforce .split{display:flex;justify-content:space-between;gap:5px;font-size:13.5px;flex-wrap:wrap}
+#reinforce b::before{display:inline-block;content:'';height:9px;width:9px;margin-right:5px;background:#08796b;border-radius:2px}
+#reinforce b+b::before{background:#33475a}
+#reinforce p{font-size:14px}
+#reinforce button{flex:none;color:#0b6258;background:#e7f5f3;padding:6px 10px}
+#reinforce .legend{gap:6px}
+#sectionLabel{font-weight:600;color:#46586f}
+@media(max-width:840px){#reinforce .comparison{grid-template-columns:1fr;gap:14px}#floorView{max-height:160px}
+#reinforce{padding:12px}#reinforce .mass{font-size:21px}#reinforce .split,#reinforce p,#reinforce a,#budget{font-size:13px}}
+@media(max-width:520px){nav button{font-size:11px}#tbl{table-layout:fixed}#tbl td,#tbl th{font-size:11.4px;padding:8px 1px}#tbl td:first-child,#tbl th:first-child{width:24%}}
+@media(max-width:370px){#tbl td,#tbl th{font-size:10.3px}nav button{font-size:10.4px}}
+</style>
+<main><header><div><small>PA4-L　/　MG996R × 12</small><h1>하부 보강과 모터 배치</h1></div><nav><button>MG125-C</button><button>MG125-D</button><button>MG125-E</button><button>MG125-F</button><button>MG125-G</button></nav></header>
+<section id="reinforce">
+ <div class="title"><h2>F → G　하부 보강</h2><a href="Robot.html#underbody">하부 보강 3D ↗</a></div>
+ <div class="comparison">
+  <div><svg role="img" aria-label="앞과 뒤 바닥판의 수평 단면" viewBox="-201 -64 402 128" id="floorView"></svg>
+  <div class="legend"><span id="sectionLabel"></span><button type="button" id="toggleFloor"></button></div></div>
+  <div><div class="topline"><strong class="mass" id="increment"></strong><span id="budget"></span></div>
+  <div class="weight" aria-hidden="true"><span id="frameBar"></span><span id="mountBar"></span></div>
+  <div class="split"><b id="frameMass"></b><b id="mountMass"></b></div>
+  <p>G안은 바닥 개구부 72곳을 1.2 mm 두께로 막고 중앙 연결판을 3.4 mm로 키웠습니다. 네 다리의 모터 받침을 보강하고 체결 구멍은 유지했습니다.</p>
+  <p class="legend" id="kept"></p>
+  </div>
+ </div>
+</section>
+<section id="alignment"><div class="title"><h2 id="revisionTitle">오른쪽 앞 어깨</h2><span class="tag" id="heightDiff"></span></div>
+<div class="datum"><div><svg id="side" viewBox="-67 -57 134 92" role="img" aria-label="케이스와 모터 장착 귀, 피니언 높이 및 출력축 위치"></svg></div><div>
+<div class="title"><small>중립 측면　 /　 mm</small><span id="gap" class="tag"></span></div>
+<table id="alignTable"></table><p id="note"></p></div></div>
+<div class="legend"><span>점선은 피니언 중심, 실선은 상부 장착 귀의 높이입니다. 관절 출력축을 Z 0으로 표시했습니다.</span><a href="Robot.html#servos">서보 배치 3D ↗</a></div>
+</section>
+<section id="reducer"><div class="title"><h2 id="driveTitle">감속기 단면</h2><a href="Robot.html#reducers">3D로 열기 ↗</a></div>
+<div class="geargrid"><div><svg role="img" aria-label="중립 기준 오른쪽 어깨의 감속기 단면" id="gearArt" viewBox="-82 -57 162 119"></svg><div class="legend"><b style="color:#b32538">H 허벅지</b><b style="color:#08796b">K 무릎</b><label><input id="gearHide" type="checkbox"> 기어 숨기기</label></div></div>
+<div><div class="title"><label for="hq">H 출력각</label><strong id="hread"></strong></div><input type="range" min="-7" max="32" step=".1" value="0" id="hq">
+<div class="title"><label for="kq">K 출력각</label><strong id="kread"></strong></div><input type="range" min="-24" max="39.2" step=".1" value="0" id="kq">
+<p id="turnText"></p><p>위의 설계 버튼을 바꾸면 같은 각도에서 비교할 수 있습니다. 기어를 숨기면 케이스 사이의 축 받침이 보입니다.</p>
+<button id="resetG" type="button">중립 복귀</button></div></div>
+<p style="font-size:13px">오른쪽 앞다리 CAD의 기어 치폭 안쪽 단면을 표시합니다. 케이스와 중앙 받침은 다른 깊이의 투영입니다. 각 축의 맞물림을 확인하는 화면이며 두 슬라이더의 모든 조합은 전신 동작 검증에 포함되지 않습니다.</p></section><section><div class="title"><h2>상단 배치도</h2><strong id="extent"></strong></div>
+<div class="diagram"><svg viewBox="-262 -190 540 380" id="top"></svg></div>
+<div class="legend"><span><b style="color:#b92b3a">R 벌림</b> <b>H 허벅지</b> <b style="color:#007966">K 무릎</b>　앞쪽 →</span><span class="tag" id="spacing"></span></div><p id="lead"></p></section>
+<section><h2>설계별 비교</h2><div class="diagram"><table id="tbl"></table></div><p>길이는 mm, 질량은 kg, 토크는 N·m다. D~G안 질량은 CAD 체적을 바탕으로 추산했다. G안 보강재는 PLA 밀도 1.24 g/cm³를 적용했다. 편중 요구량은 18개 지면 동작에서 모서리와 가능한 수직 반력 분배를 동시에 고려했다.</p></section>
+<section><div class="title"><h2>D안부터 유지한 다리 보강</h2><a href="Robot.html#links">실제 링크 보기 ↗</a></div>
+<div class="diagram"><svg id="profile" viewBox="0 0 580 130">
+<g stroke-linejoin="round" stroke-width="2"><path d="M64,31h58v48h-16V47H80v32H64Z" fill="#b9c9d6" stroke="#33475a"/>
+<rect x="336" y="25" width="80" height="60" fill="#08796b" stroke="#075144"/></g>
+<g font-size="14" font-weight="bold" fill="#25394c"><text x="139" y="49">C · 5.8 × 4.8</text><text x="139" y="74">19.52 mm²</text>
+<text x="432" y="49">D~G · 8 × 6</text><text x="432" y="74">48.00 mm²</text></g>
+<text x="290" y="118" text-anchor="middle" font-size="14" fill="#486075">P08 중앙 단면  /  동일 축척  ·  단위 mm</text></svg></div>
+<p>P08은 길이 방향의 홈을 없애고 양쪽 베어링 둘레를 키웠다. P07은 축 받침과 대각 보강대를 키웠고 허벅지와 종아리는 몸통 폭을 늘리지 않도록 옆모습을 넓혔다. 단면적은 CAD 기준이며 실제 강도는 적층 방향과 재료, 체결 상태에 따라 달라진다.</p></section>
+<section id="limbs"><div class="title"><h2>허벅지와 종아리의 실제 단면</h2><select aria-label="다리 부품" id="part"><option>P05 허벅지</option><option>P06 종아리</option></select></div>
+<div class="cut"><div><svg viewBox="-91 -25 174 200" id="outline"></svg></div>
+<div><label class="title">측정 위치 <strong id="percent"></strong></label><input id="station" type="range" min="35" max="65" step="5" value="45" aria-label="관절에서 측정한 위치 (%)">
+<svg id="sliceView" viewBox="0 0 400 175"></svg><div class="legend"><span>35% ~ 65% 구간의 평균 단면적</span><b id="gain"></b></div></div></div>
+<p>빨간 선이 단면 위치다. 허벅지는 고관절에서 무릎까지, 종아리는 무릎에서 발 중심까지를 100%로 놓았다. 슬라이더를 옮기면 같은 위치를 비교할 수 있다. 같은 축척에서 푸른색은 C안, 녹색은 G안이다. 색을 넣은 장식은 제외했다.</p>
+<p>가로 리브가 옮겨져 일부 위치의 단면은 작아졌다. 구간의 각 121개 단면에서 측정한 약축 단면2차모멘트의 최솟값은 허벅지 51.4 → 90.0 mm⁴, 종아리 17.7 → 39.7 mm⁴다. 단면2차모멘트가 클수록 같은 재료에서 휨에 유리하다.</p>
+</section>
+<section id="travelBox"><small>MG125-G　 /　 2,038개 자세</small><h2>모듈을 안쪽으로 더 옮기면 어디가 닿을까?</h2>
+<p>앞뒤 또는 좌우 한 방향씩, 한 모듈을 차체 중심 쪽으로 이동한 경우다. 좌우 중 먼저 닿는 쪽을 표시했다. 슬라이더로 각 방향의 추가 이동량을 바꿔 볼 수 있다.</p>
+<div class="axis"><label for="delta">추가 이동량</label><input id="delta" aria-label="모듈당 추가 이동량 mm" type="range" min="0" max="16" step="0.05" value="0"><output id="moved" for="delta"></output></div>
+<table id="stops"></table>
+<p id="inside"></p><p class="fine">막대는 처음 닿을 때까지 남은 이동량의 비율이다. 장착 구멍과 차체 외판은 다시 설계한다고 가정했다. 기판과 고정물, 배터리, 중앙 받침을 고정하고 비교했다. 두 방향을 동시에 이동한 결과나 배선·출력 공차를 고려한 허용 이동량은 아니다.</p></section>
+<footer>SolidCraft 중립 좌표로 그린 부품 외곽 비교도다. 외곽선은 최대 치수를 표시하며 부품 모서리와 곡률을 단순화했다. 기판과 배터리는 높이가 달라 위에서 겹쳐 보인다.　<a href="Robot.html#servos">조립체와 동작 시험</a> · <a href="ASSEMBLY.md">조립 안내</a></footer></main>
+<script>
+const data=CAD_DATA;
+const el=id=>document.getElementById(id),btn=[...document.querySelectorAll('nav button')],red='#be3040',gray='#a6bac9',blue='#33475a',green='#08796b',white='#fff';
+const r=(x,y,w,h,c,u=2,b='none',p='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+u+'" fill="'+c+'" stroke="'+b+'" stroke-width=".8" '+p+'/>';
+const dot=(x,y,a,c,b='none')=>'<circle cx="'+x+'" cy="'+y+'" r="'+a+'" fill="'+c+'" stroke="'+b+'" stroke-width=".75"/>';
+const l=(x,y,X,Y,c=gray,d='')=>'<path d="M'+x+' '+y+'L'+X+' '+Y+'" stroke="'+c+'" stroke-dasharray="'+d+'" stroke-width=".85" fill="none"/>';
+const label=(x,y,s,c=blue,f=8)=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+f+'" text-anchor="middle" font-weight="bold">'+s+'</text>';
+function dim(x,y,X,t,f=8){return l(x,y,X,y)+l(x,y-2,x,y+2)+l(X,y-2,X,y+2)+label((x+X)*.5,y-3,t,blue,f)}
+let curr=data.length-1;
+function gears(){
+ const d=data[curr],m=d.centers,g=d.gears;
+ const h=Number(el('hq').value),k=Number(el('kq').value),ang=[h,k],sg=d.gear_sign*3.6,cmd=[h*sg,-2.4*k];
+ el('driveTitle').textContent=['C · 외접 감속기','D · 외접 감속기','E · 허벅지 내접 감속기','F · 피니언 정렬과 내접 감속기','G · 피니언 정렬과 내접 감속기'][curr];
+ el('hread').textContent=h.toFixed(1)+'°';el('kread').textContent=k.toFixed(1)+'°';
+ el('turnText').textContent='피니언 회전각은 H '+cmd[0].toFixed(1)+'°, K '+cmd[1].toFixed(1)+'°입니다. '+(d.gear_sign>0?'허벅지 모터와 내접 기어는 같은 방향으로 회전합니다.':'두 모터는 각각 출력축과 반대로 회전합니다.');
+ let z='';
+ for(let [id,t,x,y,w,a]of d.side)z+=r(x,y,w,a,t=='Servo'?'#dfe7ed':'#edf0f3',1,'#b2bfce');
+ z+=dot(0,0,6.55,blue)+dot(0,0,1.71,white)+dot(43,0,6.55,blue)+dot(43,0,1.71,white);
+ for(let i=0;i<2;i++){
+ const [x,y]=m[i],v=i?'K':'H',col=i?green:red;
+ if(!el('gearHide').checked){
+ const path=(p,c,a,u,v)=>'<path d="'+p+'" transform="rotate('+a+' '+u+' '+v+')" fill="'+c+'" fill-rule="evenodd" stroke="'+c+'" stroke-width=".05"/>';
+ z+=path(g[v+'Sector'],col,ang[i],i*43,0)+path(g[v+'Pinion'],blue,cmd[i],x,-y);
+ z+=dot(43*i,0,2.7,white)+label(43*i,1.16,v,blue,3.5);
+ } else {z+=dot(x,-y,5,col)+label(x,-y+1.4,v,white,4)}
+ z+=dot(x,-y,1.6,white,'#8297a6').replace('r="1.6"','r="'+(el('gearHide').checked?0:1.6)+'"');
+ }
+ if(el('gearHide').checked)z+=dim(d.side[2][2]+d.side[2][4],-47,d.side[5][2],d.case_gap.toFixed(2)+' mm',4.6);
+ el('gearArt').innerHTML=z;
+}
+for(const id of ['hq','kq','gearHide'])el(id).oninput=gears;
+el('resetG').onclick=()=>{el('hq').value=el('kq').value=0;el('gearHide').checked=false;gears()};
+function floorView(i){
+ const latest=data.length-1,a=data[latest].reinforcement,f=a.floor;
+ el('reinforce').hidden=i<latest-1;
+ if(i<latest-1)return;
+ const g=i===latest,fmt=n=>n.toFixed(2)+' g';
+ const shape=(path,col)=>'<path d="'+path+'" fill-rule="evenodd" fill="'+col+'"/>';
+ el('floorView').innerHTML=g?shape(f.updated,'#33475a')+shape(f.added,'#41bca6'):shape(f.original,'#33475a');
+ el('sectionLabel').textContent=(g?'G · 민트색은 추가 단면':'F · 기존 바닥 트러스')+'　Z '+f.z.toFixed(2)+' mm';
+ el('toggleFloor').textContent=g?'F안 보기':'G안 보기';
+ el('toggleFloor').onclick=()=>render(g?latest-1:latest);
+ el('increment').textContent='추정 증가량 +'+fmt(a.added_g);
+ el('budget').textContent='한도 '+a.limit_g+' g · 잔여 '+fmt(a.limit_g-a.added_g);
+ el('frameBar').style.width=100*a.frame_g/a.limit_g+'%';
+ el('mountBar').style.width=100*a.mounts_g/a.limit_g+'%';
+ el('frameMass').textContent='바닥·연결부 '+fmt(a.frame_g);
+ el('mountMass').textContent='모터 받침 '+fmt(a.mounts_g);
+ el('kept').textContent='F·G 공통　전진 '+a.stride.toFixed(0)+' mm / '+a.period.toFixed(1)+'초　·　'+(a.stride/a.period).toFixed(1)+' mm/s';
+}
+function render(i){curr=i;gears();floorView(i);
+ const a=data[i],b=a.box,m=a.centers;
+ btn.forEach((n,j)=>n.setAttribute('aria-pressed',i===j));el('extent').textContent=a.dimensions.map(x=>x.toFixed(1)).join(' × ')+' mm';
+ el('gap').textContent='케이스 사이 '+a.case_gap.toFixed(2)+' mm';el('spacing').textContent='앞뒤 축간 거리 '+2*a.axisX+' mm';
+ let z=r(b[0],-b[4],b[3]-b[0],b[4]-b[1],'none',18,gray,'stroke-dasharray="4 3"');
+ z+=l(b[0],0,b[3],0,gray,'4 3');
+ let sq=(v,col,rad,ln,op=1)=>r(v[0],-v[4],v[3]-v[0],v[4]-v[1],col,rad,ln,'opacity="'+op+'"');
+ for(const [n,u] of Object.entries(a.top)){
+ if(n.includes('Cowl')||n.startsWith('F0')||n.includes('Sole'))z+=sq(u,'#e5ebf0',5,gray);
+ }
+ for(const [n,u] of Object.entries(a.top)){
+ let mid=(u[0]+u[3])/2,midY=-(u[1]+u[4])/2;
+ if(n.includes('_Servo')){let t=n[3];z+=sq(u,t=='H'?blue:t=='R'?red:green,2)+label(mid,midY+3,t,white,8)}
+ if(n.startsWith('PCB_')||n.startsWith('BAT_')){let t=n.startsWith('BAT_');z+=sq(u,t?'#fae3ac':'#b3e2d9',3,t?'#a57f39':green,.94)+label(mid,midY+(n=='PCB_Main'?-26:3),({BAT_Pack:'배터리',PCB_Head:'헤드',PCB_Main:'제어',PCB_Power:'전원'})[n],blue,8)}
+ }
+ z+=dim(-a.axisX,-169,a.axisX,2*a.axisX+' mm')+dim(b[0],180,b[3],a.dimensions[0].toFixed(1)+' mm');
+ el('top').innerHTML=z;
+ let s=r(-66,-56,132,90,'#f6f9fa',4,'#d8e2e8');
+ const H=a.side[2],K=a.side[5],aligned=a.deltaZ<.00005,clr=aligned?green:red;
+ s+=l(-61,0,61,0,'#92abba','2 2')+label(-58,-2,'Z 0',blue,3.7);
+ for(let [id,t,x,y,w,h]of a.side)s+=r(x,y,w,h,t==='Servo'?(id==='H'?blue:green):(id==='H'?'#acc0ce':'#a2cdc4'),1);
+ for(let j=0;j<2;j++){
+   let [x,y]=m[j],u=a.side[j*3+2],edge=j?59:-59;
+   s+=l(j*43,0,x,-y,'#a6bbca','1.25 1.5');
+   if(j===0&&aligned){
+     s+=l(-59,-y,59,-y,clr,'1.8 1.35');
+     s+=l(H[2]-2,-a.flangeZ[0],K[2]+K[4]+2,-a.flangeZ[1],clr);
+   }else if(!aligned){
+     s+=l(edge,-y,x,-y,clr,'1.8 1.35')+l(u[2]-2,-a.flangeZ[j],u[2]+u[4]+2,-a.flangeZ[j],clr)
+   }
+   s+=l(j?u[2]+u[4]:u[2],-y,x,-y,'#d3e9ed','1.8 1.35');
+   if(aligned)s+=l(j?u[2]:u[2]+u[4],-y,x,-y,'#d3e9ed','1.8 1.35');
+   s+=dot(x,-y,4.05,white)+dot(x,-y,1.7,clr)+label(j?54.6:-54.6,-y-2,y.toFixed(2),clr,4.2);
+   s+=dot(43*j,0,6.55,white,blue)+label(43*j,1.55,j?'K':'H',blue,4.2)
+ }
+ s+=dim(H[2],27,K[2]+K[4],a.shoulder_span.toFixed(2)+' mm',4.3);
+ s+=dim(H[2]+H[4],-48.8,K[2],a.case_gap.toFixed(2),3.9);
+ el('side').innerHTML=s;
+ el('revisionTitle').textContent='오른쪽 앞 어깨  ·  '+a.model.slice(-1)+'안';
+ el('heightDiff').textContent='피니언 높이 차이 '+a.deltaZ.toFixed(2)+' mm';
+ el('heightDiff').classList.toggle('previous',!aligned);
+ let rows='<thead><tr><th>기준</th><th>H 허벅지</th><th>K 무릎</th></tr></thead><tbody>';
+ for(const [label,set] of [['피니언 중심 Z',a.pinionZ],['케이스 상단 Z',a.caseZ],['장착 귀 상단 Z',a.flangeZ],['감속기 중심거리',a.pitch]]){
+   const hi=Math.abs(set[0]-set[1])<.0001;
+   rows+='<tr><td>'+label+'</td>'+set.map(x=>'<td class="'+(hi?'hot':'')+'">'+x.toFixed(2)+'</td>').join('')+'</tr>';
+ }
+ el('alignTable').innerHTML=rows+'</tbody>';
+ el('lead').textContent=['C안은 허벅지와 무릎용 모터를 가로로 나란히 배치했습니다.','D안은 모터를 세우고 허벅지와 종아리, 긴 링크를 보강했습니다. 다리 전체를 좌우 5 mm씩 안쪽으로 옮겼습니다.','E안은 허벅지 감속기를 내접 구조로 바꿨습니다. 뒤쪽 지지대를 12 mm 옮기고 범퍼와 헤드 부품도 안쪽으로 옮겼습니다.','F안은 E안의 몸통, 서보의 전후 위치, 다리와 보행 궤적을 유지했습니다. 두 모터의 높이에 맞춰 피니언과 섹터의 크기를 조정했습니다.','G안은 F안과 같은 모터 배치, 외곽 크기와 보행 궤적을 유지하면서 바닥판과 체결부를 보강했습니다.'][i];
+ el('note').textContent=['가로 배치한 두 서보의 피니언 중심은 각각 Z 27.00 mm입니다.','세로 배치한 H와 K 모터는 높이가 2.40 mm 다릅니다.','허벅지 피니언이 무릎 피니언보다 5.26 mm 낮습니다. 두 케이스 사이에는 지름 13.10 mm의 받침이 있습니다.','E안에서 H를 3.22 mm 올리고 K를 2.04 mm 내렸습니다. 두 케이스 사이 받침의 좌우 여유는 각각 0.95 mm입니다.','두 피니언 축과 장착 귀의 높이는 F안과 같습니다. 중앙 받침 양쪽의 여유는 각각 0.95 mm입니다.'][i];
+ let tbl='<tr><th>항목</th>'+['125-C','125-D','125-E','125-F','125-G'].map((u,j)=>'<th class="'+(i===j?'hot':'')+'">'+u+'</th>').join('')+'</tr>';
+ for(const [k,f] of [['전장',v=>v.dimensions[0]],['전폭',v=>v.dimensions[1]],['높이',v=>v.dimensions[2]],['피니언 단차',v=>v.deltaZ],['서보축 거리',v=>v.motor_spacing],['케이스 틈',v=>v.case_gap],['두 모터 길이',v=>v.shoulder_span],['추정 질량',v=>v.kg],['편중 요구량',v=>v.worst]]){
+ tbl+='<tr><td>'+k+'</td>'+data.map((v,j)=>'<td class="'+(i===j?'hot':'')+'">'+(Number.isFinite(f(v))?f(v).toFixed(k==='추정 질량'||k==='편중 요구량'?3:2):'—')+'</td>').join('')+'</tr>'
+ }
+ el('tbl').innerHTML=tbl
+}
+btn.forEach((n,i)=>n.onclick=()=>render(i));render(curr);
+const limbs=CAD_PROFILES;
+function cutView(){
+ const i=el('part').selectedIndex,a=limbs[i],f=+el('station').value/100,pair=a.sections_by_fraction[String(f)];
+ const [[x,y],[X,Y]]=a.axis_XZ_mm,angle=Math.atan2(y-Y,X-x)*180/Math.PI;
+ el('percent').textContent=Math.round(f*100)+'%';
+ let o='';for(let j=0;j<2;j++){
+ o+='<path fill-rule="evenodd" d="'+limbs[j].shape.G+'" fill="'+(i==j?green:'#dce5e9')+'"/>';
+ o+='<path d="'+limbs[j].shape.C+'" fill="none" stroke="'+(i==j?blue:'#b4c2ce')+'" stroke-width=".6" stroke-dasharray="1.4 1.4"/>'}
+ o+='<g transform="translate('+(x+(X-x)*f)+' '+(-y+(y-Y)*f)+') rotate('+angle+')"><path d="M0,-30V30" stroke="'+red+'" stroke-width="1.8"/>'+dot(0,-30,2,red)+dot(0,30,2,red)+'</g>';
+ el('outline').innerHTML=o;
+ let h='';for (let j=0;j<2;j++){
+ const rev=['C','G'][j],color=[blue,green][j],v=pair[rev],dy=80*j;
+ h+='<g transform="translate(200 '+(dy+47)+') scale(9) translate('+(-v.center[0])+' '+(-v.center[1])+')"><path fill-rule="evenodd" fill="'+color+'" d="'+v.path+'"/></g>';
+ h+=label(33,dy+15,rev+'안',color,14)+label(203,dy+15,v.width_mm.toFixed(1)+' × '+v.depth_mm.toFixed(2)+' mm',color,14)+label(349,dy+15,v.area_mm2.toFixed(1)+' mm²',color,14)}
+ el('sliceView').innerHTML=h;
+ el('gain').textContent=a.band_mean.C.area_mm2.toFixed(1)+' → '+a.band_mean.G.area_mm2.toFixed(1)+' mm²  (+'+((a.band_mean.G_over_C.area_mm2-1)*100).toFixed(0)+'%)'
+}
+el('station').oninput=el('part').onchange=cutView;cutView();
+function clearance(){
+ const a=data[data.length-1],dx=Number(el('delta').value);el('moved').textContent=dx.toFixed(2)+' mm';
+ const sets=[['앞 → 뒤','F','X','벌림 스프링 ↔ 중앙 받침'],['뒤 → 앞','R','X','피니언 볼트 ↔ 주기판'],['앞쪽 폭','F','Y','스프링 와셔 ↔ 주기판 지지대'],['뒤쪽 폭','R','Y','하부 고정대 ↔ 전원 기판 지지대']];
+ let result='<thead><tr><th>방향</th><th>먼저 닿는 부품</th><th>첫 접촉</th><th>남은 이동량</th></tr></thead><tbody>';
+ for(const [name,station,ax,title] of sets){
+   let parts=['R','L'].map(k=>a.first[station+k+'_'+ax]);
+   let end=Math.min(...parts.map(x=>x.first_mm)),left=end-dx,hot=left<.0005;
+   let msg=left<-.0005?'한계 초과':hot?'접촉':left.toFixed(2)+' mm';
+   result+='<tr><td>'+name+'</td><td>'+title+'</td><td>'+end.toFixed(2)+' mm</td><td class="'+(left<.5?'warn':'')+'">'+msg+'<div class="track"><i style="width:'+Math.max(0,100*left/end)+'%"></i></div></td></tr>';
+ }
+ el('stops').innerHTML=result+'</tbody>';
+ el('inside').textContent='두 모터의 중앙 받침은 D안의 지름을 그대로 쓴다. 이동 한계는 한 방향씩 따로 계산했으며, 케이블과 조립 공차는 별도의 여유가 필요하다.';
+}
+el('delta').addEventListener('input',clearance);clearance();
+</script></html>

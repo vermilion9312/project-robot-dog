@@ -1,0 +1,50 @@
+{
+  "kg": 2.54163584696554,
+  "modes": 33,
+  "samples": 2818,
+  "groundSamples": 1714,
+  "edgeCases": 22136,
+  "maxForceResidualN": 6.394884621840902e-14,
+  "invalid": 0,
+  "edgeInvalid": 0,
+  "minSupportMm": 5.017659496444083,
+  "minMarginNm": 0.033726589503548066,
+  "minEdgeMarginNm": 0.03838162079417751,
+  "minExtremeMarginNm": 0.0354647511401015,
+  "minExtreme105MarginNm": 0.0114329771641552,
+  "maxReactionFraction": 0.5741057882666305,
+  "minRSpareMm": 1.6775480992108278,
+  "minHKSpareMm": 6.6274667707935535,
+  "dynamicSamples": 388,
+  "dynamicOutsideStatic": 350,
+  "dynamicScreens": {
+    "gaitTrot": {
+      "peak": 0.27363532945630664,
+      "gap": 0.04998412054369333,
+      "maxUnloadedPeak": 0.27363532945630664,
+      "maxContactJigFraction": 0.0,
+      "exceeded": 0
+    },
+    "gaitPace": {
+      "peak": 0.2659431289565884,
+      "gap": 0.05767632104341158,
+      "maxUnloadedPeak": 0.2659431289565884,
+      "maxContactJigFraction": 0.0,
+      "exceeded": 0
+    },
+    "bound": {
+      "peak": 0.2730684288059952,
+      "gap": 0.050551021194004786,
+      "maxUnloadedPeak": 0.2730684288059952,
+      "maxContactJigFraction": 0.0,
+      "exceeded": 0
+    },
+    "gallop": {
+      "peak": 0.6632166555562804,
+      "gap": -0.3395972055562804,
+      "maxUnloadedPeak": 0.2729225121700508,
+      "maxContactJigFraction": 0.3815800433075348,
+      "exceeded": 19
+    }
+  }
+}

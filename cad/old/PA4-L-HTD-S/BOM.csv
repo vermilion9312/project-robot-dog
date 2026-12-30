@@ -1,0 +1,101 @@
+﻿분류,ID 또는 구매품,개수,사양 또는 이름,용도 또는 소재,비고 또는 경로
+보조,KSSC 1143 압축 스프링,4,외경 12 · 선경 1.4 · 자유장 57 · 18권,중립 40 mm · 1.735 N/mm,https://kr.misumi-ec.com/vona2/detail/221000746899/?HissuCode=1143
+보조,M3×60 육각 소켓 볼트,4,DIN 912 형상 · 머리 Ø5.5×3,가이드 심재,머리 아래부터 길이 60 mm
+보조,M3 대형 평와셔,4,내경 3.2 × 외경 10 × 두께 1,하단 스토퍼,두께 실측 필요
+보조,M3 나일론 풀림방지 너트,4,대변 5.5 × 높이 4,가이드 고정,실물 너트 높이와 나일론 링 관통 확인
+구동,HTD-45H,12,11.1 V · TTL UART,본체 64 g 기준,구동 혼과 보조 혼 및 중앙 나사 동봉 여부 확인
+동봉,플라스틱 혼 세트,12,주혼 1 + 보조 혼 1,피치원 Ø14 mm,중앙 기계나사와 와셔머리 나사 각 12개
+체결,M2×8 저두 둥근머리,96,머리 Ø3.8 × 1.05 이하,혼당 4개,외함 간섭 확인
+체결,M3×8 둥근머리,162,ISO 7380-1,다리와 몸통,P26 한 개당 2개 포함
+체결,M3×12 둥근머리,52,ISO 7380-1,다리와 몸통,
+체결,M2 열압입 인서트,96,길이 4,포켓 Ø3.2,시편 확인
+체결,M3 열압입 인서트,214,길이 5.7,포켓 Ø4.0,양끝 관통형
+체결,M3 평와셔,178,3.2 × 7 × 0.5,일반 및 피벗,
+체결,기판용 절연 와셔,12,3.2 × 6 × 0.8,메인·헤드·전원,
+피벗,625ZZ,12,5 × 16 × 5,N·U·L,
+피벗,MR105ZZ,8,5 × 10 × 4,A·B,
+피벗,황동 부싱,12,3 × 5 × 4,N·U·L,
+피벗,황동 부싱,8,3 × 5 × 3,A·B,
+피벗,심,16,3 × 6 × 1.5,A·B,
+피벗,심,4,3 × 6 × 0.2,무릎,
+참조,Main,1,메인 기판,75 × 90 × 1.6 가정,프로젝트 실장 데이터
+참조,Head,1,헤드 기판 자리,60 × 56 × 1.6,제안 치수
+참조,Power,1,전원 기판 자리,60 × 70 × 1.6,제안 치수
+참조,F05/06/09/10 + P09/12/13/20/21,1,양면 접착재,0.2~0.3 · 표면 적합성 시험,임시 조립 후 설치
+참조,BAT_Pack,1,CNHL S220403BK,3S 2200mAh XT60 · 79×33×26 기준,제품 외형과 배선 확인
+참조,BAT_Strap,1,배터리 고정띠,폭 15 · 모델 두께 1 · 경로 약 144,겹침 길이 별도 확보 · 덮개와 간격 실측
+참조,F09_Optic,1,FFB433 투명검정 PVC,0.3T,발광량은 실물 확인
+참조,Vision,1,"카메라 1, OLED 2, VL53L1X 3",실물 배치 검토용,모듈별 사양 미확정
+참조,Harness,1,배선과 분기·타이,실물 커넥터에 맞춤,전력계통과 별개로 준비
+전장,TTL UART 버스 인터페이스 및 전원 분배부,1,12축용 설계 필요,배치·질량 예산,전류·배선 규격 미확정
+출력,R · P01_Dock,2,벌림축 모터 포켓,Hyper PLA,print/R/parts/P01_Dock.stl
+출력,R · P02_Cradle,2,어깨 2축 모터 포켓,Hyper PLA,print/R/parts/P02_Cradle.stl
+출력,R · P03_Drive,2,벌림축 구동 암,Hyper PLA,print/R/parts/P03_Drive.stl
+출력,R · P04_Idler,2,벌림축 보조 혼 지지 암,Hyper PLA,print/R/parts/P04_Idler.stl
+출력,R · P05_Thigh,2,일체형 밀폐 허벅지와 혼 결합축,Hyper PLA,print/R/parts/P05_Thigh.stl
+출력,R · P06_Shin,2,곡선 종아리와 발판,Hyper PLA,print/R/parts/P06_Shin.stl
+출력,R · P07_Rocker,2,초승달형 동축 로커,Hyper PLA,print/R/parts/P07_Rocker.stl
+출력,R · P08_Link109,2,109 mm 일체형 무릎 링크,Hyper PLA,print/R/parts/P08_Link109.stl
+출력,R · P09_ThighInlay,2,허벅지 매립 라인,Hyper PLA,print/R/parts/P09_ThighInlay.stl
+출력,R · P10_Saddle,2,벌림축 안쪽 브리지,Hyper PLA,print/R/parts/P10_Saddle.stl
+출력,R · P11_Bridge,2,일체형 아치 브리지,Hyper PLA,print/R/parts/P11_Bridge.stl
+출력,R · P12_Bezel,2,무릎과 레버의 빨간 베젤,Hyper PLA,print/R/parts/P12_Bezel.stl
+출력,R · P13_Inlay,2,종아리 빨간 인레이,Hyper PLA,print/R/parts/P13_Inlay.stl
+출력,R · P14_Hub,2,아이보리 동축 저널,Hyper PLA,print/R/parts/P14_Hub.stl
+출력,R · P15_Crank,2,K 구동 크랭크,Hyper PLA,print/R/parts/P15_Crank.stl
+출력,R · P16_Coupler,2,검은 연결 링크,Hyper PLA,print/R/parts/P16_Coupler.stl
+출력,R · P17_Cowl,2,어깨 외곽 가드,Hyper PLA,print/R/parts/P17_Cowl.stl
+출력,R · P19_Sole,2,둥근 탄성 패드와 고정 탭,TPU 95A,print/R/parts/P19_Sole.stl
+출력,R · P20_HCover,2,탈착용 혼 캡 Thigh,Hyper PLA,print/R/parts/P20_HCover.stl
+출력,R · P21_KCover,2,탈착용 혼 캡 Crank,Hyper PLA,print/R/parts/P21_KCover.stl
+출력,R · P22_Liner,2,케이블 받침 일체형 검정 내피,Hyper PLA,print/R/parts/P22_Liner.stl
+출력,R · P23_HFork,2,허벅지 보조 혼 지지 암,Hyper PLA,print/R/parts/P23_HFork.stl
+출력,R · P24_KFork,2,무릎 구동 보조 혼 지지 암,Hyper PLA,print/R/parts/P24_KFork.stl
+출력,R · P25_Lock,2,벌림 모터 전면 고정판,Hyper PLA,print/R/parts/P25_Lock.stl
+출력,R · P26_Fairing,2,어깨 하부 곡면 가드,Hyper PLA,print/R/parts/P26_Fairing.stl
+출력,R · P27_Guide,2,벌림 스프링 고정 가이드 · Ø6 통과부,Hyper PLA,print/R/parts/P27_Guide.stl
+출력,R · P28_Shoe,2,벌림 스프링 수평 슬라이드 슈,Hyper PLA,print/R/parts/P28_Shoe.stl
+출력,L · P01_Dock,2,벌림축 모터 포켓,Hyper PLA,print/L/parts/P01_Dock.stl
+출력,L · P02_Cradle,2,어깨 2축 모터 포켓,Hyper PLA,print/L/parts/P02_Cradle.stl
+출력,L · P03_Drive,2,벌림축 구동 암,Hyper PLA,print/L/parts/P03_Drive.stl
+출력,L · P04_Idler,2,벌림축 보조 혼 지지 암,Hyper PLA,print/L/parts/P04_Idler.stl
+출력,L · P05_Thigh,2,일체형 밀폐 허벅지와 혼 결합축,Hyper PLA,print/L/parts/P05_Thigh.stl
+출력,L · P06_Shin,2,곡선 종아리와 발판,Hyper PLA,print/L/parts/P06_Shin.stl
+출력,L · P07_Rocker,2,초승달형 동축 로커,Hyper PLA,print/L/parts/P07_Rocker.stl
+출력,L · P08_Link109,2,109 mm 일체형 무릎 링크,Hyper PLA,print/L/parts/P08_Link109.stl
+출력,L · P09_ThighInlay,2,허벅지 매립 라인,Hyper PLA,print/L/parts/P09_ThighInlay.stl
+출력,L · P10_Saddle,2,벌림축 안쪽 브리지,Hyper PLA,print/L/parts/P10_Saddle.stl
+출력,L · P11_Bridge,2,일체형 아치 브리지,Hyper PLA,print/L/parts/P11_Bridge.stl
+출력,L · P12_Bezel,2,무릎과 레버의 빨간 베젤,Hyper PLA,print/L/parts/P12_Bezel.stl
+출력,L · P13_Inlay,2,종아리 빨간 인레이,Hyper PLA,print/L/parts/P13_Inlay.stl
+출력,L · P14_Hub,2,아이보리 동축 저널,Hyper PLA,print/L/parts/P14_Hub.stl
+출력,L · P15_Crank,2,K 구동 크랭크,Hyper PLA,print/L/parts/P15_Crank.stl
+출력,L · P16_Coupler,2,검은 연결 링크,Hyper PLA,print/L/parts/P16_Coupler.stl
+출력,L · P17_Cowl,2,어깨 외곽 가드,Hyper PLA,print/L/parts/P17_Cowl.stl
+출력,L · P19_Sole,2,둥근 탄성 패드와 고정 탭,TPU 95A,print/L/parts/P19_Sole.stl
+출력,L · P20_HCover,2,탈착용 혼 캡 Thigh,Hyper PLA,print/L/parts/P20_HCover.stl
+출력,L · P21_KCover,2,탈착용 혼 캡 Crank,Hyper PLA,print/L/parts/P21_KCover.stl
+출력,L · P22_Liner,2,케이블 받침 일체형 검정 내피,Hyper PLA,print/L/parts/P22_Liner.stl
+출력,L · P23_HFork,2,허벅지 보조 혼 지지 암,Hyper PLA,print/L/parts/P23_HFork.stl
+출력,L · P24_KFork,2,무릎 구동 보조 혼 지지 암,Hyper PLA,print/L/parts/P24_KFork.stl
+출력,L · P25_Lock,2,벌림 모터 전면 고정판,Hyper PLA,print/L/parts/P25_Lock.stl
+출력,L · P26_Fairing,2,어깨 하부 곡면 가드,Hyper PLA,print/L/parts/P26_Fairing.stl
+출력,L · P27_Guide,2,벌림 스프링 고정 가이드 · Ø6 통과부,Hyper PLA,print/L/parts/P27_Guide.stl
+출력,L · P28_Shoe,2,벌림 스프링 수평 슬라이드 슈,Hyper PLA,print/L/parts/P28_Shoe.stl
+출력,C · F01_Front,1,전방 평바닥 · 5T · 둥근머리 매립,Hyper PLA,print/C/parts/F01_Front.stl
+출력,C · F02_Rear,1,후방 바닥 · HTD 고정대 여유 홈 추가,Hyper PLA,print/C/parts/F02_Rear.stl
+출력,C · F03_Right,1,우측 라운드 일체형 프레임,Hyper PLA,print/C/parts/F03_Right.stl
+출력,C · F04_Left,1,좌측 라운드 일체형 프레임,Hyper PLA,print/C/parts/F04_Left.stl
+출력,C · F05_FasciaR,1,볼록 매립 패널 · 0.25 mm 접착층,Hyper PLA,print/C/parts/F05_FasciaR.stl
+출력,C · F06_FasciaL,1,볼록 매립 패널 · 0.25 mm 접착층,Hyper PLA,print/C/parts/F06_FasciaL.stl
+출력,C · F07_Bow,1,A형 전면 일체형 곡면 범퍼,Hyper PLA,print/C/parts/F07_Bow.stl
+출력,C · F08_Stern,1,유선형 뒤 범퍼,Hyper PLA,print/C/parts/F08_Stern.stl
+출력,C · F10_Service,1,서비스 패널,Hyper PLA,print/C/parts/F10_Service.stl
+출력,C · F11_Hood,1,아치형 전방 커버,Hyper PLA,print/C/parts/F11_Hood.stl
+출력,C · F12_Trunk,1,아치형 전원부 커버,Hyper PLA,print/C/parts/F12_Trunk.stl
+출력,C · F13_Spine,1,상부 배터리 받침 · 기존 네 기둥 체결,Hyper PLA,print/C/parts/F13_Spine.stl
+출력,C · F14_TrussF,1,전면 곡면 브리지,Hyper PLA,print/C/parts/F14_TrussF.stl
+출력,C · F15_TrussR,1,후면 곡면 브리지,Hyper PLA,print/C/parts/F15_TrussR.stl
+출력,C · F16_Hatch,1,배터리 교환 덮개 · 전후 M3 두 곳,Hyper PLA,print/C/parts/F16_Hatch.stl
+출력,C · F17_Grip,1,배터리 덮개 손잡이 테두리 · 접착,Hyper PLA,print/C/parts/F17_Grip.stl
+출력,C · F18_Chin,1,전면 레드 립 · 접착식,Hyper PLA,print/C/parts/F18_Chin.stl

@@ -1,0 +1,224 @@
+{
+  "project": "B05-P 구동부 구매 자료",
+  "as_of": "2026-12-27",
+  "currency": "KRW",
+  "destination": "국내 일반 지역, 택배 선결제",
+  "ownership": "위치제어형 MG996R 12대 보유. 모터의 중앙 나사 12개도 동봉품 재사용 가정. 필라멘트 비용은 별도 구매하지 않음.",
+  "groups": [
+    {
+      "seller": "디바이스마트",
+      "group": "국내 일반 택배",
+      "shipping": 2700,
+      "fees": 0,
+      "free_shipping_min": 66000,
+      "shipping_source": "https://www.devicemart.co.kr/goods/view?no=1357607",
+      "note": "상품 합계가 부가세 포함 66,000원 이상이면 국내 일반 택배비를 0원으로 다시 계산한다. 도서산간 할증은 제외했다.",
+      "items": [
+        {
+          "sku": "HORN25",
+          "name": "알루미늄 원판 혼",
+          "option": "SMG SZH-LMS002 · 25T · Ø20 · PCD14 · M3 · 원판 2.5T · 목 2 mm",
+          "url": "https://www.devicemart.co.kr/goods/view?no=1357607",
+          "build": 12,
+          "reuse": 1,
+          "loss": 0,
+          "stock": 0,
+          "pack": 1,
+          "min_qty": 1,
+          "pack_price": 1540,
+          "unit": "개",
+          "note": "10~49개 개당 부가세 포함 1,540원. 낱개 1,650원. 판매자 답변에서 치수와 알루미늄 재질 확인. M3×5 둥근머리 4개가 딸려 오지만 중앙 나사나 B05-P의 M3×8·20 조립 나사에 쓰지 않는다. 4개 탭과 실제 서보축 맞춤은 시편으로 확인.",
+          "status": "공개 상품 페이지의 준비 기간 2~3일, 최소 주문 1개로 계산. 재고 수량 미표시.",
+          "evidence": [
+            {
+              "url": "https://www.devicemart.co.kr/goods/qna_view?goods_seq=1357607&seq=67030",
+              "note": "판매자 답변에서 외곽 구멍 사이 14 mm, 중심과 구멍 사이 7 mm, 원판 2.5 mm, 목 2 mm, 총 두께 4.5 mm 확인."
+            },
+            {
+              "url": "https://www.devicemart.co.kr/goods/qna_view?goods_seq=1357607&seq=41419",
+              "note": "판매자 답변에서 알루미늄 재질 확인."
+            },
+            {
+              "url": "https://www.devicemart.co.kr/goods/qna_view?goods_seq=1357607&seq=50870",
+              "note": "판매자가 3.1 mm 그림은 다른 제품이라고 정정."
+            },
+            {
+              "url": "https://www.devicemart.co.kr/goods/view_contents?no=1357607&setMode=pc&zoom=1",
+              "note": "25T, M3, Ø20 표기와 M3×5 둥근머리 나사 4개 포함 확인."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seller": "베어링웍스",
+      "group": "국내 택배 선결제",
+      "shipping": 3500,
+      "fees": 0,
+      "note": "동일 판매처 기본 택배 1회 가정. 개별 페이지에 각 3,500원으로 표시. 부가세 구분 및 실재고 수량 미표시, 표시가 기준. 합배송 가능 여부는 결제 전에 확인.",
+      "shipping_source": "https://bearingworks.co.kr/shop_view/26234",
+      "items": [
+        {
+          "sku": "BR625",
+          "name": "BWX 625ZZ 양면 실드 베어링",
+          "option": "5 × 16 × 5 mm · 무플랜지 · 10개입",
+          "url": "https://bearingworks.co.kr/145/?idx=943",
+          "build": 16,
+          "pack": 10,
+          "min_qty": 10,
+          "pack_price": 3400,
+          "unit": "개",
+          "note": "두 팩 20개에서 4개 남음. 625ZZ 일반형. 플랜지 달린 F625ZZ 제외. 시험에 사용한 베어링은 회수하거나 여유분 사용.",
+          "reuse": 1
+        },
+        {
+          "sku": "MR105ZZ",
+          "name": "BWX MR105ZZ 양면 실드 베어링",
+          "option": "5 × 10 × 4 mm · 무플랜지 · 단품",
+          "url": "https://bearingworks.co.kr/shop_view/26234",
+          "build": 8,
+          "reuse": 1,
+          "pack": 1,
+          "min_qty": 1,
+          "pack_price": 630,
+          "unit": "개",
+          "note": "P16 한 개에 2개. 내경 5 mm 확인. 짧은 부싱과 심을 넣은 뒤 실드가 닿거나 회전 저항이 커지면 중단. 시험에 쓴 베어링은 손상 없을 때 회수해 사용한다.",
+          "dimensions_reference": "https://www.ezo-brg.co.jp/english/product/spec.php?eid=00457&unit=mm",
+          "status": "630원 표시가. 수량과 옵션 추가금은 결제 직전 확인."
+        }
+      ]
+    },
+    {
+      "seller": "드림솔루션",
+      "group": "기성 황동부싱 2종",
+      "shipping": 3400,
+      "fees": 0,
+      "shipping_source": "https://www.dreamparts.co.kr/goods/goods_view.php?goodsNo=1000000055",
+      "note": "두 길이 모두 판매 중인 일자형 2개입 옵션이다. 같은 품목의 옵션을 한 번에 주문해 배송비 3,400원을 한 번만 반영했다. 부가세 포함 가격이며 옵션별 잔량은 결제 전에 확인한다.",
+      "items": [
+        {
+          "sku": "BS-L4",
+          "name": "기성 황동부싱 L4",
+          "option": "BS-d3/D5/L4mm(2p) · 일자형 · 2개입",
+          "url": "https://www.dreamparts.co.kr/goods/goods_view.php?goodsNo=1000000055",
+          "build": 16,
+          "reuse": 1,
+          "pack": 2,
+          "min_qty": 2,
+          "pack_price": 1100,
+          "unit": "개",
+          "note": "R·N·U·L축 625ZZ 내륜용. 외경 4.9~5.0, 내경 3.0~3.1, 길이 3.8~4.2 mm. M3 볼트와 베어링에 손으로 끼워 본다. 억지 끼움, 버, 과한 유격이 있으면 교환한다.",
+          "evidence_url": "https://www.dreamparts.co.kr/goods/goods_view.php?goodsNo=1000000044",
+          "status": "판매 페이지 옵션 재고 있음. 옵션별 수량 미확인."
+        },
+        {
+          "sku": "BS-L3",
+          "name": "기성 황동부싱 L3",
+          "option": "BS-d3/D5/L3mm(2p) · 일자형 · 2개입",
+          "url": "https://www.dreamparts.co.kr/goods/goods_view.php?goodsNo=1000000055",
+          "build": 8,
+          "reuse": 1,
+          "pack": 2,
+          "min_qty": 2,
+          "pack_price": 1100,
+          "unit": "개",
+          "note": "A·B축 MR105ZZ 내륜용. 외경 4.9~5.0, 내경 3.0~3.1, 길이 2.8~3.2 mm. M3 볼트와 베어링에 손으로 끼워 본다. 억지 끼움, 버, 과한 유격이 있으면 교환한다.",
+          "evidence_url": "https://www.dreamparts.co.kr/goods/goods_view.php?goodsNo=1000000044",
+          "status": "판매 페이지 옵션 재고 있음. 옵션별 수량 미확인."
+        }
+      ]
+    },
+    {
+      "seller": "알씨구",
+      "group": "요코모 알루미늄 심",
+      "shipping": 4500,
+      "fees": 0,
+      "shipping_source": "https://m.rc9.co.kr/product/list.html?cate_no=525",
+      "shipping_estimate": true,
+      "note": "배송비는 고객 선택으로 표시된다. 판매처 택배비 등록 금액 2,950원과 4,500원 중 4,500원으로 가정했다. 실제 운임과 두 팩 재고를 주문 전에 확인한다.",
+      "items": [
+        {
+          "sku": "ZC-A3615",
+          "name": "요코모 알루미늄 심",
+          "option": "ZC-A3615 · 내경 3 × 외경 6 × 두께 1.5 mm · 8개입",
+          "url": "https://www.rc9.co.kr/product/detail.html?cate_no=50&display_group=1&product_no=66156",
+          "build": 16,
+          "reuse": 2,
+          "pack": 8,
+          "min_qty": 8,
+          "pack_price": 6700,
+          "unit": "개",
+          "note": "MR105ZZ 내륜 양쪽에 하나씩. 요코모 규격표 기준이다. M3 나사 통과와 실드 비접촉을 1축에서 먼저 확인한다. 내륜 가장자리보다 심이 크면 사용하지 않는다.",
+          "evidence_url": "https://teamyokomo.com/users/hr_pictures/zc.html"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "horns_12": 18480,
+    "bearings_28": 11840,
+    "bushings_24": 13200,
+    "shims_16": 13400,
+    "items": 56920,
+    "shipping_for_these_groups_only": 14100,
+    "delivered": 71020
+  },
+  "pilot": {
+    "item": "SZH-LMS002 1개",
+    "unit_price": 1650,
+    "shipping": 2700,
+    "delivered": 4350,
+    "remaining_if_fit": "1개 맞춤 확인 후 11개 구입 시 16,940원 + 해당 출고 운임. 합계 12개 일괄 구매보다 상품 110원과 별도 배송비가 추가된다."
+  },
+  "optional": [
+    {
+      "seller": "팰콘샵",
+      "group": "일반 택배",
+      "shipping": 3500,
+      "free_shipping_min": 50000,
+      "fees": 0,
+      "item": {
+        "sku": "EXT30",
+        "name": "AMASS 서보 연장선",
+        "option": "QA04423 / SREC-106 · 30 cm · JR 수, FUTABA 암",
+        "url": "https://www.falconshop.co.kr/shop/goods/goods_view.php?goodsno=100004423",
+        "build": 12,
+        "pack": 1,
+        "min_qty": 1,
+        "pack_price": 1200,
+        "unit": "개",
+        "note": "판매가 기준, 조회 시 재고 205개 표시. 실제 연장 필요 길이에 따라 줄일 수 있다. B05-P의 전력 분기와 메인 기판 J1~J4 신호 변환 배선은 별개다. 허용전류, 커넥터 극성, 도체 단면은 확인 전."
+      },
+      "delivered": 17900
+    }
+  ],
+  "alternatives": [
+    {
+      "seller": "디바이스마트",
+      "sku": "BR625-A",
+      "name": "625ZZ K09419945",
+      "url": "https://www.devicemart.co.kr/goods/view?no=14115242",
+      "pack": 10,
+      "pack_price": 6160,
+      "count": 2,
+      "amount": 12320,
+      "note": "부가세 포함 검색 표시가. 지름 16 mm 베어링만 대체할 때 참고한다."
+    }
+  ],
+  "owned": [
+    {
+      "name": "MG996R 위치제어형",
+      "stock": 12,
+      "build": 12,
+      "url": "https://www.devicemart.co.kr/goods/view?no=12503489",
+      "note": "모터 구매 금액은 0원으로 계산. 표준 동봉 플라스틱 혼은 금속 원판과 다르다."
+    },
+    {
+      "name": "동봉 중앙 나사",
+      "stock": 12,
+      "build": 12,
+      "url": null,
+      "note": "보유 가정, 동봉품 누락 시 실제 축 암나사, 머리·길이 측정 후 별도 구매. B05-P 형상만 보고 대체품을 확정하지 않는다."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "project": "B05 선택품 · 메인 기판 쪽 배선 단자와 단축 시험",
+  "as_of": "2026-12-27",
+  "currency": "KRW",
+  "scope": "기구품 견적에 필요할 때만 추가한다. 메인 기판 쪽 단자와 테스트용 신호 발생기만 포함했다.",
+  "groups": [
+    {
+      "seller": "디바이스마트",
+      "group": "국내 일반 택배",
+      "shipping": 2700,
+      "fees": 0,
+      "free_shipping_min": 66000,
+      "note": "판매 페이지 부가세 포함 단가와 최소 구입수량 기준. PH 관련 4개 품목은 약 1주 준비, 주문 후 취소·반품 불가 표시. 테스터는 준비 3~4일 표시. 수량 재고는 확인되지 않았다. 일반 배송 한 번 가정. 다른 디바이스마트 주문과 합칠 때는 합산액 66,000원 이상 무료, 미만 2,700원으로 한 번만 반영한다. 별도 출고와 도서산간 제외.",
+      "items": [
+        {
+          "sku": "JPH4",
+          "name": "JST PHR-4",
+          "option": "PH 2.0 mm 암 하우징 4극",
+          "url": "https://www.devicemart.co.kr/goods/view?no=10916127",
+          "build": 4,
+          "reuse": 0,
+          "pack": 1,
+          "min_qty": 10,
+          "pack_price": 66,
+          "unit": "개",
+          "note": "J1~J4에 4개 사용. GND와 PWM 세 신호.",
+          "order_qty": 10,
+          "amount": 660
+        },
+        {
+          "sku": "JPH5",
+          "name": "JST PHR-5 (PP)",
+          "option": "PH 2.0 mm 암 하우징 5극",
+          "url": "https://www.devicemart.co.kr/goods/view?no=10916128",
+          "build": 5,
+          "reuse": 0,
+          "pack": 1,
+          "min_qty": 10,
+          "pack_price": 55,
+          "unit": "개",
+          "note": "J5~J8 피드백 4개와 J11 SWD 1개. 피드백과 디버그를 쓰지 않으면 생략.",
+          "order_qty": 10,
+          "amount": 550
+        },
+        {
+          "sku": "JPH6",
+          "name": "JST PHR-6",
+          "option": "PH 2.0 mm 암 하우징 6극",
+          "url": "https://www.devicemart.co.kr/goods/view?no=10916129",
+          "build": 2,
+          "reuse": 0,
+          "pack": 1,
+          "min_qty": 20,
+          "pack_price": 88,
+          "unit": "개",
+          "note": "J9 헤드 및 J10 로직 전원·감지. J9의 6번 단자는 배선하지 않는다. 반대쪽 보드의 하우징은 수량에서 제외.",
+          "order_qty": 20,
+          "amount": 1760
+        },
+        {
+          "sku": "JPH-C",
+          "name": "JST SPH-002T-P0.5S",
+          "option": "PH 암 압착 접점 · AWG 30~24 · 피복 외경 0.8~1.5 mm",
+          "url": "https://www.devicemart.co.kr/goods/view?no=10916124",
+          "build": 52,
+          "reuse": 0,
+          "pack": 1,
+          "min_qty": 100,
+          "pack_price": 33,
+          "unit": "개",
+          "note": "J1~J11 전체 53자리에서 미정인 J9-6을 제외한 52곳. PWM 전용은 16개. 규격에 맞는 전선과 압착 공구, 핀 배치 검사가 필요.",
+          "order_qty": 100,
+          "amount": 3300
+        },
+        {
+          "sku": "PWM-TEST",
+          "name": "럭킷 3채널 서보모터 테스터",
+          "option": "DC 4.2~6 V · 펄스 1.5 ms ±0.5 ms",
+          "url": "https://www.devicemart.co.kr/goods/view?no=13003172",
+          "build": 0,
+          "reuse": 1,
+          "pack": 1,
+          "min_qty": 1,
+          "pack_price": 3300,
+          "unit": "개",
+          "note": "분리한 모터 1개씩 무부하 중립 점검용. 서보 전원·전류 제한·차단·공통 접지는 따로 설계한다. 3개 독립 관절 제어용으로 산정하지 않음.",
+          "order_qty": 1,
+          "amount": 3300
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "scope": "단축 테스터만",
+      "items": 3300,
+      "shipping": 2700,
+      "total": 6000
+    },
+    {
+      "scope": "메인 J1~4 PWM 단자만",
+      "items": 3960,
+      "shipping": 2700,
+      "total": 6660
+    },
+    {
+      "scope": "메인 J1~11 하우징 및 접점만",
+      "items": 6270,
+      "shipping": 2700,
+      "total": 8970
+    },
+    {
+      "scope": "메인 J1~11 하우징·접점 및 단축 테스터",
+      "items": 9570,
+      "shipping": 2700,
+      "total": 12270
+    }
+  ],
+  "interfaces": [
+    {
+      "ports": "J1~4",
+      "header": "S4B-PH-SM4-TB(LF)(SN)",
+      "housing": "PHR-4",
+      "count": 4,
+      "contacts": 16
+    },
+    {
+      "ports": "J5~8",
+      "header": "S5B-PH-SM4-TB(LF)(SN)",
+      "housing": "PHR-5",
+      "count": 4,
+      "contacts": 20
+    },
+    {
+      "ports": "J9~10",
+      "header": "S6B-PH-SM4-TB(LF)(SN)",
+      "housing": "PHR-6",
+      "count": 2,
+      "contacts": 11
+    },
+    {
+      "ports": "J11",
+      "header": "S5B-PH-SM4-TB(LF)(SN)",
+      "housing": "PHR-5",
+      "count": 1,
+      "contacts": 5
+    }
+  ],
+  "exclusions": [
+    "메인 보드 J1~4에는 서보 구동 전원이 없다. 3선 서보 플러그와는 분기·변환 배선이 필요하다. 헤드·전원·피드백 보드 및 반대쪽 커넥터, 전선, 절연, 압착기, 전류 제한 전원, 보호·차단 회로와 정격 검증은 포함하지 않았다.",
+    "J9의 6번은 기존 연결표에 정의되지 않았다. 넷리스트와 상대 기판을 확인할 때까지 비워 둔다. J11은 전용 핀 순서 확인이 필요한 SWD 단자다.",
+    "B05 P01 고정대는 M3×10 네 개로 바닥에 결합한다. 본체 부품표에 이미 포함돼 있다. 구형 B03의 외부 M6 고정대를 재사용한다고 가정하지 않았다. 시험용 받침이나 지그는 실제 고정면에 맞춰 별도 선정한다."
+  ],
+  "evidence": {
+    "reference": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+    "board": "cad/B05/evidence/electronics-pnp.json",
+    "assembly": "cad/B05/PCB.md",
+    "mount": "cad/B05/source/leg.py",
+    "boardBOM": "docs/bom.csv"
+  }
+}
