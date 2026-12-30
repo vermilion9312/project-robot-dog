@@ -67,13 +67,18 @@ def checks():
     assert native['bodies']==native['step_breps']==native['step_closed_shells']==954
     assert native['closed'] and native['joints']==48 and not native['errors'] and not native['warnings']
     cross=r('native/cross-check')
-    assert len(cross['module_pairs'])==10 and cross['overlapping_pairs']==0 and cross['keyframes_inc_neutral']==2038
+    assert len(cross['module_pairs'])==10 and cross['overlapping_pairs']==0 and cross['keyframes_inc_neutral']==2135 and cross['per_mode']['levelWalk']==97
     sweep=r('native/spring-sweep')
-    assert not sweep['findings'] and sweep['leg_intervals']==8064
+    assert not sweep['findings'] and sweep['leg_intervals']==8448 and sweep['modes']['levelWalk']==96
+    clear=r('level-clearance')
+    assert clear['motion']=='levelWalk' and clear['station_placements']==388 and clear['frames']==97
+    assert not clear['intersections'] and clear['max_mesh_overlap_mm3']<clear['threshold_mm3']
+    assert all(sha(E/n)==v for n,v in clear['sha256'].items())
     assert not r('frame-pcb-gap')['hits']
     for doc in ['native/full-build','native/cross-check','native/spring-sweep','frame-pcb-gap','frame-audit','disc-check-j/report','tap-access-leg']:
         for n,h in r(doc)['sha256'].items():
             p=next(p for p in [D/n,E/n,D/'source'/n] if p.is_file())
+            if doc=='native/full-build' and n=='poses.json':p=E/'native'/n
             assert sha(p)==h,(doc,p)
     frame=r('frame-audit')
     assert frame['count']==198 and not (frame['issues'] or frame['split'] or frame['hits'])
@@ -85,22 +90,30 @@ def checks():
         native_parts=r(k+'-pilot-inspect')
         assert all(v['closed'] and v['volume_mm3']>0 for v in native_parts['bodies'])
         assert {x['name']for x in native_parts['bodies']}=={n for n,v in m.items()if v['category']=='print'}
-    for n in ['poses','routines','torque-paths']:
-        assert sha(E/(n+'.json'))==sha(H/(n+'.json')),n
+    assert r('native/poses')==r('poses',H)
+    assert sha(E/'torque-paths.json')==sha(H/'torque-paths.json')
+    for n in ['poses','qFR','routines']:
+        v=r(n)
+        assert 'levelWalk' in v
+        del v['levelWalk']
+        assert v==r(n,H),n
     a=r('audit-all')
     prior=r('audit-all',H)
     def pairs(q):return {tuple(sorted(k.split(' / '))):v[0]for k,v in q['intersections'].items()}
     assert not a['split'] and pairs(a).keys()==pairs(prior).keys()
     assert max(pairs(a).values())<.01 and len(a['poses'])==len(prior['poses'])
     now=r('loads-validation')
-    assert now['modes']==33 and now['invalid']==now['edgeInvalid']==0
+    assert now['modes']==34 and now['invalid']==now['edgeInvalid']==0
     w=r('loads')
     assert abs(sum(w['grams'].values())-w['kg']*1000)<.0001
     increase=1000*(w['kg']-r('loads',H)['kg'])
     data=csvdata(E/'torque.csv')
-    assert len(data)==34 and len(set(len(s) for s in data))==1
+    assert len(data)==35 and len(set(len(s) for s in data))==1
     assert {s[0] for s in data[1:]}==set(w['modes'])
     assert abs(min(float(x[-1]) for x in data[1:] if x[-1])-now['minExtreme110MarginNm'])<.000001
+    lvl=w['modes']['levelWalk']
+    assert lvl['count']==97 and not (lvl['dynamic'] or lvl['fixture'] or lvl['invalid'] or lvl['edge']['invalid'])
+    assert lvl['edge']['extreme110']<w['target'] and lvl['edge']['minSupport']>0
     verified=r('mass-torque-j')
     assert now['kg']==verified['kg']==w['kg']
     for k in ('inputs','results','geometry'):
@@ -108,14 +121,22 @@ def checks():
     if '--viewer' in sys.argv:
         qa=r('qa',D/'viewer')
         assert qa['sha256']==sha(D/'Robot.html')
-        assert len(qa['motions'])==33 and all(sha(E/n)==h for n,h in qa['sources'].items())
+        assert len(qa['motions'])==34 and all(sha(E/n)==h for n,h in qa['sources'].items())
         assert qa['assemblyKg']==now['kg'] and qa['solids']==954
+        for surface in ['gaitControls','mobileGaits']:
+            original=qa[surface]['walk']
+            level=qa[surface]['levelWalk']
+            assert level['selected'] and level['period']==original['period']=='52 mm / 4.0 s'
+            body=level['body']
+            assert body['roll']==body['pitch']==body['yaw']==[0,0] and body['height']==[168,168]
+            assert 0 < max(body['lateral']) <= 10.5 < max(original['body']['lateral'])
+            assert min(original['body']['roll']) < -5 and max(original['body']['roll']) > 5
         assert qa['assembly']==qa['mobileAssembly'] and qa['assembly']['steps']==31
         assert qa['assembly']['inserts']==40 and qa['assembly']['totalTaps']==188
         for tag in ['playback','mobilePlayback']:
             state=qa[tag]
             assert state['started'] and state['repeat'] and not state['traces'] and state['mode']=='walk' and state['advancedMm']>0
-        assert len(qa['reactionMarginsNm'])==18
+        assert len(qa['reactionMarginsNm'])==19 and 'levelWalk' in qa['reactionMarginsNm']
         for k,values in qa['reactionMarginsNm'].items():
             edge=w['modes'][k]['edge']
             assert all(abs(x-w['target']+edge[m])<.000051 for x,m in zip(values,('extreme','extreme105','extreme110'),strict=True))
@@ -126,7 +147,7 @@ def checks():
       frame_pairs=frame['pairs'],spring_intervals=sweep['leg_intervals'],leg_poses=len(a['poses']),leg_pairs=a['pairs'],
       unchanged_contact_pairs=len(pairs(a)),max_contact_volume_mm3=max(pairs(a).values()),
       new_overlap_pairs=0,min_ground_margin_Nm={k:v for k,v in now.items()if k.startswith('minExtreme')},
-      unchanged_paths=['poses','routines','torque-paths'],files={n:sha(D/n)for n in ['Robot.html','BOM.csv','Taps.csv','Taps.html','TORQUE.md','ASSEMBLY.md','leg-pilot.sc','frame-pilot.sc','PA4-L-MG125-J.sc','PA4-L-MG125-J.step']})
+      unchanged_paths=list(r('native/poses')),added_paths=['levelWalk'],levelWalk=dict(legPlacements=clear['station_placements'],support_mm=lvl['edge']['minSupport'],extremeMarginNm=w['target']-lvl['edge']['extreme'],extreme110MarginNm=w['target']-lvl['edge']['extreme110']),files={n:sha(D/n)for n in ['Robot.html','BOM.csv','Taps.csv','Taps.html','TORQUE.md','ASSEMBLY.md','leg-pilot.sc','frame-pilot.sc','PA4-L-MG125-J.sc','PA4-L-MG125-J.step']})
     save('checked-j',results)
     print('J CAD, assembly, torque and motion checks passed',w['kg'],increase)
 if __name__=='__main__':

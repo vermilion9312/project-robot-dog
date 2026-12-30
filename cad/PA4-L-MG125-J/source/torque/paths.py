@@ -1,4 +1,4 @@
-"""Re-solve all 21 MG125-M paths for the compact M-series shoulder stations."""
+"""Re-solve 21 MG125-M paths and add a level-body walk for the compact M-series shoulder stations."""
 from pathlib import Path
 import json, math, hashlib
 from math import *
@@ -118,6 +118,26 @@ def compact(name,seq):
         out.append(g)
     return out
 
+def level_walk(walk):
+    """Keep Walk's footfall, forward anchors and lift. Solve all 12 axes at fixed attitude."""
+    out=[]
+    for i,ref in enumerate(walk):
+        t=i/(len(walk)-1)
+        # Move the CG into the stance triangle before liftoff, with positive
+        # forward velocity throughout, and equal velocities across the loop.
+        sh=[7.+52.*t+3.3*sin(4*pi*t),10.5*tanh(6.5*sin(2*pi*t)),0.]
+        if i==0 or i==len(walk)-1:sh=[7.+52.*t,0.,0.]
+        stance={}
+        for k in keys:
+            pt=np.add(ref['feet'][k],ref['shift'])
+            pt[1]=-132.*stations[k][1][1]
+            if k in ref['contacts']:pt[2]=floor
+            stance[k]=pt
+        f=frame(stance,sh)
+        assert f['contacts']==ref['contacts']
+        out.append(f)
+    return out
+
 def limits(name,seq):
     from elastic_load import biarticular,spring_frame
     q=np.array([[f['q'][k] for k in keys]for f in seq]).reshape(-1,3)
@@ -162,7 +182,13 @@ def check(name,seq,ref):
             delta=foot+g['shift']-g['feet'][k]-g['shift']
             # Non-turning world trajectories differ only by the fixed station
             # translation. Turns have new pivot radii and the original yaw.
-            if not name.startswith('turn'):
+            if name=='levelWalk':
+                world=foot+g['shift']
+                expected=np.add(f['feet'][k],f['shift'])
+                expected[1]=-132.*stations[k][1][1]
+                assert np.linalg.norm(world-expected)<1.e-5
+                assert np.array_equal(np.asarray(g['rotation']),np.eye(3)) and g['shift'][2]==0.
+            elif not name.startswith('turn'):
                 shift=[(STATION_X-124.)*(1 if k[0]=='F' else -1),(149.1-CONTACT_Y)*stations[k][1][1],0.]
                 assert np.linalg.norm(foot+g['shift']-f['feet'][k]-f['shift']-shift)<1.e-5
             pt_error=max(pt_error,float(np.linalg.norm(delta)))
@@ -254,6 +280,16 @@ def build(write=True):
             rec.update(footfall=footfall(v),dynamic=k in DYNAMIC)
             assert abs(rec['travel_mm'][0]-52.)<1e-6 and rec['seconds']==4.
         reports[k]=rec
+    level=seq['levelWalk']=level_walk(seq['walk'])
+    rec=check('levelWalk',level,seq['walk'])
+    rec.update(seconds=4.,cycles=1,footfall=footfall(level),dynamic=False,comparedTo='walk',
+               priorLiftDeviationMm=max(abs(a['feet'][k][2]+a['shift'][2]-b['feet'][k][2]-b['shift'][2])
+                  for a,b in zip(level,seq['walk'])for k in keys),
+               body=dict(roll_deg=0.,pitch_deg=0.,yaw_deg=0.,height_mm=-floor,
+                         lateralLimit_mm=10.5,stanceWidth_mm=264.))
+    assert rec['footfall']['touchdown']==reports['walk']['footfall']['touchdown']
+    reports['levelWalk']=rec
+    moves['levelWalk']=dict(seconds=4.,cycles=1,frames=level)
     if not write:return seq
     save('qFR.json',{k:[f['q']['FR'] for f in v] for k,v in seq.items()})
     save('poses.json',{k:[f['q'] for f in v] for k,v in seq.items()})
@@ -261,7 +297,7 @@ def build(write=True):
     save('routines.json',moves)
     save('gait-report.json',dict(turnWeightTransfer=dict(peakRearMm=5.,lateralIncrementMm=2.,rollIncrementDeg=.65),
         reference='PA4-L-MG125-M',stationX_mm=STATION_X,contact_y_mm=-CONTACT_Y,rollPivot_y_mm=-PIVOT_Y,
-        gaitIds=['gaitCrawl','walk',*DYNAMIC],dynamicIds=list(DYNAMIC),
+        gaitIds=['gaitCrawl','walk','levelWalk',*DYNAMIC],dynamicIds=list(DYNAMIC),
         samples=sum(map(len,seq.values())),motions=reports,
         path_sha256={n:digest(D/'evidence'/n) for n in ['torque-paths.json','routines.json','poses.json','qFR.json']}))
 if __name__=='__main__':build()

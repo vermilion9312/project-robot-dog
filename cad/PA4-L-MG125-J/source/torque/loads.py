@@ -117,7 +117,7 @@ def report(folder=OUT,quick=False):
             if out[key]:base[key]=summarize(out[key],fixture)
         d['modes'][name]=dict(**base,frames=out['base'])
         print(name,len(frames),round(base['peak'] or 0,4),base['invalid'],base['leg'],base['axis'],round(base['minSupport'] or 0,2), ('edge peak/inv/mm: %.4f %d %.2f'%(base['edge']['peak'],base['edge']['invalid'],base['edge']['minSupport'])) if base['edge'] else '', flush=True)
-    assert len(d['modes'])==33
+    assert len(d['modes'])==34
     details['maxMomentError']=worst
     details['springCheck']=elastic_load.check(np.array(allq)[::50])
     check_assembly(d,details)

@@ -1,13 +1,17 @@
 {
   "reference": "PA4-L-MG125-M",
   "pathsCompared": 21,
-  "maxLiftDeviationMm": 1.4210854715202004e-14,
+  "totalPaths": 22,
+  "extraPaths": [
+    "levelWalk"
+  ],
+  "maxLiftDeviationMm": 3.833912254336269e-08,
   "maxProjectedSlipMm": 3.843926251830888e-08,
   "kg": 2.5031176735918064,
-  "modes": 33,
-  "samples": 2818,
-  "groundSamples": 1714,
-  "edgeCases": 22136,
+  "modes": 34,
+  "samples": 2915,
+  "groundSamples": 1811,
+  "edgeCases": 23144,
   "maxForceResidualN": 3.552713678800501e-14,
   "invalid": 0,
   "edgeInvalid": 0,

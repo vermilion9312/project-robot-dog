@@ -1,7 +1,7 @@
 // MG125. Solve the rocker and shin from two circle intersections, in mm.
 const referenceFrames=frames.slice(), axisNames=['벌림','허벅지','크랭크'];
 const strides=[
- ['gaitCrawl','Crawl','한 발씩 이동'],['walk','Walk','전진 걷기'],
+ ['gaitCrawl','Crawl','한 발씩 이동'],['walk','Walk','전진 걷기'],['levelWalk','Level Walk','수평 걷기'],
  ['gaitTrot','Trot','대각선 두 발씩'],['gaitPace','Pace','같은 쪽 두 발씩'],
  ['bound','Bound','앞·뒷발 교대'],['gallop','Gallop','앞뒤 순차 착지']
 ];
@@ -22,7 +22,7 @@ const fixedPath=(key)=>Object.hasOwn(DATA.routines,key)||key==='walk'||key==='si
 const criticalCase=()=>motions.map(([id])=>id).filter(id=>DATA.loadData.modes[id].edge&&!DATA.loadData.modes[id].dynamic)
  .sort((a,b)=>DATA.loadData.modes[b].edge.extreme-DATA.loadData.modes[a].edge.extreme)[0]||'walk';
 const routeMode=()=>!location.hash||location.hash==='#motion'?'walk':location.hash==='#critical'?criticalCase():['#margins','#edge'].includes(location.hash)?'walk':Object.hasOwn(motionNames,location.hash.slice(1))?location.hash.slice(1):'wave';
-const previewFrames={wave:40,look:25,bow:40,scrape:26,pushup:24,dance:34,orbit:36,sway:36,walk:12,crawl:12,gaitCrawl:12,gaitTrot:12,gaitPace:12,bound:12,gallop:12,back:12,left:12,right:12,turnleft:60,turnright:60,sit:72};
+const previewFrames={wave:40,look:25,bow:40,scrape:26,pushup:24,dance:34,orbit:36,sway:36,walk:12,levelWalk:12,crawl:12,gaitCrawl:12,gaitTrot:12,gaitPace:12,bound:12,gallop:12,back:12,left:12,right:12,turnleft:60,turnright:60,sit:72};
 let laps=0;
 function motionView(){
  if(state.zone||!fixedPath(mode))return;
@@ -33,7 +33,7 @@ function motionView(){
 function motionTitle(){
  const n=motions.findIndex(([k])=>mode===k);
  Q('title').textContent=motionNames[mode];
- Q('eyebrow').textContent=(strideName[mode]?'GAIT':'MOTION')+'   /   '+String(n+1).padStart(2,'0')+'  ·  '+(strideName[mode]?'06':motions.length);
+ Q('eyebrow').textContent=(strideName[mode]?'GAIT':'MOTION')+'   /   '+String(n+1).padStart(2,'0')+'  ·  '+String(strideName[mode]?strides.length:motions.length).padStart(2,'0');
 }
 const localLegs=Object.fromEntries(regionKeys.map(k=>[k,[0,0,0]]));
 const neutral=()=>[0,0,0];
@@ -246,6 +246,18 @@ function manualReadout(q,alert=''){
  badge.textContent=alert?alert+' · 정지':selectedLeg+' 신장 R '+s.R.mm.toFixed(2)+' · H–K '+s.HK.mm.toFixed(2)+' mm';
  badge.title='반복 사용 신장 한계 R '+s.R.limit.toFixed(2)+' mm · H–K '+s.HK.limit.toFixed(2)+' mm. 허벅지 10°를 넘으면 크랭크 하한은 1°마다 0.4°씩 증가합니다.';
 }
+// Read the body transform used by the renderer, independent of the camera.
+const attitude=document.createElement('span');
+attitude.id='walkAttitude';
+function showAttitude(load){
+ const m=frames[state.frame].Base.elements,deg=180/Math.PI;
+ const roll=Math.atan2(m[6],m[10])*deg,pitch=Math.atan2(-m[2],Math.hypot(m[0],m[1]))*deg;
+ const yaw=Math.atan2(m[1],m[0])*deg,height=168+m[14];
+ const angle=a=>(Math.abs(a)<.05?0:a).toFixed(1)+'°';
+ Object.assign(attitude.dataset,{roll,pitch,yaw,height,lateral:m[13]});
+ attitude.textContent='몸통 롤 '+angle(roll)+' · 피치 '+angle(pitch)+' · 높이 '+height.toFixed(1)+' mm';
+ load.append(attitude)
+}
 function readout(){
  const now=samples[state.frame];if(!now)return;
  loadUI.show(state.frame);
@@ -271,6 +283,7 @@ function readout(){
    load.textContent=detail;
    const g=DATA.routines[mode]||DATA.gait.motions[mode];
    if(tracks(mode))load.textContent=detail+' · '+(f.distance/g.seconds).toFixed(1)+' mm/s';
+   if(mode==='walk'||mode==='levelWalk')showAttitude(load);
    load.title='MG125-J 설계 기준 · 재생 배속과 무관'+(tracks(mode)?' · 한 주기 '+f.distance.toFixed(1)+' mm / '+g.seconds+'초':'');
    if(mode==='crawl'){
      const height=168+f.shift[2];

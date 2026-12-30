@@ -39,6 +39,25 @@
       "margin": "20.711249813294575",
       "pathError": 2.0433228823955712e-09
     },
+    "levelWalk": {
+      "mode": "levelWalk",
+      "contact": "concentrated",
+      "peak": "0.2568716273466374",
+      "criticalFrame": "12",
+      "fixture": "false",
+      "invalid": "0",
+      "totalKg": "2.5031176735918064",
+      "strokePercent": "60.2364948667935",
+      "signs": "inner,inner,off,inner",
+      "hkLength": "87.63639732376282",
+      "springLength": "59.74205987670573",
+      "hkExtension": "13.636397323762822",
+      "springExtension": "15.742059876705724",
+      "frame": "12",
+      "torque": "0.2568716273466374",
+      "margin": "20.62540513351796",
+      "pathError": 2.0107117214839697e-09
+    },
     "gaitTrot": {
       "mode": "gaitTrot",
       "contact": "screen",
@@ -695,14 +714,14 @@
     "repeat": true,
     "traces": false,
     "started": true,
-    "advancedMm": 336.9166666666667
+    "advancedMm": 357.5
   },
   "solids": 954,
-  "sha256": "d8972bd7f3d46d47743036a0e75f33181e01e591df233053e00c0aff8351bda2",
+  "sha256": "31cd9069f170fa01e3202a35ce5cbc42ddc89b93d8bc78c87fd8a42b88a5f7b0",
   "sources": {
     "frame.json": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
     "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-    "loads.json": "db023e884e887ebb81620b8d4cf01761fe4fbce52ef2b7096b1d6dd97ae421d7"
+    "loads.json": "5333d1e8865bbcf37d9e9a7cecf81d7ed4a23ccf3cfe88c262850e8a87fb1efa"
   },
   "manualMaxAbsNm": 5.10867737002485e-11,
   "springCrosscheck": {
@@ -713,10 +732,10 @@
     ],
     "maxMm": 4.263256414560601e-14,
     "maxN": 3.197442310920451e-14,
-    "ticks": 14664,
+    "ticks": 15052,
     "maxPinionShiftMm": 2.2760361841805757e-08,
     "maxMeshAngleErrorDeg": 5.088887490341627e-14,
-    "pinionSamples": 43992
+    "pinionSamples": 45156
   },
   "headlessSoftwareMode": false,
   "layout": {
@@ -941,7 +960,62 @@
       "dynamic": false,
       "selected": true,
       "elapsed": "4.00 s",
-      "noScroll": true
+      "noScroll": true,
+      "body": {
+        "roll": [
+          -5.641386646949126,
+          5.641386646949126
+        ],
+        "pitch": [
+          1.4000000000201234,
+          1.4000000000201234
+        ],
+        "yaw": [
+          0,
+          0
+        ],
+        "height": [
+          164.1080932916897,
+          165.8919067083103
+        ],
+        "lateral": [
+          -16.999546021312963,
+          16.99954602131298
+        ]
+      },
+      "pathSha256": "c1c76ee224b294995b29398ff0dc6f9673a84193ff6169443dcc6272720e9cdf"
+    },
+    "levelWalk": {
+      "period": "52 mm / 4.0 s",
+      "name": "Level Walk · 수평 걷기",
+      "stroke": 60.2364948667935,
+      "contact": "concentrated",
+      "dynamic": false,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true,
+      "body": {
+        "roll": [
+          0,
+          0
+        ],
+        "pitch": [
+          0,
+          0
+        ],
+        "yaw": [
+          0,
+          0
+        ],
+        "height": [
+          168,
+          168
+        ],
+        "lateral": [
+          -10.499952533189743,
+          10.499952533189743
+        ]
+      }
     },
     "gaitTrot": {
       "period": "52 mm / 4.0 s",
@@ -1022,6 +1096,11 @@
       0.0542,
       0.0435,
       0.0196
+    ],
+    "levelWalk": [
+      0.0667,
+      0.045,
+      0.0221
     ],
     "look": [
       0.0723,
@@ -1192,14 +1271,14 @@
     "repeat": true,
     "traces": false,
     "started": true,
-    "advancedMm": 176.58333333333334
+    "advancedMm": 397.0416666666667
   },
   "mobile": {
     "layout": "whole",
     "solids": "954",
     "frameSha256": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
     "legSha256": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-    "loadsSha256": "db023e884e887ebb81620b8d4cf01761fe4fbce52ef2b7096b1d6dd97ae421d7",
+    "loadsSha256": "5333d1e8865bbcf37d9e9a7cecf81d7ed4a23ccf3cfe88c262850e8a87fb1efa",
     "fkError": "4.999799185778642e-12",
     "tab": "motion",
     "motion": "walk",
@@ -1224,7 +1303,62 @@
       "dynamic": false,
       "selected": true,
       "elapsed": "4.00 s",
-      "noScroll": true
+      "noScroll": true,
+      "body": {
+        "roll": [
+          -5.641386646949126,
+          5.641386646949126
+        ],
+        "pitch": [
+          1.4000000000201234,
+          1.4000000000201234
+        ],
+        "yaw": [
+          0,
+          0
+        ],
+        "height": [
+          164.1080932916897,
+          165.8919067083103
+        ],
+        "lateral": [
+          -16.999546021312963,
+          16.99954602131298
+        ]
+      },
+      "pathSha256": "c1c76ee224b294995b29398ff0dc6f9673a84193ff6169443dcc6272720e9cdf"
+    },
+    "levelWalk": {
+      "period": "52 mm / 4.0 s",
+      "name": "Level Walk · 수평 걷기",
+      "stroke": 60.2364948667935,
+      "contact": "concentrated",
+      "dynamic": false,
+      "selected": true,
+      "elapsed": "4.00 s",
+      "noScroll": true,
+      "body": {
+        "roll": [
+          0,
+          0
+        ],
+        "pitch": [
+          0,
+          0
+        ],
+        "yaw": [
+          0,
+          0
+        ],
+        "height": [
+          168,
+          168
+        ],
+        "lateral": [
+          -10.499952533189743,
+          10.499952533189743
+        ]
+      }
     },
     "gaitTrot": {
       "period": "52 mm / 4.0 s",

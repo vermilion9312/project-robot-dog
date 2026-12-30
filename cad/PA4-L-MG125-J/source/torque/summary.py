@@ -2,7 +2,7 @@
 from load_math import *
 from kin import CENT
 import reference
-NAMES=dict(gaitCrawl='Crawl',walk='Walk',gaitTrot='Trot',gaitPace='Pace',bound='Bound',gallop='Gallop',
+NAMES=dict(gaitCrawl='Crawl',walk='Walk',levelWalk='Level Walk · 수평 걷기',gaitTrot='Trot',gaitPace='Pace',bound='Bound',gallop='Gallop',
     crawl='낮은 포복',back='후진',left='왼쪽 옆걸음',right='오른쪽 옆걸음',
     turnleft='좌회전',turnright='우회전',sit='앉기·일어서기',squat='몸 낮추기',
     wave='앞발 인사',bow='기지개',scrape='땅 긁기',look='두리번거리기',pushup='팔굽혀펴기',
@@ -96,7 +96,7 @@ def write(d,details,root=ROOT):
 - 낮은 포복은 4초에 52 mm 이동한다. H–K 스프링의 신장 상한은 **{low['maxExtensionMm']:.3f} mm**, 반복 사용 권장값은 {low['recommendedMm']:.2f} mm다. **{low['spareMm']:.3f} mm**가 남는다.
 - Trot·Pace·Bound·Gallop은 몸통을 외부에서 지지하는 동작 모사다. Gallop의 한 발 접지에서 전신 무게를 가정한 최대치는 **{gallop['peak']:.3f} N·m**로 목표를 넘는다. 네 패턴의 자립 주행 성능은 검증하지 않았다.
 
-[동작 보기](Robot.html) · [장력 실측](Spring-Test.html) · [스프링 오차 검토](Spring-Check.md) · [33개 동작 CSV](evidence/torque.csv) · [프레임별 계산](evidence/loads.json) · [부품별 질량](evidence/loads-mass.json) · [경로 검산](evidence/gait-report.json) · [하중 검산](evidence/loads-validation.json)
+[동작 보기](Robot.html) · [장력 실측](Spring-Test.html) · [스프링 오차 검토](Spring-Check.md) · [34개 동작 CSV](evidence/torque.csv) · [프레임별 계산](evidence/loads.json) · [부품별 질량](evidence/loads-mass.json) · [경로 검산](evidence/gait-report.json) · [하중 검산](evidence/loads-validation.json)
 """)
     section("""
 ## MG125-M과의 비교
@@ -137,7 +137,7 @@ def write(d,details,root=ROOT):
 
 ## 접지 순서와 속도
 
-6개 보행은 모두 한 주기에 52 mm를 4초 동안 이동한다. 평균 속도는 13 mm/s다. 96개 시간 구간과 다음 주기의 첫 자세까지 총 97개 자세를 저장했다. 아래 접지 통계는 마지막 중복 자세를 제외한다. FR·FL·RR·RL은 오른앞·왼앞·오른뒤·왼뒤다. 같은 박자에 닿는 발은 +로 묶었다.
+7개 보행은 모두 한 주기에 52 mm를 4초 동안 이동한다. 평균 속도는 13 mm/s다. 96개 시간 구간과 다음 주기의 첫 자세까지 총 97개 자세를 저장했다. 아래 접지 통계는 마지막 중복 자세를 제외한다. FR·FL·RR·RL은 오른앞·왼앞·오른뒤·왼뒤다. 같은 박자에 닿는 발은 +로 묶었다.
 """)
     def footfall(k):
         p=paths['motions'][k]['footfall']
@@ -148,6 +148,10 @@ def write(d,details,root=ROOT):
 Crawl은 한 발의 스윙이 0.50초, Walk는 0.75초다. 같은 순서로 발을 디디되 Crawl에서 몸을 더 낮게 두고 네 발 지지 시간을 늘렸다. 기존 낮은 포복은 별도로 유지했다. Trot은 대각선, Pace는 같은 쪽, Bound는 앞뒤 한 쌍씩 교대한다. Gallop은 오른뒤부터 뒷발 두 번과 앞발 두 번의 착지를 시차로 분리했다. [4족 로봇의 상대 위상](https://pmc.ncbi.nlm.nih.gov/articles/PMC5428244/)과 [보행별 착지 순서](https://pmc.ncbi.nlm.nih.gov/articles/PMC4313093/)를 참고했으며 수치와 타이밍은 이 기체에 맞춰 정했다.
 """)
     section(f"""
+### [Level Walk · 수평 걷기](Robot.html#levelWalk)
+
+몸통의 롤·피치·요를 모두 0°로 고정하고 원점 높이는 바닥에서 168 mm로 유지한다. Walk의 접지 순서, 16 mm 발 들기, 전후 방향 발자국은 그대로 두고 접지점 사이 폭을 264 mm로 조절했다. 지지하는 세 발 쪽으로 몸통을 옮기며 좌우 이동은 기존 ±17 mm에서 최대 ±10.5 mm로 줄였다. 12개 서보의 각도는 새 자세에서 다시 풀었다. 실물에서 지면 수평을 유지하는 센서 제어는 포함하지 않는다. MG125-M에는 이 동작이 없어 비교 칸을 비워 두었다.
+
 ## 준정적 하중과 편중 한계
 
 패드 중심선 기준으로 접지 반력을 구하고, 지지발마다 안쪽·바깥쪽 모서리 접촉을 조합해 다시 풀었다. 세 발은 수직 힘과 모멘트 평형을 사용했다. 네 발은 비음수 평형해 중 반력 제곱합이 가장 작은 해가 기본값이다. 자유도 하나인 반력 분배 구간에서 토크 절댓값의 최대치는 양 끝 중 한 곳에서 생기므로 두 끝을 모두 계산했다.
@@ -157,7 +161,7 @@ Crawl은 한 발의 스윙이 0.50초, Walk는 0.75초다. 같은 순서로 발�
 표의 토크와 여유는 서보축 기준 N·m다. ‘편중’은 모든 모서리 조합과 평형 분배의 최악값이다. ‘편중 +5%’는 같은 분배에서 지면 반력만 5% 늘린 민감도다. ‘M 여유’는 MG125-M의 모서리 편중 여유다. 두 버전 모두 AWU10-50과 AWU12-80을 쓴다.
 """)
     table(['동작','기본 최대','모서리 최대','편중 최대','편중 여유','편중 +5% 여유','편중 +10% 여유','M 여유','지지 mm'],[
-        [NAMES[n],f(a['peak']),f(e['peak']),f(e['extreme']),gap(e['extreme']),gap(e['extreme105']),gap(e['extreme110']),f"{baseline[n]['extremeGap']:+.3f}",f"{e['minSupport']:.2f}"]
+        [NAMES[n],f(a['peak']),f(e['peak']),f(e['extreme']),gap(e['extreme']),gap(e['extreme105']),gap(e['extreme110']),f"{baseline[n]['extremeGap']:+.3f}" if n in baseline else "—",f"{e['minSupport']:.2f}"]
         for n,a in g.items() for e in [a['edge']]])
     section(f"""
 지면 자세 {sum(x['count'] for x in g.values()):,}개와 모서리 조합 {sum(x['edge']['count'] for x in g.values()):,}건을 검사했다. 평형이 성립하지 않은 경우는 각각 {sum(x['invalid'] for x in g.values()):,}개와 {sum(x['edge']['invalid'] for x in g.values()):,}건이다. 모서리 조건의 무게중심 투영에서 지지 다각형 경계까지 최소 거리는 {NAMES[narrow]}의 {g[narrow]['edge']['minSupport']:.2f} mm다. 
@@ -218,7 +222,7 @@ H–K 강성 {d['tension']['rate']:.3f} N/mm를 고정하고 중립 장력만 �
 ## 계산 범위와 재현
 
 - 4절 링크 두 개의 폐루프를 풀고 각 관절을 ±0.00001 rad 움직인 중심차분으로 무게중심과 지면 반력의 모멘트암을 구했다. 벌림축은 몸통 중심에서 좌우 82 mm, 중립 발 중심선은 좌우 136.1 mm다.
-- MG125-M의 21개 동작을 기준으로 발이 바닥을 짚는 시점과 높이를 유지했다. 앉기는 65개 자세의 정방향과 역방향을 같은 하중으로 계산했다. 고정 궤적 21개를 [자세 파일](evidence/poses.json)에 저장했다.
+- MG125-M의 21개 동작을 기준으로 발이 바닥을 짚는 시점과 높이를 유지했다. 앉기는 65개 자세의 정방향과 역방향을 같은 하중으로 계산했다. 수평 걷기를 더한 고정 궤적 22개를 [자세 파일](evidence/poses.json)에 저장했다.
 - 세 점 지지는 힘과 모멘트 평형으로, 네 점 지지는 이를 만족하는 수직 반력 중 제곱합이 가장 작은 분배로 풀었다. 각 모서리의 최저점과 단단한 수평면에서 패드 전체의 최저점을 따로 계산했다. 모서리 조합은 바닥 요철과 패드 변형에 대한 민감도 시험이다.
 - 중력과 수직 반력만 포함한 준정적 계산이다. 바닥 마찰, 도약·착지 충격, 관성, 치면 강도·유격, 배터리 전압 강하, 연속 운전 발열 및 수명은 반영하지 않았다. 양수인 여유만으로 실제 보행 성능을 확정할 수 없다.
 - 독립 벌림축 모멘트 검산 오차는 {details['maxMomentError']:.2e} 이하, 스프링 에너지 미분 검산 {details['springCheck']['tested']}건의 최대 토크 차이는 {details['springCheck']['maxResidualNm']:.2e} N·m다. 원본 입력 파일 해시는 [질량 상세](evidence/loads-mass.json)에 있다.

@@ -7,7 +7,7 @@ const faceController=(()=>{
    ['heart','하트'],['spark','반짝'],['cheer','신남']
  ];
  const byMotion={
-   trot:'neutral',walk:'neutral',back:'surprise',left:'curious',right:'curious',
+   trot:'neutral',walk:'neutral',levelWalk:'neutral',back:'surprise',left:'curious',right:'curious',
    turnleft:'focus',turnright:'focus',pace:'happy',front:'cheer',lift:'surprise',
    squat:'focus',trim:'neutral',single:'curious',wave:'wink',bow:'happy',scrape:'cheer',
    look:'curious',pushup:'focus',sway:'happy',orbit:'spark',dance:'heart',sit:'sleepy'

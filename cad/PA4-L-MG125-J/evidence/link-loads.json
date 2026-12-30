@@ -9,7 +9,7 @@
     "frame-meta.json": "541a46f38e3ea23c0d24a30171fbaaed0aea371f2e06023adfcac1040f7ce365",
     "frame-grams.json": "d4e7ec93d7e27696c8fe4580a4e9e9fc569fd1075239ee98400a27d4e9ddfd03",
     "frame.json": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
-    "routines.json": "db368a373e0aeec78c790b26321af19b9b73c7d6ab784ff8d4fbe40fcb65ff7d",
+    "routines.json": "d34a138b34696f5209058ad8b783e2325b2f0e0db96eec813989d94bdc78e119",
     "torque-paths.json": "b796a9999aaf0746c5436d0deb53f96d92c02818a464bef719f7e784b7c38942"
   },
   "assumptions": "P08 tension from the free body of the shin. Positive values are tension.\nBearing centres are P and Q. Put half the long link's small weight on each axle.\nThese are static screens, not strength / endurance tests.\n",
@@ -402,6 +402,32 @@
         "station": "FL",
         "frame": 89,
         "arm_mm": 30.090587158471305
+      }
+    },
+    "levelWalk": {
+      "normal": {
+        "N": 36.852080587089084,
+        "station": "RR",
+        "frame": 28,
+        "arm_mm": 29.6707777047852
+      },
+      "biased": {
+        "N": 40.629003996222686,
+        "station": "FR",
+        "frame": 51,
+        "arm_mm": 30.283930932152757
+      },
+      "reaction105": {
+        "N": 42.67362023554412,
+        "station": "FR",
+        "frame": 51,
+        "arm_mm": 30.283930932152757
+      },
+      "compression": {
+        "N": 0.26992162239928225,
+        "station": "FR",
+        "frame": 43,
+        "arm_mm": 29.746699057470096
       }
     },
     "sit": {

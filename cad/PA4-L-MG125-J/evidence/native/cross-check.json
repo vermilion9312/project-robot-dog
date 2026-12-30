@@ -1,5 +1,5 @@
 {
- "keyframes_inc_neutral": 2038,
+ "keyframes_inc_neutral": 2135,
  "per_mode": {
   "sit": 65,
   "walk": 97,
@@ -21,7 +21,8 @@
   "gaitTrot": 97,
   "gaitPace": 97,
   "bound": 97,
-  "gallop": 97
+  "gallop": 97,
+  "levelWalk": 97
  },
  "dock_alignment": {
   "B_DockR1": {
@@ -222,16 +223,16 @@
  "skip_touch_mm": 1e-06,
  "min_volume_mm3": 0.001,
  "sha256": {
-  "poses.json": "c08ac985929ad5fcc77f31468acce02e18df7c5092317917cd69b41b24934422",
+  "poses.json": "ce393cf0f5ed89e7d97b140451b1caa70f1b1c446018051bdd09f4d80086a80f",
   "leg-meta.json": "780e1acf5df849b2d61c4dd80be7c67fdfbe2e781645761bdd22d13a90189148",
   "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
   "frame.json": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
   "leg-fasteners.json": "c3f9302a69cd68a7d6ff735455d57033dd4058a718fded9d4350e0236dbee337",
   "frame-fasteners.json": "665961bf28ae6644310e9bf3a9535c6a45d6e2073efe766e90b6d3b961c7b914"
  },
- "candidate_placements": 451314,
- "unique_placements": 118792,
- "boolean_checks": 499,
+ "candidate_placements": 472870,
+ "unique_placements": 124130,
+ "boolean_checks": 535,
  "module_pairs": {
   "FR-RR": {
    "candidate_pairs": 0,
@@ -239,7 +240,7 @@
    "unique_placements": 0,
    "boolean_checks": 0,
    "covered_by_displacement_bound": 0,
-   "swept_aabb_separation_lower_bound_mm": 6.69954382967441,
+   "swept_aabb_separation_lower_bound_mm": 4.988291666010819,
    "worst_mesh_intersection_mm3": 0.0,
    "intersections": {}
   },
@@ -259,16 +260,16 @@
    "unique_placements": 0,
    "boolean_checks": 0,
    "covered_by_displacement_bound": 0,
-   "swept_aabb_separation_lower_bound_mm": 85.52478311043573,
+   "swept_aabb_separation_lower_bound_mm": 85.47172579149361,
    "worst_mesh_intersection_mm3": 0.0,
    "intersections": {}
   },
   "FR-frame": {
    "candidate_pairs": 55,
-   "candidate_placements": 110043,
-   "unique_placements": 35109,
-   "boolean_checks": 172,
-   "covered_by_displacement_bound": 34937,
+   "candidate_placements": 115271,
+   "unique_placements": 36582,
+   "boolean_checks": 173,
+   "covered_by_displacement_bound": 36409,
    "swept_aabb_separation_lower_bound_mm": 0.0,
    "worst_mesh_intersection_mm3": 0.0,
    "intersections": {}
@@ -279,7 +280,7 @@
    "unique_placements": 0,
    "boolean_checks": 0,
    "covered_by_displacement_bound": 0,
-   "swept_aabb_separation_lower_bound_mm": 85.52478311043573,
+   "swept_aabb_separation_lower_bound_mm": 85.47172579149361,
    "worst_mesh_intersection_mm3": 0.0,
    "intersections": {}
   },
@@ -294,11 +295,11 @@
    "intersections": {}
   },
   "RR-frame": {
-   "candidate_pairs": 57,
-   "candidate_placements": 115564,
-   "unique_placements": 26093,
-   "boolean_checks": 79,
-   "covered_by_displacement_bound": 26014,
+   "candidate_pairs": 58,
+   "candidate_placements": 121114,
+   "unique_placements": 27289,
+   "boolean_checks": 96,
+   "covered_by_displacement_bound": 27193,
    "swept_aabb_separation_lower_bound_mm": 0.0,
    "worst_mesh_intersection_mm3": 0.0,
    "intersections": {}
@@ -309,26 +310,26 @@
    "unique_placements": 0,
    "boolean_checks": 0,
    "covered_by_displacement_bound": 0,
-   "swept_aabb_separation_lower_bound_mm": 6.69954382967441,
+   "swept_aabb_separation_lower_bound_mm": 4.988291666010819,
    "worst_mesh_intersection_mm3": 0.0,
    "intersections": {}
   },
   "FL-frame": {
    "candidate_pairs": 55,
-   "candidate_placements": 110143,
-   "unique_placements": 31511,
-   "boolean_checks": 169,
-   "covered_by_displacement_bound": 31342,
+   "candidate_placements": 115371,
+   "unique_placements": 32984,
+   "boolean_checks": 170,
+   "covered_by_displacement_bound": 32814,
    "swept_aabb_separation_lower_bound_mm": 0.0,
    "worst_mesh_intersection_mm3": 0.0,
    "intersections": {}
   },
   "RL-frame": {
-   "candidate_pairs": 57,
-   "candidate_placements": 115564,
-   "unique_placements": 26079,
-   "boolean_checks": 79,
-   "covered_by_displacement_bound": 26000,
+   "candidate_pairs": 58,
+   "candidate_placements": 121114,
+   "unique_placements": 27275,
+   "boolean_checks": 96,
+   "covered_by_displacement_bound": 27179,
    "swept_aabb_separation_lower_bound_mm": 0.0,
    "worst_mesh_intersection_mm3": 0.0,
    "intersections": {}

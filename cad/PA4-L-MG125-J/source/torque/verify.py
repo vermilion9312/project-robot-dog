@@ -1,4 +1,4 @@
-"""Independent checks on the exported 33-mode calculation. No CAD session needed."""
+"""Independent checks on the exported 34-mode calculation. No CAD session needed."""
 from load_math import OUT, read, digest, LIMIT, DRIVE, KEYS, G
 import csv, json, numpy as np
 import reference
@@ -12,7 +12,7 @@ def check_paths():
     poses=read(OUT/'poses.json')
     prior=reference.read()
     fr=read(OUT/'qFR.json')
-    assert len(paths)==len(poses)==len(files['motions'])==len(fr)==21
+    assert len(paths)==len(poses)==len(files['motions'])==len(fr)==22
     assert files['reference']==prior['version']
     assert files['stationX_mm']==112. and files['rollPivot_y_mm']==-82. and files['contact_y_mm']==-136.1
     for k,(p,mirror) in stations.items():
@@ -24,6 +24,21 @@ def check_paths():
         assert poses[k]==[f['q'] for f in seq]
         assert fr[k]==[q['FR'] for q in poses[k]]
         a=files['motions'][k]
+        if k=='levelWalk':
+            assert a['in_range'] and a['samples']==97 and len(seq)==97
+            assert a['cycles']==1 and a['priorLiftDeviationMm']<1.e-6
+            assert a['footfall']==files['motions']['walk']['footfall']
+            assert a['seconds']==files['motions']['walk']['seconds']
+            assert all(f['roll_deg']==f['pitch_deg']==f['yaw_deg']==f['shift'][2]==0 for f in seq)
+            assert all(np.array_equal(np.asarray(f['rotation']),np.eye(3)) for f in seq)
+            assert max(abs(f['shift'][1]) for f in seq)<=10.5
+            assert all(g['shift'][0]>f['shift'][0]for f,g in zip(seq,seq[1:]))
+            for j in KEYS:
+                pts=np.array([np.add(f['feet'][j],f['shift'])for f in seq])
+                old=np.array([np.add(f['feet'][j],f['shift'])for f in paths['walk']])
+                assert np.allclose(pts[:,[0,2]],old[:,[0,2]],rtol=0,atol=1e-6)
+                assert np.allclose(pts[:,1],132. if j[1]=='L' else -132.)
+            continue
         b=prior['modes'][k]
         assert len(seq)==a['samples']==b['samples']
         assert a['seconds']==b['seconds'] and a.get('cycles')==b.get('cycles')
@@ -36,6 +51,7 @@ def check_paths():
                 assert a['footfall'][t]==b['footfall'][t]
     expected={'gaitCrawl':[(18,'RR'),(42,'FR'),(66,'RL'),(90,'FL')],
               'walk':[(21,'RR'),(45,'FR'),(69,'RL'),(93,'FL')],
+              'levelWalk':[(21,'RR'),(45,'FR'),(69,'RL'),(93,'FL')],
               'gaitTrot':[(0,'FR RL'),(48,'FL RR')],
               'gaitPace':[(0,'FR RR'),(48,'FL RL')],
               'bound':[(0,'RL RR'),(48,'FL FR')],
@@ -92,7 +108,7 @@ def validate(folder=OUT):
     assert d['source']==details['source']
     for name,h in d['source'].items():
         assert digest((OUT if name in ('torque-paths.json','routines.json') else folder)/name)==h,name
-    assert len(d['modes'])==33 and d['target']==LIMIT and d['order']==KEYS
+    assert len(d['modes'])==34 and d['target']==LIMIT and d['order']==KEYS
     assert abs(sum(d['grams'].values())-1000*d['kg'])<1e-6
     assert abs(2*(d['leftPrintG']+d['rightPrintG'])+d['framePrintG']-d['grams']['pla']-d['grams']['tpu'])<1e-6
     assert abs(d['grams']['servo']-12*55)<1e-9
@@ -104,7 +120,7 @@ def validate(folder=OUT):
     assert all(x['category']!='insert' for x in details['parts'])
     for tag in ('spring','tension'):assert abs(d['grams'][tag]-4*d[tag]['g'])<1.e-8
     files=check_paths()
-    report=dict(reference=files['reference'],pathsCompared=len(files['motions']),
+    report=dict(reference=files['reference'],pathsCompared=len(files['motions'])-1,totalPaths=len(files['motions']),extraPaths=['levelWalk'],
                 maxLiftDeviationMm=max(m['priorLiftDeviationMm'] for m in files['motions'].values()),
                 maxProjectedSlipMm=max(m['projected_contact_slip_mm'] for m in files['motions'].values()),
                 kg=d['kg'],modes=len(d['modes']),samples=0,groundSamples=0,edgeCases=0,
@@ -176,6 +192,6 @@ def validate(folder=OUT):
 
 if __name__=='__main__':
     report=validate()
-    with (OUT/'torque.csv').open(encoding='utf-8-sig') as f:assert len(list(csv.reader(f)))==34
+    with (OUT/'torque.csv').open(encoding='utf-8-sig') as f:assert len(list(csv.reader(f)))==35
     (OUT/'loads-validation.json').write_text(json.dumps(report,indent=2),'utf8')
 

@@ -4,6 +4,22 @@
 
 MG996R 12개를 쓰는 4족 로봇의 M3 통일안이다. [이전 H](../old/PA4-L-MG125-H/PROJECT.md)의 외형과 52 mm / 4초 전진 보행을 유지했다. 중립 자세의 외곽 치수는 약 405.1 × 291.8 × 226.3 mm다. 좌표는 X 전방, Y 좌측, Z 위쪽이다.
 
+## 전진 보행 두 가지
+
+브라우저에서 [동작 시험](Robot.html)을 열면 기존 [Walk](Robot.html#walk)가 반복된다. 바로 옆의 [Level Walk · 수평 걷기](Robot.html#levelWalk)를 선택하면 몸통이 기울지 않는 전진 보행을 비교할 수 있다. 두 동작 모두 4초 동안 52 mm 전진하고 발을 최대 16 mm 든다.
+
+|한 주기 기준|Walk|Level Walk|
+|---|---:|---:|
+|몸통 좌우 기울기|약 ±5.6°|0°|
+|몸통 앞뒤 기울기|1.4°|0°|
+|몸통 원점 높이|약 164~166 mm|168 mm 고정|
+|좌우 이동|±17 mm|최대 ±10.5 mm|
+|모서리 접지 시 최소 지지 여유|7.09 mm|4.95 mm|
+|극단 편중 시 최소 토크 여유|+0.0670 N·m|+0.0667 N·m|
+|편중과 반력 110% 시 최소 여유|+0.0309 N·m|+0.0221 N·m|
+
+수평 걷기는 세 발로 설 때 지지하는 쪽으로 무게중심을 옮긴다. 발의 좌우 접지 간격을 252.2 mm에서 264 mm로 넓히고 97개 자세마다 12축의 관절각을 다시 계산했다. 수평 유지와 토크 여유는 평지의 준정적 모사 결과다. 실제 기울기를 측정해 제어하는 기능은 포함하지 않는다. 이 동작은 HTML에만 추가했으며 SolidCraft 원본과 [기존 21개 해석 경로](evidence/native/poses.json)는 유지했다.
+
 ## 체결부 선택
 
 |일반 볼트|다리 한 개|몸통과 다리 장착용|전체|
@@ -33,11 +49,11 @@ ISO 7380-1 둥근머리, 머리 지름 5.7 mm, 높이 1.65 mm 기준이다. 일�
 
 전신 추정 질량은 **2.5031 kg**으로 H에서 **23.49 g 증가**했다. 인서트 40개는 개당 0.29 g 가정으로 11.60 g, 다른 금속 부품은 순증 11.34 g, 가공 전 수지 변화는 +0.55 g이다. 이전 출력물 추정치에 가공 전 솔리드의 체적 차이와 PLA 1.24 g/cm³를 적용했다. 오른쪽 다리 출력물은 TPU를 포함해 약 138.10 g이다. J용 프린터 파일이나 슬라이싱 결과는 생성하지 않았다.
 
-[동작별 표](TORQUE.md) · [33개 동작 CSV](evidence/torque.csv) · [중량 상세](evidence/loads-mass.json) · [장력 실측 입력](Spring-Test.html) · [계산 검산](evidence/loads-validation.json)
+[동작별 표](TORQUE.md) · [34개 동작 CSV](evidence/torque.csv) · [중량 상세](evidence/loads-mass.json) · [장력 실측 입력](Spring-Test.html) · [계산 검산](evidence/loads-validation.json)
 
 [TowerPro MG996R](https://towerpro.com.tw/product/mg996R/)의 6 V 정지 토크에 30%를 적용한 **0.3236 N·m**를 비교 기준으로 쓴다. 감속 효율은 80%로 가정했다. 이 기준은 제조사가 보증하는 연속 운전 정격이 아니다.
 
-|지면 동작 18종의 반력 조건|최소 여유 N·m|결정 동작|
+|지면 동작 19종의 반력 조건|최소 여유 N·m|결정 동작|
 |---|---:|---|
 |발 모서리 접지와 극단 편중|+0.0341|몸 낮추기|
 |같은 편중과 반력 105%|+0.0276|오른쪽 옆걸음|
@@ -48,17 +64,18 @@ ISO 7380-1 둥근머리, 머리 지름 5.7 mm, 높이 1.65 mm 기준이다. 일�
 ## 형상 검사 기록
 
 - [전신 조립체](evidence/native/full-build.json)에는 닫힌 솔리드 954개, 관절 48개와 연동 12개가 있다. SolidCraft의 부품별 재생성과 STEP 내보내기를 분할 실행하고 통합 파일의 구조, 몸체 수, 부피와 경계 좌표를 검산했다. 전신을 한 번에 GUI에서 재생성하는 검사는 수행하지 않았다.
-- [몸통](evidence/frame-audit.json) 후보 387쌍과 [기판 간격](evidence/frame-pcb-gap.json)을 확인했다. 기판은 CAD에 들어 있는 외형과 고정 나사 기준이다. 최신 PCB의 개별 커넥터와 실제 케이블 경로는 별도 대조가 필요하다. [다리 사이와 다리 대 몸통](evidence/native/cross-check.json)은 중립 포함 2,038개 자세의 10개 모듈 조합에서 겹침이 검출되지 않았다. [스프링 검사](evidence/native/spring-sweep.json)는 8,064구간을 확인했다.
+- [몸통](evidence/frame-audit.json) 후보 387쌍과 [기판 간격](evidence/frame-pcb-gap.json)을 확인했다. 기판은 CAD에 들어 있는 외형과 고정 나사 기준이다. 최신 PCB의 개별 커넥터와 실제 케이블 경로는 별도 대조가 필요하다. [다리 사이와 다리 대 몸통](evidence/native/cross-check.json)은 중립 포함 2,135개 자세의 10개 모듈 조합에서 겹침이 검출되지 않았다. [스프링 검사](evidence/native/spring-sweep.json)는 8,448구간을 확인했다.
+- [수평 걷기 다리 내부](evidence/level-clearance.json)는 97개 자세와 네 다리의 서로 다른 강체 그룹 간 겹침을 따로 확인했다. 각 다리의 강체 179개를 대상으로 검사했으며 검출된 겹침은 없었다.
 - [다리 내부](evidence/audit-all.json)는 대표 오른쪽 앞다리 231자세에서 57,588쌍을 검사했다. H와 같은 15쌍의 심과 축, 스플라인과 목, 스프링 고리와 핀에서 최대 0.00889 mm³의 국부 겹침이 남는다. 새 겹침은 검출되지 않았다. 기어의 [치면 검사](evidence/tooth.json)에서 R·H·K의 간섭 면적은 0이다.
 - 삼각망 겹침 판정 기준은 0.001 mm³다. 자세 표본 사이의 모든 연속 경로, 배선, 공차, 탄성 변형, 열압입 강도와 손탭 반복 수명은 실물 확인이 필요하다. [최종 검산](evidence/checked-j.json)에 조립 파일과 보고서의 해시를 기록했다.
 
 ## 재계산
 
-저장소에서 cad/old의 기준 자료를 유지한다. SolidCraft CLI 0.77.0, Python과 NumPy, manifold3d, Shapely 등이 설치된 개발 환경에서 이 폴더를 작업 위치로 쓴다. [뷰어 설명](viewer/README.md)을 함께 본다.
+저장소에서 cad/old의 기준 자료를 유지한다. HTML의 고정 궤적은 `python -B source/torque/paths.py`로 생성한다. SolidCraft CLI 0.77.0, Python과 NumPy, manifold3d, Shapely 등이 설치된 개발 환경에서 이 폴더를 작업 위치로 쓴다. [뷰어 설명](viewer/README.md)을 함께 본다.
 
 - 형상이 바뀌면 다리와 몸통의 조립 형상 및 가공 전 모델을 모두 다시 만든 뒤 `python -B source/refresh_j.py --mass`로 재계산한다. 가공 전 검사 결과와 H의 부품별 질량을 대조한다.
 - 실측한 부품 질량을 evidence의 leg-grams.json, left-grams.json, frame-grams.json에 반영했다면 `python -B source/refresh_j.py --ensure`로 다시 계산한다. 이때 --mass 옵션은 실측값을 덮어쓰므로 사용하지 않는다.
-- `python -B source/assembly_steps.py`, `python -B source/guides_j.py`로 조립 순서와 부품표를 갱신한다. `python -B viewer/assemble.py --pack`, `python -B viewer/assemble.py`로 뷰어를 만들고 `python -B source/check_j.py`로 전신 모델, 체결품, 기존 동작 경로와 하중 보고서를 대조한다. PC와 모바일 뷰어 검증 후에는 같은 명령에 --viewer를 붙여 HTML 해시와 화면의 18개 지면 동작 토크 값을 확인한다.
+- `python -B source/assembly_steps.py`, `python -B source/guides_j.py`로 조립 순서와 부품표를 갱신한다. `python -B viewer/assemble.py --pack`, `python -B viewer/assemble.py`로 뷰어를 만들고 `python -B source/check_j.py`로 전신 모델, 체결품, 기존 동작 경로와 하중 보고서를 대조한다. PC와 모바일 뷰어 검증 후에는 같은 명령에 --viewer를 붙여 HTML 해시와 화면의 19개 지면 동작 토크 값을 확인한다.
 
 ### SolidCraft 원본 재생성 순서
 
@@ -82,6 +99,7 @@ python -B source/join_c.py evidence/frame-sections 12
 python -B source/test_discs_j.py
 python -B source/meshcheck.py
 python -B source/audit.py --full
+python -B source/level_clearance.py
 python -B source/crosscheck.py
 python -B source/spring_sweep.py
 python -B source/tap_access_leg.py

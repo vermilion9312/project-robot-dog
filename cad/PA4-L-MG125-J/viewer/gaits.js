@@ -3,8 +3,9 @@ const gaitUI=(()=>{
  const order=['FR','FL','RR','RL'];
  const bar=Q('gaitPane'),cursor=Q('phaseSeek'),lanes=Q('phaseRows');
  const labels=Q('gaitKeys');
+ const levelIcon='<svg aria-hidden="true" width="18" height="12" viewBox="0 0 18 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1 6h5m6 0h5"/><circle cx="9" cy="6" r="3"/></svg>';
  labels.innerHTML=strides.map(([id,name,desc])=>
-   '<button type="button" data-gait="'+id+'" title="'+desc+'" aria-label="'+name+' · '+desc+'">'+name+'</button>'
+   '<button type="button" data-gait="'+id+'" title="'+desc+'" aria-label="'+name+' · '+desc+'">'+(id==='levelWalk'?levelIcon:'')+name+'</button>'
  ).join('');
  labels.onclick=e=>{
    const b=e.target.closest('button');

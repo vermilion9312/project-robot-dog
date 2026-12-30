@@ -5,8 +5,11 @@ body[data-tab=motion] #viewport:has(#gaitPane:not([hidden])) #footnote,
 #gaitChoices>div{display:flex;align-items:center;gap:5px}
 #gaitChoices>div:first-child{margin-bottom:6px;gap:10px}
 #gaitKeys button{border:1px solid #ccc8c1;background:#ffffffad;color:#363c40;font:600 13px/1.3 system-ui,sans-serif;padding:8px 12px;border-radius:6px}
+#gaitKeys [data-gait=levelWalk]{gap:5px;white-space:nowrap;color:#00645d;border-color:#7bb1a7;background:#f1faf7}
 #gaitKeys button[aria-pressed=true]{color:#fff;background:#b42323;border-color:#b42323}
 #gaitKeys button:hover{border-color:#b42323;box-shadow:0 0 0 1px #b42323}
+#walkAttitude{display:inline-block;padding-left:10px;margin-left:10px;border-left:1px solid #d0cabf}
+body[data-motion=levelWalk] #walkAttitude{color:#00645d}
 #phaseCaption{border-left:1px solid #cec9be;padding-left:22px;display:flex;flex-direction:column;gap:4px}
 #phaseCaption b{font-size:14px}
 #phaseCaption span,#periodLabel{font-size:12px;color:#5c5a55}
@@ -26,8 +29,8 @@ body[data-tab=motion] #viewport:has(#gaitPane:not([hidden])) #footnote,
 #phaseSeek{position:absolute;inset:0 0 0 var(--inset);width:calc(100% - var(--inset));height:100%;margin:0;padding:0;opacity:0}
 #phaseChart:focus-within{outline:2px solid #bd2323;outline-offset:3px}
 @media(max-width:1230px){#gaitPane{padding-inline:18px;gap:15px}#gaitKeys button{padding-inline:9px}#phaseCaption{padding-left:14px}}
-@media(max-width:1080px){#gaitPane{padding-inline:14px;gap:12px}#gaitKeys button{font-size:12px;padding-inline:7px}#phaseCaption{padding-left:10px}#phaseCaption span{font-size:11px}}
-@media(max-width:800px){
+@media(max-width:1130px){#gaitPane{padding-inline:14px;gap:12px}#gaitKeys button{font-size:12px;padding-inline:7px}#phaseCaption{padding-left:10px}#phaseCaption span{font-size:11px}#gaitKeys svg{display:none}}
+@media(max-width:800px),(min-width:921px) and (max-width:1030px){
  #gaitPane{padding:6px 12px 8px;gap:7px 12px;grid-template-columns:auto 1fr;grid-template-areas:"desc lanes" "keys keys"}
  #gaitChoices{display:contents}
  #gaitChoices>div:first-child{display:none}
@@ -43,9 +46,17 @@ body[data-tab=motion] #viewport:has(#gaitPane:not([hidden])) #footnote,
  #phaseCaption #strokeSmall{display:inline}
  #viewport:has(#gaitPane:not([hidden])) #motionLoad{top:63px;bottom:auto;left:14px;font-size:10.5px}
 }
+@media(max-width:800px){
+ #walkAttitude{display:block;margin:1px 0 0;border-left:0;padding-left:0}
+}
 @media(max-width:585px){
  #viewport:has(#gaitPane:not([hidden])) #motionLoad{padding:2px 5px;max-width:calc(100% - 150px)}
  body[data-tab=motion] #title{font-size:clamp(12px,3.4vw,17px)}
+}
+@media(max-width:380px){
+ #gaitChoices #gaitKeys{gap:3px}
+ #gaitKeys button{font-size:10px;letter-spacing:-.15px}
+ #walkAttitude{font-size:9.5px;letter-spacing:-.35px}
 }
 @media(max-height:740px) and (max-width:800px),(orientation:landscape) and (max-height:545px){
  #gaitPane{display:block;padding-block:4px}

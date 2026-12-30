@@ -1,5 +1,5 @@
 """Assemble all four MG125 modules and the frame, then replay and export in SolidCraft.
-Run python -B source/full_native.py after building leg.sc, frame.sc and evidence/poses.json.
+Run python -B source/full_native.py after building leg.sc, frame.sc and evidence/native/poses.json.
 The local pose functions serve as a reference for the native solver.
 """
 import os
@@ -21,7 +21,7 @@ OUT=D/"evidence/native"
 OUT.mkdir(parents=True,exist_ok=True)
 LEG=D/"leg.sc"
 FRAME=D/"frame.sc"
-POSES=D/"evidence/poses.json"
+POSES=D/"evidence/native/poses.json"
 NATIVE=D/(NAME+".sc")
 STEP=D/(NAME+".step")
 STATIONS={k:(np.array([112. if k[0]=='F' else -112., -10. if k[1]=='R' else 10.,0.]),

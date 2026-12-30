@@ -40,7 +40,7 @@ def main():
     w=read(E/'loads.json')['kg']
     for p in ['loads-validation.json','link-loads.json']:assert abs(w-read(E/p)['kg'])<1e-8
     stamp.write_text(json.dumps(dict(kg=w,geometry=geom,inputs=load,results=hashes(result)),indent=2),'utf8')
-    print('Updated mass and 33 motion results',w,flush=True)
+    print('Updated mass and 34 motion results',w,flush=True)
     if '--html' in sys.argv:
         for args in (['--pack'],[]):subprocess.run([sys.executable,str(D/'viewer/assemble.py'),*args],check=True,cwd=D)
 if __name__=='__main__':main()

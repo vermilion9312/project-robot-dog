@@ -47,6 +47,6 @@ for mode,fixture,frames in inputs():
                     maxima[tag]=dict(N=value,station=k,frame=i,arm_mm=arm)
     report[mode]=maxima
     print(mode, *(round(t['N'],3) for t in maxima.values()),flush=True)
-assert len(report)==18
+assert len(report)==19
 result=dict(kg=M[0],source=details['source'],assumptions=__doc__,modes=report)
 (OUT/'link-loads.json').write_text(json.dumps(result,indent=2),'utf8')

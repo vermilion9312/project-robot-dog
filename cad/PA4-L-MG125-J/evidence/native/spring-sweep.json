@@ -4,7 +4,7 @@
  "skip_touch_mm": 1e-06,
  "rigid_volume_threshold_mm3": 0.001,
  "sha256": {
-  "poses.json": "c08ac985929ad5fcc77f31468acce02e18df7c5092317917cd69b41b24934422",
+  "poses.json": "ce393cf0f5ed89e7d97b140451b1caa70f1b1c446018051bdd09f4d80086a80f",
   "leg-meta.json": "780e1acf5df849b2d61c4dd80be7c67fdfbe2e781645761bdd22d13a90189148",
   "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
   "leg-fasteners.json": "c3f9302a69cd68a7d6ff735455d57033dd4058a718fded9d4350e0236dbee337",
@@ -32,10 +32,11 @@
   "gaitTrot": 96,
   "gaitPace": 96,
   "bound": 96,
-  "gallop": 96
+  "gallop": 96,
+  "levelWalk": 96
  },
- "leg_intervals": 8064,
- "unique_segments_inc_neutral": 3838,
+ "leg_intervals": 8448,
+ "unique_segments_inc_neutral": 4030,
  "components_tested": 30,
  "leg_bodies": 189,
  "mounts": {
@@ -161,7 +162,7 @@
   "axisymmetric_fit_checks": 100,
   "candidates": 62,
   "rigid_pairs": 27,
-  "gap_queries": 1427,
+  "gap_queries": 1485,
   "booleans": 0,
   "bisected": 0
  },

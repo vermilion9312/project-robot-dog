@@ -9,7 +9,7 @@ data['stroke']=[ [min(m['stroke'][tag]['minLengthMm'] for m in d['modes'].values
 for x,(a,b) in zip(data['stroke'],[(56.5,61.),(76.,102.5)]):
     print(x)
     assert a<=x[0]<=x[1]<=b
-assert len(data['modes'])==18
+assert len(data['modes'])==19
 assert len(data['rows'])==12*sum(m['count'] for m in d['modes'].values() if not m['dynamic'] and not m['fixture'])
 robust=read(OUT/'robust-m.json')
 assert abs(robust['kg']-d['kg'])<1e-8 and abs(robust['limit']-d['target'])<1e-9
@@ -44,13 +44,13 @@ MG125-J는 벌림축에 [미스미 AWU10-50](https://kr.misumi-ec.com/vona2/deta
 |R|56.5 mm · 13.585 N|61 mm · 16.780 N|58.856 mm · 15.26 N|18.41 mm|
 |H–K|76 mm · 11.970 N|102.5 mm · 31.580 N|86.846 mm · 20.00 N|34.79 mm|
 
-33개 동작의 핀 중심 거리 범위는 R {down(a[0]):.3f}~{up(a[1]):.3f} mm, H–K {down(b[0]):.3f}~{up(b[1]):.3f} mm다. 자유장이 공칭값보다 1 mm 짧을 때 예상 신장 상한은 R {up(a[1]+7-50):.3f} mm, H–K {up(b[1]+7-80):.3f} mm다. 반대로 1 mm 길면 H–K 신장 하한은 {down(b[0]+5-80):.3f} mm다. 출력 오차, 핀 편심, 모드 간 전환과 임의 수동 자세는 포함하지 않았다.
+34개 동작의 핀 중심 거리 범위는 R {down(a[0]):.3f}~{up(a[1]):.3f} mm, H–K {down(b[0]):.3f}~{up(b[1]):.3f} mm다. 자유장이 공칭값보다 1 mm 짧을 때 예상 신장 상한은 R {up(a[1]+7-50):.3f} mm, H–K {up(b[1]+7-80):.3f} mm다. 반대로 1 mm 길면 H–K 신장 하한은 {down(b[0]+5-80):.3f} mm다. 출력 오차, 핀 편심, 모드 간 전환과 임의 수동 자세는 포함하지 않았다.
 
 ## 편중과 장력 오차
 
 다리별로 측정한 길이와 힘을 입력하고 네 번의 계산 중 가장 작은 여유를 본다. 스프링별 두 측정점 사이의 힘은 직선으로 근사한다. 장착 질량 {d['kg']:.3f} kg과 무게중심은 고정했다. 실제 조립 상태가 다르면 전신 반력을 다시 계산해야 한다.
 
-|지면 동작 18개의 하중 조건|최대 요구 동작|최대 토크 N·m|목표 {LIMIT:.5f} N·m 대비 여유|
+|지면 동작 19개의 하중 조건|최대 요구 동작|최대 토크 N·m|목표 {LIMIT:.5f} N·m 대비 여유|
 |---|---|---:|---:|
 {chr(10).join(rows)}
 
@@ -69,7 +69,7 @@ button:hover{color:#047365;border-color:#047365}.cols{align-items:stretch}sectio
 <p>Ø6 mm 평행 핀에 걸고 아래 두 중심 거리에 맞춰 힘을 N 단위로 입력하세요. 첫 화면은 카탈로그 값으로 계산합니다. 다리 네 개에 같은 특성의 스프링을 쓴다고 가정합니다.</p>
 <div class="cols" id="parts"></div>
 <section id="out"><h2>발 모서리에 하중이 몰릴 때</h2><div id="msg" aria-live="polite"></div><div id="stats"></div>
-<details><summary>지면 동작 18개 비교　/　단위 N·m</summary><table id="modes"></table></details></section>
+<details><summary>지면 동작 19개 비교　/　단위 N·m</summary><table id="modes"></table></details></section>
 <p id="scope"></p>
 <p>두 힘 사이를 직선으로 연결해 계산합니다. 실측 자유장은 신장량과 고리 이탈 판정에만 씁니다. 측정 전에 고리의 방향과 핀 사이 거리를 확인하고, 스프링을 누르거나 권장 길이보다 늘리지 마세요. 각 다리에서 측정한 두 힘을 한 쌍씩 넣고 가장 불리한 값을 확인하세요.</p>
 <p>반력 5% 추가는 하중 민감도 계산입니다. 기어 효율 80%와 6 V 스톨 토크 30% 목표를 사용합니다. 착지 충격, 관성, 발열은 포함하지 않습니다. Trot, Pace, Bound, Gallop은 동적 시연으로 별도 분류합니다.</p></main>
@@ -77,7 +77,7 @@ button:hover{color:#047365;border-color:#047365}.cols{align-items:stretch}sectio
 const D=DATASET;
 const cfg=[['AWU10-50 · 벌림축',50,56.5,61,4.71,.71,18.41],['AWU12-80 · 허벅지와 무릎',80,76,102.5,10.49,.74,34.79]],el=id=>document.getElementById(id);
 const n=x=>x.toFixed(4),sg=x=>(x>=0?'+':'')+n(x),L=D.limit;
-el('scope').textContent='전신 '+D.kg.toFixed(3)+' kg과 MG125-J 궤적을 고정한 준정적 계산입니다. 토크는 18개 지면 동작의 접지 조합으로, 신장은 33개 동작의 프레임 사이까지 평가합니다.';
+el('scope').textContent='전신 '+D.kg.toFixed(3)+' kg과 MG125-J 궤적을 고정한 준정적 계산입니다. 토크는 19개 지면 동작의 접지 조합으로, 신장은 34개 동작의 프레임 사이까지 평가합니다.';
 function init(){
  el('parts').innerHTML=cfg.map(([title,l,a,b,f,k],i)=>'<section><h2>'+title+'</h2>'+['자유장 (mm)','핀 간격 '+a+' mm (N)','핀 간격 '+b+' mm (N)'].map((t,j)=>'<label>'+t+'<input type="number" inputmode="decimal" min="0.01" step="any" id="v'+i+j+'" value="'+[l,(f+k*(a+6-l)).toFixed(3),(f+k*(b+6-l)).toFixed(3)][j]+'"></label>').join('')+'<output id="s'+i+'"></output></section>').join('');
  solve()

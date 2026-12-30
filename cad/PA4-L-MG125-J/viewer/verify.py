@@ -199,15 +199,17 @@ def main():
               const list=[...document.querySelectorAll('[data-gait]')];
               for(const button of list){
                 button.click();
-                const bar=get('phaseSeek'),raw=[];
+                const bar=get('phaseSeek'),raw=[],pose=[];
                 if(!get('play').textContent.includes('재생'))get('play').click();
                 for(let i=0;i<=+bar.max;i++){
                   bar.value=i;bar.dispatchEvent(new Event('input'));
                   const legs=[...document.querySelectorAll('#phaseRows [data-planted=true]')].map(r=>r.dataset.leg);
-                  raw.push(legs)
+                  raw.push(legs);
+                  const attitude=get('walkAttitude');
+                  if(attitude)pose.push(Object.fromEntries(Object.entries(attitude.dataset).map(([k,v])=>[k,+v])))
                 }
                 const d=get('dynamics').dataset;
-                out[button.dataset.gait]={frames:raw,period:get('periodLabel').textContent,
+                out[button.dataset.gait]={frames:raw,pose,period:get('periodLabel').textContent,
                     name:get('title').textContent,stroke:+d.strokePercent,
                     contact:d.contact,dynamic:!get('dynamicNotice').hidden,
                     selected:button.ariaPressed==='true',elapsed:get('clock').textContent,
@@ -215,15 +217,39 @@ def main():
               }
               return out
             }""")
-            assert list(result)==gait['gaitIds']
+            assert list(result)==gait['gaitIds']==['gaitCrawl','walk','levelWalk','gaitTrot','gaitPace','bound','gallop']
             paths=json.loads((D/'evidence'/'routines.json').read_text(encoding='utf8'))
             walk=json.loads((D/'evidence'/'torque-paths.json').read_text(encoding='utf8'))['walk']
+            # The existing walk remains the original J trajectory, down to the
+            # contact schedule and all four legs' angles at every frame.
+            original=hashlib.sha256(json.dumps(walk,separators=(',',':'),sort_keys=True).encode()).hexdigest()
+            assert original=='c1c76ee224b294995b29398ff0dc6f9673a84193ff6169443dcc6272720e9cdf'
             unique=set()
             for key,record in result.items():
                 seq=paths[key]['frames'] if key!='walk' else walk
                 frames=record.pop('frames')
                 assert len(frames)==len(seq)==97 and all(sorted(f)==sorted(q['contacts']) for f,q in zip(frames,seq)),key
-                unique.add(json.dumps(frames))
+                if key!='levelWalk':unique.add(json.dumps(frames))
+                poses=record.pop('pose')
+                if key in ('walk','levelWalk'):
+                    assert len(poses)==len(seq)
+                    for pose,sample in zip(poses,seq):
+                        for axis in ('roll','pitch','yaw'):
+                            assert abs(pose[axis]-sample[axis+'_deg'])<1.e-6,(key,pose,axis)
+                        assert abs(pose['height']-168-sample['shift'][2])<1.e-6
+                        assert abs(pose['lateral']-sample['shift'][1])<1.e-6
+                    bounds={k:[min(p[k] for p in poses),max(p[k] for p in poses)] for k in poses[0]}
+                    record['body']=bounds
+                    if key=='levelWalk':
+                        assert max(abs(v) for k in ['roll','pitch','yaw'] for v in bounds[k])<1.e-6
+                        assert max(abs(v-168) for v in bounds['height'])<1.e-6
+                        assert max(abs(v-goal) for v,goal in zip(bounds['lateral'],[-10.5,10.5]))<1.e-3
+                        assert all(sorted(a['contacts'])==sorted(b['contacts']) for a,b in zip(walk,seq))
+                        assert record['name']=='Level Walk · 수평 걷기'
+                    else:
+                        assert bounds['roll'][0]<-5 and bounds['roll'][1]>5
+                        record['pathSha256']=original
+                else:assert not poses
                 assert record['elapsed']=='4.00 s' and record['period']=='52 mm / 4.0 s'
                 assert record['selected'] and record['noScroll'] and 0<record['stroke']<=70
                 assert record['dynamic']==(key in gait['dynamicIds'])
@@ -327,7 +353,7 @@ def main():
             spec=movements[key]
             expected=spec['screen']['peak'] if spec['dynamic'] else spec['peak'] if spec['fixture'] else spec['edge']['extreme']
             assert abs(float(out['peak'])-expected)<1.e-6 and abs(float(out['torque'])-expected)<1.e-6,(key,out,expected)
-        assert len(report['motions'])==len(movements)==33
+        assert len(report['motions'])==len(movements)==34
         print('Torque maxima passed',len(movements),flush=True)
         p.evaluate("()=>{let r=document.querySelector('#joint1');r.value=11;r.dispatchEvent(new Event('input'))}")
         report['manual']=p.evaluate("""()=>{

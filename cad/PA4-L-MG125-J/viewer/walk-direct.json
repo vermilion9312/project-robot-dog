@@ -1,0 +1,24 @@
+{
+  "sha256": "31cd9069f170fa01e3202a35ce5cbc42ddc89b93d8bc78c87fd8a42b88a5f7b0",
+  "1440": {
+    "hashRoute": "levelWalk",
+    "widths": [
+      921,
+      1024,
+      1150,
+      1440
+    ],
+    "loopMm": 943.5833333333333,
+    "errors": []
+  },
+  "390": {
+    "hashRoute": "levelWalk",
+    "widths": [
+      320,
+      360,
+      390
+    ],
+    "loopMm": 690.625,
+    "errors": []
+  }
+}

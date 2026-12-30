@@ -250,13 +250,21 @@ def build(preview=False):
     model=packed['model']
     model.update(paths=get(E/'torque-paths.json'),routines=get(E/'routines.json'),gait=get(E/'gait-report.json'))
     for path,ref in model['gait']['path_sha256'].items():assert digest(E/path)==ref
+    assert model['gait']['gaitIds']==['gaitCrawl','walk','levelWalk','gaitTrot','gaitPace','bound','gallop']
+    level=model['routines']['levelWalk']
+    sequence=level['frames']
+    assert len(sequence)==97 and level['seconds']==4
+    assert dist([b-a for a,b in zip(sequence[0]['shift'],sequence[-1]['shift'])],(52,0,0))<1.e-6
+    for pose in sequence:
+        assert abs(pose['shift'][2]-sequence[0]['shift'][2])<1.e-6
+        assert max(abs(pose[k]) for k in ('roll_deg','pitch_deg','yaw_deg'))<1.e-7
     # Compare the browser's closed-loop FK, pinion phasing and spring extension with reference transforms.
     from pose import fk125
     from kin import TRACK
     angles=get(E/'poses.json')
     model['angles']=TRACK
     model['checks']=[[q,{name:mx.round(11).tolist() for name,mx in fk125(q).items()}]
-                     for mode in ('walk','sit','crawl','gaitCrawl','gaitTrot','gaitPace','bound','gallop')
+                     for mode in ('sit','crawl',*model['gait']['gaitIds'])
                      for pose in angles[mode][::12] for q in [pose['FR']]]
     model['meshHash']=packed['key']
     model['meshSources']=dict(zip(('leg.json','leg-meta.json','frame.json','frame-meta.json'),packed['hashes']))

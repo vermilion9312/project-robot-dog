@@ -5,7 +5,8 @@ Intra-leg and intra-frame checks are separate. A conservative per-frame swept AA
 filter eliminates disjoint pairs. The narrow phase computes intersected polyhedral
 volumes, including spring transformations. This is a discrete rigid-geometry check.
 """
-from full_native import D,STATIONS,POSES,OUT,read,dump,digest
+from full_native import D,STATIONS,OUT,read,dump,digest
+POSES=D/"evidence/poses.json"
 from pose import fk125
 from manifold3d import Manifold,Mesh64
 from itertools import combinations,product

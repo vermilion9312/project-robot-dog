@@ -29,12 +29,17 @@
 
 ## 동작 시험
 
-전진 보행은 한 주기에 52 mm를 4초 동안 이동합니다. 아래 버튼을 누르면 재생 상태를 유지하면서 보행을 바꿉니다. 청록색 막대는 발마다 지면에 닿는 구간이고 세로선은 현재 시점입니다. 막대를 클릭하거나 키보드로 위치를 옮겨 각 자세를 살펴볼 수 있습니다. FR과 FL은 오른쪽과 왼쪽 앞발, RR과 RL은 오른쪽과 왼쪽 뒷발입니다.
+**[Level Walk · 수평 걷기](../Robot.html#levelWalk)**를 선택하면 몸통을 지면과 수평으로 두고 걷습니다. 몸통 기준점의 높이는 168 mm, 롤·피치·요는 0°로 고정합니다. 접지한 발에 무게를 싣기 위해 몸통은 좌우로 최대 10.5 mm 움직입니다. 기존 **[Walk · 전진 걷기](../Robot.html#walk)**와 발을 드는 순서와 시점, 발 높이 16 mm가 같습니다.
+
+재생 중 **Walk** 옆의 **Level Walk**를 누르면 바로 바뀝니다. 위 링크로 열면 일시 정지 상태에서 시작합니다. 두 걷기 모두 화면 위에 표시되는 몸통의 롤·피치와 높이를 확인할 수 있습니다. 같은 시점의 [수평 걷기](LevelWalk.png)와 [기존 전진 걷기](Walk.png)를 비교해 보세요. 표시값은 시뮬레이션 기준이며 실물에서 센서로 수평을 유지하는 제어는 검증하지 않았습니다.
+
+일곱 가지 전진 보행은 한 주기에 52 mm를 4초 동안 이동합니다. 아래 버튼을 누르면 재생 상태를 유지하면서 보행을 바꿉니다. 청록색 막대는 발마다 지면에 닿는 구간이고 세로선은 현재 시점입니다. 막대를 클릭하거나 키보드로 위치를 옮겨 각 자세를 살펴볼 수 있습니다. FR과 FL은 오른쪽과 왼쪽 앞발, RR과 RL은 오른쪽과 왼쪽 뒷발입니다.
 
 | 보행 | 움직임 | 토크 해석 |
 |---|---|---|
 | [Crawl](../Robot.html#gaitCrawl) | 한 발씩 들며 네 발이 닿는 시간을 늘린 보행 | 준정적 |
-| [Walk](../Robot.html#walk) | 기본 전진 걷기 | 준정적 |
+| [Walk](../Robot.html#walk) | 몸통을 기울이면서 걷는 기본 전진 걷기 | 준정적 |
+| [Level Walk](../Robot.html#levelWalk) | 몸통의 높이와 기울기를 일정하게 유지하는 수평 걷기 | 준정적 |
 | [Trot](../Robot.html#gaitTrot) | 대각선 두 발이 함께 이동 | 동적 시연 |
 | [Pace](../Robot.html#gaitPace) | 같은 쪽 두 발이 함께 이동 | 동적 시연 |
 | [Bound](../Robot.html#bound) | 양쪽 뒷발과 앞발이 교대로 착지 | 동적 시연 |
@@ -69,16 +74,19 @@ python -B viewer\assemble.py --draft
 python -B viewer\verify.py --build
 ~~~
 
-두 번째 명령은 중립 모델의 전신과 다리 위치도를 새로 캡처하고 배포 파일을 조립합니다. 데스크톱 및 모바일 접지 구간, 33개 동작의 토크 표본, 스프링 길이와 장력, 수동 제어 한계 및 관절 단면을 검사한 결과는 이 폴더의 qa.json과 PNG 파일에 남습니다. CAD나 촬영 설정이 바뀌지 않았다면 아래 명령만으로 하중과 화면 구성을 다시 반영할 수 있습니다.
+두 번째 명령은 중립 모델의 전신과 다리 위치도를 새로 캡처하고 배포 파일을 조립합니다. 데스크톱 및 모바일 접지 구간, 34개 동작의 토크 표본, 스프링 길이와 장력, 수동 제어 한계 및 관절 단면을 검사한 결과는 이 폴더의 qa.json과 PNG 파일에 남습니다. CAD나 촬영 설정이 바뀌지 않았다면 아래 명령만으로 하중과 화면 구성을 다시 반영할 수 있습니다.
 
 ~~~powershell
 python -B viewer\assemble.py
 python -B viewer\verify.py
 ~~~
 
+두 걷기 모드의 전환, 반복 재생, 하중 보기와 표정 표시를 데스크톱과 모바일에서 별도로 확인합니다. **LevelWalk.png**와 **Walk.png**, **MobileLevelWalk.png**와 **MobileWalk.png**는 한 주기 중 1.50초의 모습입니다.
+
 조립 순서 링크를 새 창에서 열고 가공표로 이동하는 동작과 모바일 화면도 별도로 검사할 수 있습니다. 하부 보기는 **FlatBottom.png**로, 오른쪽 앞 어깨 나사 단면은 **FloorSection.png**로 저장합니다.
 
 ~~~powershell
+python -B viewer\check_walk.py
 python -B viewer\check_assembly.py --gl --full
 python -B viewer\check_underbody.py 1150
 python -B viewer\check_underbody.py 390
