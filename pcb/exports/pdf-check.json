@@ -1,0 +1,28 @@
+{
+  "pages": 4,
+  "page_sizes_pt": [
+    [
+      1196.64,
+      847.44
+    ],
+    [
+      1196.64,
+      847.44
+    ],
+    [
+      1196.64,
+      847.44
+    ],
+    [
+      1196.64,
+      847.44
+    ]
+  ],
+  "render_engine": "Poppler pdftoppm",
+  "rendered_pages": [
+    "sheet-1.png",
+    "sheet-2.png",
+    "sheet-3.png",
+    "sheet-4.png"
+  ]
+}

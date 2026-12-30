@@ -1,0 +1,11 @@
+# Keep native sources, checksums, drill and fabrication exports byte-exact.
+RobotDog_Main/** -text
+exports/** -text
+old/** -text
+*.zip binary
+*.png binary
+*.pdf binary
+*.epcb2 -diff
+*.esch2 -diff
+*.py text eol=lf
+*.md text eol=lf

@@ -1,0 +1,21 @@
+{
+  "sync": {
+    "ok": true,
+    "timeout": false,
+    "startTime": 1798613106967,
+    "endTime": 1798613107104
+  },
+  "erc": [],
+  "png": {
+    "name": "RobotDog_Main.zip",
+    "size": 4700711,
+    "saved": true
+  },
+  "persist": {
+    "ok": true,
+    "value": {
+      "waitedMs": 0,
+      "pendingDocs": []
+    }
+  }
+}

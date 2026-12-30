@@ -1,0 +1,12 @@
+{
+  "component_count": 68,
+  "planned_components": 68,
+  "unique_parts": 24,
+  "named_nets": 70,
+  "pins": 309,
+  "failures": [],
+  "unnamed_nets": [],
+  "bom_matches": true,
+  "bom_delta": {},
+  "erc_counts": {}
+}

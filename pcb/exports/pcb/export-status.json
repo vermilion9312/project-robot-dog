@@ -1,0 +1,18 @@
+[
+  {
+    "type": "gerber",
+    "name": "RobotDog_Main_v0.5",
+    "size": 190599,
+    "saved": true
+  },
+  {
+    "type": "pick-place",
+    "size": 30506,
+    "saved": true
+  },
+  {
+    "type": "IPC-D-356A",
+    "size": 75385,
+    "saved": true
+  }
+]

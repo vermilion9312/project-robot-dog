@@ -1,0 +1,4483 @@
+{
+  "format": "robotdog-main-manifest-v1",
+  "project": "8e942073b9aee4d75f6ca84c88457a003957fd0c5b3fe38f199330c27578c13c",
+  "pages": [
+    {
+      "uuid": "04c159f80072ddb9",
+      "name": "01_Power_MCU"
+    },
+    {
+      "uuid": "20566e116f49e0b0",
+      "name": "02_Servo_PWM"
+    },
+    {
+      "uuid": "779f25dbbf302dab",
+      "name": "03_Feedback_ADC"
+    },
+    {
+      "uuid": "4b762c308c23bd16",
+      "name": "04_IMU_Interfaces"
+    }
+  ],
+  "components": [
+    {
+      "ref": "U1",
+      "code": "C8734",
+      "page": 0,
+      "x": 900,
+      "y": 820,
+      "rotation": 0,
+      "nets": {
+        "1": "MAIN_3V3",
+        "2": "STATUS_N",
+        "5": "OSC_IN",
+        "6": "OSC_OUT",
+        "7": "NRST",
+        "8": "GND",
+        "9": "VDDA",
+        "10": "FB_ADC",
+        "11": "VBAT_ADC",
+        "12": "CURRENT_ADC",
+        "18": "MUX_S0",
+        "19": "MUX_S1",
+        "20": "BOOT1",
+        "21": "MUX_S2",
+        "22": "MUX_S3",
+        "23": "GND",
+        "24": "MAIN_3V3",
+        "25": "MUX_EN_N",
+        "26": "SERVO_OE_N",
+        "27": "IMU_INT",
+        "28": "PWR_FAULT_N",
+        "30": "HEAD_UART_TX",
+        "31": "HEAD_UART_RX",
+        "34": "SWDIO",
+        "35": "GND",
+        "36": "MAIN_3V3",
+        "37": "SWCLK",
+        "42": "MAIN_I2C_SCL",
+        "43": "MAIN_I2C_SDA",
+        "44": "BOOT0",
+        "47": "GND",
+        "48": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "U2",
+      "code": "C51118",
+      "page": 0,
+      "x": 260,
+      "y": 1000,
+      "rotation": 0,
+      "nets": {
+        "1": "LOGIC_5V",
+        "2": "GND",
+        "3": "LDO_EN",
+        "5": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R1",
+      "code": "C25804",
+      "page": 0,
+      "x": 160,
+      "y": 920,
+      "rotation": 90,
+      "nets": {
+        "1": "LDO_EN",
+        "2": "LOGIC_5V"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C1",
+      "code": "C15849",
+      "page": 0,
+      "x": 80,
+      "y": 920,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "LOGIC_5V"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C2",
+      "code": "C15849",
+      "page": 0,
+      "x": 390,
+      "y": 920,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C3",
+      "code": "C19666",
+      "page": 0,
+      "x": 480,
+      "y": 920,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "Y1",
+      "code": "C12674",
+      "page": 0,
+      "x": 570,
+      "y": 920,
+      "rotation": 0,
+      "nets": {
+        "1": "OSC_OUT",
+        "2": "OSC_IN"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C4",
+      "code": "C1663",
+      "page": 0,
+      "x": 520,
+      "y": 860,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "OSC_IN"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C5",
+      "code": "C1663",
+      "page": 0,
+      "x": 610,
+      "y": 860,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "OSC_OUT"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R2",
+      "code": "C25804",
+      "page": 0,
+      "x": 130,
+      "y": 610,
+      "rotation": 90,
+      "nets": {
+        "1": "NRST",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C6",
+      "code": "C14663",
+      "page": 0,
+      "x": 240,
+      "y": 500,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "NRST"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "SW1",
+      "code": "C720477",
+      "page": 0,
+      "x": 370,
+      "y": 500,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "NRST"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R3",
+      "code": "C25804",
+      "page": 0,
+      "x": 540,
+      "y": 510,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "BOOT0"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R4",
+      "code": "C21189",
+      "page": 0,
+      "x": 540,
+      "y": 620,
+      "rotation": 90,
+      "nets": {
+        "1": "BOOT0",
+        "2": "MAIN_3V3"
+      },
+      "dnp": true
+    },
+    {
+      "ref": "R5",
+      "code": "C25804",
+      "page": 0,
+      "x": 730,
+      "y": 510,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "BOOT1"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "D1",
+      "code": "C2290",
+      "page": 0,
+      "x": 1310,
+      "y": 600,
+      "rotation": 0,
+      "nets": {
+        "1": "LED_A",
+        "2": "STATUS_N"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R6",
+      "code": "C4190",
+      "page": 0,
+      "x": 1430,
+      "y": 595,
+      "rotation": 0,
+      "nets": {
+        "1": "LED_A",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R7",
+      "code": "C23162",
+      "page": 0,
+      "x": 1300,
+      "y": 900,
+      "rotation": 90,
+      "nets": {
+        "1": "MAIN_I2C_SCL",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R8",
+      "code": "C23162",
+      "page": 0,
+      "x": 1480,
+      "y": 900,
+      "rotation": 90,
+      "nets": {
+        "1": "MAIN_I2C_SDA",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C7",
+      "code": "C14663",
+      "page": 0,
+      "x": 110,
+      "y": 270,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C8",
+      "code": "C14663",
+      "page": 0,
+      "x": 220,
+      "y": 270,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C9",
+      "code": "C14663",
+      "page": 0,
+      "x": 330,
+      "y": 270,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C10",
+      "code": "C14663",
+      "page": 0,
+      "x": 440,
+      "y": 270,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C22",
+      "code": "C14663",
+      "page": 0,
+      "x": 550,
+      "y": 270,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R9",
+      "code": "C21189",
+      "page": 0,
+      "x": 680,
+      "y": 310,
+      "rotation": 0,
+      "nets": {
+        "1": "MAIN_3V3",
+        "2": "VDDA"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C11",
+      "code": "C14663",
+      "page": 0,
+      "x": 800,
+      "y": 260,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "VDDA"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C12",
+      "code": "C15849",
+      "page": 0,
+      "x": 920,
+      "y": 260,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "VDDA"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "U3",
+      "code": "C2678753",
+      "page": 1,
+      "x": 350,
+      "y": 850,
+      "rotation": 0,
+      "nets": {
+        "1": "GND",
+        "2": "GND",
+        "3": "GND",
+        "4": "GND",
+        "5": "GND",
+        "14": "GND",
+        "24": "GND",
+        "25": "GND",
+        "23": "SERVO_OE_N",
+        "26": "MAIN_I2C_SCL",
+        "27": "MAIN_I2C_SDA",
+        "28": "MAIN_3V3",
+        "6": "PWM_DRV_00",
+        "7": "PWM_DRV_01",
+        "8": "PWM_DRV_02",
+        "9": "PWM_DRV_03",
+        "10": "PWM_DRV_04",
+        "11": "PWM_DRV_05",
+        "12": "PWM_DRV_06",
+        "13": "PWM_DRV_07",
+        "15": "PWM_DRV_08",
+        "16": "PWM_DRV_09",
+        "17": "PWM_DRV_10",
+        "18": "PWM_DRV_11"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C13",
+      "code": "C14663",
+      "page": 1,
+      "x": 540,
+      "y": 970,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R10",
+      "code": "C25804",
+      "page": 1,
+      "x": 350,
+      "y": 600,
+      "rotation": 90,
+      "nets": {
+        "1": "SERVO_OE_N",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "J1",
+      "code": "C185198",
+      "page": 1,
+      "x": 1040,
+      "y": 920,
+      "rotation": 0,
+      "nets": {
+        "1": "GND",
+        "2": "PWM_00",
+        "3": "PWM_01",
+        "4": "PWM_02"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R11",
+      "code": "C22962",
+      "page": 1,
+      "x": 850,
+      "y": 980,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_00",
+        "2": "PWM_00"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R12",
+      "code": "C22962",
+      "page": 1,
+      "x": 850,
+      "y": 920,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_01",
+        "2": "PWM_01"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R13",
+      "code": "C22962",
+      "page": 1,
+      "x": 850,
+      "y": 860,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_02",
+        "2": "PWM_02"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "J2",
+      "code": "C185198",
+      "page": 1,
+      "x": 1490,
+      "y": 920,
+      "rotation": 0,
+      "nets": {
+        "1": "GND",
+        "2": "PWM_03",
+        "3": "PWM_04",
+        "4": "PWM_05"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R14",
+      "code": "C22962",
+      "page": 1,
+      "x": 1300,
+      "y": 980,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_03",
+        "2": "PWM_03"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R15",
+      "code": "C22962",
+      "page": 1,
+      "x": 1300,
+      "y": 920,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_04",
+        "2": "PWM_04"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R16",
+      "code": "C22962",
+      "page": 1,
+      "x": 1300,
+      "y": 860,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_05",
+        "2": "PWM_05"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "J3",
+      "code": "C185198",
+      "page": 1,
+      "x": 1040,
+      "y": 560,
+      "rotation": 0,
+      "nets": {
+        "1": "GND",
+        "2": "PWM_06",
+        "3": "PWM_07",
+        "4": "PWM_08"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R17",
+      "code": "C22962",
+      "page": 1,
+      "x": 850,
+      "y": 620,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_06",
+        "2": "PWM_06"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R18",
+      "code": "C22962",
+      "page": 1,
+      "x": 850,
+      "y": 560,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_07",
+        "2": "PWM_07"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R19",
+      "code": "C22962",
+      "page": 1,
+      "x": 850,
+      "y": 500,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_08",
+        "2": "PWM_08"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "J4",
+      "code": "C185198",
+      "page": 1,
+      "x": 1490,
+      "y": 560,
+      "rotation": 0,
+      "nets": {
+        "1": "GND",
+        "2": "PWM_09",
+        "3": "PWM_10",
+        "4": "PWM_11"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R20",
+      "code": "C22962",
+      "page": 1,
+      "x": 1300,
+      "y": 620,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_09",
+        "2": "PWM_09"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R21",
+      "code": "C22962",
+      "page": 1,
+      "x": 1300,
+      "y": 560,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_10",
+        "2": "PWM_10"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R22",
+      "code": "C22962",
+      "page": 1,
+      "x": 1300,
+      "y": 500,
+      "rotation": 0,
+      "nets": {
+        "1": "PWM_DRV_11",
+        "2": "PWM_11"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "U4",
+      "code": "C496123",
+      "page": 2,
+      "x": 1120,
+      "y": 850,
+      "rotation": 0,
+      "nets": {
+        "1": "MUX_COM",
+        "10": "MUX_S0",
+        "11": "MUX_S1",
+        "14": "MUX_S2",
+        "13": "MUX_S3",
+        "15": "MUX_EN_N",
+        "24": "MAIN_3V3",
+        "12": "GND",
+        "16": "GND",
+        "17": "GND",
+        "18": "GND",
+        "19": "GND",
+        "9": "FB_00",
+        "8": "FB_01",
+        "7": "FB_02",
+        "6": "FB_03",
+        "5": "FB_04",
+        "4": "FB_05",
+        "3": "FB_06",
+        "2": "FB_07",
+        "23": "FB_08",
+        "22": "FB_09",
+        "21": "FB_10",
+        "20": "FB_11"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C14",
+      "code": "C14663",
+      "page": 2,
+      "x": 1480,
+      "y": 970,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "J5",
+      "code": "C293436",
+      "page": 2,
+      "x": 250,
+      "y": 950,
+      "rotation": 0,
+      "nets": {
+        "1": "MAIN_3V3",
+        "2": "GND",
+        "3": "FB_00",
+        "4": "FB_01",
+        "5": "FB_02"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "J6",
+      "code": "C293436",
+      "page": 2,
+      "x": 680,
+      "y": 950,
+      "rotation": 0,
+      "nets": {
+        "1": "MAIN_3V3",
+        "2": "GND",
+        "3": "FB_03",
+        "4": "FB_04",
+        "5": "FB_05"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "J7",
+      "code": "C293436",
+      "page": 2,
+      "x": 250,
+      "y": 620,
+      "rotation": 0,
+      "nets": {
+        "1": "MAIN_3V3",
+        "2": "GND",
+        "3": "FB_06",
+        "4": "FB_07",
+        "5": "FB_08"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "J8",
+      "code": "C293436",
+      "page": 2,
+      "x": 680,
+      "y": 620,
+      "rotation": 0,
+      "nets": {
+        "1": "MAIN_3V3",
+        "2": "GND",
+        "3": "FB_09",
+        "4": "FB_10",
+        "5": "FB_11"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R23",
+      "code": "C25804",
+      "page": 2,
+      "x": 1390,
+      "y": 650,
+      "rotation": 90,
+      "nets": {
+        "1": "MUX_EN_N",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R24",
+      "code": "C21190",
+      "page": 2,
+      "x": 1050,
+      "y": 400,
+      "rotation": 0,
+      "nets": {
+        "1": "MUX_COM",
+        "2": "FB_ADC"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C15",
+      "code": "C1588",
+      "page": 2,
+      "x": 1160,
+      "y": 340,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "FB_ADC"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "U5",
+      "code": "C24112",
+      "page": 3,
+      "x": 400,
+      "y": 900,
+      "rotation": 0,
+      "nets": {
+        "1": "GND",
+        "8": "MAIN_3V3",
+        "9": "GND",
+        "10": "IMU_REGOUT",
+        "11": "GND",
+        "12": "IMU_INT",
+        "13": "MAIN_3V3",
+        "18": "GND",
+        "20": "IMU_CPOUT",
+        "23": "MAIN_I2C_SCL",
+        "24": "MAIN_I2C_SDA",
+        "25": "GND"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C16",
+      "code": "C14663",
+      "page": 3,
+      "x": 200,
+      "y": 865,
+      "rotation": 0,
+      "nets": {
+        "1": "GND",
+        "2": "IMU_REGOUT"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C17",
+      "code": "C16033",
+      "page": 3,
+      "x": 620,
+      "y": 915,
+      "rotation": 0,
+      "nets": {
+        "1": "IMU_CPOUT",
+        "2": "GND"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C18",
+      "code": "C1589",
+      "page": 3,
+      "x": 220,
+      "y": 990,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C19",
+      "code": "C14663",
+      "page": 3,
+      "x": 740,
+      "y": 990,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "J9",
+      "code": "C185191",
+      "page": 3,
+      "x": 1400,
+      "y": 970,
+      "rotation": 0,
+      "nets": {
+        "1": "LOGIC_5V",
+        "2": "GND",
+        "3": "HEAD_UART_TX",
+        "4": "HEAD_UART_RX",
+        "5": "GND"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "J10",
+      "code": "C185191",
+      "page": 3,
+      "x": 1400,
+      "y": 670,
+      "rotation": 0,
+      "nets": {
+        "1": "LOGIC_5V",
+        "2": "GND",
+        "3": "VBAT_SENSE",
+        "4": "CURRENT_SENSE",
+        "5": "PWR_FAULT_N",
+        "6": "GND"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "J11",
+      "code": "C293436",
+      "page": 3,
+      "x": 1000,
+      "y": 390,
+      "rotation": 0,
+      "nets": {
+        "1": "MAIN_3V3",
+        "2": "SWDIO",
+        "3": "GND",
+        "4": "SWCLK",
+        "5": "NRST"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R25",
+      "code": "C21190",
+      "page": 3,
+      "x": 240,
+      "y": 450,
+      "rotation": 0,
+      "nets": {
+        "1": "VBAT_SENSE",
+        "2": "VBAT_ADC"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C20",
+      "code": "C1588",
+      "page": 3,
+      "x": 340,
+      "y": 380,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "VBAT_ADC"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R26",
+      "code": "C21190",
+      "page": 3,
+      "x": 610,
+      "y": 450,
+      "rotation": 0,
+      "nets": {
+        "1": "CURRENT_SENSE",
+        "2": "CURRENT_ADC"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "C21",
+      "code": "C1588",
+      "page": 3,
+      "x": 710,
+      "y": 380,
+      "rotation": 90,
+      "nets": {
+        "1": "GND",
+        "2": "CURRENT_ADC"
+      },
+      "dnp": false
+    },
+    {
+      "ref": "R27",
+      "code": "C25804",
+      "page": 3,
+      "x": 1390,
+      "y": 385,
+      "rotation": 90,
+      "nets": {
+        "1": "PWR_FAULT_N",
+        "2": "MAIN_3V3"
+      },
+      "dnp": false
+    }
+  ],
+  "wires": [
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": true,
+      "line": [
+        815,
+        935,
+        705,
+        935
+      ]
+    },
+    {
+      "page": 0,
+      "net": "STATUS_N",
+      "label": true,
+      "line": [
+        815,
+        925,
+        705,
+        925
+      ]
+    },
+    {
+      "page": 0,
+      "net": "NRST",
+      "label": true,
+      "line": [
+        815,
+        875,
+        705,
+        875
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": true,
+      "line": [
+        815,
+        865,
+        705,
+        865
+      ]
+    },
+    {
+      "page": 0,
+      "net": "VDDA",
+      "label": true,
+      "line": [
+        815,
+        855,
+        705,
+        855
+      ]
+    },
+    {
+      "page": 0,
+      "net": "FB_ADC",
+      "label": true,
+      "line": [
+        815,
+        845,
+        705,
+        845
+      ]
+    },
+    {
+      "page": 0,
+      "net": "VBAT_ADC",
+      "label": true,
+      "line": [
+        815,
+        835,
+        705,
+        835
+      ]
+    },
+    {
+      "page": 0,
+      "net": "CURRENT_ADC",
+      "label": true,
+      "line": [
+        815,
+        825,
+        705,
+        825
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MUX_S0",
+      "label": true,
+      "line": [
+        815,
+        765,
+        705,
+        765
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MUX_S1",
+      "label": true,
+      "line": [
+        815,
+        755,
+        705,
+        755
+      ]
+    },
+    {
+      "page": 0,
+      "net": "BOOT1",
+      "label": true,
+      "line": [
+        815,
+        745,
+        705,
+        745
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MUX_S2",
+      "label": true,
+      "line": [
+        815,
+        735,
+        705,
+        735
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MUX_S3",
+      "label": true,
+      "line": [
+        815,
+        725,
+        705,
+        725
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": true,
+      "line": [
+        815,
+        715,
+        705,
+        715
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": true,
+      "line": [
+        815,
+        705,
+        705,
+        705
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MUX_EN_N",
+      "label": true,
+      "line": [
+        985,
+        705,
+        1095,
+        705
+      ]
+    },
+    {
+      "page": 0,
+      "net": "SERVO_OE_N",
+      "label": true,
+      "line": [
+        985,
+        715,
+        1095,
+        715
+      ]
+    },
+    {
+      "page": 0,
+      "net": "IMU_INT",
+      "label": true,
+      "line": [
+        985,
+        725,
+        1095,
+        725
+      ]
+    },
+    {
+      "page": 0,
+      "net": "PWR_FAULT_N",
+      "label": true,
+      "line": [
+        985,
+        735,
+        1095,
+        735
+      ]
+    },
+    {
+      "page": 0,
+      "net": "HEAD_UART_TX",
+      "label": true,
+      "line": [
+        985,
+        755,
+        1095,
+        755
+      ]
+    },
+    {
+      "page": 0,
+      "net": "HEAD_UART_RX",
+      "label": true,
+      "line": [
+        985,
+        765,
+        1095,
+        765
+      ]
+    },
+    {
+      "page": 0,
+      "net": "SWDIO",
+      "label": true,
+      "line": [
+        985,
+        795,
+        1095,
+        795
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": true,
+      "line": [
+        985,
+        805,
+        1095,
+        805
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": true,
+      "line": [
+        985,
+        815,
+        1095,
+        815
+      ]
+    },
+    {
+      "page": 0,
+      "net": "SWCLK",
+      "label": true,
+      "line": [
+        985,
+        825,
+        1095,
+        825
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_I2C_SCL",
+      "label": true,
+      "line": [
+        985,
+        875,
+        1095,
+        875
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_I2C_SDA",
+      "label": true,
+      "line": [
+        985,
+        885,
+        1095,
+        885
+      ]
+    },
+    {
+      "page": 0,
+      "net": "BOOT0",
+      "label": true,
+      "line": [
+        985,
+        895,
+        1095,
+        895
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": true,
+      "line": [
+        985,
+        925,
+        1095,
+        925
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": true,
+      "line": [
+        985,
+        935,
+        1095,
+        935
+      ]
+    },
+    {
+      "page": 0,
+      "net": "LOGIC_5V",
+      "label": false,
+      "line": [
+        80,
+        940,
+        80,
+        1010
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        80,
+        900,
+        80,
+        850
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        390,
+        940,
+        390,
+        1010
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        390,
+        900,
+        390,
+        850
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        480,
+        940,
+        480,
+        1010
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        480,
+        900,
+        480,
+        850
+      ]
+    },
+    {
+      "page": 0,
+      "net": "LOGIC_5V",
+      "label": false,
+      "line": [
+        80,
+        1010,
+        210,
+        1010
+      ]
+    },
+    {
+      "page": 0,
+      "net": "LOGIC_5V",
+      "label": false,
+      "line": [
+        160,
+        940,
+        160,
+        1010
+      ]
+    },
+    {
+      "page": 0,
+      "net": "LDO_EN",
+      "label": false,
+      "line": [
+        160,
+        900,
+        160,
+        880,
+        190,
+        880,
+        190,
+        990,
+        210,
+        990
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": true,
+      "line": [
+        210,
+        1000,
+        200,
+        1000
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        310,
+        1010,
+        500,
+        1010
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        80,
+        850,
+        480,
+        850
+      ]
+    },
+    {
+      "page": 0,
+      "net": "OSC_IN",
+      "label": false,
+      "line": [
+        815,
+        895,
+        690,
+        895,
+        690,
+        980,
+        550,
+        980,
+        550,
+        920
+      ]
+    },
+    {
+      "page": 0,
+      "net": "OSC_OUT",
+      "label": false,
+      "line": [
+        815,
+        885,
+        670,
+        885,
+        670,
+        920,
+        590,
+        920
+      ]
+    },
+    {
+      "page": 0,
+      "net": "OSC_IN",
+      "label": false,
+      "line": [
+        520,
+        875,
+        520,
+        920
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        520,
+        845,
+        520,
+        810
+      ]
+    },
+    {
+      "page": 0,
+      "net": "OSC_OUT",
+      "label": false,
+      "line": [
+        610,
+        875,
+        610,
+        920
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        610,
+        845,
+        610,
+        810
+      ]
+    },
+    {
+      "page": 0,
+      "net": "OSC_IN",
+      "label": false,
+      "line": [
+        550,
+        920,
+        520,
+        920
+      ]
+    },
+    {
+      "page": 0,
+      "net": "OSC_OUT",
+      "label": false,
+      "line": [
+        590,
+        920,
+        610,
+        920
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        520,
+        810,
+        610,
+        810
+      ]
+    },
+    {
+      "page": 0,
+      "net": "NRST",
+      "label": false,
+      "line": [
+        240,
+        520,
+        240,
+        560
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        240,
+        480,
+        240,
+        450
+      ]
+    },
+    {
+      "page": 0,
+      "net": "NRST",
+      "label": true,
+      "line": [
+        130,
+        590,
+        130,
+        560,
+        370,
+        560,
+        370,
+        530
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        130,
+        630,
+        130,
+        650
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        370,
+        470,
+        370,
+        450,
+        240,
+        450
+      ]
+    },
+    {
+      "page": 0,
+      "net": "BOOT0",
+      "label": true,
+      "line": [
+        540,
+        600,
+        540,
+        530
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        540,
+        640,
+        540,
+        660
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        540,
+        490,
+        540,
+        450
+      ]
+    },
+    {
+      "page": 0,
+      "net": "BOOT1",
+      "label": true,
+      "line": [
+        730,
+        530,
+        730,
+        570
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        730,
+        490,
+        730,
+        450
+      ]
+    },
+    {
+      "page": 0,
+      "net": "LED_A",
+      "label": false,
+      "line": [
+        1330,
+        595,
+        1410,
+        595
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": true,
+      "line": [
+        1450,
+        595,
+        1500,
+        595
+      ]
+    },
+    {
+      "page": 0,
+      "net": "STATUS_N",
+      "label": true,
+      "line": [
+        1290,
+        595,
+        1210,
+        595
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_I2C_SCL",
+      "label": true,
+      "line": [
+        1300,
+        880,
+        1300,
+        820
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        1300,
+        920,
+        1300,
+        960
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_I2C_SDA",
+      "label": true,
+      "line": [
+        1480,
+        880,
+        1480,
+        820
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        1480,
+        920,
+        1480,
+        960
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        1300,
+        960,
+        1480,
+        960
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        110,
+        290,
+        110,
+        310
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        110,
+        250,
+        110,
+        210
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        220,
+        290,
+        220,
+        310
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        220,
+        250,
+        220,
+        210
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        330,
+        290,
+        330,
+        310
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        330,
+        250,
+        330,
+        210
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        440,
+        290,
+        440,
+        310
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        440,
+        250,
+        440,
+        210
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        550,
+        290,
+        550,
+        310
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        550,
+        250,
+        550,
+        210
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        110,
+        310,
+        550,
+        310
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        110,
+        210,
+        550,
+        210
+      ]
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "label": true,
+      "line": [
+        660,
+        310,
+        600,
+        310
+      ]
+    },
+    {
+      "page": 0,
+      "net": "VDDA",
+      "label": true,
+      "line": [
+        700,
+        310,
+        950,
+        310
+      ]
+    },
+    {
+      "page": 0,
+      "net": "VDDA",
+      "label": false,
+      "line": [
+        800,
+        280,
+        800,
+        310
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        800,
+        240,
+        800,
+        210
+      ]
+    },
+    {
+      "page": 0,
+      "net": "VDDA",
+      "label": false,
+      "line": [
+        920,
+        280,
+        920,
+        310
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        920,
+        240,
+        920,
+        210
+      ]
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "label": false,
+      "line": [
+        800,
+        210,
+        920,
+        210
+      ]
+    },
+    {
+      "page": 1,
+      "net": "SERVO_OE_N",
+      "label": true,
+      "line": [
+        400,
+        865,
+        500,
+        865
+      ]
+    },
+    {
+      "page": 1,
+      "net": "MAIN_I2C_SCL",
+      "label": true,
+      "line": [
+        400,
+        895,
+        500,
+        895
+      ]
+    },
+    {
+      "page": 1,
+      "net": "MAIN_I2C_SDA",
+      "label": true,
+      "line": [
+        400,
+        905,
+        500,
+        905
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_00",
+      "label": true,
+      "line": [
+        300,
+        865,
+        200,
+        865
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_01",
+      "label": true,
+      "line": [
+        300,
+        855,
+        200,
+        855
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_02",
+      "label": true,
+      "line": [
+        300,
+        845,
+        200,
+        845
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_03",
+      "label": true,
+      "line": [
+        300,
+        835,
+        200,
+        835
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_04",
+      "label": true,
+      "line": [
+        300,
+        825,
+        200,
+        825
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_05",
+      "label": true,
+      "line": [
+        300,
+        815,
+        200,
+        815
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_06",
+      "label": true,
+      "line": [
+        300,
+        805,
+        200,
+        805
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_07",
+      "label": true,
+      "line": [
+        300,
+        795,
+        200,
+        795
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_08",
+      "label": true,
+      "line": [
+        400,
+        785,
+        500,
+        785
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_09",
+      "label": true,
+      "line": [
+        400,
+        795,
+        500,
+        795
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_10",
+      "label": true,
+      "line": [
+        400,
+        805,
+        500,
+        805
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_11",
+      "label": true,
+      "line": [
+        400,
+        815,
+        500,
+        815
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": false,
+      "line": [
+        300,
+        915,
+        260,
+        915
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": false,
+      "line": [
+        300,
+        905,
+        260,
+        905
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": false,
+      "line": [
+        300,
+        895,
+        260,
+        895
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": false,
+      "line": [
+        300,
+        885,
+        260,
+        885
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": false,
+      "line": [
+        300,
+        875,
+        260,
+        875
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": false,
+      "line": [
+        260,
+        915,
+        260,
+        875
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": true,
+      "line": [
+        260,
+        875,
+        230,
+        875
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": true,
+      "line": [
+        300,
+        785,
+        230,
+        785
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": true,
+      "line": [
+        400,
+        875,
+        470,
+        875
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": true,
+      "line": [
+        400,
+        885,
+        470,
+        885
+      ]
+    },
+    {
+      "page": 1,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        540,
+        990,
+        540,
+        1020
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": false,
+      "line": [
+        540,
+        950,
+        540,
+        910
+      ]
+    },
+    {
+      "page": 1,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        400,
+        915,
+        470,
+        915,
+        470,
+        1020,
+        540,
+        1020
+      ]
+    },
+    {
+      "page": 1,
+      "net": "SERVO_OE_N",
+      "label": true,
+      "line": [
+        350,
+        580,
+        350,
+        540
+      ]
+    },
+    {
+      "page": 1,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        350,
+        620,
+        350,
+        650
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1020,
+        940,
+        980,
+        940
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_00",
+      "label": true,
+      "line": [
+        830,
+        980,
+        730,
+        980
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_00",
+      "label": false,
+      "line": [
+        870,
+        980,
+        970,
+        980,
+        970,
+        930,
+        1020,
+        930
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_01",
+      "label": true,
+      "line": [
+        830,
+        920,
+        730,
+        920
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_01",
+      "label": false,
+      "line": [
+        870,
+        920,
+        970,
+        920,
+        1020,
+        920
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_02",
+      "label": true,
+      "line": [
+        830,
+        860,
+        730,
+        860
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_02",
+      "label": false,
+      "line": [
+        870,
+        860,
+        970,
+        860,
+        970,
+        910,
+        1020,
+        910
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1470,
+        940,
+        1430,
+        940
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_03",
+      "label": true,
+      "line": [
+        1280,
+        980,
+        1180,
+        980
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_03",
+      "label": false,
+      "line": [
+        1320,
+        980,
+        1420,
+        980,
+        1420,
+        930,
+        1470,
+        930
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_04",
+      "label": true,
+      "line": [
+        1280,
+        920,
+        1180,
+        920
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_04",
+      "label": false,
+      "line": [
+        1320,
+        920,
+        1420,
+        920,
+        1470,
+        920
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_05",
+      "label": true,
+      "line": [
+        1280,
+        860,
+        1180,
+        860
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_05",
+      "label": false,
+      "line": [
+        1320,
+        860,
+        1420,
+        860,
+        1420,
+        910,
+        1470,
+        910
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1020,
+        580,
+        980,
+        580
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_06",
+      "label": true,
+      "line": [
+        830,
+        620,
+        730,
+        620
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_06",
+      "label": false,
+      "line": [
+        870,
+        620,
+        970,
+        620,
+        970,
+        570,
+        1020,
+        570
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_07",
+      "label": true,
+      "line": [
+        830,
+        560,
+        730,
+        560
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_07",
+      "label": false,
+      "line": [
+        870,
+        560,
+        970,
+        560,
+        1020,
+        560
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_08",
+      "label": true,
+      "line": [
+        830,
+        500,
+        730,
+        500
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_08",
+      "label": false,
+      "line": [
+        870,
+        500,
+        970,
+        500,
+        970,
+        550,
+        1020,
+        550
+      ]
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1470,
+        580,
+        1430,
+        580
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_09",
+      "label": true,
+      "line": [
+        1280,
+        620,
+        1180,
+        620
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_09",
+      "label": false,
+      "line": [
+        1320,
+        620,
+        1420,
+        620,
+        1420,
+        570,
+        1470,
+        570
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_10",
+      "label": true,
+      "line": [
+        1280,
+        560,
+        1180,
+        560
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_10",
+      "label": false,
+      "line": [
+        1320,
+        560,
+        1420,
+        560,
+        1470,
+        560
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_DRV_11",
+      "label": true,
+      "line": [
+        1280,
+        500,
+        1180,
+        500
+      ]
+    },
+    {
+      "page": 1,
+      "net": "PWM_11",
+      "label": false,
+      "line": [
+        1320,
+        500,
+        1420,
+        500,
+        1420,
+        550,
+        1470,
+        550
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MUX_COM",
+      "label": true,
+      "line": [
+        1030,
+        905,
+        930,
+        905
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MUX_S0",
+      "label": true,
+      "line": [
+        1030,
+        815,
+        930,
+        815
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MUX_S1",
+      "label": true,
+      "line": [
+        1030,
+        805,
+        930,
+        805
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MUX_S2",
+      "label": true,
+      "line": [
+        1210,
+        805,
+        1310,
+        805
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MUX_S3",
+      "label": true,
+      "line": [
+        1210,
+        795,
+        1310,
+        795
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MUX_EN_N",
+      "label": true,
+      "line": [
+        1210,
+        815,
+        1310,
+        815
+      ]
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1030,
+        795,
+        930,
+        795
+      ]
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1210,
+        825,
+        1310,
+        825
+      ]
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1210,
+        835,
+        1310,
+        835
+      ]
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1210,
+        845,
+        1310,
+        845
+      ]
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1210,
+        855,
+        1310,
+        855
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_00",
+      "label": true,
+      "line": [
+        1030,
+        825,
+        930,
+        825
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_01",
+      "label": true,
+      "line": [
+        1030,
+        835,
+        930,
+        835
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_02",
+      "label": true,
+      "line": [
+        1030,
+        845,
+        930,
+        845
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_03",
+      "label": true,
+      "line": [
+        1030,
+        855,
+        930,
+        855
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_04",
+      "label": true,
+      "line": [
+        1030,
+        865,
+        930,
+        865
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_05",
+      "label": true,
+      "line": [
+        1030,
+        875,
+        930,
+        875
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_06",
+      "label": true,
+      "line": [
+        1030,
+        885,
+        930,
+        885
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_07",
+      "label": true,
+      "line": [
+        1030,
+        895,
+        930,
+        895
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_08",
+      "label": true,
+      "line": [
+        1210,
+        895,
+        1310,
+        895
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_09",
+      "label": true,
+      "line": [
+        1210,
+        885,
+        1310,
+        885
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_10",
+      "label": true,
+      "line": [
+        1210,
+        875,
+        1310,
+        875
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_11",
+      "label": true,
+      "line": [
+        1210,
+        865,
+        1310,
+        865
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        1480,
+        990,
+        1480,
+        1020
+      ]
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "label": false,
+      "line": [
+        1480,
+        950,
+        1480,
+        910
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        1210,
+        905,
+        1360,
+        905,
+        1360,
+        1020,
+        1480,
+        1020
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MAIN_3V3",
+      "label": true,
+      "line": [
+        230,
+        970,
+        115,
+        970
+      ]
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "label": true,
+      "line": [
+        230,
+        960,
+        115,
+        960
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_00",
+      "label": true,
+      "line": [
+        230,
+        950,
+        115,
+        950
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_01",
+      "label": true,
+      "line": [
+        230,
+        940,
+        115,
+        940
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_02",
+      "label": true,
+      "line": [
+        230,
+        930,
+        115,
+        930
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MAIN_3V3",
+      "label": true,
+      "line": [
+        660,
+        970,
+        545,
+        970
+      ]
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "label": true,
+      "line": [
+        660,
+        960,
+        545,
+        960
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_03",
+      "label": true,
+      "line": [
+        660,
+        950,
+        545,
+        950
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_04",
+      "label": true,
+      "line": [
+        660,
+        940,
+        545,
+        940
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_05",
+      "label": true,
+      "line": [
+        660,
+        930,
+        545,
+        930
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MAIN_3V3",
+      "label": true,
+      "line": [
+        230,
+        640,
+        115,
+        640
+      ]
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "label": true,
+      "line": [
+        230,
+        630,
+        115,
+        630
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_06",
+      "label": true,
+      "line": [
+        230,
+        620,
+        115,
+        620
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_07",
+      "label": true,
+      "line": [
+        230,
+        610,
+        115,
+        610
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_08",
+      "label": true,
+      "line": [
+        230,
+        600,
+        115,
+        600
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MAIN_3V3",
+      "label": true,
+      "line": [
+        660,
+        640,
+        545,
+        640
+      ]
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "label": true,
+      "line": [
+        660,
+        630,
+        545,
+        630
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_09",
+      "label": true,
+      "line": [
+        660,
+        620,
+        545,
+        620
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_10",
+      "label": true,
+      "line": [
+        660,
+        610,
+        545,
+        610
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_11",
+      "label": true,
+      "line": [
+        660,
+        600,
+        545,
+        600
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MUX_EN_N",
+      "label": true,
+      "line": [
+        1390,
+        630,
+        1390,
+        590
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        1390,
+        670,
+        1390,
+        700
+      ]
+    },
+    {
+      "page": 2,
+      "net": "MUX_COM",
+      "label": true,
+      "line": [
+        1030,
+        400,
+        900,
+        400
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_ADC",
+      "label": true,
+      "line": [
+        1070,
+        400,
+        1260,
+        400
+      ]
+    },
+    {
+      "page": 2,
+      "net": "FB_ADC",
+      "label": false,
+      "line": [
+        1160,
+        355,
+        1160,
+        400
+      ]
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "label": false,
+      "line": [
+        1160,
+        325,
+        1160,
+        290
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        345,
+        875,
+        250,
+        875
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        345,
+        855,
+        250,
+        855
+      ]
+    },
+    {
+      "page": 3,
+      "net": "IMU_INT",
+      "label": true,
+      "line": [
+        345,
+        845,
+        250,
+        845
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        455,
+        895,
+        550,
+        895
+      ]
+    },
+    {
+      "page": 3,
+      "net": "MAIN_I2C_SCL",
+      "label": true,
+      "line": [
+        455,
+        945,
+        550,
+        945
+      ]
+    },
+    {
+      "page": 3,
+      "net": "MAIN_I2C_SDA",
+      "label": true,
+      "line": [
+        455,
+        955,
+        550,
+        955
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        345,
+        955,
+        325,
+        955
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        400,
+        975,
+        400,
+        1010
+      ]
+    },
+    {
+      "page": 3,
+      "net": "IMU_REGOUT",
+      "label": false,
+      "line": [
+        220,
+        865,
+        345,
+        865
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        180,
+        865,
+        130,
+        865
+      ]
+    },
+    {
+      "page": 3,
+      "net": "IMU_CPOUT",
+      "label": false,
+      "line": [
+        455,
+        915,
+        605,
+        915
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        635,
+        915,
+        690,
+        915
+      ]
+    },
+    {
+      "page": 3,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        220,
+        1005,
+        220,
+        1040
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": false,
+      "line": [
+        220,
+        975,
+        220,
+        950
+      ]
+    },
+    {
+      "page": 3,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        345,
+        885,
+        300,
+        885,
+        300,
+        1040,
+        220,
+        1040
+      ]
+    },
+    {
+      "page": 3,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        740,
+        1010,
+        740,
+        1040
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": false,
+      "line": [
+        740,
+        970,
+        740,
+        950
+      ]
+    },
+    {
+      "page": 3,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        455,
+        845,
+        480,
+        845,
+        480,
+        800,
+        820,
+        800,
+        820,
+        1040,
+        740,
+        1040
+      ]
+    },
+    {
+      "page": 3,
+      "net": "LOGIC_5V",
+      "label": true,
+      "line": [
+        1360,
+        990,
+        1245,
+        990
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1360,
+        980,
+        1245,
+        980
+      ]
+    },
+    {
+      "page": 3,
+      "net": "HEAD_UART_TX",
+      "label": true,
+      "line": [
+        1360,
+        970,
+        1245,
+        970
+      ]
+    },
+    {
+      "page": 3,
+      "net": "HEAD_UART_RX",
+      "label": true,
+      "line": [
+        1360,
+        960,
+        1245,
+        960
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1360,
+        950,
+        1245,
+        950
+      ]
+    },
+    {
+      "page": 3,
+      "net": "LOGIC_5V",
+      "label": true,
+      "line": [
+        1360,
+        690,
+        1245,
+        690
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1360,
+        680,
+        1245,
+        680
+      ]
+    },
+    {
+      "page": 3,
+      "net": "VBAT_SENSE",
+      "label": true,
+      "line": [
+        1360,
+        670,
+        1245,
+        670
+      ]
+    },
+    {
+      "page": 3,
+      "net": "CURRENT_SENSE",
+      "label": true,
+      "line": [
+        1360,
+        660,
+        1245,
+        660
+      ]
+    },
+    {
+      "page": 3,
+      "net": "PWR_FAULT_N",
+      "label": true,
+      "line": [
+        1360,
+        650,
+        1245,
+        650
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        1360,
+        640,
+        1245,
+        640
+      ]
+    },
+    {
+      "page": 3,
+      "net": "MAIN_3V3",
+      "label": true,
+      "line": [
+        980,
+        410,
+        865,
+        410
+      ]
+    },
+    {
+      "page": 3,
+      "net": "SWDIO",
+      "label": true,
+      "line": [
+        980,
+        400,
+        865,
+        400
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": true,
+      "line": [
+        980,
+        390,
+        865,
+        390
+      ]
+    },
+    {
+      "page": 3,
+      "net": "SWCLK",
+      "label": true,
+      "line": [
+        980,
+        380,
+        865,
+        380
+      ]
+    },
+    {
+      "page": 3,
+      "net": "NRST",
+      "label": true,
+      "line": [
+        980,
+        370,
+        865,
+        370
+      ]
+    },
+    {
+      "page": 3,
+      "net": "VBAT_SENSE",
+      "label": true,
+      "line": [
+        220,
+        450,
+        115,
+        450
+      ]
+    },
+    {
+      "page": 3,
+      "net": "VBAT_ADC",
+      "label": true,
+      "line": [
+        260,
+        450,
+        410,
+        450
+      ]
+    },
+    {
+      "page": 3,
+      "net": "VBAT_ADC",
+      "label": false,
+      "line": [
+        340,
+        395,
+        340,
+        450
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": false,
+      "line": [
+        340,
+        365,
+        340,
+        325
+      ]
+    },
+    {
+      "page": 3,
+      "net": "CURRENT_SENSE",
+      "label": true,
+      "line": [
+        590,
+        450,
+        485,
+        450
+      ]
+    },
+    {
+      "page": 3,
+      "net": "CURRENT_ADC",
+      "label": true,
+      "line": [
+        630,
+        450,
+        780,
+        450
+      ]
+    },
+    {
+      "page": 3,
+      "net": "CURRENT_ADC",
+      "label": false,
+      "line": [
+        710,
+        395,
+        710,
+        450
+      ]
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "label": false,
+      "line": [
+        710,
+        365,
+        710,
+        325
+      ]
+    },
+    {
+      "page": 3,
+      "net": "PWR_FAULT_N",
+      "label": true,
+      "line": [
+        1390,
+        365,
+        1390,
+        325
+      ]
+    },
+    {
+      "page": 3,
+      "net": "MAIN_3V3",
+      "label": false,
+      "line": [
+        1390,
+        405,
+        1390,
+        440
+      ]
+    }
+  ],
+  "flags": [
+    {
+      "page": 0,
+      "net": "LOGIC_5V",
+      "x": 80,
+      "y": 1010,
+      "type": "Power"
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "x": 500,
+      "y": 1010,
+      "type": "Power"
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "x": 80,
+      "y": 850,
+      "type": "Ground"
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "x": 520,
+      "y": 810,
+      "type": "Ground"
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "x": 130,
+      "y": 650,
+      "type": "Power"
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "x": 240,
+      "y": 450,
+      "type": "Ground"
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "x": 540,
+      "y": 660,
+      "type": "Power"
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "x": 540,
+      "y": 450,
+      "type": "Ground"
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "x": 730,
+      "y": 450,
+      "type": "Ground"
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "x": 1300,
+      "y": 960,
+      "type": "Power"
+    },
+    {
+      "page": 0,
+      "net": "MAIN_3V3",
+      "x": 110,
+      "y": 310,
+      "type": "Power"
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "x": 110,
+      "y": 210,
+      "type": "Ground"
+    },
+    {
+      "page": 0,
+      "net": "GND",
+      "x": 800,
+      "y": 210,
+      "type": "Ground"
+    },
+    {
+      "page": 1,
+      "net": "MAIN_3V3",
+      "x": 540,
+      "y": 1020,
+      "type": "Power"
+    },
+    {
+      "page": 1,
+      "net": "GND",
+      "x": 540,
+      "y": 910,
+      "type": "Ground"
+    },
+    {
+      "page": 1,
+      "net": "MAIN_3V3",
+      "x": 350,
+      "y": 650,
+      "type": "Power"
+    },
+    {
+      "page": 2,
+      "net": "MAIN_3V3",
+      "x": 1480,
+      "y": 1020,
+      "type": "Power"
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "x": 1480,
+      "y": 910,
+      "type": "Ground"
+    },
+    {
+      "page": 2,
+      "net": "MAIN_3V3",
+      "x": 1390,
+      "y": 700,
+      "type": "Power"
+    },
+    {
+      "page": 2,
+      "net": "GND",
+      "x": 1160,
+      "y": 290,
+      "type": "Ground"
+    },
+    {
+      "page": 3,
+      "net": "MAIN_3V3",
+      "x": 220,
+      "y": 1040,
+      "type": "Power"
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "x": 220,
+      "y": 950,
+      "type": "Ground"
+    },
+    {
+      "page": 3,
+      "net": "MAIN_3V3",
+      "x": 740,
+      "y": 1040,
+      "type": "Power"
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "x": 740,
+      "y": 950,
+      "type": "Ground"
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "x": 340,
+      "y": 325,
+      "type": "Ground"
+    },
+    {
+      "page": 3,
+      "net": "GND",
+      "x": 710,
+      "y": 325,
+      "type": "Ground"
+    },
+    {
+      "page": 3,
+      "net": "MAIN_3V3",
+      "x": 1390,
+      "y": 440,
+      "type": "Power"
+    }
+  ],
+  "notes": [
+    {
+      "page": 0,
+      "text": "ROBOT DOG / MAIN BOARD",
+      "x": 70,
+      "y": 1110,
+      "size": 24,
+      "bold": true
+    },
+    {
+      "page": 0,
+      "text": "01  POWER + MCU",
+      "x": 70,
+      "y": 1070,
+      "size": 17,
+      "bold": true
+    },
+    {
+      "page": 0,
+      "text": "STM32F103C8T6 / 72 MHz / 3.3 V",
+      "x": 765,
+      "y": 1010,
+      "size": 13,
+      "bold": true
+    },
+    {
+      "page": 0,
+      "text": "[TARGET] MAIN_3V3 <= 150 mA; check LDO temperature.",
+      "x": 70,
+      "y": 800,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 0,
+      "text": "LOGIC_5V only. Never feed the 3S battery into U2.",
+      "x": 70,
+      "y": 775,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 0,
+      "text": "[TARGET] Y1 + C4/C5 beside OSC pins; short loop.",
+      "x": 445,
+      "y": 740,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 0,
+      "text": "33 pF start value: CL = 16.5 pF + board stray.",
+      "x": 445,
+      "y": 715,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 0,
+      "text": "RESET / BOOT / STATUS",
+      "x": 75,
+      "y": 700,
+      "size": 15,
+      "bold": true
+    },
+    {
+      "page": 0,
+      "text": "R4 = 0R, DNP. Fit only for ROM bootloader.",
+      "x": 480,
+      "y": 410,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 0,
+      "text": "PC13 sinks < 1 mA / active low",
+      "x": 1210,
+      "y": 545,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 0,
+      "text": "I2C: PCA9685 0x40 + MPU6050 0x68",
+      "x": 1190,
+      "y": 780,
+      "size": 12,
+      "bold": true
+    },
+    {
+      "page": 0,
+      "text": "[TARGET] 100 kHz first bring-up; scope SCL/SDA rise.",
+      "x": 1190,
+      "y": 750,
+      "size": 10,
+      "bold": false
+    },
+    {
+      "page": 0,
+      "text": "MCU LOCAL BYPASS + ANALOG SUPPLY",
+      "x": 75,
+      "y": 350,
+      "size": 15,
+      "bold": true
+    },
+    {
+      "page": 0,
+      "text": "C7: VDD24  C8: VDD36  C9: VDD48  C10: VBAT1",
+      "x": 75,
+      "y": 180,
+      "size": 10,
+      "bold": false
+    },
+    {
+      "page": 0,
+      "text": "[TARGET] C7-C12 at their pins; VDDA return to VSSA.",
+      "x": 580,
+      "y": 155,
+      "size": 10,
+      "bold": false
+    },
+    {
+      "page": 1,
+      "text": "02  SERVO PWM / SIGNAL ONLY",
+      "x": 70,
+      "y": 1110,
+      "size": 24,
+      "bold": true
+    },
+    {
+      "page": 1,
+      "text": "12 channels, 220R series, 4 leg harnesses. Servo power stays on the power board.",
+      "x": 70,
+      "y": 1070,
+      "size": 13,
+      "bold": false
+    },
+    {
+      "page": 1,
+      "text": "A0-A5 = GND -> 7-bit address 0x40",
+      "x": 100,
+      "y": 720,
+      "size": 12,
+      "bold": false
+    },
+    {
+      "page": 1,
+      "text": "EXTCLK = GND / internal oscillator",
+      "x": 100,
+      "y": 695,
+      "size": 12,
+      "bold": false
+    },
+    {
+      "page": 1,
+      "text": "/OE HIGH at reset: all outputs disabled.",
+      "x": 100,
+      "y": 505,
+      "size": 12,
+      "bold": false
+    },
+    {
+      "page": 1,
+      "text": "Firmware: configure then drive PB13 LOW.",
+      "x": 100,
+      "y": 480,
+      "size": 12,
+      "bold": false
+    },
+    {
+      "page": 1,
+      "text": "[SPEC] Output pins: 6-13, 15-18.",
+      "x": 100,
+      "y": 435,
+      "size": 12,
+      "bold": true
+    },
+    {
+      "page": 1,
+      "text": "LED12-LED15 left NC (pins 19-22).",
+      "x": 100,
+      "y": 410,
+      "size": 12,
+      "bold": false
+    },
+    {
+      "page": 1,
+      "text": "FL / 5267-04A: 1 GND, 2 HAA, 3 HFE, 4 KFE",
+      "x": 760,
+      "y": 1065,
+      "size": 11,
+      "bold": true
+    },
+    {
+      "page": 1,
+      "text": "[TARGET] series resistors close to U3 outputs.",
+      "x": 760,
+      "y": 790,
+      "size": 10,
+      "bold": false
+    },
+    {
+      "page": 1,
+      "text": "FR / 5267-04A: 1 GND, 2 HAA, 3 HFE, 4 KFE",
+      "x": 1210,
+      "y": 1065,
+      "size": 11,
+      "bold": true
+    },
+    {
+      "page": 1,
+      "text": "[TARGET] series resistors close to U3 outputs.",
+      "x": 1210,
+      "y": 790,
+      "size": 10,
+      "bold": false
+    },
+    {
+      "page": 1,
+      "text": "RL / 5267-04A: 1 GND, 2 HAA, 3 HFE, 4 KFE",
+      "x": 760,
+      "y": 705,
+      "size": 11,
+      "bold": true
+    },
+    {
+      "page": 1,
+      "text": "[TARGET] series resistors close to U3 outputs.",
+      "x": 760,
+      "y": 430,
+      "size": 10,
+      "bold": false
+    },
+    {
+      "page": 1,
+      "text": "RR / 5267-04A: 1 GND, 2 HAA, 3 HFE, 4 KFE",
+      "x": 1210,
+      "y": 705,
+      "size": 11,
+      "bold": true
+    },
+    {
+      "page": 1,
+      "text": "[TARGET] series resistors close to U3 outputs.",
+      "x": 1210,
+      "y": 430,
+      "size": 10,
+      "bold": false
+    },
+    {
+      "page": 1,
+      "text": "No 6 V rail, no high-current servo return on this sheet.",
+      "x": 70,
+      "y": 300,
+      "size": 13,
+      "bold": true
+    },
+    {
+      "page": 1,
+      "text": "Molex 5267 / 2.50 mm vertical THT. Match pin 1 to the square pad.",
+      "x": 70,
+      "y": 265,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 2,
+      "text": "03  SERVO FEEDBACK / 12 TO 1 ADC",
+      "x": 70,
+      "y": 1110,
+      "size": 24,
+      "bold": true
+    },
+    {
+      "page": 2,
+      "text": "Input signals must stay between GND and MAIN_3V3. Leg feedback boards provide scaling.",
+      "x": 70,
+      "y": 1070,
+      "size": 13,
+      "bold": false
+    },
+    {
+      "page": 2,
+      "text": "FL FEEDBACK / 5267-05A",
+      "x": 150,
+      "y": 1055,
+      "size": 13,
+      "bold": true
+    },
+    {
+      "page": 2,
+      "text": "1 3V3 | 2 GND | 3 HAA | 4 HFE | 5 KFE",
+      "x": 140,
+      "y": 855,
+      "size": 10,
+      "bold": false
+    },
+    {
+      "page": 2,
+      "text": "FR FEEDBACK / 5267-05A",
+      "x": 580,
+      "y": 1055,
+      "size": 13,
+      "bold": true
+    },
+    {
+      "page": 2,
+      "text": "1 3V3 | 2 GND | 3 HAA | 4 HFE | 5 KFE",
+      "x": 570,
+      "y": 855,
+      "size": 10,
+      "bold": false
+    },
+    {
+      "page": 2,
+      "text": "RL FEEDBACK / 5267-05A",
+      "x": 150,
+      "y": 725,
+      "size": 13,
+      "bold": true
+    },
+    {
+      "page": 2,
+      "text": "1 3V3 | 2 GND | 3 HAA | 4 HFE | 5 KFE",
+      "x": 140,
+      "y": 525,
+      "size": 10,
+      "bold": false
+    },
+    {
+      "page": 2,
+      "text": "RR FEEDBACK / 5267-05A",
+      "x": 580,
+      "y": 725,
+      "size": 13,
+      "bold": true
+    },
+    {
+      "page": 2,
+      "text": "1 3V3 | 2 GND | 3 HAA | 4 HFE | 5 KFE",
+      "x": 570,
+      "y": 525,
+      "size": 10,
+      "bold": false
+    },
+    {
+      "page": 2,
+      "text": "/EN HIGH at reset. Set address before enabling.",
+      "x": 960,
+      "y": 530,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 2,
+      "text": "To STM32 PA0 / ADC1_IN0",
+      "x": 1140,
+      "y": 465,
+      "size": 12,
+      "bold": true
+    },
+    {
+      "page": 2,
+      "text": "[TARGET] 1k + 1nF beside PA0. fc ~ 159 kHz.",
+      "x": 860,
+      "y": 240,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 2,
+      "text": "[TBD-MEASURE] After channel switch, wait for settling; discard first ADC sample.",
+      "x": 70,
+      "y": 385,
+      "size": 12,
+      "bold": false
+    },
+    {
+      "page": 2,
+      "text": "CH12-CH15 tied to GND; use these channels for a ground-reference self-test.",
+      "x": 70,
+      "y": 350,
+      "size": 12,
+      "bold": false
+    },
+    {
+      "page": 2,
+      "text": "Mux address: S3 S2 S1 S0 = binary channel index (0..11).",
+      "x": 70,
+      "y": 315,
+      "size": 12,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "04  IMU + EXTERNAL INTERFACES",
+      "x": 70,
+      "y": 1110,
+      "size": 24,
+      "bold": true
+    },
+    {
+      "page": 3,
+      "text": "MPU6050 direct mounted / 3.3 V logic. Harness pin numbers follow the Molex 5267 footprint.",
+      "x": 70,
+      "y": 1070,
+      "size": 13,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "AD0 = 0 -> address 0x68. CLKIN + FSYNC = GND.",
+      "x": 100,
+      "y": 750,
+      "size": 12,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "REGOUT: 100 nF only. CPOUT: 2.2 nF / 50 V.",
+      "x": 100,
+      "y": 720,
+      "size": 12,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "NC / reserved / AUX pins intentionally unconnected.",
+      "x": 100,
+      "y": 690,
+      "size": 12,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "[TARGET] bypass capacitors close to the associated pins.",
+      "x": 100,
+      "y": 660,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "HEAD / 5267-06A",
+      "x": 1220,
+      "y": 1040,
+      "size": 15,
+      "bold": true
+    },
+    {
+      "page": 3,
+      "text": "3 = main TX -> head RX; 4 = main RX <- head TX",
+      "x": 1110,
+      "y": 865,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "6 = NC. [TARGET] total LOGIC_5V harness <= 1.5 A.",
+      "x": 1110,
+      "y": 835,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "POWER BOARD / 5267-06A",
+      "x": 1190,
+      "y": 750,
+      "size": 15,
+      "bold": true
+    },
+    {
+      "page": 3,
+      "text": "[SPEC] Pins 3/4: already scaled to 0..3.3 V.",
+      "x": 1130,
+      "y": 565,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "Pin 5: open-drain fault, active LOW. No raw VBAT.",
+      "x": 1130,
+      "y": 535,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "SWD / 5267-05A (custom cable)",
+      "x": 860,
+      "y": 495,
+      "size": 15,
+      "bold": true
+    },
+    {
+      "page": 3,
+      "text": "Pin 1 is target Vref. Do not power 3V3 from debugger.",
+      "x": 860,
+      "y": 290,
+      "size": 11,
+      "bold": false
+    },
+    {
+      "page": 3,
+      "text": "POWER TELEMETRY / ADC1_IN1 + ADC1_IN2",
+      "x": 75,
+      "y": 555,
+      "size": 14,
+      "bold": true
+    },
+    {
+      "page": 3,
+      "text": "[TARGET] RC parts beside PA1/PA2. Validate source impedance and ADC settling.",
+      "x": 75,
+      "y": 250,
+      "size": 11,
+      "bold": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "tool": "compare_connectivity.py",
+  "output": "Baseline: 68 components, 70 nets; Final: 68 components, 70 nets\nPASS: connectivity matches exactly (252 net pin memberships)."
+}

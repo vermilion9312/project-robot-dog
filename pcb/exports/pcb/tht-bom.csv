@@ -1,0 +1,12 @@
+﻿reference,sheet,lcsc,mpn,manufacturer,footprint,populate,value,source_url
+J1,02_Servo_PWM,C185198,22035045,MOLEX,CONN-TH_22035045,FIT,22035045,https://www.lcsc.com/product-detail/C185198.html
+J2,02_Servo_PWM,C185198,22035045,MOLEX,CONN-TH_22035045,FIT,22035045,https://www.lcsc.com/product-detail/C185198.html
+J3,02_Servo_PWM,C185198,22035045,MOLEX,CONN-TH_22035045,FIT,22035045,https://www.lcsc.com/product-detail/C185198.html
+J4,02_Servo_PWM,C185198,22035045,MOLEX,CONN-TH_22035045,FIT,22035045,https://www.lcsc.com/product-detail/C185198.html
+J5,03_Feedback_ADC,C293436,22035055,MOLEX,CONN-TH_22035055,FIT,22035055,https://www.lcsc.com/product-detail/C293436.html
+J6,03_Feedback_ADC,C293436,22035055,MOLEX,CONN-TH_22035055,FIT,22035055,https://www.lcsc.com/product-detail/C293436.html
+J7,03_Feedback_ADC,C293436,22035055,MOLEX,CONN-TH_22035055,FIT,22035055,https://www.lcsc.com/product-detail/C293436.html
+J8,03_Feedback_ADC,C293436,22035055,MOLEX,CONN-TH_22035055,FIT,22035055,https://www.lcsc.com/product-detail/C293436.html
+J9,04_IMU_Interfaces,C185191,22035065,MOLEX,CONN-TH_6P-P2.50_22035065,FIT,22035065,https://www.lcsc.com/product-detail/C185191.html
+J10,04_IMU_Interfaces,C185191,22035065,MOLEX,CONN-TH_6P-P2.50_22035065,FIT,22035065,https://www.lcsc.com/product-detail/C185191.html
+J11,04_IMU_Interfaces,C293436,22035055,MOLEX,CONN-TH_22035055,FIT,22035055,https://www.lcsc.com/product-detail/C293436.html

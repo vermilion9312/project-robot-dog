@@ -1,0 +1,10 @@
+{
+  "RobotDog_Main/RobotDog_Main.eprj3": "61decdf75d4007186154c6b1be491c2ea4c06015fd328fce321527eb262d00f1",
+  "RobotDog_Main/panel/Panel1.epan2": "2b48154d5134ab8ccb2bd38703f32a6b61aa1fa306207f72e062b598a143653c",
+  "RobotDog_Main/pcb/PCB1.epcb2": "9d2b6840172576fecd4aa8496c75a673ad7c6f5f7ba7fe50460d04ce94d68603",
+  "RobotDog_Main/sch/Main/01_Power_MCU.esch2": "9af87d00f3e36685466b981dfc47b6b7b8265d2753e15e1d18ca4ebd704c51b2",
+  "RobotDog_Main/sch/Main/02_Servo_PWM.esch2": "faa4088328c6cd9785f167242ec69549292302e64a6e6f844c5089889c397ed4",
+  "RobotDog_Main/sch/Main/03_Feedback_ADC.esch2": "8853c89f7e0954db21fa64f68762366f2e8abc40c2729a36775c9898f584de4b",
+  "RobotDog_Main/sch/Main/04_IMU_Interfaces.esch2": "3990bc8cb3d344683213c86b324b89d2675608bfad7c6681086f9338de8a3f8a",
+  "RobotDog_Main/sch/Main/Main.ecfg": "826cbac773b8f02b3e20e67542b6eb2179bb29131d0d920bd7ad9ab98e06180c"
+}

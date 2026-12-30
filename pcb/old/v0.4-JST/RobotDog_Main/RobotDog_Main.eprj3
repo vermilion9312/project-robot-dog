@@ -1,0 +1,118 @@
+{
+  "name": "RobotDog_Main",
+  "created_at": "2026-12-07 00:00:00",
+  "updated_at": "2026-12-07 00:00:00",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "d1481b36169cec21",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "2ae65a417b40bcff": {
+        "uuid": "2ae65a417b40bcff",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "f4306636512ee9f9": {
+        "uuid": "f4306636512ee9f9",
+        "name": "Main",
+        "board": "2ae65a417b40bcff",
+        "source": "",
+        "version": "1796626438543",
+        "updateTime": 1796626438543
+      }
+    },
+    "sheets": {
+      "04c159f80072ddb9": {
+        "uuid": "04c159f80072ddb9",
+        "title": "01_Power_MCU",
+        "schematic_uuid": "f4306636512ee9f9",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796626034999",
+        "updateTime": 1796626034999
+      },
+      "20566e116f49e0b0": {
+        "uuid": "20566e116f49e0b0",
+        "title": "02_Servo_PWM",
+        "schematic_uuid": "f4306636512ee9f9",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796626038745",
+        "updateTime": 1796626038745
+      },
+      "779f25dbbf302dab": {
+        "uuid": "779f25dbbf302dab",
+        "title": "03_Feedback_ADC",
+        "schematic_uuid": "f4306636512ee9f9",
+        "zIndex": 3,
+        "source": "",
+        "version": "1796626043183",
+        "updateTime": 1796626043183
+      },
+      "4b762c308c23bd16": {
+        "uuid": "4b762c308c23bd16",
+        "title": "04_IMU_Interfaces",
+        "schematic_uuid": "f4306636512ee9f9",
+        "zIndex": 4,
+        "source": "",
+        "version": "1796626438543",
+        "updateTime": 1796626438543
+      }
+    },
+    "pcbs": {
+      "3da5b69396742efa": {
+        "uuid": "3da5b69396742efa",
+        "title": "PCB1",
+        "board": "2ae65a417b40bcff",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796631943284",
+        "updateTime": 1796631943284
+      }
+    },
+    "panels": {
+      "64fae63ee2a874b0": {
+        "uuid": "64fae63ee2a874b0",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {},
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "d1481b36169cec21",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

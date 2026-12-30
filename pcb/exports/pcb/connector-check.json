@@ -1,0 +1,31 @@
+{
+  "revision": "0.5",
+  "headers": 11,
+  "contacts": 53,
+  "connected": 52,
+  "NC": [
+    "J9.6"
+  ],
+  "pitch_mm": 2.5,
+  "minimum_nominal_housing_gap_mm": 1.35,
+  "nominal_finished_hole_mm": 0.85,
+  "plated_holes_verified": 53,
+  "schematic_erc": {},
+  "pcb_drc": 0,
+  "unrouted": 0,
+  "smt": 56,
+  "tht": 11,
+  "DNP": [
+    "R4"
+  ],
+  "checks": [
+    "v0.4 function by pin",
+    "v0.5 schematic",
+    "PCB pads",
+    "IPC-D-356A",
+    "Gerber ZIP drills",
+    "both copper layers",
+    "assembly split",
+    "project ZIP"
+  ]
+}

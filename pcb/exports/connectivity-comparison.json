@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "tool": "final_audit.py",
+  "output": "Canonical component and net records match exactly (252 connected pins)."
+}
