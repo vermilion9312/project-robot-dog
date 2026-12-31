@@ -120,7 +120,7 @@ def checks():
     access=r('frame-access')
     assert set(access['optics_on_detached_bow'])==set(r('assembly-steps')[23]['parts'])
     optics=r('head-clearance')
-    assert not optics['failed'] and len(optics['probes'])==22
+    assert not optics['failed'] and len(optics['probes'])==27 and len(optics['ear_pin_radial_gaps_mm'])==6
     assert all(not e['obstructions_mm3'] for e in optics['probes'].values())
     assert len(optics['rear_allowance_mm'])==6 and set(optics['rear_allowance_mm'].values())=={.25}
     assert all(sha(E/f)==v for f,v in optics['sha256'].items())
@@ -211,7 +211,7 @@ def checks():
       frame_pairs=frame['pairs'],spring_intervals=sweep['leg_intervals'],leg_poses=len(a['poses']),leg_pairs=a['pairs'],
       unchanged_contact_pairs=len(pairs(a)),max_contact_volume_mm3=max(pairs(a).values()),
       new_overlap_pairs=0,min_ground_margin_Nm={k:v for k,v in now.items()if k.startswith('minExtreme')},
-      unchanged_paths=list(r('native/poses')),added_paths=['levelWalk'],levelWalk=dict(minTransitionSupportMm=dense['minEdgeSupportMm'],legPlacements=clear['station_placements'],support_mm=lvl['edge']['minSupport'],extremeMarginNm=w['target']-lvl['edge']['extreme'],extreme110MarginNm=w['target']-lvl['edge']['extreme110']),files={n:sha(D/n)for n in ['Robot.html','HEAD.md','Head-Mount.svg','evidence/head-clearance.json','BOM.csv','Taps.csv','Taps.html','TORQUE.md','ASSEMBLY.md','leg-pilot.sc','frame-pilot.sc','PA4-L-MG125-J.sc','PA4-L-MG125-J.step']})
+      unchanged_paths=list(r('native/poses')),added_paths=['levelWalk'],levelWalk=dict(minTransitionSupportMm=dense['minEdgeSupportMm'],legPlacements=clear['station_placements'],support_mm=lvl['edge']['minSupport'],extremeMarginNm=w['target']-lvl['edge']['extreme'],extreme110MarginNm=w['target']-lvl['edge']['extreme110']),files={n:sha(D/n)for n in ['Robot.html','HEAD.md','Head-Mount.svg','Head-Fit.svg','evidence/head-clearance.json','BOM.csv','Taps.csv','Taps.html','TORQUE.md','ASSEMBLY.md','leg-pilot.sc','frame-pilot.sc','PA4-L-MG125-J.sc','PA4-L-MG125-J.step']})
     save('checked-j',results)
     print('J CAD, assembly, torque and motion checks passed',w['kg'],increase)
 if __name__=='__main__':

@@ -6,7 +6,7 @@
 |---|---|
 |전신 편집|[SolidCraft 원본](PA4-L-MG125-J/PA4-L-MG125-J.sc) · [STEP](PA4-L-MG125-J/PA4-L-MG125-J.step)|
 |동작과 조립|[Robot.html](PA4-L-MG125-J/Robot.html) · [수평 직진](PA4-L-MG125-J/Robot.html#levelWalk) · [조립 31단계](PA4-L-MG125-J/ASSEMBLY.md)|
-|헤드 조립|[24단계 확대](PA4-L-MG125-J/Robot.html#assembly/24) · [기판 배치와 배선](PA4-L-MG125-J/HEAD.md) · [후면 장착도](PA4-L-MG125-J/Head-Mount.svg)|
+|헤드 조립|[24단계 확대](PA4-L-MG125-J/Robot.html#assembly/24) · [6핀 센서와 OLED 배치 및 배선](PA4-L-MG125-J/HEAD.md) · [실측 가이드](PA4-L-MG125-J/Head-Fit.svg) · [후면 장착도](PA4-L-MG125-J/Head-Mount.svg)|
 |나사 가공|[손탭과 인서트 위치](PA4-L-MG125-J/Taps.html) · [가공표](PA4-L-MG125-J/Taps.csv)|
 |하부 확인|[평바닥](PA4-L-MG125-J/viewer/Underbody.png) · [볼트 단면](PA4-L-MG125-J/viewer/BellySection.png)|
 |설계 검토|[설계 기록](PA4-L-MG125-J/PROJECT.md) · [중량과 토크 계산](PA4-L-MG125-J/TORQUE.md)|

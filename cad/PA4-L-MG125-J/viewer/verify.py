@@ -163,12 +163,19 @@ def main():
         assert abs(layout['hkPitch']['H']-(72-20)*modules['H']/2+.2)<.002
         assert abs(layout['hkPitch']['K']-(48+20)*modules['K']/2-.2)<.002
         assert layout['roof']['F11_Hood']==53.05 and layout['roof']['F14_TrussF']==56.05
-        assert layout['visor']==dict(cx=-398,radius=600.57,y=53,z=20)
+        # Midpoints of decimal glass edges need a roundoff allowance.
+        visor=dict(cx=-398,radius=600.57,y=53,z=20)
+        assert layout['visor'].keys()==visor.keys()
+        assert all(abs(layout['visor'][k]-v)<1.e-10 for k,v in visor.items())
         optics=layout['optics']
-        assert optics['Lens']==[203.45,0,21.5] and optics['Range_F']==[193.08,0,-5.1]
+        boards=layout['headBoards']
+        assert all(boards['ToF_'+side][1:]==[25.,10.] for side in 'LFR')
+        assert all(boards['OLED_'+side][1:]==[26.5,27.7] for side in 'LR')
+        assert all(boards['OLEDglass_'+side][1:]==[25.7,19.1] for side in 'LR')
+        assert optics['Lens']==[203.45,0,21.5] and optics['Range_F']==[194.98,0,-5.1]
         for axis,side in [('R',-1),('L',1)]:
             assert optics['OLEDglass_'+axis]==[192.8,side*53,20]
-            assert optics['Range_'+axis]==[193.08,side*63,-5.1]
+            assert optics['Range_'+axis]==[194.98,side*63,-5.1]
         assert layout['ratios']==[3.,3.6,2.4]
         reference=json.loads((D/'evidence'/'loads.json').read_text(encoding='utf8'))
         massChanges=json.loads((D/'evidence'/'mass-method.json').read_bytes())

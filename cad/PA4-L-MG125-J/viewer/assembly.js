@@ -94,10 +94,11 @@ const assembly=(()=>{
      ctx.fillStyle='#fff';ctx.fillText(title,x,ty+.35)
    };
    label('PCB_Camera',small?'XIAO S3':'XIAO ESP32S3 Sense',top);
-   for(const side of ['L','R'])label('PCB_OLED_'+side,(small?'OLED ':'OLED · ')+side,top);
-   for(const side of ['L','F','R'])label('PCB_ToF_'+side,'VL53L1X '+side,bottom);
+   for(const side of ['L','R'])label('PCB_OLED_'+side,(small?'OLED ':'OLED 4핀 · ')+side,top);
+   for(const side of ['L','F','R'])label('PCB_ToF_'+side,(small?'VL53L1X ':'VL53L1X 6핀 · ')+side,bottom);
    ctx.restore()
  }
+ const size=key=>DATA.layout.headBoards[key].slice(1).join('×');
  function caption(){
    const row=current(),n=bodies.filter(b=>b.object.visible).length;
    const count=row.parts.length;
@@ -108,7 +109,7 @@ const assembly=(()=>{
    Q('title').textContent=headMode?title[headMode]:onlyNew?'이번 단계만':splitModules()?'두 받침 분리 표시':looseLegs()?'결합 전 배치':wholeFit?'현재까지 조립':'조립 위치';
    const legend='청록색 · 새 형상 '+(count-row.inserts)+'개'+(row.inserts?'　황금색 · 인서트 '+row.inserts+'개':'');
    Q('count').textContent=headMode&&!markedStage()?
-     (headMode==='spread'?'분해 간격은 부품 위치 확인용입니다.':'XIAO ESP32S3 Sense  ·  OLED × 2  ·  VL53L1X × 3'):
+     (headMode==='spread'?'분해 간격은 부품 위치 확인용입니다.':'OLED '+size('OLED_L')+' mm  ·  VL53L1X '+size('ToF_F')+' mm'):
      (markedStage()&&count?legend:'표시 중인 형상 '+n+'개')+'　/　누적 '+panel.dataset.installed+'개';
    Q('count').title='CAD 솔리드 수 기준입니다. 베어링처럼 여러 솔리드로 구성된 구매품은 부품표에서 수량을 확인하세요.';
    for(const el of modes.children)press(el,headMode===el.dataset.head);

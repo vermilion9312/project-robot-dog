@@ -57,8 +57,8 @@ for n,q,d in [('PCB_Main',1,'75×90'),('PCB_Head',1,'60×56'),('PCB_Power',1,'70
  rows.append(['탑재 가정',n,d,0,q,q,frame[n]['name']])
 for key,ids,spec,note in [
     ('PCB_Camera',['PCB_Camera'],'Seeed Studio XIAO ESP32S3 Sense · 113991115','카메라 포함 · 핀 헤더 없이 장착 · USB 위쪽'),
-    ('PCB_OLED_L/R',['PCB_OLED_L','PCB_OLED_R'],'SSD1306 0.96형 · I²C 4핀 · 27×27 mm','에듀이노 규격 · 핀열 위쪽'),
-    ('PCB_ToF_L/F/R',['PCB_ToF_L','PCB_ToF_F','PCB_ToF_R'],'Pololu #3415 · VL53L1X','핀열 아래쪽')]:
+    ('PCB_OLED_L/R',['PCB_OLED_L','PCB_OLED_R'],'청색 I²C OLED 4핀 · 26.5×27.7 mm','핀열 위쪽 · 유리 25.7×19.1 mm · 하단 FPC 홈'),
+    ('PCB_ToF_L/F/R',['PCB_ToF_L','PCB_ToF_F','PCB_ToF_R'],'검정 VL53L1X 6핀 · 25×10 mm','VL53L0/1XV2 인쇄 · 양쪽 귀 · 핀열 아래쪽')]:
  assert all(seq[n]==24 for n in ids)
  rows.append(['헤드 모듈',key,spec,0,len(ids),len(ids),note])
 write_csv(D/'BOM.csv',rows)
@@ -91,6 +91,11 @@ for i,s in enumerate(steps,1):
 | 로봇 오른쪽 | OLED 핀열 위, VL53L1X 핀열 아래 | F20_Eye_R | Optic1·2 |
 | 중앙 | XIAO ESP32S3 Sense USB 위, VL53L1X 핀열 아래 | F21_Centre | Optic3·4 |
 | 로봇 왼쪽 | OLED 핀열 위, VL53L1X 핀열 아래 | F20_Eye_L | Optic5·6 |
+
+사진에 맞춘 기판 치수는 설계 기준입니다. 조립 전에 다음 두 곳을 실측합니다.
+
+- **OLED**는 청색 I²C 4핀 기판 26.5×27.7 mm, 유리 높이 19.1 mm 기준입니다. 아래 홈으로 돌아가는 플렉스 케이블(FPC)이 고정판과 받침 사이에 끼지 않아야 합니다.
+- **거리 센서**는 검정 6핀 기판 25×10 mm 기준입니다. 양쪽 귀의 구멍은 Ø3 mm, 중심 간격은 20 mm로 가정했습니다. F07 돌기에 맞춘 뒤 고정판이 두 귀만 누르고 송수광부가 창 안에 들어오는지 확인합니다. 기판의 `VL53L0/1XV2` 인쇄만으로 센서 종류를 판별할 수 없으므로 실제 장착 칩이 VL53L1X인지 확인합니다.
 
 F07의 여섯 곳은 뒤에서 전방(+X)으로 가공합니다. Ø2.50 mm 밑구멍의 깊이는 7.60 mm이고 M3×8 볼트가 머리 아래 고정판 1.60 mm를 지나 6.40 mm 물립니다. F09는 0.30 mm 흑투명 필름입니다. Ø22.8 mm 구멍을 카메라 축에 맞추고 OLED 밝기와 거리 센서의 시야를 현물에서 확인합니다.
 

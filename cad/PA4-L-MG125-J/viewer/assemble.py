@@ -109,12 +109,32 @@ def arrangement():
     assert abs(leg['P19_Sole'][:,1].mean()-FOOT[1])<.002
     # Match the actual display arc and optical boards in the exported head.
     assert abs(frame['F09_Optic'][1,0]-CX-R-.45)<.002
+    # The returning FPC is joined to each glass solid. Its bounding box
+    # extends below the illuminated face, so recover the glass from its
+    # top edge and the front plane of the carrier PCB before locating eyes.
+    from nose import OLED_GLASS_H
+    for side in 'LR':
+        glass=frame['PCB_OLEDglass_'+side]
+        face=frame['PCB_OLED_'+side][1,0]
+        assert glass[0,0]<face<glass[1,0] and glass[0,2]<glass[1,2]-OLED_GLASS_H
+        glass[0,0]=face
+        glass[0,2]=glass[1,2]-OLED_GLASS_H
     eye=frame['PCB_OLEDglass_L'].mean(axis=0)
     assert abs(eye[2]-VISOR_Z)<.002
-    for pcb,extent in (('Camera',[1.25,17.78,20.955]),
-                       ('OLED_L',[1.6,27,27]),('OLED_R',[1.6,27,27]),
-                       *((f'ToF_{key}',[1.02,17.78,12.7]) for key in 'LFR')):
-        assert np.allclose(np.ptp(frame['PCB_'+pcb],axis=0),extent,atol=.002),pcb
+    # Total X includes components and cable clearance on the backs of the
+    # photo-matched boards. Use Y and Z to identify the PCB in the viewer.
+    head_boards={}
+    for pcb,yz in [('Camera',[17.78,20.955]),
+                   *((f'OLED_{side}',[26.5,27.7]) for side in 'LR'),
+                   *((f'OLEDglass_{side}',[25.7,19.1]) for side in 'LR'),
+                   *((f'ToF_{key}',[25.,10.]) for key in 'LFR')]:
+        extent=np.ptp(frame['PCB_'+pcb],axis=0)
+        assert np.allclose(extent[1:],yz,atol=.002),(pcb,extent)
+        if pcb=='Camera':assert abs(extent[0]-1.25)<.002
+        elif not pcb.startswith('OLEDglass'):assert extent[0]>=1.60-.002
+        head_boards[pcb]=extent.round(5).tolist()
+    for side,y in [('L',63.),('F',0.),('R',-63.)]:
+        assert dist(frame['PCB_ToF_'+side].mean(axis=0)[1:],[y,-7.1])<.002
     optics={k:frame['PCB_'+k].mean(axis=0).round(5).tolist()
             for k in ('OLEDglass_L','OLEDglass_R','Range_F','Range_L','Range_R','Lens')}
     roof={name:round(frame[name][1,2],4) for name in ('F11_Hood','F12_Trunk','F14_TrussF','F15_TrussR')}
@@ -136,7 +156,7 @@ def arrangement():
                    earWidth=17.30+2*EAR_END_WEB,earLand=EAR_LAND,earRadius=EAR_PAD_R)
     return dict(underbody=underbody,mounts=offsets,foot=FOOT,pinions=pinions,armInset=INSET,cases=cases,
                 hkGap=round(gap,6),hkPost=support,hkPitch=pitch,gearModules=MODULES,earZ=ears,driveRatio=signed,outputs={i:OUTS[i] for i in 'HK'},
-                rollPivot=OUTS['R'],optics=optics,roof=roof,ratios=[RAT[k] for k in 'RHK'],
+                rollPivot=OUTS['R'],optics=optics,headBoards=head_boards,roof=roof,ratios=[RAT[k] for k in 'RHK'],
                 dimensions=span.tolist(),visor=dict(cx=CX,radius=R+.57,y=eye[1],z=VISOR_Z))
 
 def cad():

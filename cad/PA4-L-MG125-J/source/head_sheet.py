@@ -1,7 +1,7 @@
 """Rear assembly sheet using orthographic silhouettes from the current F07 job."""
 from cad import D, OUT, read
 from crosscheck import bodies, CachedMesh
-from nose import PLATES
+from nose import PLATES, PIN4, PIN6, TOF_PINS, OLED_PINS, TILES, TOF, TOF_BACK
 
 def generate():
     stage=read('evidence/assembly-steps.json')[23]['parts']
@@ -14,6 +14,8 @@ def generate():
             m=CachedMesh(raw,'head').real().transform([[0,1,0,0],[0,0,1,0],[1,0,0,0]])
             sheets[n]=m
     assert set(sheets)==keep
+    from head_fit import draw
+    draw(sheets)
     W,H=1440,1100
     buf=['<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1440 1100">',
          '<title id="title">PA4-L MG125-J · 헤드 장착도</title>',
@@ -41,12 +43,19 @@ def generate():
         shape(bow.project(),'#dfe4e6','#42596b',.38)
         shape(bow.slice(191.2),'#95a5ae','#607887')
         for n,m in sheets.items():
-            if n.startswith('PCB_'):
-                shape(m.project(),('#b2c2cb' if n=='PCB_CamUSB' else '#24576e' if 'ToF_' in n else '#126d66'),'#0a3747')
+            if n.startswith('PCB_ToF_'):
+                shape(m.project(),'#222b32','#0a3747')
+                shape(m.slice(TOF_BACK-.25),'#3e4e56','#71808a',.14)
+            elif n.startswith('PCB_'):
+                shape(m.project(),('#b2c2cb' if n=='PCB_CamUSB' else '#145991' if 'OLED_' in n else '#126d66'),'#0a3747')
         for s in (-1,1):
-            for j in (-1.5,-.5,.5,1.5):dot(53*s+j*2.54,32,.64,'#ffcc7b')
-        for y in (-63,0,63):
-            for j in range(-3,4):dot(y+j*2.54,-10.688,.64,'#ffcc7b')
+            for j in PIN4:dot(53*s+j*2.54,OLED_PINS,.64,'#ffcc7b')
+        for y,_ in TILES:
+            for t in (-10,10):
+                dot(y+t,TOF,2.,'#c58e50')
+                dot(y+t,TOF,1.50,'#e3e7e6')
+                dot(y+t,TOF,1.05,'#637481')
+            for j in PIN6:dot(y+j*2.54,TOF_PINS,.64,'#ffcc7b')
         if i:
             for n,s,pp in PLATES:shape(sheets[n].project(),'#c44033','#8e2a1c',.24)
         for n,s,pp in PLATES:
@@ -57,7 +66,7 @@ def generate():
             for y,t in [(53,'OLED L'),(0,'XIAO'),(-53,'OLED R')]:
                 label(720-5.25*y,cy-(34 if y else 2),t,'w','middle')
             for y,t in [(63,'L'),(0,'F'),(-63,'R')]:
-                label(720-5.25*y,cy+93,'ToF '+t,'w','middle')
+                label(720-5.25*y,cy+102,'ToF '+t,'w s','middle')
         else:
             for j,(n,s,pp) in enumerate(PLATES):
                 for k,(u,v) in enumerate(pp):

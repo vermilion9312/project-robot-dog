@@ -1958,8 +1958,8 @@
  "PCB_OLED_R": {
   "id": "PCB_OLED_R",
   "group": "Base",
-  "name": "SSD1306 R · 0.96형 4핀 27×27",
-  "color": "#175452",
+  "name": "OLED R · 4핀 26.5×27.7 하단 홈형",
+  "color": "#145991",
   "category": "pcb",
   "explode": [
    27,
@@ -1972,7 +1972,7 @@
  "PCB_OLEDglass_R": {
   "id": "PCB_OLEDglass_R",
   "group": "Base",
-  "name": "OLED R · 유리 외곽",
+  "name": "OLED R · 유리와 하단 FPC",
   "color": "#0a0f17",
   "category": "pcb",
   "explode": [
@@ -1986,8 +1986,8 @@
  "PCB_OLED_L": {
   "id": "PCB_OLED_L",
   "group": "Base",
-  "name": "SSD1306 L · 0.96형 4핀 27×27",
-  "color": "#175452",
+  "name": "OLED L · 4핀 26.5×27.7 하단 홈형",
+  "color": "#145991",
   "category": "pcb",
   "explode": [
    27,
@@ -2000,7 +2000,7 @@
  "PCB_OLEDglass_L": {
   "id": "PCB_OLEDglass_L",
   "group": "Base",
-  "name": "OLED L · 유리 외곽",
+  "name": "OLED L · 유리와 하단 FPC",
   "color": "#0a0f17",
   "category": "pcb",
   "explode": [
@@ -2014,8 +2014,8 @@
  "PCB_ToF_R": {
   "id": "PCB_ToF_R",
   "group": "Base",
-  "name": "Pololu 3415 · VL53L1X R",
-  "color": "#165870",
+  "name": "VL53L1X R · V2 6핀 25×10 양쪽 귀형",
+  "color": "#24262d",
   "category": "pcb",
   "explode": [
    27,
@@ -2023,7 +2023,7 @@
    0
   ],
   "step": 8,
-  "g": 0.5
+  "g": 1.0
  },
  "PCB_Range_R": {
   "id": "PCB_Range_R",
@@ -2042,8 +2042,8 @@
  "PCB_ToF_F": {
   "id": "PCB_ToF_F",
   "group": "Base",
-  "name": "Pololu 3415 · VL53L1X F",
-  "color": "#165870",
+  "name": "VL53L1X F · V2 6핀 25×10 양쪽 귀형",
+  "color": "#24262d",
   "category": "pcb",
   "explode": [
    27,
@@ -2051,7 +2051,7 @@
    0
   ],
   "step": 8,
-  "g": 0.5
+  "g": 1.0
  },
  "PCB_Range_F": {
   "id": "PCB_Range_F",
@@ -2070,8 +2070,8 @@
  "PCB_ToF_L": {
   "id": "PCB_ToF_L",
   "group": "Base",
-  "name": "Pololu 3415 · VL53L1X L",
-  "color": "#165870",
+  "name": "VL53L1X L · V2 6핀 25×10 양쪽 귀형",
+  "color": "#24262d",
   "category": "pcb",
   "explode": [
    27,
@@ -2079,7 +2079,7 @@
    0
   ],
   "step": 8,
-  "g": 0.5
+  "g": 1.0
  },
  "PCB_Range_L": {
   "id": "PCB_Range_L",

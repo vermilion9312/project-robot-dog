@@ -135,6 +135,9 @@ def verify_assembly(page,prefix=''):
     page.locator('#toHead').click()
     page.wait_for_selector('#assemblyPanel[data-head=inside]')
     assert page.url.endswith('#assembly/24')
+    assert page.locator('#count').text_content()=='OLED 26.5×27.7 mm  ·  VL53L1X 25×10 mm'
+    headText=page.locator('#assemblyText').text_content()
+    assert all(note in headText for note in ['4핀','FPC 홈','6핀','양쪽 귀'])
     for mode,file in [('inside','HeadMount'),('spread','HeadExploded'),('front','HeadFront')]:
         button=page.locator(f'button[data-head="{mode}"]')
         button.click()

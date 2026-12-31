@@ -65,38 +65,45 @@ def head_entry(nose,obstruction):
     moving={n for names in modules.values() for n in names}
     fixed={'F07_Bow','F18_Chin','F09_Optic','I_EndF1','I_EndF2','PCB_Pixels_R','PCB_Pixels_L'}
     assert moving|fixed|HEAD_CARRIERS|HEAD_SCREWS==nose.keys()
+    planes={}
+    def sweep(n):
+        # A convex hull would fill the OLED notch, the ToF mounting ears and
+        # the open forks of the carriers. Split at the actual faces normal to
+        # X, then sweep each slab's full silhouette including the SMD envelope.
+        part=nose[n]
+        x=part.points.reshape(-1,3)[:,0]
+        faces=x[part.tri.reshape(-1,3)]
+        levels=np.unique(faces[np.ptp(faces,axis=1)<1.e-6,0].round(6))
+        planes[n]=levels.tolist()
+        tail=part.real().rotate((0,-90,0))
+        layers=[]
+        for station in levels:
+            if x.min()+1.e-5<station<x.max()-1.e-5:
+                tail,slab=tail.split_by_plane((0,0,1),float(station))
+                layers.append(slab)
+        envelope=Manifold()
+        for slab in layers+[tail]:
+            lo,hi=slab.bounding_box()[2::3]
+            assert slab.status().name=='NoError' and hi>lo,n
+            envelope+=slab.project().extrude(hi-lo+travel).translate((0,0,lo-travel))
+        probe=envelope.rotate((0,90,0))
+        assert probe.status().name=='NoError' and probe.volume()>0,n
+        for dx in (0.,-travel):
+            missing=part.real().translate((dx,0,0))-probe
+            assert missing.status().name=='NoError' and missing.volume()<.001,(n,dx,missing.volume())
+        return probe
     for key,names in modules.items():
-        # The hull of the endpoints encloses the entire straight translation.
         # The other five boards are already seated, only the retainers are off.
         avoid=set(names)|HEAD_CARRIERS|HEAD_SCREWS
         for n in names:
-            xyz=nose[n].points.reshape(-1,3)
-            probe=Manifold.hull_points(np.vstack((xyz,xyz-[travel,0,0])))
-            assert probe.status().name=='NoError' and probe.volume()>0
-            hits=obstruction(probe,avoid,nose)
+            hits=obstruction(sweep(n),avoid,nose)
             assert not hits,(key,n,hits)
     for n in sorted(HEAD_CARRIERS):
-        # A single convex hull would fill the open forks. Project each of
-        # the rail, OLED pad and ToF pad slabs and sweep its whole silhouette.
-        tail=nose[n].real().rotate((0,-90,0))
-        layers=[]
-        for x in [189.65,189.95]:
-            tail,slab=tail.split_by_plane((0,0,1),x)
-            layers.append(slab)
-        sweep=Manifold()
-        for slab in layers+[tail]:
-            lo,hi=slab.bounding_box()[2::3]
-            assert slab.status().name=='NoError' and hi>lo
-            sweep+=slab.project().extrude(hi-lo+travel).translate((0,0,lo-travel))
-        probe=sweep.rotate((0,90,0))
-        assert probe.status().name=='NoError' and probe.volume()>0
-        for dx in (0.,-travel):
-            assert (nose[n].real().translate((dx,0,0))-probe).volume()<.001,n
-        hits=obstruction(probe,{n}|HEAD_SCREWS,nose)
+        hits=obstruction(sweep(n),{n}|HEAD_SCREWS,nose)
         assert not hits,(n,hits)
     return dict(approach='+X',travel_mm=travel,modules=modules,plates=sorted(HEAD_CARRIERS),
-                static=sorted(fixed),interference=[],
-                scope='Detached bow. Conservative translation sweeps. No cable or tool flex model.')
+                static=sorted(fixed),sweep_planes_x_mm=planes,interference=[],
+                scope='Detached bow. Slab projections swept through the complete translation. No cable or tool flex model.')
 
 def access():
     """Probe closed bays and actual screw paths before closing hoods and F13."""
