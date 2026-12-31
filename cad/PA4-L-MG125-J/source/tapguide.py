@@ -72,6 +72,7 @@ def advice(name,v,long,back,short):
         where=('다리 도크' if name.startswith('Mount') else '바닥 연결대' if name.startswith('Splice') else
                '옆판 하단' if name.startswith('Wing') else '범퍼 하단' if name.startswith('End') else '등판 아래의 기둥')
         return f'{where}에 황동 인서트를 넣고 윗면을 입구와 맞춥니다. Ø4 구간은 6 깊이까지만 유지하세요. 그 뒤 Ø3.4 구간은 볼트 끝 여유부입니다. 이 자리에 손탭을 내지 마세요.'
+    if name.startswith('Optic'):return 'F07을 분리하고 안쪽에서 전방으로 탭을 냅니다. 깊이 7.6의 막힘 홀입니다. 센서와 필름은 가공 후 끼우세요.'
     if long:return '도구가 짧으면 주위 벽에 손잡이가 닿습니다. 탭 끝부터 손잡이 아래까지 55 이상, 그 구간 외경 12 이하의 긴 홀더를 쓰세요.'
     if name=='RTie':return '출구에 두께 0.05의 잔여 턱이 있습니다. 볼트 쪽에서 짧은 끝탭으로 6.625까지만 진입합니다. 반대쪽 진입과 완전 관통은 피하세요.'
     if name.startswith('Flank'):return '막힌 바닥까지 계산 여유가 0.215뿐입니다. 실측 깊이와 탭 선단 길이를 먼저 확인하세요. 깊이가 부족하면 중단하세요.'
@@ -177,11 +178,11 @@ def guide():
                     note=advice(key,a,long,back,short),chart=chart,mx=int(mirror[0]),my=int(mirror[1]),u=fix(uv[0]),v=fix(uv[1]),
                     right=sign(basis(direction)[0]),up=sign(-basis(direction)[1]))
                 data.append(r)
-    assert not refs and len(data)==228 and len({a['bolt']for a in data})==228
+    assert not refs and len(data)==234 and len({a['bolt']for a in data})==234
     assert all(v['metric']=='M3' and v['pitch']==.5 for v in data)
-    assert Counter(v['process'] for v in data)=={'인서트':40,'직접 손탭':188}
+    assert Counter(v['process'] for v in data)=={'인서트':40,'직접 손탭':194}
     assert len({v['insertID']for v in data if v['insertID']})==40
-    assert sum(v['mode']=='막힘'for v in data)==36 and sum(v['holder']==55 for v in data)==6
+    assert sum(v['mode']=='막힘'for v in data)==42 and sum(v['holder']==55 for v in data)==6
     assert sum('Disc' in v['key'] and not v['insertID']for v in data)==32
     data.sort(key=lambda a:(list(SITES).index(a['site']),list(TITLE).index(a['part'])))
     return data,maps
@@ -216,12 +217,12 @@ details,.sheet,aside{background:var(--paper);border:1px solid var(--line);border
 @media print{header,.controls,aside,details,footer{display:none}.content{display:block}.sheet{border:none}.group,.tap{break-inside:avoid}.group{break-after:avoid}.tap{height:34px;min-height:0;padding-block:3px}}
 </style></head>
 <body><header><nav><b>PA4-L &nbsp;/&nbsp; MG125 <i>J</i></b><div><a href="Robot.html#assembly">조립도</a><a href="leg-pilot.sc">다리 기초홀 CAD</a><a href="frame-pilot.sc">몸통 기초홀 CAD</a><a href="Taps.csv" download>전체 CSV ↓</a></div></nav></header>
-<main><section class="byline"><div><h1>M3 손탭과 인서트 위치</h1><p>다리 46곳 × 4개 + 몸통 44곳 · 전신 228곳 · 피치 0.5 · 단위 mm</p></div>
-<div class="links"><button data-process="직접 손탭"><strong>직접 손탭 &nbsp; 188곳</strong>기초홀 Ø2.50 보기</button>
+<main><section class="byline"><div><h1>M3 손탭과 인서트 위치</h1><p>다리 46곳 × 4개 + 몸통 50곳 · 전신 234곳 · 피치 0.5 · 단위 mm</p></div>
+<div class="links"><button data-process="직접 손탭"><strong>직접 손탭 &nbsp; 194곳</strong>기초홀 Ø2.50 보기</button>
 <button data-process="인서트"><strong>인서트 &nbsp; 40곳</strong>Ø4 × 깊이 6 자리 보기</button></div></section>
-<details><summary><span>가공 전 확인</span> &nbsp; 짧은 끝탭은 막힌 구멍 36곳과 RTie 4곳에 씁니다. 인서트 자리 40곳에는 탭을 내지 마세요.</summary>
+<details><summary><span>가공 전 확인</span> &nbsp; 짧은 끝탭은 막힌 구멍 42곳과 RTie 4곳에 씁니다. 인서트 자리 40곳에는 탭을 내지 마세요.</summary>
 <div class="tips">
-<div><b>① 받는 부품만 가공</b><p>조립 전 다리마다 42곳과 몸통 20곳에 직접 탭을 냅니다. H·K 섹터 기어 32곳도 여기에 포함합니다. 볼트 통과부, 베어링 자리, 금속 혼의 RPin·HPin·KPin 48곳과 서보 순정 나사산은 그대로 두세요. 기판은 칩을 제거한 뒤 장착하세요.</p></div>
+<div><b>① 받는 부품만 가공</b><p>조립 전 다리마다 42곳과 몸통 26곳에 직접 탭을 냅니다. H·K 섹터 기어 32곳도 여기에 포함합니다. 볼트 통과부, 베어링 자리, 금속 혼의 RPin·HPin·KPin 48곳과 서보 순정 나사산은 그대로 두세요. 기판은 칩을 제거한 뒤 장착하세요.</p></div>
 <div><b>② 정지 깊이는 탭 끝 기준</b><p>탭의 진입면에서 끝까지 거리를 표시하세요. 굵은 자루가 구멍에 닿기 전에 이 깊이까지 들어가는지 확인하세요. 관통은 선단 4피치, 막힘과 RTie는 1.25피치로 계산했습니다. 실제 첫 완전산까지의 길이와 바닥 깊이를 재고 칩을 뺄 여유가 없으면 중단하세요. Flank는 여유가 0.215뿐입니다.</p></div>
 <div><b>③ 황동 인서트는 입구와 평평하게</b><p>다리 도크 16곳과 몸통 24곳에는 외경 4.2, 길이 5인 M3 인서트를 씁니다. Ø4 구간의 깊이는 6이고 이후 Ø3.4는 볼트 끝 여유부입니다. 실제 부품의 권장 홀과 설치 조건을 확인하고 같은 재료의 시험편에서 먼저 확인하세요. 체결 토크와 반복 하중은 검증 전입니다.</p></div>
 </div></details>
@@ -289,7 +290,7 @@ function refresh(){
     const ins=Boolean(r.insertID);
     markup+='<button class="tap cols'+(ins?' insert':'')+'" aria-pressed="false" id="t'+i+'" data-row="'+i+'"><span><b>'+r.key+'</b><small>'+r.metric+' · Ø'+r.drill.toFixed(2)+'</small></span><span>'+r.axis+'<small>'+(r.holder===55?'긴 홀더':r.mode)+'</small></span><span>'+dim(r.depth)+'</span><span>'+(ins?'—':dim(r.lead))+'</span><span><em>'+dim(ins?r.socket:r.target)+'</em></span><span>'+dim(r.engage)+'</span></button>';
   });
-  $('result').textContent=indices.length+'곳 / 전신 228곳';
+  $('result').textContent=indices.length+'곳 / 전신 234곳';
   $('list').innerHTML=markup||'<p class="noresult">검색 결과가 없습니다. 위치와 공정을 확인하세요.</p>';
   document.querySelectorAll('[data-site]').forEach(e=>e.setAttribute('aria-pressed',String(e.dataset.site===site)));
   selectRow(indices.includes(chosen)?chosen:indices[0],false);

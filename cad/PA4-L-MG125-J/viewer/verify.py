@@ -119,7 +119,8 @@ def main():
             html_digest=hashlib.file_digest(html,'sha256').hexdigest()
         report={'fkError':p.evaluate("Number(document.body.dataset.fkError)"),'motions':{},'sections':{},'playback':playback,
                 'solids':p.evaluate("Number(document.body.dataset.solids)"),'sha256':html_digest}
-        assert report['solids']==954 and 'MG125-J' in p.title()
+        nsolids=sum(len(json.loads((D/'evidence'/(k+'-meta.json')).read_bytes()))*n for k,n in [('frame',1),('leg',4)])
+        assert report['solids']==nsolids and 'MG125-J' in p.title()
         report['sources']={}
         for key in ['frame','leg','loads']:
             sha=p.locator('body').get_attribute('data-'+key+'-sha256')
@@ -164,10 +165,10 @@ def main():
         assert layout['roof']['F11_Hood']==53.05 and layout['roof']['F14_TrussF']==56.05
         assert layout['visor']==dict(cx=-398,radius=600.57,y=53,z=20)
         optics=layout['optics']
-        assert optics['Lens']==[202.1,0,20] and optics['Range_F']==[194.4,0,-5.1]
+        assert optics['Lens']==[203.45,0,21.5] and optics['Range_F']==[193.08,0,-5.1]
         for axis,side in [('R',-1),('L',1)]:
-            assert optics['OLEDglass_'+axis]==[192.55,side*53,20]
-            assert optics['Range_'+axis]==[192.4,side*63,-5.1]
+            assert optics['OLEDglass_'+axis]==[192.8,side*53,20]
+            assert optics['Range_'+axis]==[193.08,side*63,-5.1]
         assert layout['ratios']==[3.,3.6,2.4]
         reference=json.loads((D/'evidence'/'loads.json').read_text(encoding='utf8'))
         massChanges=json.loads((D/'evidence'/'mass-method.json').read_bytes())
@@ -302,7 +303,7 @@ def main():
                     page.locator('#floorClose').click()
                     page.locator('#massInfo').click()
                     mass=page.locator('#loadSheet').text_content()
-                    for text in ('H 기준 g','J 추정 g','40개(11.60 g)','188','228','M3×8 184개','M3×14 44개','M3×16 28개','M3×20 20개'):
+                    for text in ('H 기준 g','J 추정 g','40개(11.60 g)','194','234','M3×8 190개','M3×14 44개','M3×16 28개','M3×20 20개'):
                         assert text in mass,text
                     assert page.evaluate("()=>{const d=document.getElementById('loadSheet');return d.scrollWidth<=d.clientWidth}")
                     page.locator('#dismissAnalysis').click()
@@ -466,7 +467,7 @@ def main():
         p.screenshot(path=outdir/'Mobile.png')
         assert p.evaluate("document.documentElement.scrollWidth<=innerWidth && +document.getElementById('live').dataset.distance>0")
         report['mobile']=p.evaluate("({...document.body.dataset})")
-        assert int(report['mobile']['solids'])==954
+        assert int(report['mobile']['solids'])==nsolids
         report['mobileGaits']=gaitCheck(p)
         assert report['mobileGaits']==report['gaitControls']
         p.locator('#openCompare').click()

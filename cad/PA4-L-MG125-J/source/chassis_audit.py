@@ -42,7 +42,7 @@ def verify():
     assert shapes.keys() == db.keys() == {b['name'] for b in doc['bodies']}
     taps = read('evidence/frame-tap.json')
     inserts = [r for r in taps if r['kind']=='insert']
-    assert len(shapes)==198 and len(taps)==44 and len(inserts)==24
+    assert len(shapes)==len(db) and len(taps)==50 and len(inserts)==24
     assert {r['insert_id'] for r in inserts}=={n for n,m in db.items() if m['category']=='insert'}
     assert all(db[r['insert_id']]['receiver']==r['part'] for r in inserts)
     split = [n for n, m in shapes.items() if len(m.decompose()) != 1]
@@ -159,11 +159,11 @@ def rear_snapshot(folder):
                 seen.add(n);here.add(n)
             assert here==names
             manifest.append(dict(section=[i] if i<2 else [2,3,4],source_digest=digest(snap),count=len(here)))
-        assert seen==set(read(OUT/'frame-meta.json')) and len(seen)==198
+        assert seen==set(read(OUT/'frame-meta.json'))
         dest.write('],"edits":[],"failures":[]}')
     revised.replace(old)
     dump(OUT/'frame-snapshot-history.json',dict(sources=manifest,snapshot=digest(old)))
-    print('Rebuilt rear frame sections and assembled all 198 bodies',flush=True)
+    print('Rebuilt rear frame sections and assembled all frame bodies',flush=True)
 
 
 def verify_frame_sections(folder):

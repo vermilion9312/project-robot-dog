@@ -1,0 +1,260 @@
+{
+ "scope": "Neutral, modeled board envelopes only. Gauge shapes test local wire corridors, not cables, bend radii or a routed harness. Air apertures do not predict reflections or image quality.",
+ "sha256": {
+  "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
+  "frame.json": "e0a56db2e6de18c6a062fadb8ed05c5a09d68749ec90399cd292f146f0830d19"
+ },
+ "rear_allowance_mm": {
+  "PCB_OLED_R": 0.25,
+  "PCB_ToF_R": 0.25,
+  "PCB_OLED_L": 0.25,
+  "PCB_ToF_L": 0.25,
+  "PCB_Camera": 0.25,
+  "PCB_ToF_F": 0.25
+ },
+ "probes": {
+  "ToF_27deg_R": {
+   "bounds": [
+    193.86,
+    -68.5245,
+    -9.4245,
+    205.0,
+    -57.4755,
+    -0.7755
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_27deg_F": {
+   "bounds": [
+    193.86,
+    -5.5245,
+    -9.4245,
+    205.0,
+    5.5245,
+    -0.7755
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_27deg_L": {
+   "bounds": [
+    193.86,
+    57.4755,
+    -9.4245,
+    205.0,
+    68.5245,
+    -0.7755
+   ],
+   "obstructions_mm3": {}
+  },
+  "camera_102deg": {
+   "bounds": [
+    202.8,
+    -6.3899,
+    15.1101,
+    205.95,
+    6.3899,
+    27.8899
+   ],
+   "obstructions_mm3": {}
+  },
+  "display_normal_R": {
+   "bounds": [
+    193.8,
+    -64.3,
+    14.15,
+    203.0,
+    -41.7,
+    25.85
+   ],
+   "obstructions_mm3": {}
+  },
+  "OLED_back_R": {
+   "bounds": [
+    187.8,
+    -60.0,
+    12.0,
+    190.2,
+    -46.0,
+    28.0
+   ],
+   "obstructions_mm3": {}
+  },
+  "OLED_wire_R": {
+   "bounds": [
+    176.0,
+    -58.0,
+    31.25,
+    190.2,
+    -48.0,
+    32.75
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_fan_R": {
+   "bounds": [
+    189.94,
+    -71.1,
+    -11.31,
+    191.02,
+    -54.9,
+    -10.06
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_riser_R": {
+   "bounds": [
+    189.94,
+    -67.6,
+    -10.25,
+    191.02,
+    -58.4,
+    3.95
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_side_R": {
+   "bounds": [
+    189.85,
+    -65.0,
+    2.7,
+    191.1,
+    -31.0,
+    4.56
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_exit_R": {
+   "bounds": [
+    179.0,
+    -32.7,
+    21.0,
+    191.02,
+    -29.3,
+    23.8
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_up_R": {
+   "bounds": [
+    189.94,
+    -32.7,
+    3.0,
+    191.02,
+    -29.3,
+    23.8
+   ],
+   "obstructions_mm3": {}
+  },
+  "display_normal_L": {
+   "bounds": [
+    193.8,
+    41.7,
+    14.15,
+    203.0,
+    64.3,
+    25.85
+   ],
+   "obstructions_mm3": {}
+  },
+  "OLED_back_L": {
+   "bounds": [
+    187.8,
+    46.0,
+    12.0,
+    190.2,
+    60.0,
+    28.0
+   ],
+   "obstructions_mm3": {}
+  },
+  "OLED_wire_L": {
+   "bounds": [
+    176.0,
+    48.0,
+    31.25,
+    190.2,
+    58.0,
+    32.75
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_fan_L": {
+   "bounds": [
+    189.94,
+    54.9,
+    -11.31,
+    191.02,
+    71.1,
+    -10.06
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_riser_L": {
+   "bounds": [
+    189.94,
+    58.4,
+    -10.25,
+    191.02,
+    67.6,
+    3.95
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_side_L": {
+   "bounds": [
+    189.85,
+    31.0,
+    2.7,
+    191.1,
+    65.0,
+    4.56
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_exit_L": {
+   "bounds": [
+    179.0,
+    29.3,
+    21.0,
+    191.02,
+    32.7,
+    23.8
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_up_L": {
+   "bounds": [
+    189.94,
+    29.3,
+    3.0,
+    191.02,
+    32.7,
+    23.8
+   ],
+   "obstructions_mm3": {}
+  },
+  "ToF_F_exit": {
+   "bounds": [
+    140.0,
+    -0.25,
+    -11.54,
+    191.02,
+    4.2,
+    -9.64
+   ],
+   "obstructions_mm3": {}
+  },
+  "camera_exit": {
+   "bounds": [
+    142.0,
+    -4.0,
+    21.0,
+    189.55,
+    -0.8,
+    24.0
+   ],
+   "obstructions_mm3": {}
+  }
+ },
+ "failed": []
+}

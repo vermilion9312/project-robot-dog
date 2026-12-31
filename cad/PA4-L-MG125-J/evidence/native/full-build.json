@@ -1,7 +1,7 @@
 {
- "features": 1920,
- "sketches": 467,
- "bodies": 954,
+ "features": 2066,
+ "sketches": 526,
+ "bodies": 971,
  "closed": true,
  "warnings": 0,
  "errors": 0,
@@ -9,9 +9,9 @@
  "joints": 48,
  "motion_links": 12,
  "drive_axes": 12,
- "step_breps": 954,
- "step_closed_shells": 954,
- "step_advanced_faces": 22424,
+ "step_breps": 971,
+ "step_closed_shells": 971,
+ "step_advanced_faces": 23132,
  "verification": "Native regeneration and STEP export in partitions, all 41 occurrences and every joint in each leg partition. The full SC container was verified structurally, not re-opened monolithically.",
  "step_children": [
   {
@@ -31,8 +31,8 @@
   },
   {
    "name": "FrontShell_LeftWaist",
-   "entities": 45282,
-   "sha256": "2a383c1216fccdb70f0aa308bddbb2530c8bd8787829c6b43afb1cae537045c9"
+   "entities": 74802,
+   "sha256": "5029ae4101c501d29024729b16a1a8b572746ba5aff9f4b3b09fe64f6e1475ae"
   },
   {
    "name": "SpineAndElectronics",
@@ -1018,9 +1018,9 @@
  "spring_motion": "Native springs are neutral installation references. Spring deformation is modeled in HTML and mesh checks.",
  "sha256": {
   "leg.sc": "a0a18cc9161fc916fbf04989b980106a3130cf0d0a74c1ff83f2e0655f23d53a",
-  "frame.sc": "5c2de20bd5b1a9f5be044899b426e87e7a0e65d72567e246e0292fc685f78a75",
+  "frame.sc": "5b651601bc0d962be27bceaaed8fa1e8e50527f3a569ab2697e9be510f818506",
   "poses.json": "c08ac985929ad5fcc77f31468acce02e18df7c5092317917cd69b41b24934422",
-  "PA4-L-MG125-J.sc": "26bb3c3b3fa18e22f3da150409cc2c36376d506b23e5851db6fe17764af611b1",
-  "PA4-L-MG125-J.step": "9cecb2c25ef583d6dbfbc1f040059c093cc44793834e8bd25f8bd38bc7334863"
+  "PA4-L-MG125-J.sc": "6337cdb7aba9c9018adfeb5e72d45941947c2d9ec0dffbd0cbab4b1596b024b2",
+  "PA4-L-MG125-J.step": "596aa0af441f938447d0912ad2367184e76c0a22a8350063c8ce788d40bb48a4"
  }
 }

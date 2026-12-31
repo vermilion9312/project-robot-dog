@@ -17,8 +17,8 @@
   },
   {
    "section": 3,
-   "source_digest": "c8f111e7bd21bd54ed2e39de3b9d1e28d69863ade8bdc0ccf44988dbcf15cc91",
-   "count": 44
+   "source_digest": "6b77fb160967d569995f240a561aee1f9c670a40c47a2a7f35950264f0257f79",
+   "count": 61
   },
   {
    "section": 4,
@@ -26,5 +26,5 @@
    "count": 44
   }
  ],
- "snapshot": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e"
+ "snapshot": "e0a56db2e6de18c6a062fadb8ed05c5a09d68749ec90399cd292f146f0830d19"
 }

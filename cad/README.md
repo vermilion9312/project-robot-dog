@@ -1,11 +1,12 @@
 # 로봇개 CAD
 
-현재 설계는 **PA4-L MG125-J**다. MG996R 12개와 M3×5×4.2 황동 인서트 40개를 쓴다. 손탭 188곳과 금속 혼의 기존 나사산 48곳을 포함해 일반 볼트는 M3 네 길이로 통일했다.
+현재 설계는 **PA4-L MG125-J**다. MG996R 12개와 M3×5×4.2 황동 인서트 40개를 쓴다. 손탭 194곳과 금속 혼의 기존 나사산 48곳을 포함해 일반 볼트는 M3 네 길이로 통일했다.
 
 |목적|열 파일|
 |---|---|
 |전신 편집|[SolidCraft 원본](PA4-L-MG125-J/PA4-L-MG125-J.sc) · [STEP](PA4-L-MG125-J/PA4-L-MG125-J.step)|
 |동작과 조립|[Robot.html](PA4-L-MG125-J/Robot.html) · [수평 직진](PA4-L-MG125-J/Robot.html#levelWalk) · [조립 31단계](PA4-L-MG125-J/ASSEMBLY.md)|
+|헤드 조립|[24단계 확대](PA4-L-MG125-J/Robot.html#assembly/24) · [기판 배치와 배선](PA4-L-MG125-J/HEAD.md) · [후면 장착도](PA4-L-MG125-J/Head-Mount.svg)|
 |나사 가공|[손탭과 인서트 위치](PA4-L-MG125-J/Taps.html) · [가공표](PA4-L-MG125-J/Taps.csv)|
 |하부 확인|[평바닥](PA4-L-MG125-J/viewer/Underbody.png) · [볼트 단면](PA4-L-MG125-J/viewer/BellySection.png)|
 |설계 검토|[설계 기록](PA4-L-MG125-J/PROJECT.md) · [중량과 토크 계산](PA4-L-MG125-J/TORQUE.md)|

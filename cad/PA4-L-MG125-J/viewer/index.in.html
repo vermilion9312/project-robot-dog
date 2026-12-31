@@ -106,6 +106,11 @@
   <nav id="assemblyList" aria-label="조립 단계 선택"></nav>
   <article id="assemblyDetail" aria-live="polite" tabindex="0">
     <h2 id="assemblyTitle"></h2>
+    <div id="headModes" role="group" aria-label="헤드 보기" hidden>
+      <button data-head="inside">장착면</button>
+      <button data-head="spread">분해도</button>
+      <button data-head="front">정면</button>
+    </div>
     <p id="assemblyText"></p>
     <p id="assemblyHardware"></p>
     <p id="assemblyNote"></p>

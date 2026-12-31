@@ -21,7 +21,7 @@ def run(n):
         print(log.read_text(encoding='utf8',errors='replace')[-1600:],flush=True)
         raise RuntimeError('Check '+str(log))
 def inputs():
-    return hashes([E/n for n in ['leg-meta.json','frame-meta.json','leg-grams.json','left-grams.json','frame-grams.json','mass-method.json','leg.json','frame.json','routines.json','torque-paths.json']]+sorted((S/'torque').glob('*.py'))+[S/'member_check.py'])
+    return hashes([E/n for n in ['leg-meta.json','frame-meta.json','leg-grams.json','left-grams.json','frame-grams.json','mass-method.json','leg.json','frame.json','routines.json','torque-paths.json']]+sorted((S/'torque').glob('*.py'))+[S/'member_check.py',S/'straight_check.py'])
 def main():
     from mass_j import H
     sources=['leg-pilot-inspect.json','frame-pilot-inspect.json']
@@ -34,11 +34,11 @@ def main():
     if '--ensure' in sys.argv and load==old.get('inputs') and all((D/f).exists() and digest(D/f)==q for f,q in old.get('results',{}).items()):
         print('Mass and torque inputs match the verified J report.',flush=True)
         return
-    for n in ['section_diff','torque/loads','torque/verify','torque/robust_m','torque/spring_measure','torque/link_check','member_check']:run(n)
-    result=[E/n for n in ['loads.json','loads-mass.json','loads-validation.json','torque.csv','robust-m.json','link-loads.json','member-check.json']]+[D/'TORQUE.md',D/'Spring-Check.md',D/'Spring-Test.html']
+    for n in ['section_diff','torque/loads','torque/verify','straight_check','torque/robust_m','torque/spring_measure','torque/link_check','member_check']:run(n)
+    result=[E/n for n in ['loads.json','loads-mass.json','loads-validation.json','straight-check.json','torque.csv','robust-m.json','link-loads.json','member-check.json']]+[D/'TORQUE.md',D/'Spring-Check.md',D/'Spring-Test.html']
     assert load==inputs() and hashes(geometry)==geom,'Input changed during calculation'
     w=read(E/'loads.json')['kg']
-    for p in ['loads-validation.json','link-loads.json']:assert abs(w-read(E/p)['kg'])<1e-8
+    for p in ['loads-validation.json','straight-check.json','link-loads.json']:assert abs(w-read(E/p)['kg'])<1e-8
     stamp.write_text(json.dumps(dict(kg=w,geometry=geom,inputs=load,results=hashes(result)),indent=2),'utf8')
     print('Updated mass and 34 motion results',w,flush=True)
     if '--html' in sys.argv:

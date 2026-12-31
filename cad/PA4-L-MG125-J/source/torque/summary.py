@@ -92,7 +92,7 @@ def write(d,details,root=ROOT):
 
 몸통과 네 다리의 조립 질량은 **{d['kg']:.3f} kg**으로 추정한다. 6 V에서 서보축 토크 목표를 **{LIMIT:.4f} N·m**로 두었다. 모서리 접촉과 반력 편중을 함께 적용한 {len(g)}개 지면 동작의 최대치는 {NAMES[extreme]}에서 **{worst['peak']:.4f} N·m**다. 설계 여유는 **{LIMIT-worst['peak']:+.4f} N·m**({(1-worst['peak']/LIMIT)*100:.1f}%)다.
 
-- 편중된 반력을 일괄 5% 키우면 가장 작은 여유는 {NAMES[more]}에서 **{LIMIT-g[more]['edge']['extreme105']:+.4f} N·m**다. 10% 조건에서는 {NAMES[extra]}에서 **{LIMIT-g[extra]['edge']['extreme110']:+.4f} N·m**가 남는다. 두 조건 모두 충격 시험을 대체하지 않는다.
+- 편중된 반력을 일괄 5% 키우면 가장 작은 여유는 {NAMES[more]}에서 **{LIMIT-g[more]['edge']['extreme105']:+.4f} N·m**다. 10% 조건에서는 {NAMES[extra]}에서 **{LIMIT-g[extra]['edge']['extreme110']:+.4f} N·m**다. 두 조건 모두 충격 시험을 대체하지 않는다.
 - 낮은 포복은 4초에 52 mm 이동한다. H–K 스프링의 신장 상한은 **{low['maxExtensionMm']:.3f} mm**, 반복 사용 권장값은 {low['recommendedMm']:.2f} mm다. **{low['spareMm']:.3f} mm**가 남는다.
 - Trot·Pace·Bound·Gallop은 몸통을 외부에서 지지하는 동작 모사다. Gallop의 한 발 접지에서 전신 무게를 가정한 최대치는 **{gallop['peak']:.3f} N·m**로 목표를 넘는다. 네 패턴의 자립 주행 성능은 검증하지 않았다.
 
@@ -179,12 +179,29 @@ Crawl은 한 발의 스윙이 0.50초, Walk는 0.75초다. 같은 순서로 발�
         [title,f"{d['legPartsG'].get(cat,0):.2f}",f"{d['framePartsG'].get(cat,0):.2f}",f"{d['grams'].get(cat,0):.2f}"] for cat,title in LABELS.items()
         if d['grams'].get(cat,0)>0]+[['합계',f"{d['legG']:.2f}",f"{d['frameG']:.2f}",f"{1000*d['kg']:.2f}"]])
     section(f"""
-조립에 들어가는 출력물은 오른쪽 한 다리 {d['rightPrintG']:.2f} g, 왼쪽 한 다리 {d['leftPrintG']:.2f} g, 몸통 {d['framePrintG']:.2f} g으로 총 {4*d['legPrintG']+d['framePrintG']:.2f} g이다. H안의 추정 질량에 J안의 가공 전 SolidCraft 체적 변화분을 밀도 1.24 g/cm³로 환산해 반영했다. J안은 새로 슬라이싱하지 않았다. 인서트는 개당 0.29 g을 가정해 총 11.60 g을 반영했다. 탭 절삭량과 열압입에 따른 수지 이동량은 별도 차감하지 않았다. 조립 후 실측이 필요하다.
+조립에 들어가는 출력물은 오른쪽 한 다리 {d['rightPrintG']:.2f} g, 왼쪽 한 다리 {d['leftPrintG']:.2f} g, 몸통 {d['framePrintG']:.2f} g으로 총 {4*d['legPrintG']+d['framePrintG']:.2f} g이다. H안의 추정 질량에 J안의 가공 전 SolidCraft 체적 변화분을 밀도 1.24 g/cm³로 환산해 반영했다. 새 헤드 고정구 F20 두 개와 F21 한 개는 가공 전 전체 부피를 같은 밀도의 PLA로 가정했다. J안은 새로 슬라이싱하지 않았다. 인서트는 개당 0.29 g을 가정해 총 11.60 g을 반영했다. 탭 절삭량과 열압입에 따른 수지 이동량은 별도 차감하지 않았다. 조립 후 실측이 필요하다.
 
-각 강체의 질량중심은 밀폐 삼각망의 부피 중심으로 근사했다. 서보당 55 g에 기본 케이블과 출력 스플라인을 포함하고 금속 혼과 중앙 나사는 따로 더했다. MR105ZZ 8개와 625ZZ 3개는 한 다리 기준이며 개당 1.23 g과 4.53 g으로 잡았다. 지정 중량이 없는 금속은 CAD 부피에 강 7.85, 황동 8.50, 알루미늄 2.70 g/cm³를 적용했다. 나사산과 내부 공극 생략에 따른 오차가 있다. 각 다리에 마감재·윤활제 1 g을 더했다. 스프링은 코일과 양 끝 고리의 선재 길이에 단면적과 강철 밀도를 곱해 추정했다. 두 핀의 중간점을 스프링 무게중심으로 가정했다.
+새 고정구와 다리 출력물은 가공 전 형상의 부피 중심을 사용했다. 기존 몸통 출력물은 H안의 질량 모멘트에 추가·제거한 수지의 질량 모멘트를 반영했다. 전장품은 부품별 가정 질량을 각 CAD 형상의 부피 중심에 놓았다. 서보당 55 g에 기본 케이블과 출력 스플라인을 포함하고 금속 혼과 중앙 나사는 따로 더했다. MR105ZZ 8개와 625ZZ 3개는 한 다리 기준이며 개당 1.23 g과 4.53 g으로 잡았다. 지정 중량이 없는 금속은 CAD 부피에 강 7.85, 황동 8.50, 알루미늄 2.70 g/cm³를 적용했다. 나사산과 내부 공극 생략에 따른 오차가 있다. 각 다리에 마감재·윤활제 1 g을 더했다. 스프링은 코일과 양 끝 고리의 선재 길이에 단면적과 강철 밀도를 곱해 추정했다. 두 핀의 중간점을 스프링 무게중심으로 가정했다.
 
 중립에서 전신 무게중심은 몸통 원점 기준 ({pos(d['neutral']['cg'])}) mm다. +X는 앞쪽, +Y는 왼쪽, +Z는 위쪽이다. FR·FL·RR·RL은 각각 오른앞·왼앞·오른뒤·왼뒤다.
 """)
+    nose=[p for p in details['parts'] if p['group']=='Chassis' and p['id'].startswith((
+        'F07_','F09_','F18_','F20_','F21_','I_EndF','B_Optic','PCB_OLED','PCB_ToF',
+        'PCB_Range','PCB_Pixels','PCB_Cam','PCB_Barrel','PCB_Rim','PCB_Lens','PCB_Pupil'))]
+    def head_mass(*prefix):
+        return sum(p['g'] for p in nose if not prefix or p['id'].startswith(prefix))
+    center=sum(p['g']*np.asarray(p['center_mm']) for p in nose)/head_mass()
+    section(f'''### 헤드 장착 중량
+
+[조립 24단계](Robot.html#assembly/24)에서 완성한 헤드는 **{head_mass():.2f} g**이다. 몸통 좌표계에서 헤드 무게중심은 ({pos(center)}) mm다. 아래 값은 몸통 합계에 이미 포함했다. 바닥 체결품과 27단계의 전방 인터페이스 보드는 별도 몸통 항목으로 계산했다.''')
+    table(['구성','질량 g'],[
+        [title,f'{head_mass(*prefix):.2f}'] for title,prefix in [
+            ('F07 범퍼와 F18 립, F09 필름, 인서트 2개',('F07_','F18_','F09_','I_EndF')),
+            ('F20 좌우 고정판과 F21 중앙 고정판',('F20_','F21_')),
+            ('고정판용 M3×8 볼트 6개',('B_Optic',)),
+            ('ESP32-S3 카메라 모듈과 광학부',('PCB_Cam','PCB_Barrel','PCB_Rim','PCB_Lens','PCB_Pupil')),
+            ('OLED 모듈 2개',('PCB_OLED','PCB_Pixels')),
+            ('VL53L1X 모듈 3개',('PCB_ToF','PCB_Range'))]])
     section('### 몸통 전장품과 배선의 중량 가정')
     table(['부품','질량 g','중심 X, Y, Z mm'],[['추가 배선과 커넥터' if x['id']=='PCB_Loom' else x['name'],f"{x['g']:.1f}",pos(x['center_mm'])] for x in details['parts'] if x['group']=='Chassis' and x['category']=='electric' and x['g']])
     section(f"""

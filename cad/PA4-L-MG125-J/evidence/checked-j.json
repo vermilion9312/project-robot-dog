@@ -1,9 +1,10 @@
 {
-  "kg": 2.5031176735918064,
-  "increase_from_H_g": 23.494971593865266,
-  "solid_count": 954,
+  "kg": 2.4967979855918063,
+  "head_stage_24_g": 65.396603,
+  "increase_from_H_g": 17.17528359386522,
+  "solid_count": 971,
   "poses": 2135,
-  "frame_pairs": 387,
+  "frame_pairs": 433,
   "spring_intervals": 8448,
   "leg_poses": 231,
   "leg_pairs": 57588,
@@ -12,8 +13,8 @@
   "new_overlap_pairs": 0,
   "min_ground_margin_Nm": {
     "minExtremeMarginNm": 0.03413983659182457,
-    "minExtreme105MarginNm": 0.027642356904175214,
-    "minExtreme110MarginNm": 0.0032779275774399985
+    "minExtreme105MarginNm": 0.03092288350267608,
+    "minExtreme110MarginNm": 0.006714669728250466
   },
   "unchanged_paths": [
     "sit",
@@ -42,22 +43,25 @@
     "levelWalk"
   ],
   "levelWalk": {
-    "minTransitionSupportMm": 1.1520543673010857,
+    "minTransitionSupportMm": 0.7733312487820654,
     "legPlacements": 388,
-    "support_mm": 1.6055767335647209,
-    "extremeMarginNm": 0.0647584613600996,
-    "extreme110MarginNm": 0.01870072833028419
+    "support_mm": 1.2268282143167286,
+    "extremeMarginNm": 0.06448452349000916,
+    "extreme110MarginNm": 0.01827006461205155
   },
   "files": {
-    "Robot.html": "8546407aa27d8a0758c60e38fb0b11cd8db029ad503cb37f01a4ad12936c0442",
-    "BOM.csv": "690b0a4edc8aa036763d31e7ca87da1ce0db03df57630862f4ddd926ce21718a",
-    "Taps.csv": "e82d35d9bc271f0d3fc8a779fe06208a46e83d074b5f97ca03826bcdf5fdd83e",
-    "Taps.html": "546845eee6b9c2725632b6fab9d4ac911c81a1ff217b1a9d4c1ba6d126fc0433",
-    "TORQUE.md": "f9dd10db7760263d2e73418ae9f91a5f3c5dfc2ebf2b9d36d22402d851bff01d",
-    "ASSEMBLY.md": "3d99489e834231dc24d47be0551e1968af9d548e947a44947d2ab9cdb729f9e1",
+    "Robot.html": "a9baaccc395327ad31e9fd3383b8f38db8d0abdc36e27f0350ebce43c75a4fe5",
+    "HEAD.md": "c7db851f156147c3a27c6c76c15f572ac3b5cfff0b2eede11d7ddfa8a5b20f43",
+    "Head-Mount.svg": "ac3360f7c728e26a54250aceb5d2d6bb40d94ba36c84e9074dbfd7a91353d3f9",
+    "evidence/head-clearance.json": "8dd28d898a740d639070d0e6d4a9e536f9c767646c427d0018eb614433e7cad0",
+    "BOM.csv": "ee47c64d1fa60b177a16eebd78336d9b0c47b5f8af95d1752562a132a23a5b14",
+    "Taps.csv": "0b91f8937a630a6dcdbc18d77caf63714bf4f2b599f4cfe69253fff02630383c",
+    "Taps.html": "d81049c4dae284abd86d22bdd7714cc9a7a291e0d0a3e8ec33933700bfe6a124",
+    "TORQUE.md": "d429b3f206c15aafc6a8e33c86799efee8bc95b807d139c417307dc746e7300a",
+    "ASSEMBLY.md": "e217c21b3c86cd1ea58630613ab80f6a3bde408b970c3015565be05606349389",
     "leg-pilot.sc": "8afc1adbd49f83ad6624a7a909ed6b1f4bef009bf957003f26b5acafff423d76",
-    "frame-pilot.sc": "38db1adcd1e6c92ef0d77f8bc7ba6855b91495f495f393079f33b3030023f6dc",
-    "PA4-L-MG125-J.sc": "26bb3c3b3fa18e22f3da150409cc2c36376d506b23e5851db6fe17764af611b1",
-    "PA4-L-MG125-J.step": "9cecb2c25ef583d6dbfbc1f040059c093cc44793834e8bd25f8bd38bc7334863"
+    "frame-pilot.sc": "f9588748b9d9f1ff0a8eb6b1e437105d2073a63181038bbacc1bf1ba4be69882",
+    "PA4-L-MG125-J.sc": "6337cdb7aba9c9018adfeb5e72d45941947c2d9ec0dffbd0cbab4b1596b024b2",
+    "PA4-L-MG125-J.step": "596aa0af441f938447d0912ad2367184e76c0a22a8350063c8ce788d40bb48a4"
   }
 }

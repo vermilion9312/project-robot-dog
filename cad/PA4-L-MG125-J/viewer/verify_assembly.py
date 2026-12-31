@@ -10,7 +10,10 @@ def load(file):
 def verify_assembly(page,prefix=''):
     plan=load('assembly-steps.json')
     total=sum(len(load(k+'-meta.json'))*m for k,m in [('frame',1),('leg',4)])
-    assert total==954 and len(plan)==31
+    assert sum(len(step['parts']) for step in plan)==total and len(plan)==31
+    head=plan[23]['parts']
+    assert {'F07_Bow','F20_Eye_R','F20_Eye_L','F21_Centre','PCB_Camera'}<=set(head)
+    assert {f'B_Optic{i}' for i in range(1,7)}<=set(head)
     page.locator('#tabs [data-tab=assembly]').click()
     page.wait_for_selector('#assemblyDetail')
     page.wait_for_timeout(270)
@@ -33,7 +36,12 @@ def verify_assembly(page,prefix=''):
           text:get('assemblyText').textContent,hardware:get('assemblyHardware').textContent,
           note:get('assemblyNote').textContent,target:get('stepTaps').textContent,
           wrap:get('assemblyDetail').scrollWidth<=get('assemblyDetail').clientWidth};
-        get('showAdded').click();record.solo=+get('assemblyPanel').dataset.visible;
+        record.initial={...get('assemblyPanel').dataset};
+        if(record.head){
+          get('markAdded').click();Object.assign(record,get('assemblyPanel').dataset);
+          get('markAdded').click()
+        }else get('showAdded').click();
+        record.solo=+get('assemblyPanel').dataset.visible;
         get('fitAllStages').click();record.totalFit=+get('assemblyPanel').dataset.visible;
         out.push(record)
       }
@@ -44,7 +52,12 @@ def verify_assembly(page,prefix=''):
         count=len(step['parts'])
         installed+=count
         assert int(test['added'])==count
-        assert int(test['visible'])==int(test['installed'])==test['totalFit']==installed,(i,test)
+        assert int(test['installed'])==test['totalFit']==installed,(i,test)
+        assert int(test['visible'])==(count if i==23 else installed),(i,test)
+        if i==23:
+            assert test['head']=='inside' and int(test['initial']['highlighted'])==0
+            assert 'Optic1' in test['target'],test
+        else:assert not test['head']
         assert int(test['highlighted'])==count and test['solo']==(count or installed),(i,test)
         assert int(test['brass'])==sum(k.startswith(('I_','FR_I_','FL_I_','RR_I_','RL_I_')) for k in step['parts']),(i,test)
         for part,target in [('B_CrownF1','CrownF1'),('FR_B_HDisc1','HDisc1'),('FR_B_KDisc1','KDisc1'),('FR_B_REar1','REar1')]:
@@ -98,14 +111,14 @@ def verify_assembly(page,prefix=''):
             assert val['part']==('FR_' if unit=='leg' else '')+row['part']
             assert val['fit'] and val['metric']==row['metric']=='M3' and float(val['pilot'])==row['pilot_diameter'],val
             assert val['kind']==row['kind'] and int(val['length'])==row['length'],val
-            assert '손탭 188' in val['text'] and '인서트 40' in val['text'] and 'M2' not in val['text']
+            assert '손탭 194' in val['text'] and '인서트 40' in val['text'] and 'M2' not in val['text']
             if row['kind']=='insert':
                 assert float(val['socket'])==6 and 'Ø4.00 × 6 mm' in val['text'],val
             else:assert val['socket']=='' and 'Ø2.50 mm' in val['text'],val
             counts[val['kind']]+=4 if unit=='leg' else 1
             for key in ['engagement','penetration']:assert abs(float(val[key])-row[key])<.00001
             assert abs(float(val['depth'])-row['depth'])<.00001
-    assert counts=={'insert':40,'tap':188}
+    assert counts=={'insert':40,'tap':194}
     # The front deck has both operations on one face. Confirm the Crown
     # screw link and show both marker shapes in the same captured view.
     page.locator('#tapPart').select_option('F01_Front')
@@ -116,6 +129,28 @@ def verify_assembly(page,prefix=''):
     page.locator('#tapBack').click()
     page.wait_for_selector('#assemblyList')
     assert panel.get_attribute('data-stage')==str(index+1)
-    result=dict(steps=len(plan),parts=installed,receivers=seen,totalReceivers=sum(counts.values()),totalTaps=counts['tap'],inserts=counts['insert'])
+    # The board service shortcut leads to a detached assembly. It must not
+    # move unrelated parts, carry over explosion, or change the machining link.
+    page.locator('#tabs [data-tab=boards]').click()
+    page.locator('#toHead').click()
+    page.wait_for_selector('#assemblyPanel[data-head=inside]')
+    assert page.url.endswith('#assembly/24')
+    for mode,file in [('inside','HeadMount'),('spread','HeadExploded'),('front','HeadFront')]:
+        button=page.locator(f'button[data-head="{mode}"]')
+        button.click()
+        assert button.get_attribute('aria-pressed')=='true'
+        assert panel.get_attribute('data-head')==mode and int(panel.get_attribute('data-visible'))==len(head)
+        assert page.locator('#assemblyDetail').evaluate('(n)=>n.scrollWidth<=n.clientWidth')
+        shot(file)
+    page.locator('#fitAllStages').click()
+    assert int(panel.get_attribute('data-visible'))==int(report[23]['installed']) and not panel.get_attribute('data-head')
+    page.locator('#fitStage').click()
+    assert panel.get_attribute('data-head')=='inside'
+    page.locator('#stepTaps').click()
+    page.wait_for_selector('#tapSpec[data-hole="Optic1"]')
+    assert page.locator('#tapSpec').get_attribute('data-part')=='F07_Bow'
+    page.locator('#tapBack').click()
+    page.wait_for_selector('#assemblyPanel[data-head=inside]')
+    result=dict(steps=len(plan),parts=installed,headSolids=len(head),headModes=['inside','spread','front'],receivers=seen,totalReceivers=sum(counts.values()),totalTaps=counts['tap'],inserts=counts['insert'])
     print(prefix+' assembly',result,flush=True)
     return result

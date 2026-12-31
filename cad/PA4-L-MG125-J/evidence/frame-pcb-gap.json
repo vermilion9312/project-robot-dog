@@ -46,8 +46,8 @@
   }
  },
  "sha256": {
-  "frame.json": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
+  "frame.json": "e0a56db2e6de18c6a062fadb8ed05c5a09d68749ec90399cd292f146f0830d19",
   "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-  "frame-access.json": "55eee3064c585ff5d2414f81ba245740eb4e7090e9cf089556e0fe4f7232439e"
+  "frame-access.json": "8dbf5be35d7d46d8049edc60fa30d12d504faaa0a7216aab5a556284615f6975"
  }
 }

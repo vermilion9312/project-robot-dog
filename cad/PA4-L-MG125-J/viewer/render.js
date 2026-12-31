@@ -336,6 +336,9 @@ function moveParts(){
     if(state.page==='assembly')assembly.offset(info.id,m);
     if(state.page==='explode'){
       const s=state.gap/100,detail=state.detail;
+      if(assembly.separateHead(info.id,m,s,detail)){
+        object.matrixWorldNeedsUpdate=true;continue
+      }
       if(regionKeys.includes(pos)){
         m[12]+=(pos[0]==='F'?34:-34)*s;
         m[13]+=(pos[1]==='R'?-96:96)*s;
@@ -576,6 +579,7 @@ function overlay(){
   drawAxisLayout(ctx,xy,w,h);
   belly.annotate(ctx,xy,w,h);
   if(state.tapping)tapping.draw(ctx,xy,w,h);
+  if(state.page==='assembly'&&!state.solo&&!state.id)assembly.annotate(ctx,xy,w,h);
   const dot=(x,y,r,col)=>{ctx.fillStyle=col;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill()};
   function patch(c,a,b,k){
     const [x,y]=xy(c),[u,v]=xy(c.clone().add(v3(a,0,0))),[i,j]=xy(c.clone().add(v3(0,b,0)));
@@ -680,7 +684,7 @@ function overlay(){
     guide(b.mid,v3().setFromMatrixPosition(b.object.matrix))
   }
   if(state.page==='boards'&&state.labels&&!state.id&&['hidden','lifted'].includes(state.lid)&&w>490&&view.pitch>.32){
-    const labels=[['PCB_Head','헤드'],['PCB_Main','제어 · PWM'],['PCB_Power','전원 · 6 V']];
+    const labels=[['PCB_Head','헤드 인터페이스'],['PCB_Main','제어 · PWM'],['PCB_Power','전원 · 6 V']];
     ctx.font='600 13px "Malgun Gothic",sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
     const order=labels.map(([key,text])=>{
       const b=byID.get(key);if(!b||!b.object.visible)return null;

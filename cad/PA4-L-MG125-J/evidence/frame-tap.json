@@ -960,6 +960,186 @@
   "tip_relief_diameter": 3.4
  },
  {
+  "key": "Optic1",
+  "part": "F07_Bow",
+  "p": [
+   189.65,
+   -43.0,
+   39.0
+  ],
+  "s": [
+   1,
+   0,
+   0
+  ],
+  "metric": "M3",
+  "depth": 7.6,
+  "through": false,
+  "kind": "tap",
+  "socket_depth": null,
+  "grip": 1.6,
+  "length": 8,
+  "penetration": 6.4,
+  "bottom_margin": 1.2,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "drill": 2.5,
+  "engagement": 6.4,
+  "cut_mm": 7.6,
+  "insert_id": null,
+  "tip_relief_diameter": null
+ },
+ {
+  "key": "Optic2",
+  "part": "F07_Bow",
+  "p": [
+   189.65,
+   -53.0,
+   -16.3
+  ],
+  "s": [
+   1,
+   0,
+   0
+  ],
+  "metric": "M3",
+  "depth": 7.6,
+  "through": false,
+  "kind": "tap",
+  "socket_depth": null,
+  "grip": 1.6,
+  "length": 8,
+  "penetration": 6.4,
+  "bottom_margin": 1.2,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "drill": 2.5,
+  "engagement": 6.4,
+  "cut_mm": 7.6,
+  "insert_id": null,
+  "tip_relief_diameter": null
+ },
+ {
+  "key": "Optic3",
+  "part": "F07_Bow",
+  "p": [
+   189.65,
+   0.0,
+   36.0
+  ],
+  "s": [
+   1,
+   0,
+   0
+  ],
+  "metric": "M3",
+  "depth": 7.6,
+  "through": false,
+  "kind": "tap",
+  "socket_depth": null,
+  "grip": 1.6,
+  "length": 8,
+  "penetration": 6.4,
+  "bottom_margin": 1.2,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "drill": 2.5,
+  "engagement": 6.4,
+  "cut_mm": 7.6,
+  "insert_id": null,
+  "tip_relief_diameter": null
+ },
+ {
+  "key": "Optic4",
+  "part": "F07_Bow",
+  "p": [
+   189.65,
+   0.0,
+   -16.3
+  ],
+  "s": [
+   1,
+   0,
+   0
+  ],
+  "metric": "M3",
+  "depth": 7.6,
+  "through": false,
+  "kind": "tap",
+  "socket_depth": null,
+  "grip": 1.6,
+  "length": 8,
+  "penetration": 6.4,
+  "bottom_margin": 1.2,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "drill": 2.5,
+  "engagement": 6.4,
+  "cut_mm": 7.6,
+  "insert_id": null,
+  "tip_relief_diameter": null
+ },
+ {
+  "key": "Optic5",
+  "part": "F07_Bow",
+  "p": [
+   189.65,
+   43.0,
+   39.0
+  ],
+  "s": [
+   1,
+   0,
+   0
+  ],
+  "metric": "M3",
+  "depth": 7.6,
+  "through": false,
+  "kind": "tap",
+  "socket_depth": null,
+  "grip": 1.6,
+  "length": 8,
+  "penetration": 6.4,
+  "bottom_margin": 1.2,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "drill": 2.5,
+  "engagement": 6.4,
+  "cut_mm": 7.6,
+  "insert_id": null,
+  "tip_relief_diameter": null
+ },
+ {
+  "key": "Optic6",
+  "part": "F07_Bow",
+  "p": [
+   189.65,
+   53.0,
+   -16.3
+  ],
+  "s": [
+   1,
+   0,
+   0
+  ],
+  "metric": "M3",
+  "depth": 7.6,
+  "through": false,
+  "kind": "tap",
+  "socket_depth": null,
+  "grip": 1.6,
+  "length": 8,
+  "penetration": 6.4,
+  "bottom_margin": 1.2,
+  "pitch": 0.5,
+  "pilot_diameter": 2.5,
+  "drill": 2.5,
+  "engagement": 6.4,
+  "cut_mm": 7.6,
+  "insert_id": null,
+  "tip_relief_diameter": null
+ },
+ {
   "key": "SpliceR1",
   "part": "F19_Keel",
   "p": [

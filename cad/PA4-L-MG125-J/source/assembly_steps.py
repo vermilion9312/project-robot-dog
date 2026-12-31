@@ -42,19 +42,25 @@ steps.append(dict(title='나머지 세 다리',text='왼쪽 앞다리, 오른쪽
 def body(title,text,parts,*args,**kw):
     if len(args)<4:kw.setdefault('camera','hero')
     add(title,text,parts,*args,group='',**kw)
-body('전후 바닥 연결','몸통 20곳에 손탭을 내고 인서트 24개를 각 부품에 먼저 설치합니다. F19에 8개, F01·F02에 각 4개, F03·F04·F07·F08에 각 2개입니다. F01과 F02의 분할선을 맞추고 F19를 댑니다. 아래에서 와셔를 넣은 나사 여덟 개를 대각선 순서로 조입니다.','F01_Front F02_Rear F19_Keel I_Splice.* I_Crown.* [BW]_Splice.*','M3×8 8개 · 평와셔 8개','F19_Keel','바닥 두께 1.2 mm인 부분을 누르지 말고 리브를 받칩니다. 기판 받침 열두 곳은 바닥과 일체형입니다.','base')
+body('전후 바닥 연결','F07 뒤쪽 여섯 곳을 포함해 몸통 26곳에 손탭을 내고 인서트 24개를 각 부품에 먼저 설치합니다. F19에 8개, F01·F02에 각 4개, F03·F04·F07·F08에 각 2개입니다. F01과 F02의 분할선을 맞추고 F19를 댑니다. 아래에서 와셔를 넣은 나사 여덟 개를 대각선 순서로 조입니다.','F01_Front F02_Rear F19_Keel I_Splice.* I_Crown.* [BW]_Splice.*','M3×8 8개 · 평와셔 8개','F19_Keel','바닥 두께 1.2 mm인 부분을 누르지 말고 리브를 받칩니다. 기판 받침 열두 곳은 바닥과 일체형입니다.','base')
 body('네 다리 고정','네 모듈의 P01을 바닥 안착면에 맞추고 한 다리에 네 곳씩 아래에서 체결합니다. 배선은 몸통 안으로 먼저 빼고 굴곡 여유를 줍니다.','[BW]_Dock.*','M3×8 16개 · 평와셔 16개',note='P01에 설치한 인서트 16곳에 체결합니다. 볼트가 알맞게 물리고 바닥에 걸리지 않는지 확인합니다.',camera='base',focus='F01_Front F02_Rear')
 body('양쪽 외장 장착','F03과 F04를 양쪽에 대고 모터 케이블을 안쪽으로 정리합니다. 아래에서 고정한 다음 F05·F06의 위치를 맞춥니다.','F0[3-6]_.* I_Wing.* [BW]_Wing.*','M3×8 4개 · 평와셔 4개','F03_Right',camera='base')
-body('헤드 모듈과 창','F07에 F18과 화면, 거리 센서, 카메라의 위치를 맞춥니다. 렌즈와 감지창을 피해서 얇은 점착 시트로 고정하고 화면 앞에 F09를 맞춥니다.','F07_Bow F18_Chin F09_Optic I_EndF.* PCB_(OLED.*|ToF.*|Range.*|Camera|Barrel|Rim|Lens|Pupil|Pixels.*)','F09 흑투명 필름 0.30 mm',note='기판과 광학 부품은 배치용 모델입니다. 필름의 화면 투과율과 센서 시야는 현물로 확인합니다.',camera='front')
+body('헤드 기판과 고정판',
+     '안테나와 사용할 microSD를 XIAO에 먼저 장착하고 핀 헤더 없이 낮게 배선합니다. USB와 OLED 핀열은 위로, VL53L1X 핀열은 아래로 둡니다. F07 뒤쪽에서 기판마다 네 모서리를 받침에 맞춥니다.\n'
+     '오른쪽 F20은 Optic1·2, 중앙 F21은 3·4, 왼쪽 F20은 5·6에 맞춰 뒤에서 교대로 조입니다. 렌즈와 센서 창을 비우고 F09와 F18을 앞에 붙입니다.',
+     'F07_Bow F18_Chin F09_Optic F20_Eye_[LR] F21_Centre B_Optic[1-6] I_EndF.* PCB_(OLED.*|ToF.*|Range.*|Cam.*|Barrel|Rim|Lens|Pupil|Pixels.*)',
+     'M3×8 6개 · XIAO ESP32S3 Sense 1개 · OLED 2개 · VL53L1X 3개',
+     'Optic1','고정판이 F07 나사 받침에 닿으면 멈춥니다. 유리, 렌즈와 전선이 눌리지 않는지 확인합니다.','back')
 body('앞뒤 범퍼 체결','전면 케이블을 안쪽으로 보낸 뒤 앞 범퍼와 F08·F10 후면 모듈을 바닥에 맞춥니다. 아래에서 각 두 곳을 체결합니다.','F08_Stern F10_Service I_EndR.* [WB]_End.*','M3×8 4개 · 평와셔 4개','F07_Bow',camera='base',focus='F07_Bow F01_Front F02_Rear')
 body('전원 보드 고정','F02의 일체형 받침 네 곳에 70×60 mm 전원 보드를 맞춥니다. 방열판과 후면 배선이 닿지 않게 위에서 조입니다.','PCB_Power PCB_Fin.* PCB_Bus B_PCBPower.*','M3×8 4개','F02_Rear','기판 두께 1.6 mm 기준입니다. 금속 스페이서와 구형 긴 나사를 추가하지 않습니다.','board')
-body('제어 보드와 헤드 보드','중앙 75×90 mm와 전방 60×56 mm 기판을 각 네 곳에 고정합니다. 좌우 모터의 축별 신호선, 전원 분기와 헤드 케이블을 연결하고 회전부를 피합니다.','PCB_(Main|CPU|PWM|Port.*|Loom|Head|Vision|FFC.*) B_PCB(Main|Head).*','M3×8 8개','F01_Front','기판 구멍 좌표와 커넥터, 하네스는 제작 전에 실측해야 합니다.','board')
+body('제어 보드와 헤드 인터페이스','중앙 75×90 mm 제어 보드와 전방 60×56 mm 인터페이스 보드를 네 곳씩 고정합니다. 전면 F07에 설치한 카메라, 화면 및 거리 센서의 케이블과 좌우 모터 신호선·전원선을 회전부에서 떨어뜨려 정리합니다.','PCB_(Main|CPU|PWM|Port.*|Loom|Head|Vision|FFC.*) B_PCB(Main|Head).*','M3×8 8개','F01_Front','PCB_Head는 별도 인터페이스 기판을 위한 예약 공간입니다. 실제 기판의 구멍 위치, 커넥터와 배선을 실측해야 합니다.','board')
 body('중앙 프레임 고정','정비할 수 있도록 커넥터와 배선을 정리합니다. F13을 좌우 측면 상부에 올려 각 두 곳씩 고정합니다.','F13_Spine B_Spine.*','M3×8 4개','F04_Left',camera='top')
 body('상부 외장 닫기','F11·F12를 전후로 올리고 F14·F15에 평와셔를 넣습니다. 나사 머리가 오목한 자리 안에 있는지 확인합니다.','F11_Hood F12_Trunk F14_TrussF F15_TrussR [WB]_Crown.*','M3×14 8개 · 평와셔 8개','F01_Front',camera='top')
 body('배터리 가조립','전원을 분리한 상태로 79×33×26 mm 팩을 놓고 15 mm 스트랩을 고정합니다. 커넥터가 덮개나 팩을 누르지 않게 합니다.','BAT_.*','3S 팩 1개 · 스트랩 1개',note='3S 팩을 서보에 직접 연결하지 않습니다. 서보용 별도 전원과 보호 회로, 전선 정격을 먼저 검증합니다.',camera='top',focus='F13_Spine')
 body('해치와 최종 점검','F16과 F17을 맞춰 F13에 고정합니다. 몸통을 받친 채 한 축씩 중립과 동작 방향을 확인합니다. 균열, 나사 풀림, 과열, 전압 강하와 치면 걸림이 없을 때만 다음 시험으로 넘어갑니다.','F16_Hatch F17_Grip B_Hatch.*','M3×8 4개','F13_Spine','화면 동작은 시뮬레이션입니다. 출력물의 나사 강도와 실제 보행은 검증되지 않았습니다.')
 allparts=[n for s in steps for n in s['parts']]
 expected=set(frame)|{k+'_'+n for k in ['FR','FL','RR','RL'] for n in leg}
-assert len(expected)==len(allparts)==954 and set(allparts)==expected,(len(allparts),expected-set(allparts))
+assert len(steps)==31 and steps[23].get('tap')=='Optic1'
+assert len(expected)==len(allparts) and set(allparts)==expected,(len(allparts),expected-set(allparts))
 (p/'assembly-steps.json').write_text(json.dumps(steps,ensure_ascii=False,indent=2),encoding='utf8')
 print(len(steps),len(allparts))

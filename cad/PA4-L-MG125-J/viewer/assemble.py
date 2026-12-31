@@ -111,6 +111,10 @@ def arrangement():
     assert abs(frame['F09_Optic'][1,0]-CX-R-.45)<.002
     eye=frame['PCB_OLEDglass_L'].mean(axis=0)
     assert abs(eye[2]-VISOR_Z)<.002
+    for pcb,extent in (('Camera',[1.25,17.78,20.955]),
+                       ('OLED_L',[1.6,27,27]),('OLED_R',[1.6,27,27]),
+                       *((f'ToF_{key}',[1.02,17.78,12.7]) for key in 'LFR')):
+        assert np.allclose(np.ptp(frame['PCB_'+pcb],axis=0),extent,atol=.002),pcb
     optics={k:frame['PCB_'+k].mean(axis=0).round(5).tolist()
             for k in ('OLEDglass_L','OLEDglass_R','Range_F','Range_L','Range_R','Lens')}
     roof={name:round(frame[name][1,2],4) for name in ('F11_Hood','F12_Trunk','F14_TrussF','F15_TrussR')}
@@ -146,7 +150,9 @@ def cad():
         return packed
     lmeta=get(leg_meta)
     fmeta=get(frame_meta)
-    assert len(lmeta)==189 and len(fmeta)==198
+    assert len(lmeta)==189 and len(fmeta)==215
+    assert set(fmeta)=={b['name'] for b in get(E/'frame-inspect.json')['bodies']}
+    assert {'F07_Bow','F20_Eye_L','F20_Eye_R','F21_Centre','PCB_Camera'}<=fmeta.keys()
     assert not set(fmeta).intersection(lmeta)
     solids=[]
     for i,m in (fmeta|lmeta).items():
@@ -188,10 +194,13 @@ def cad():
 def fastening_plan(model):
     """Match machining entries, screws and brass inserts in assembled coordinates."""
     parts={p['id']:p for p in model['bodies']}
-    assert len(parts)==len(model['bodies'])==954
+    frame=get(E/'frame-meta.json')
+    leg=get(E/'leg-meta.json')
+    assert len(parts)==len(model['bodies'])==len(frame)+len(regions)*len(leg)
+    assert set(parts)==frame.keys()|{side+'_'+item for side in regions for item in leg}
     screws={k:p for k,p in parts.items() if p['category']=='bolt'}
     lengths=Counter(p['length'] for p in screws.values())
-    assert set(lengths)=={8,14,16,20} and len(screws)==276
+    assert lengths=={8:190,14:44,16:28,20:20} and len(screws)==282
     assert all(p['name'].startswith('M3') for p in screws.values())
     assert sum(k.endswith('_OEM') for k in parts)==12
     assert not any(p['category']=='nut' for p in parts.values())
@@ -200,7 +209,7 @@ def fastening_plan(model):
     taps={}
     used=set()
     manual=0
-    for unit,expected in [('frame',44),('leg',46)]:
+    for unit,expected in [('frame',50),('leg',46)]:
         rows=get(E/(unit+'-tap.json'))
         assert len(rows)==len({h['key'] for h in rows})==expected
         families=Counter()
@@ -236,7 +245,10 @@ def fastening_plan(model):
                     assert abs(insert['center'][2]-h['p'][2]-2.5*h['s'][2])<.01,key
         assert families==({'Mount':4} if unit=='leg' else {'Splice':8,'Wing':4,'End':4,'Crown':8})
         taps[unit]=rows
-    assert not brass and manual==188
+    assert not brass and manual==194
+    optic=[row for row in taps['frame'] if row['key'].startswith('Optic')]
+    assert {h['key'] for h in optic}=={f'Optic{i}' for i in range(1,7)}
+    assert all(h['kind']=='tap' and h['part']=='F07_Bow' and h['s']==[1,0,0] and h['length']==8 for h in optic)
     horns=set(screws)-used
     assert len(horns)==48 and all(re.fullmatch(r'[FR][RL]_B_[RHK]Pin[1-4]',k) for k in horns)
     model['tapGuide']=taps
@@ -302,6 +314,8 @@ def build(preview=False):
         values={key:sum(p[column] for p in group.values()) for key,group in groups.items()}
         values['whole']=values['frame']+2*(values['left']+values['leg'])
         values['links']=sum(groups['leg'][k][column] for k in links)
+        values['bow']=groups['frame']['F07_Bow'][column]
+        values['plates']=sum(groups['frame'][k][column] for k in ('F20_Eye_R','F21_Centre','F20_Eye_L'))
         for group,keys in [('frame',['F01_Front','F02_Rear','F19_Keel']),('leg',['P01_Dock','P02_Cradle'])]:
             for k in keys:
                 values[k[:3]]=sum(groups[g][k][column]*n for g,n in (
@@ -326,6 +340,9 @@ def build(preview=False):
         assert set(step.get('focus',[]))<=ids,(step['title'],step.get('focus'))
         seen.update(added)
     assert seen==ids,sorted(ids-seen)
+    head=set(steps[23]['parts'])
+    assert all(k in head for k in ('F07_Bow','F09_Optic','PCB_Camera','F20_Eye_L','F20_Eye_R','F21_Centre'))
+    assert all(k in head for k in ids if k.startswith(('PCB_ToF_','PCB_OLED','PCB_Cam','B_Optic')))
     model['assemblySteps']=steps
     page=read(V/'index.in.html')
     for tag,f in dict(STYLE='style.css',SECTION='section.js',FLOOR_CUT='floor.js',FLOOR_STYLE='floor.css',SECTION_STYLE='section.css',LICENSE='vendor/LICENSE',THREE='vendor/three.min.js',

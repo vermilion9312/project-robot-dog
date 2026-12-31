@@ -4,6 +4,14 @@
 
 MG996R 12개를 쓰는 4족 로봇의 M3 통일안이다. [이전 H](../old/PA4-L-MG125-H/PROJECT.md)의 외형과 52 mm / 4초 전진 보행을 유지했다. 중립 자세의 외곽 치수는 약 405.1 × 291.8 × 226.3 mm다. 좌표는 X 전방, Y 좌측, Z 위쪽이다.
 
+## 헤드 장착부
+
+[24단계 확대](Robot.html#assembly/24)에서 장착면, 분해도, 정면을 전환한다. [장착도와 실측 항목](HEAD.md)에 기판 규격과 배선 통로를 정리했다. [수정 전 J 모델](../old/PA4-L-MG125-J-before-head/PA4-L-MG125-J.sc)은 기존 25 × 25 카메라 모형을 사용한다.
+
+- 전면 중앙에 XIAO ESP32S3 Sense를 넣고 0.96형 OLED 2개와 Pololu #3415 VL53L1X 3개를 배치했다. F07의 턱과 F20·F21 후면 고정판으로 기판을 잡는다. 필름과 레드 립은 기존처럼 부착한다.
+- [가공 위치](Robot.html#taps=Optic1)에서 Optic1~6을 찾을 수 있다. Ø2.50 깊이 7.60에 M3×0.5 직접 탭을 낸다. F20·F21 두께 1.60, 물림 6.40이며 나사 6개가 모두 내부에 있다.
+- [후방 삽입 검사](evidence/frame-access.json)와 [광로·배선 통로 검사](evidence/head-clearance.json)를 마쳤다. 렌즈 높이와 기판 뒷면 부품, 납땜부와 전선 여유는 조립 전에 확인한다.
+
 ## 전진 보행 두 가지
 
 브라우저에서 [동작 시험](Robot.html)을 열면 기존 [Walk](Robot.html#walk)가 반복된다. 바로 옆의 [Level Walk · 수평 직진](Robot.html#levelWalk)을 누르면 몸통을 기울이거나 좌우로 옮기지 않고 초당 13 mm로 직진한다. 두 동작의 평균 속도와 한 주기 전진 거리는 같다.
@@ -16,25 +24,25 @@ MG996R 12개를 쓰는 4족 로봇의 M3 통일안이다. [이전 H](../old/PA4-
 |몸통 원점 높이|약 164~166 mm|168 mm 고정|
 |좌우 이동|±17 mm|0 mm|
 |발 들기 높이|16 mm|12 mm|
-|모서리 접지 시 최소 지지 여유|7.09 mm|1.61 mm|
-|극단 편중 시 최소 토크 여유|+0.0670 N·m|+0.0648 N·m|
-|편중과 반력 110% 시 최소 여유|+0.0309 N·m|+0.0187 N·m|
+|모서리 접지 시 최소 지지 여유|7.45 mm|1.23 mm|
+|극단 편중 시 최소 토크 여유|+0.0670 N·m|+0.0645 N·m|
+|편중과 반력 110% 시 최소 여유|+0.0307 N·m|+0.0183 N·m|
 
 표는 뷰어의 97개 자세 기준이다. 이전 수평 걷기의 좌우 ±10.5 mm 이동과 주기 내 속도 변화를 없앴다. 한쪽 뒷발과 앞발을 연달아 딛고 네 발로 지지하는 동안 다음 쪽으로 넘어간다. 앞발 좌우 간격은 282 mm, 뒷발은 264 mm이며 발자국의 중심선을 몸통 중심에서 오른쪽으로 0.65 mm 옮겼다. 발을 드는 높이는 짧아진 이동 시간에 맞춰 12 mm로 줄였다.
 
-[192 Hz 추가 검산](evidence/straight-check.json)은 연속 궤적 769개 시점에서 8번의 접지 전환마다 발이 닿기 전과 후를 따로 확인했다. 9,840가지 모서리 접촉 조합에서 최소 지지 여유는 **1.15 mm**였다. 같은 조건에서 최소 토크 여유는 편중 시 +0.0644 N·m, 편중과 반력 110% 시 +0.0183 N·m다. 평지 준정적 계산이므로 작은 요철과 관성, 모터 오차로 균형이 무너질 수 있다. 실제 기울기를 측정해 보정하는 기능은 포함하지 않는다. 이번 변경은 동작 시험에만 적용했고 SolidCraft 원본과 [기존 21개 해석 경로](evidence/native/poses.json)는 유지했다.
+[192 Hz 추가 검산](evidence/straight-check.json)은 연속 궤적 769개 시점에서 8번의 접지 전환마다 발이 닿기 전과 후를 따로 확인했다. 9,840가지 모서리 접촉 조합에서 최소 지지 여유는 **0.77 mm**였다. 같은 조건에서 최소 토크 여유는 편중 시 +0.0641 N·m, 편중과 반력 110% 시 +0.0178 N·m다. 헤드 경량화로 전환 시 최소 지지 여유가 종전 1.15 mm에서 줄었다. 평지 준정적 계산이므로 작은 요철과 관성, 모터 오차로 균형이 무너질 수 있다. 실제 기울기를 측정해 보정하는 기능은 포함하지 않는다. 수평 직진 시험은 HTML에서 제공하고 SolidCraft의 [기존 21개 해석 경로](evidence/native/poses.json)는 유지했다.
 
 ## 체결부 선택
 
 |일반 볼트|다리 한 개|몸통과 다리 장착용|전체|
 |---|---:|---:|---:|
-|M3×8|33|52|184|
+|M3×8|33|58|190|
 |M3×14|9|8|44|
 |M3×16|7|0|28|
 |M3×20|5|0|20|
-|합계|54|60|276|
+|합계|54|66|282|
 
-ISO 7380-1 둥근머리, 머리 지름 5.7 mm, 높이 1.65 mm 기준이다. 일반 볼트 276개가 들어갈 곳은 인서트 40곳, 직접 손탭 188곳, 구입한 금속 혼의 기존 나사산 48곳이다. 각 혼 중앙에는 별도로 MG996R 동봉 나사 1개씩 총 12개를 쓴다. 별도 너트는 없다. [볼트별 검산](evidence/fastener-audit.json)과 [작업표](Taps.csv)에 위치 코드를 수록했다.
+ISO 7380-1 둥근머리, 머리 지름 5.7 mm, 높이 1.65 mm 기준이다. 일반 볼트 282개가 들어갈 곳은 인서트 40곳, 직접 손탭 194곳, 구입한 금속 혼의 기존 나사산 48곳이다. 각 혼 중앙에는 별도로 MG996R 동봉 나사 1개씩 총 12개를 쓴다. 별도 너트는 없다. [볼트별 검산](evidence/fastener-audit.json)과 [작업표](Taps.csv)에 위치 코드를 수록했다.
 
 |M3×5×4.2 황동 열압입 인서트|수량|체결 대상|
 |---|---:|---|
@@ -51,7 +59,7 @@ ISO 7380-1 둥근머리, 머리 지름 5.7 mm, 높이 1.65 mm 기준이다. 일�
 
 ## 중량과 구동 한계
 
-전신 추정 질량은 **2.5031 kg**으로 H에서 **23.49 g 증가**했다. 인서트 40개는 개당 0.29 g 가정으로 11.60 g, 다른 금속 부품은 순증 11.34 g, 가공 전 수지 변화는 +0.55 g이다. 이전 출력물 추정치에 가공 전 솔리드의 체적 차이와 PLA 1.24 g/cm³를 적용했다. 오른쪽 다리 출력물은 TPU를 포함해 약 138.10 g이다. J용 프린터 파일이나 슬라이싱 결과는 생성하지 않았다.
+전신 추정 질량은 **2.4968 kg**으로 H에서 **17.18 g 증가**했다. 같은 J의 헤드 변경 전과 비교하면 기판·필름 가정치가 15.00 g 가벼워졌고 범퍼·후판 수지 4.80 g과 볼트 3.88 g이 늘어 총 6.32 g 감소했다. 황동 인서트 40개는 기존과 같이 개당 0.29 g이다. 이전 출력물 추정치에 가공 전 솔리드의 체적 차이와 PLA 1.24 g/cm³를 적용했다. 오른쪽 다리 출력물은 TPU를 포함해 약 138.10 g이다. J용 프린터 파일이나 슬라이싱 결과는 생성하지 않았다.
 
 [동작별 표](TORQUE.md) · [34개 동작 CSV](evidence/torque.csv) · [중량 상세](evidence/loads-mass.json) · [장력 실측 입력](Spring-Test.html) · [계산 검산](evidence/loads-validation.json)
 
@@ -60,22 +68,22 @@ ISO 7380-1 둥근머리, 머리 지름 5.7 mm, 높이 1.65 mm 기준이다. 일�
 |지면 동작 19종의 반력 조건|최소 여유 N·m|결정 동작|
 |---|---:|---|
 |발 모서리 접지와 극단 편중|+0.0341|몸 낮추기|
-|같은 편중과 반력 105%|+0.0276|오른쪽 옆걸음|
-|같은 편중과 반력 110%|+0.0033|오른쪽 옆걸음|
+|같은 편중과 반력 105%|+0.0309|오른쪽 옆걸음|
+|같은 편중과 반력 110%|+0.0067|오른쪽 옆걸음|
 
-반력 110% 조건에서는 목표의 약 1%만 남는다. 실측 중량, 스프링 장력, 전압 강하와 착지 충격에 따라 초과할 수 있다. Trot·Pace·Bound·Gallop은 외부 지지 상태의 동작 모사다. Gallop 한 발 접지에 전신 하중을 걸면 약 0.647 N·m가 필요해 목표를 넘는다.
+반력 110% 조건에서는 목표의 약 2.1%만 남는다. 실측 중량, 스프링 장력, 전압 강하와 착지 충격에 따라 초과할 수 있다. Trot·Pace·Bound·Gallop은 외부 지지 상태의 동작 모사다. Gallop 한 발 접지에 전신 하중을 걸면 약 0.645 N·m가 필요해 목표를 넘는다.
 
 ## 형상 검사 기록
 
-- [전신 조립체](evidence/native/full-build.json)에는 닫힌 솔리드 954개, 관절 48개와 연동 12개가 있다. SolidCraft의 부품별 재생성과 STEP 내보내기를 분할 실행하고 통합 파일의 구조, 몸체 수, 부피와 경계 좌표를 검산했다. 전신을 한 번에 GUI에서 재생성하는 검사는 수행하지 않았다.
-- [몸통](evidence/frame-audit.json) 후보 387쌍과 [기판 간격](evidence/frame-pcb-gap.json)을 확인했다. 기판은 CAD에 들어 있는 외형과 고정 나사 기준이다. 최신 PCB의 개별 커넥터와 실제 케이블 경로는 별도 대조가 필요하다. [다리 사이와 다리 대 몸통](evidence/native/cross-check.json)은 중립 포함 2,135개 자세의 10개 모듈 조합에서 겹침이 검출되지 않았다. [스프링 검사](evidence/native/spring-sweep.json)는 8,448구간을 확인했다.
+- [전신 조립체](evidence/native/full-build.json)에는 닫힌 솔리드 971개, 관절 48개와 연동 12개가 있다. SolidCraft의 부품별 재생성과 STEP 내보내기를 분할 실행하고 통합 파일의 구조, 몸체 수, 부피와 경계 좌표를 검산했다. 전신을 한 번에 GUI에서 재생성하는 검사는 수행하지 않았다.
+- [몸통](evidence/frame-audit.json) 후보 433쌍과 [기판 간격](evidence/frame-pcb-gap.json)을 확인했다. 기판은 CAD에 들어 있는 외형과 고정 나사 기준이다. 최신 PCB의 개별 커넥터와 실제 케이블 경로는 별도 대조가 필요하다. [다리 사이와 다리 대 몸통](evidence/native/cross-check.json)은 중립 포함 2,135개 자세의 10개 모듈 조합에서 겹침이 검출되지 않았다. [스프링 검사](evidence/native/spring-sweep.json)는 8,448구간을 확인했다.
 - [수평 직진 다리 내부](evidence/level-clearance.json)는 97개 자세와 네 다리의 서로 다른 강체 그룹 간 겹침을 따로 확인했다. 각 다리의 강체 179개를 대상으로 검사했으며 검출된 겹침은 없었다.
 - [다리 내부](evidence/audit-all.json)는 대표 오른쪽 앞다리 231자세에서 57,588쌍을 검사했다. H와 같은 15쌍의 심과 축, 스플라인과 목, 스프링 고리와 핀에서 최대 0.00889 mm³의 국부 겹침이 남는다. 새 겹침은 검출되지 않았다. 기어의 [치면 검사](evidence/tooth.json)에서 R·H·K의 간섭 면적은 0이다.
 - 삼각망 겹침 판정 기준은 0.001 mm³다. 자세 표본 사이의 모든 연속 경로, 배선, 공차, 탄성 변형, 열압입 강도와 손탭 반복 수명은 실물 확인이 필요하다. [최종 검산](evidence/checked-j.json)에 조립 파일과 보고서의 해시를 기록했다.
 
 ## 재계산
 
-저장소에서 cad/old의 기준 자료를 유지한다. 수평 직진은 토크 계산 후 `python -B source/straight_check.py`로 전환 시점을 추가 검산한다. HTML의 고정 궤적은 `python -B source/torque/paths.py`로 생성한다. SolidCraft CLI 0.77.0, Python과 NumPy, manifold3d, Shapely 등이 설치된 개발 환경에서 이 폴더를 작업 위치로 쓴다. [뷰어 설명](viewer/README.md)을 함께 본다.
+저장소에서 cad/old의 기준 자료를 유지한다. 중량 갱신 시 수평 직진의 접지 전환도 자동으로 추가 검산한다. HTML의 고정 궤적은 `python -B source/torque/paths.py`로 생성한다. SolidCraft CLI 0.77.0, Python과 NumPy, manifold3d, Shapely 등이 설치된 개발 환경에서 이 폴더를 작업 위치로 쓴다. [뷰어 설명](viewer/README.md)을 함께 본다.
 
 - 형상이 바뀌면 다리와 몸통의 조립 형상 및 가공 전 모델을 모두 다시 만든 뒤 `python -B source/refresh_j.py --mass`로 재계산한다. 가공 전 검사 결과와 H의 부품별 질량을 대조한다.
 - 실측한 부품 질량을 evidence의 leg-grams.json, left-grams.json, frame-grams.json에 반영했다면 `python -B source/refresh_j.py --ensure`로 다시 계산한다. 이때 --mass 옵션은 실측값을 덮어쓰므로 사용하지 않는다.
@@ -92,10 +100,13 @@ python -B source/leg_merge_e.py
 python -B source/frame_h.py build
 python -B source/frame_h.py audit
 python -B source/frame_h.py access
-python -B source/frame_h.py mass
 python -B source/frame_h.py rear
 python -B source/frame_h.py pcb
 python -B source/pilots.py leg frame
+python -B source/frame_h.py mass
+python -B source/head_clearance.py
+python -B source/assembly_steps.py
+python -B source/head_sheet.py
 python -B source/leg_partition.py prepare 12
 python -B source/replay_h.py --run
 python -B source/full_native.py --prepare

@@ -921,6 +921,126 @@
    "engagement": 5.0
   },
   {
+   "id": "B_Optic1",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "top": [
+    186.4,
+    -43.0,
+    39.0
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F07_Bow",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_Optic2",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "top": [
+    186.4,
+    -53.0,
+    -16.3
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F07_Bow",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_Optic3",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "top": [
+    186.4,
+    0.0,
+    36.0
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F07_Bow",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_Optic4",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "top": [
+    186.4,
+    0.0,
+    -16.3
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F07_Bow",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_Optic5",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "top": [
+    186.4,
+    43.0,
+    39.0
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F07_Bow",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_Optic6",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "top": [
+    186.4,
+    53.0,
+    -16.3
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F07_Bow",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
    "id": "B_PCBHead1",
    "axis": [
     0,
@@ -1275,6 +1395,12 @@
   "SpineF2": "F04_Left",
   "EndF1": "F07_Bow",
   "EndF2": "F07_Bow",
+  "Optic1": "F07_Bow",
+  "Optic2": "F07_Bow",
+  "Optic3": "F07_Bow",
+  "Optic4": "F07_Bow",
+  "Optic5": "F07_Bow",
+  "Optic6": "F07_Bow",
   "SpliceR1": "F19_Keel",
   "SpliceR2": "F19_Keel",
   "SpliceR3": "F19_Keel",

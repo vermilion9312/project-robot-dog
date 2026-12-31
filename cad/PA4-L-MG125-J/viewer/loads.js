@@ -302,6 +302,7 @@ const loadUI=(()=>{
    }).join('')+'<tr><td>전신</td><td>'+manual+'</td><td>'+inserts+'</td><td>'+(manual+inserts)+'</td></tr>';
    const screws=Object.entries(lengths).map(([mm,n])=>'M3×'+mm+' '+n+'개').join(' · ');
    const changes=[['frame','몸통'],['leg','오른쪽 한 다리'],['left','왼쪽 한 다리'],['whole','전신 출력물']].map(changeRow).join('');
+   const optics=[['bow','F07 헤드 범퍼'],['plates','F20 × 2 · F21']].map(changeRow).join('');
    const reinforcement=[['F01','F01 앞바닥'],['F02','F02 뒷바닥'],['F19','F19 연결판'],['P01','P01 × 4'],['P02','P02 × 4']].map(changeRow).join('');
    function changeRow([key,label]){
      const delta=J[key]-H[key];
@@ -325,6 +326,8 @@ const loadUI=(()=>{
    '<p>아래 표도 출력물만 비교합니다. F01과 F02의 기판 지지대는 일체형입니다. F19의 기본 판 두께는 '+tray.splice.toFixed(1)+' mm이고 앞뒤 네 곳씩 인서트 자리를 보강했습니다.</p>'+
    '<h3>하부 보강 부품</h3>'+header(['부위','H 기준 g','J 추정 g','차이 g'],reinforcement)+
    '<p>오른쪽 한 다리 추정값에는 로커와 두 링크(P07·P08·P16)의 합계 '+round(J.links,2)+' g이 포함됩니다.</p>'+
+   '<h3>헤드 출력물</h3>'+header(['부위','H 기준 g','J 추정 g','차이 g'],optics)+
+   '<p>F20 두 개와 F21 한 개는 후면 고정판입니다. 이 표의 출력물은 몸통 합계에 포함됩니다. 카메라 모듈, OLED 두 개와 거리 센서 세 개, M3×8 볼트 여섯 개는 조립 중량에 포함됩니다.</p>'+
    '<h3>전신 구성</h3>'+header(['항목','합계 g','비중'],rows)+
    '<h3>모터와 출력축</h3>'+gears()+methodology
  }

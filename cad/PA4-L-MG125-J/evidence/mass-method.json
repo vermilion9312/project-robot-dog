@@ -1,5 +1,5 @@
 {
-  "method": "H ledger plus pre-tap material volume changes at 1.24 g/cc. Excludes chip mass and thermal flash. Installed brass separately at 0.29 g each in hardware.",
+  "method": "H ledger plus pre-tap material volume changes at 1.24 g/cc including the full solid volume of added PLA carriers. Excludes chip mass and thermal flash. Installed brass separately at 0.29 g each in hardware.",
   "report": {
     "leg": {
       "G_HPinion": {
@@ -792,13 +792,13 @@
       },
       "F07_Bow": {
         "old_mm3": 41994.470875268955,
-        "new_mm3": 32001.597122286596,
+        "new_mm3": 33587.90487678825,
         "D_g": 44.135928,
         "density_g_cc": 1.0509937875176842,
-        "estimated_g": 33.564327,
+        "estimated_g": 35.531349,
         "F_mm3": 32077.675437950405,
         "F_g": 33.713438,
-        "delta_g": -0.14911099999999777,
+        "delta_g": 1.8179110000000023,
         "G_mm3": 32077.675437950405,
         "G_g": 33.713438,
         "H_mm3": 32121.84786428806,
@@ -957,6 +957,30 @@
         "G_g": 8.933222,
         "H_mm3": 10237.75980498213,
         "H_g": 10.083058
+      },
+      "F20_Eye_L": {
+        "H_mm3": 0,
+        "H_g": 0,
+        "new_mm3": 831.3276045590145,
+        "density_g_cc": 1.24,
+        "delta_g": 1.030846,
+        "estimated_g": 1.030846
+      },
+      "F20_Eye_R": {
+        "H_mm3": 0,
+        "H_g": 0,
+        "new_mm3": 831.3942746019138,
+        "density_g_cc": 1.24,
+        "delta_g": 1.030929,
+        "estimated_g": 1.030929
+      },
+      "F21_Centre": {
+        "H_mm3": 0,
+        "H_g": 0,
+        "new_mm3": 625.4155124989142,
+        "density_g_cc": 1.24,
+        "delta_g": 0.775515,
+        "estimated_g": 0.775515
       }
     }
   },
@@ -1117,9 +1141,9 @@
       8.400403386508922
     ],
     "F07_Bow": [
-      196.1945978437992,
-      0.0005702366956055338,
-      11.54579480051197
+      196.1949145062013,
+      0.013025159781732382,
+      11.503400585260897
     ],
     "F08_Stern": [
       -195.40535191395702,
@@ -1175,11 +1199,26 @@
       0.0001253857514359343,
       0.00046072286753221615,
       -21.075870506379704
+    ],
+    "F20_Eye_L": [
+      188.90368697432848,
+      55.780434108453534,
+      7.608175382097453
+    ],
+    "F20_Eye_R": [
+      188.90368266913538,
+      -55.781080292789156,
+      7.606044907794035
+    ],
+    "F21_Centre": [
+      188.90519561691374,
+      0.5677051078950696,
+      5.732658612601665
     ]
   },
   "geometry": {
     "leg-pilot-inspect.json": "524887138a20f9103fbe20018fbbf99aff5a86015af444a3837b8b1a48ca3f45",
-    "frame-pilot-inspect.json": "08c49fa92ed177c014b70ea5d39b9194c93293401ccaf6b39a176961d0f8b03c"
+    "frame-pilot-inspect.json": "1a9e7f635aa9492fdd177607ddcec4d770daf3f842060f1a95d6296a11396ce2"
   },
   "baseline": {
     "leg-pilot-inspect.json": "e47a8629578629dc795e23d62540e37068ffff92c7237509c94e3f3a4cb9136c",
@@ -1190,16 +1229,16 @@
     "loads-mass.json": "609995cddbe0c727817bb722e5281e7df8d92f47aa462d17b15565cf12d4cce0",
     "mass-method.json": "9bb854fc688a00da830e0c3700876b7c0298cab0f28767c7f7ab9f1cc53f4363"
   },
-  "total_added_g": 0.5513550000000063,
+  "total_added_g": 5.355667000000006,
   "delta_by_unit": {
     "leg": 0.5652619999999997,
     "left": 0.5652619999999997,
-    "frame": -1.7096929999999926
+    "frame": 3.0946190000000073
   },
   "J": {
-    "total_added_g": 0.5513550000000063,
+    "total_added_g": 5.355667000000006,
     "leg": 0.5652619999999997,
     "left": 0.5652619999999997,
-    "frame": -1.7096929999999926
+    "frame": 3.0946190000000073
   }
 }

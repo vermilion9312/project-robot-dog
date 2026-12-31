@@ -45,6 +45,166 @@
    }
   }
  },
+ "optics_on_detached_bow": [
+  "B_Optic1",
+  "B_Optic2",
+  "B_Optic3",
+  "B_Optic4",
+  "B_Optic5",
+  "B_Optic6",
+  "F07_Bow",
+  "F09_Optic",
+  "F18_Chin",
+  "F20_Eye_L",
+  "F20_Eye_R",
+  "F21_Centre",
+  "I_EndF1",
+  "I_EndF2",
+  "PCB_Barrel",
+  "PCB_CamBoard",
+  "PCB_CamFPC",
+  "PCB_CamFlex",
+  "PCB_CamJoin",
+  "PCB_CamSD",
+  "PCB_CamSeat",
+  "PCB_CamShield",
+  "PCB_CamUSB",
+  "PCB_Camera",
+  "PCB_Lens",
+  "PCB_OLED_L",
+  "PCB_OLED_R",
+  "PCB_OLEDglass_L",
+  "PCB_OLEDglass_R",
+  "PCB_Pixels_L",
+  "PCB_Pixels_R",
+  "PCB_Pupil",
+  "PCB_Range_F",
+  "PCB_Range_L",
+  "PCB_Range_R",
+  "PCB_Rim",
+  "PCB_ToF_F",
+  "PCB_ToF_L",
+  "PCB_ToF_R"
+ ],
+ "head_screws": {
+  "B_Optic1": {
+   "carrier": "F20_Eye_R",
+   "seat_x": 188.05,
+   "approach": "+X",
+   "travel_mm": 85.0,
+   "travel_probe_diameter": 5.9,
+   "shank_probe_diameter": 3.1,
+   "engagement_mm": 6.4,
+   "interference": []
+  },
+  "B_Optic2": {
+   "carrier": "F20_Eye_R",
+   "seat_x": 188.05,
+   "approach": "+X",
+   "travel_mm": 85.0,
+   "travel_probe_diameter": 5.9,
+   "shank_probe_diameter": 3.1,
+   "engagement_mm": 6.4,
+   "interference": []
+  },
+  "B_Optic3": {
+   "carrier": "F21_Centre",
+   "seat_x": 188.05,
+   "approach": "+X",
+   "travel_mm": 85.0,
+   "travel_probe_diameter": 5.9,
+   "shank_probe_diameter": 3.1,
+   "engagement_mm": 6.4,
+   "interference": []
+  },
+  "B_Optic4": {
+   "carrier": "F21_Centre",
+   "seat_x": 188.05,
+   "approach": "+X",
+   "travel_mm": 85.0,
+   "travel_probe_diameter": 5.9,
+   "shank_probe_diameter": 3.1,
+   "engagement_mm": 6.4,
+   "interference": []
+  },
+  "B_Optic5": {
+   "carrier": "F20_Eye_L",
+   "seat_x": 188.05,
+   "approach": "+X",
+   "travel_mm": 85.0,
+   "travel_probe_diameter": 5.9,
+   "shank_probe_diameter": 3.1,
+   "engagement_mm": 6.4,
+   "interference": []
+  },
+  "B_Optic6": {
+   "carrier": "F20_Eye_L",
+   "seat_x": 188.05,
+   "approach": "+X",
+   "travel_mm": 85.0,
+   "travel_probe_diameter": 5.9,
+   "shank_probe_diameter": 3.1,
+   "engagement_mm": 6.4,
+   "interference": []
+  }
+ },
+ "head_entry": {
+  "approach": "+X",
+  "travel_mm": 45.0,
+  "modules": {
+   "OLED_R": [
+    "PCB_OLED_R",
+    "PCB_OLEDglass_R"
+   ],
+   "OLED_L": [
+    "PCB_OLED_L",
+    "PCB_OLEDglass_L"
+   ],
+   "ToF_R": [
+    "PCB_ToF_R",
+    "PCB_Range_R"
+   ],
+   "ToF_F": [
+    "PCB_ToF_F",
+    "PCB_Range_F"
+   ],
+   "ToF_L": [
+    "PCB_ToF_L",
+    "PCB_Range_L"
+   ],
+   "XIAO": [
+    "PCB_Barrel",
+    "PCB_CamBoard",
+    "PCB_CamFPC",
+    "PCB_CamFlex",
+    "PCB_CamJoin",
+    "PCB_CamSD",
+    "PCB_CamSeat",
+    "PCB_CamShield",
+    "PCB_CamUSB",
+    "PCB_Camera",
+    "PCB_Lens",
+    "PCB_Pupil",
+    "PCB_Rim"
+   ]
+  },
+  "plates": [
+   "F20_Eye_L",
+   "F20_Eye_R",
+   "F21_Centre"
+  ],
+  "static": [
+   "F07_Bow",
+   "F09_Optic",
+   "F18_Chin",
+   "I_EndF1",
+   "I_EndF2",
+   "PCB_Pixels_L",
+   "PCB_Pixels_R"
+  ],
+  "interference": [],
+  "scope": "Detached bow. Conservative translation sweeps. No cable or tool flex model."
+ },
  "bottom_hardware": {
   "B_DockR1": {
    "seat_z": -25.0,
@@ -456,6 +616,11 @@
  "tap_gauges": {
   "PCBPower1": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -465,6 +630,11 @@
   },
   "PCBPower2": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -474,6 +644,11 @@
   },
   "PCBPower3": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -483,6 +658,11 @@
   },
   "PCBPower4": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -492,6 +672,11 @@
   },
   "PCBMain1": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -501,6 +686,11 @@
   },
   "PCBMain2": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -510,6 +700,11 @@
   },
   "CrownR1": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -523,6 +718,11 @@
   },
   "CrownR2": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -536,6 +736,11 @@
   },
   "CrownR3": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -549,6 +754,11 @@
   },
   "CrownR4": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -562,6 +772,11 @@
   },
   "WingR1": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -575,6 +790,11 @@
   },
   "SpineR1": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -584,6 +804,11 @@
   },
   "WingF1": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -597,6 +822,11 @@
   },
   "SpineF1": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -606,6 +836,11 @@
   },
   "EndR1": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -619,6 +854,11 @@
   },
   "EndR2": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -632,6 +872,11 @@
   },
   "PCBHead1": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -641,6 +886,11 @@
   },
   "PCBHead2": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -650,6 +900,11 @@
   },
   "PCBHead3": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -659,6 +914,11 @@
   },
   "PCBHead4": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -668,6 +928,11 @@
   },
   "PCBMain3": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -677,6 +942,11 @@
   },
   "PCBMain4": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -686,6 +956,11 @@
   },
   "CrownF1": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -699,6 +974,11 @@
   },
   "CrownF2": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -712,6 +992,11 @@
   },
   "CrownF3": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -725,6 +1010,11 @@
   },
   "CrownF4": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -738,6 +1028,11 @@
   },
   "WingR2": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -751,6 +1046,11 @@
   },
   "SpineR2": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -760,6 +1060,11 @@
   },
   "WingF2": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -773,6 +1078,11 @@
   },
   "SpineF2": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -782,6 +1092,11 @@
   },
   "EndF1": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -795,6 +1110,11 @@
   },
   "EndF2": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -806,8 +1126,97 @@
    "screw_beyond_insert_mm": 0.9,
    "remaining_to_exit_or_floor_mm": 3.5
   },
+  "Optic1": {
+   "kind": "tap",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976566916,
+   "shank_volume_blocked_mm3": 0.0,
+   "approach_diameter_mm": 4.0
+  },
+  "Optic2": {
+   "kind": "tap",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656642,
+   "shank_volume_blocked_mm3": 0.0,
+   "approach_diameter_mm": 4.0
+  },
+  "Optic3": {
+   "kind": "tap",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976566594,
+   "shank_volume_blocked_mm3": 0.0,
+   "approach_diameter_mm": 4.0
+  },
+  "Optic4": {
+   "kind": "tap",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.30323844976568065,
+   "shank_volume_blocked_mm3": 0.0,
+   "approach_diameter_mm": 4.0
+  },
+  "Optic5": {
+   "kind": "tap",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656712,
+   "shank_volume_blocked_mm3": 0.0,
+   "approach_diameter_mm": 4.0
+  },
+  "Optic6": {
+   "kind": "tap",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "gauge_blocked_mm3": 0.0,
+   "min_wall_checked_mm": 0.79,
+   "missing_annulus_mm3": 0.0,
+   "exit_gauge_overlap_mm3": 0.3032384497656609,
+   "shank_volume_blocked_mm3": 0.0,
+   "approach_diameter_mm": 4.0
+  },
   "SpliceR1": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -821,6 +1230,11 @@
   },
   "SpliceR2": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -834,6 +1248,11 @@
   },
   "SpliceR3": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -847,6 +1266,11 @@
   },
   "SpliceR4": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -860,6 +1284,11 @@
   },
   "SpliceF1": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -873,6 +1302,11 @@
   },
   "SpliceF2": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -886,6 +1320,11 @@
   },
   "SpliceF3": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -899,6 +1338,11 @@
   },
   "SpliceF4": {
    "kind": "insert",
+   "axis": [
+    0,
+    0,
+    1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 1.1,
    "missing_annulus_mm3": 0.0,
@@ -912,6 +1356,11 @@
   },
   "HatchRR": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -921,6 +1370,11 @@
   },
   "HatchRL": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -930,6 +1384,11 @@
   },
   "HatchFR": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -939,6 +1398,11 @@
   },
   "HatchFL": {
    "kind": "tap",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
    "gauge_blocked_mm3": 0.0,
    "min_wall_checked_mm": 0.79,
    "missing_annulus_mm3": 0.0,
@@ -947,6 +1411,6 @@
    "approach_diameter_mm": 4.0
   }
  },
- "snapshot": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
- "taps_sha256": "6620f577e9012259242bb4f4a9555ad253ad6efe481c341565f7a1c3f4c45e41"
+ "snapshot": "e0a56db2e6de18c6a062fadb8ed05c5a09d68749ec90399cd292f146f0830d19",
+ "taps_sha256": "454d9195217289b7df314bfc49c67925328e7c188a77fa9664fe95c3ab9ac6e8"
 }

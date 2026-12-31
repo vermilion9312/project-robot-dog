@@ -52,15 +52,17 @@ class Hull(CAD):
                              kind='insert' if insert else 'tap',socket_depth=6. if insert else None))
  def tap_record(self):
   db={b['id'][2:]:b for b in self.bolts}
-  assert len(self.frame_taps)==44 and len(db)==60 and not self.seats
+  assert len(self.frame_taps)==50 and len(db)==66 and not self.seats
   assert sum(r['kind']=='insert' for r in self.frame_taps)==24
-  assert Counter(b['length'] for b in self.bolts)=={8:52,14:8}
+  assert Counter(b['length'] for b in self.bolts)=={8:58,14:8}
   assert not any(v.get('category')=='nut' for v in self.meta.values())
   records=[]
   for row in self.frame_taps:
    b=db[row['key']]
-   assert b['receiver']==row['part'] and b['top'][:2]==row['p'][:2] and b['axis']==row['s'],(row,b)
-   grip=round((row['p'][2]-b['top'][2])*b['axis'][2]-b['head_height'],6)
+   assert b['receiver']==row['part'] and b['axis']==row['s'],(row,b)
+   offset=[x-y for x,y in zip(row['p'],b['top'])]
+   assert all(d or abs(v)<1e-6 for d,v in zip(b['axis'],offset))
+   grip=round(sum(v*d for v,d in zip(offset,b['axis']))-b['head_height'],6)
    length=b['length']
    penetration=round(length-grip,6)
    assert grip>0 and 5.7<=penetration<=row['depth'],(row,b,penetration)
@@ -216,15 +218,6 @@ class Hull(CAD):
    self.cyl(n,'Z',-11,47.5,p,2.97,'cut')
    self.pilot(n,p,deck,1,'End'+label(a)+str(i+1),9.4)
   if a==1:
-   for s in S:
-    self.shape(n,'X',192,203,rect((s*53,20),28.4,19,3.8),mode='join')
-    self.shape(n,'X',189,205,rect((s*53,20),24,14,2),mode='cut')
-   self.cyl(n,'X',194,203,(0,20),12.45,'join')
-   self.cyl(n,'X',192,205,(0,20),10.9,'cut')
-   for y in [-63,0,63]:
-    self.shape(n,'X',192 if y else 194,203,rect((y,-5.1),21,13.3,3.2),mode='join')
-    self.shape(n,'X',189,205,rect((y,-5.1),17.5,10,2.1),mode='cut')
-   self.cyl(n,'Z',-34,58,(cx,0),r,'intersect')
    optics(self)
   else:
    for t in S:

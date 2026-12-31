@@ -1958,120 +1958,288 @@
  "PCB_OLED_R": {
   "id": "PCB_OLED_R",
   "group": "Base",
-  "name": "OLED R · 28×27 장착 가정",
+  "name": "SSD1306 R · 0.96형 4핀 27×27",
   "color": "#175452",
   "category": "pcb",
   "explode": [
-   41,
+   27,
    0,
    0
   ],
   "step": 8,
-  "g": 6
+  "g": 4.0
  },
  "PCB_OLEDglass_R": {
   "id": "PCB_OLEDglass_R",
   "group": "Base",
-  "name": "OLED R · 표시 영역",
+  "name": "OLED R · 유리 외곽",
   "color": "#0a0f17",
   "category": "pcb",
   "explode": [
-   56,
+   33,
    0,
    0
   ],
   "step": 8,
-  "g": 0
+  "g": 1.0
  },
  "PCB_OLED_L": {
   "id": "PCB_OLED_L",
   "group": "Base",
-  "name": "OLED L · 28×27 장착 가정",
+  "name": "SSD1306 L · 0.96형 4핀 27×27",
   "color": "#175452",
   "category": "pcb",
   "explode": [
-   41,
+   27,
    0,
    0
   ],
   "step": 8,
-  "g": 6
+  "g": 4.0
  },
  "PCB_OLEDglass_L": {
   "id": "PCB_OLEDglass_L",
   "group": "Base",
-  "name": "OLED L · 표시 영역",
+  "name": "OLED L · 유리 외곽",
   "color": "#0a0f17",
   "category": "pcb",
   "explode": [
-   56,
+   33,
    0,
    0
   ],
   "step": 8,
-  "g": 0
+  "g": 1.0
  },
  "PCB_ToF_R": {
   "id": "PCB_ToF_R",
   "group": "Base",
-  "name": "VL53L1X R · 모듈 외곽 가정",
+  "name": "Pololu 3415 · VL53L1X R",
   "color": "#165870",
   "category": "pcb",
   "explode": [
-   36,
+   27,
    0,
    0
   ],
   "step": 8,
-  "g": 3
+  "g": 0.5
  },
  "PCB_Range_R": {
   "id": "PCB_Range_R",
   "group": "Base",
-  "name": "거리 센서 R · 차광창",
+  "name": "VL53L1X R · 송수광 패키지",
   "color": "#0a0f17",
   "category": "pcb",
   "explode": [
-   60,
+   33,
    0,
    0
   ],
   "step": 8,
-  "g": 0
+  "g": 0.0
  },
  "PCB_ToF_F": {
   "id": "PCB_ToF_F",
   "group": "Base",
-  "name": "VL53L1X F · 모듈 외곽 가정",
+  "name": "Pololu 3415 · VL53L1X F",
   "color": "#165870",
   "category": "pcb",
   "explode": [
-   36,
+   27,
    0,
    0
   ],
   "step": 8,
-  "g": 3
+  "g": 0.5
  },
  "PCB_Range_F": {
   "id": "PCB_Range_F",
   "group": "Base",
-  "name": "거리 센서 F · 차광창",
+  "name": "VL53L1X F · 송수광 패키지",
   "color": "#0a0f17",
   "category": "pcb",
   "explode": [
-   60,
+   33,
    0,
    0
   ],
   "step": 8,
-  "g": 0
+  "g": 0.0
  },
  "PCB_ToF_L": {
   "id": "PCB_ToF_L",
   "group": "Base",
-  "name": "VL53L1X L · 모듈 외곽 가정",
+  "name": "Pololu 3415 · VL53L1X L",
   "color": "#165870",
+  "category": "pcb",
+  "explode": [
+   27,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0.5
+ },
+ "PCB_Range_L": {
+  "id": "PCB_Range_L",
+  "group": "Base",
+  "name": "VL53L1X L · 송수광 패키지",
+  "color": "#0a0f17",
+  "category": "pcb",
+  "explode": [
+   33,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0.0
+ },
+ "PCB_Camera": {
+  "id": "PCB_Camera",
+  "group": "Base",
+  "name": "XIAO ESP32S3 Sense · 113991115 무헤더",
+  "color": "#154e48",
+  "category": "pcb",
+  "explode": [
+   26,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 3.0
+ },
+ "PCB_CamShield": {
+  "id": "PCB_CamShield",
+  "group": "Base",
+  "name": "ESP32-S3 · 실드",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   26,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0.0
+ },
+ "PCB_CamUSB": {
+  "id": "PCB_CamUSB",
+  "group": "Base",
+  "name": "USB-C · 상향",
+  "color": "#cfd9df",
+  "category": "pcb",
+  "explode": [
+   26,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0.0
+ },
+ "PCB_CamJoin": {
+  "id": "PCB_CamJoin",
+  "group": "Base",
+  "name": "보드 간 접속부",
+  "color": "#181e25",
+  "category": "pcb",
+  "explode": [
+   26,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0.0
+ },
+ "PCB_CamBoard": {
+  "id": "PCB_CamBoard",
+  "group": "Base",
+  "name": "Sense 카메라 확장 기판",
+  "color": "#184842",
+  "category": "pcb",
+  "explode": [
+   26,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 1.5
+ },
+ "PCB_CamFPC": {
+  "id": "PCB_CamFPC",
+  "group": "Base",
+  "name": "FPC 커넥터",
+  "color": "#e7e8dc",
+  "category": "pcb",
+  "explode": [
+   26,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0.0
+ },
+ "PCB_CamSD": {
+  "id": "PCB_CamSD",
+  "group": "Base",
+  "name": "microSD 장착 여유",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   26,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 1.0
+ },
+ "PCB_CamFlex": {
+  "id": "PCB_CamFlex",
+  "group": "Base",
+  "name": "카메라 플렉스 굴곡 공간",
+  "color": "#af7132",
+  "category": "pcb",
+  "explode": [
+   26,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0.0
+ },
+ "PCB_CamSeat": {
+  "id": "PCB_CamSeat",
+  "group": "Base",
+  "name": "카메라 패키지 · 8.5각",
+  "color": "#181e25",
+  "category": "pcb",
+  "explode": [
+   26,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 0.0
+ },
+ "PCB_Barrel": {
+  "id": "PCB_Barrel",
+  "group": "Base",
+  "name": "카메라 경통 · 외접 Ø7.85",
+  "color": "#181e25",
+  "category": "pcb",
+  "explode": [
+   35,
+   0,
+   0
+  ],
+  "step": 8,
+  "g": 1.0
+ },
+ "PCB_Rim": {
+  "id": "PCB_Rim",
+  "group": "Base",
+  "name": "렌즈 링",
+  "color": "#cfd9df",
   "category": "pcb",
   "explode": [
    36,
@@ -2079,63 +2247,7 @@
    0
   ],
   "step": 8,
-  "g": 3
- },
- "PCB_Range_L": {
-  "id": "PCB_Range_L",
-  "group": "Base",
-  "name": "거리 센서 L · 차광창",
-  "color": "#0a0f17",
-  "category": "pcb",
-  "explode": [
-   60,
-   0,
-   0
-  ],
-  "step": 8,
-  "g": 0
- },
- "PCB_Camera": {
-  "id": "PCB_Camera",
-  "group": "Base",
-  "name": "카메라 마운트 · 25×25 가정",
-  "color": "#153338",
-  "category": "pcb",
-  "explode": [
-   34,
-   0,
-   0
-  ],
-  "step": 8,
-  "g": 12
- },
- "PCB_Barrel": {
-  "id": "PCB_Barrel",
-  "group": "Base",
-  "name": "카메라 · 렌즈 경통",
-  "color": "#181e25",
-  "category": "pcb",
-  "explode": [
-   73,
-   0,
-   0
-  ],
-  "step": 8,
-  "g": 0
- },
- "PCB_Rim": {
-  "id": "PCB_Rim",
-  "group": "Base",
-  "name": "카메라 · 렌즈 링",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   77,
-   0,
-   0
-  ],
-  "step": 8,
-  "g": 0
+  "g": 0.0
  },
  "PCB_Lens": {
   "id": "PCB_Lens",
@@ -2144,26 +2256,26 @@
   "color": "#132743",
   "category": "pcb",
   "explode": [
-   82,
+   36,
    0,
    0
   ],
   "step": 8,
-  "g": 0
+  "g": 0.0
  },
  "PCB_Pupil": {
   "id": "PCB_Pupil",
   "group": "Base",
-  "name": "카메라 · 렌즈 중앙",
+  "name": "카메라 · 광축",
   "color": "#0a0f17",
   "category": "pcb",
   "explode": [
-   86,
+   37,
    0,
    0
   ],
   "step": 8,
-  "g": 0
+  "g": 0.0
  },
  "F09_Optic": {
   "id": "F09_Optic",
@@ -2177,7 +2289,7 @@
    0
   ],
   "step": 8,
-  "g": 3
+  "g": 3.0
  },
  "PCB_Pixels_R": {
   "id": "PCB_Pixels_R",
@@ -2191,7 +2303,7 @@
    0
   ],
   "step": 8,
-  "g": 0
+  "g": 0.0
  },
  "PCB_Pixels_L": {
   "id": "PCB_Pixels_L",
@@ -2205,7 +2317,151 @@
    0
   ],
   "step": 8,
-  "g": 0
+  "g": 0.0
+ },
+ "F20_Eye_R": {
+  "id": "F20_Eye_R",
+  "group": "Base",
+  "name": "헤드 후면 고정판 · 우",
+  "color": "#b44032",
+  "category": "print",
+  "explode": [
+   -54,
+   0,
+   0
+  ],
+  "step": 8,
+  "print_class": "shell",
+  "axis": [
+   "X",
+   -1
+  ]
+ },
+ "B_Optic1": {
+  "id": "B_Optic1",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 헤드 고정판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   -77,
+   0,
+   0
+  ],
+  "step": 8,
+  "length": 8,
+  "g": 0.646
+ },
+ "B_Optic2": {
+  "id": "B_Optic2",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 헤드 고정판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   -77,
+   0,
+   0
+  ],
+  "step": 8,
+  "length": 8,
+  "g": 0.646
+ },
+ "F21_Centre": {
+  "id": "F21_Centre",
+  "group": "Base",
+  "name": "헤드 후면 고정판 · 중앙",
+  "color": "#b44032",
+  "category": "print",
+  "explode": [
+   -54,
+   0,
+   0
+  ],
+  "step": 8,
+  "print_class": "shell",
+  "axis": [
+   "X",
+   -1
+  ]
+ },
+ "B_Optic3": {
+  "id": "B_Optic3",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 헤드 고정판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   -77,
+   0,
+   0
+  ],
+  "step": 8,
+  "length": 8,
+  "g": 0.646
+ },
+ "B_Optic4": {
+  "id": "B_Optic4",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 헤드 고정판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   -77,
+   0,
+   0
+  ],
+  "step": 8,
+  "length": 8,
+  "g": 0.646
+ },
+ "F20_Eye_L": {
+  "id": "F20_Eye_L",
+  "group": "Base",
+  "name": "헤드 후면 고정판 · 좌",
+  "color": "#b44032",
+  "category": "print",
+  "explode": [
+   -54,
+   0,
+   0
+  ],
+  "step": 8,
+  "print_class": "shell",
+  "axis": [
+   "X",
+   -1
+  ]
+ },
+ "B_Optic5": {
+  "id": "B_Optic5",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 헤드 고정판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   -77,
+   0,
+   0
+  ],
+  "step": 8,
+  "length": 8,
+  "g": 0.646
+ },
+ "B_Optic6": {
+  "id": "B_Optic6",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 헤드 고정판",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   -77,
+   0,
+   0
+  ],
+  "step": 8,
+  "length": 8,
+  "g": 0.646
  },
  "PCB_Head": {
   "id": "PCB_Head",

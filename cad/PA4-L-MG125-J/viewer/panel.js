@@ -245,7 +245,7 @@ function controls(){
   spring:springUI.markup(),
   whole:zone+button('openSpring','축 보조')+button('massInfo','중량·토크')+button('jointFocus','감속기 보기','class="red"')+cluster(button('tapOpen','탭·인서트')+button('underbodyView','하부 보강')+mask('servo','서보 배치')+mask('reducer','기어 배치')+mask('link','보강 링크')+mask('bolt','체결 볼트')+mask('wire','배선 접속부')+button('caps','관절 캡 숨기기')+button('guard','어깨 외장 숨기기')),
   drive:button('toWhole','← 전신')+cluster(['all','R','H','K'].map((a,i)=>button('drive'+a,['세 축','R 벌림','H 허벅지','K 무릎'][i],'data-axis="'+a+'"')).join(''))+button('openSpring','축 보조')+button('showSupport','모터·지지부')+button('driveCut','단면 보기')+'<span class="driveKey"><i></i>피니언<i></i>섹터</span><input type="range" id="gearStep" aria-label="감속기 각도" min="-25" max="100" value="0"><output id="gearReadout"></output>',
-  boards:views+cluster(mask('pcb','기판만 보기')+button('labels','기판 이름'))+note('해치 볼트 4개 · 배터리 고정띠와 커넥터 분리'),
+  boards:button('toHead','헤드 장착')+views+cluster(mask('pcb','기판만 보기')+button('labels','기판 이름'))+note('해치 볼트 4개 · 배터리 고정띠와 커넥터 분리'),
   compare:cluster(lid('closed','조립 상태')+lid('pack','배터리 덮개 열기'))+note('오른쪽 CAD를 드래그해 원하는 각도로 확인하세요.'),
   explode:cluster(button('assembled','조립')+'<input type="range" min="0" max="100" value="'+state.gap+'" id="spacing" aria-label="분해 간격">'+button('exploded','분해')+'<output id="gapval"></output>')+
     cluster(button('detail','세부 분해')+button('guides','안내선')),
@@ -260,6 +260,7 @@ function controls(){
  if(Q('openSpring'))Q('openSpring').onclick=()=>showSpring(state.page==='drive'&&['H','K'].includes(state.axis)?'tension':'spring');
  if(state.page==='spring')springUI.init();
 
+ if(Q('toHead'))Q('toHead').onclick=()=>location.hash='assembly/'+assembly.headStage;
  if(Q('massInfo'))Q('massInfo').onclick=()=>loadUI.open('mass');
  if(Q('underbodyView'))Q('underbodyView').onclick=()=>belly.open();
  if(Q('tapOpen'))Q('tapOpen').onclick=()=>tapping.open();

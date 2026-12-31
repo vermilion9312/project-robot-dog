@@ -226,13 +226,13 @@
   "poses.json": "ab4450c93b0e96f163ac646a86764b103d87df4fadeb776d0e9e7eb43949ebb6",
   "leg-meta.json": "780e1acf5df849b2d61c4dd80be7c67fdfbe2e781645761bdd22d13a90189148",
   "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-  "frame.json": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
+  "frame.json": "e0a56db2e6de18c6a062fadb8ed05c5a09d68749ec90399cd292f146f0830d19",
   "leg-fasteners.json": "c3f9302a69cd68a7d6ff735455d57033dd4058a718fded9d4350e0236dbee337",
-  "frame-fasteners.json": "665961bf28ae6644310e9bf3a9535c6a45d6e2073efe766e90b6d3b961c7b914"
+  "frame-fasteners.json": "fdeef349656eeb866d9ccac3aef1156e0b78a39a44bb3f97ed77a1d416281eb9"
  },
- "candidate_placements": 472560,
- "unique_placements": 119256,
- "boolean_checks": 499,
+ "candidate_placements": 492128,
+ "unique_placements": 133356,
+ "boolean_checks": 537,
  "module_pairs": {
   "FR-RR": {
    "candidate_pairs": 0,
@@ -265,11 +265,11 @@
    "intersections": {}
   },
   "FR-frame": {
-   "candidate_pairs": 55,
-   "candidate_placements": 115184,
-   "unique_placements": 35235,
-   "boolean_checks": 172,
-   "covered_by_displacement_bound": 35063,
+   "candidate_pairs": 60,
+   "candidate_placements": 124964,
+   "unique_placements": 42691,
+   "boolean_checks": 191,
+   "covered_by_displacement_bound": 42500,
    "swept_aabb_separation_lower_bound_mm": 0.0,
    "worst_mesh_intersection_mm3": 0.0,
    "intersections": {}
@@ -315,11 +315,11 @@
    "intersections": {}
   },
   "FL-frame": {
-   "candidate_pairs": 55,
-   "candidate_placements": 115284,
-   "unique_placements": 31637,
-   "boolean_checks": 169,
-   "covered_by_displacement_bound": 31468,
+   "candidate_pairs": 60,
+   "candidate_placements": 125072,
+   "unique_placements": 38281,
+   "boolean_checks": 188,
+   "covered_by_displacement_bound": 38093,
    "swept_aabb_separation_lower_bound_mm": 0.0,
    "worst_mesh_intersection_mm3": 0.0,
    "intersections": {}

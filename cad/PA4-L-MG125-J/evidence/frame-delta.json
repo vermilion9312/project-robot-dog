@@ -1,7 +1,44 @@
 {
+ "head_pilot_allowance_mm3": 122.75132409000786,
  "scope": "Installed CAD envelope, uniform-density estimate. Displaced plastic excluded.",
  "PLA_g_cm3": 1.24,
  "parts": {
+  "F20_Eye_L": {
+   "H_mm3": 0,
+   "J_mm3": 831.3276045590145,
+   "predicted_mm3": 831.3276045590145,
+   "added_mm3": 831.3276045590145,
+   "added_g": 1.030846229653178,
+   "added_center_mm": [
+    188.90368697432848,
+    55.780434108453534,
+    7.608175382097453
+   ]
+  },
+  "F20_Eye_R": {
+   "H_mm3": 0,
+   "J_mm3": 831.3942746019138,
+   "predicted_mm3": 831.3942746019138,
+   "added_mm3": 831.3942746019138,
+   "added_g": 1.030928900506373,
+   "added_center_mm": [
+    188.90368266913538,
+    -55.781080292789156,
+    7.606044907794035
+   ]
+  },
+  "F21_Centre": {
+   "H_mm3": 0,
+   "J_mm3": 625.4155124989142,
+   "predicted_mm3": 625.4155124989142,
+   "added_mm3": 625.4155124989142,
+   "added_g": 0.7755152354986535,
+   "added_center_mm": [
+    188.90519561691374,
+    0.5677051078950696,
+    5.732658612601665
+   ]
+  },
   "F02_Rear": {
    "H_mm3": 60850.2062351869,
    "J_mm3": 60658.818400110846,
@@ -64,14 +101,14 @@
   },
   "F07_Bow": {
    "H_mm3": 32077.675437950405,
-   "J_mm3": 31985.987428036853,
-   "predicted_mm3": -91.68800991354885,
-   "added_mm3": -91.68800991355238,
-   "added_g": -0.11369313229280495,
+   "J_mm3": 33465.15355269822,
+   "predicted_mm3": 1387.4781147478352,
+   "added_mm3": 1387.4781147478134,
+   "added_g": 1.7204728622872887,
    "added_center_mm": [
-    191.9999999999949,
-    4.042176194269074e-13,
-    -19.848290057973635
+    196.6903098659142,
+    0.2578720634260893,
+    12.79859739991914
    ]
   },
   "F19_Keel": {
@@ -88,30 +125,44 @@
   }
  },
  "hardware_changes_g": {
-  "I_CrownR1": 0.29,
-  "I_CrownR2": 0.29,
-  "I_CrownR3": 0.29,
-  "I_CrownR4": 0.29,
-  "I_WingR1": 0.29,
-  "I_WingF1": 0.29,
-  "I_EndR1": 0.29,
-  "I_EndR2": 0.29,
+  "B_Optic1": 0.646,
+  "B_Optic2": 0.646,
+  "B_Optic3": 0.646,
+  "B_Optic4": 0.646,
+  "B_Optic5": 0.646,
+  "B_Optic6": 0.646,
   "I_CrownF1": 0.29,
   "I_CrownF2": 0.29,
   "I_CrownF3": 0.29,
   "I_CrownF4": 0.29,
-  "I_WingR2": 0.29,
-  "I_WingF2": 0.29,
+  "I_CrownR1": 0.29,
+  "I_CrownR2": 0.29,
+  "I_CrownR3": 0.29,
+  "I_CrownR4": 0.29,
   "I_EndF1": 0.29,
   "I_EndF2": 0.29,
-  "I_SpliceR1": 0.29,
-  "I_SpliceR2": 0.29,
-  "I_SpliceR3": 0.29,
-  "I_SpliceR4": 0.29,
+  "I_EndR1": 0.29,
+  "I_EndR2": 0.29,
   "I_SpliceF1": 0.29,
   "I_SpliceF2": 0.29,
   "I_SpliceF3": 0.29,
   "I_SpliceF4": 0.29,
+  "I_SpliceR1": 0.29,
+  "I_SpliceR2": 0.29,
+  "I_SpliceR3": 0.29,
+  "I_SpliceR4": 0.29,
+  "I_WingF1": 0.29,
+  "I_WingF2": 0.29,
+  "I_WingR1": 0.29,
+  "I_WingR2": 0.29,
+  "PCB_CamBoard": 1.5,
+  "PCB_CamFPC": 0.0,
+  "PCB_CamFlex": 0.0,
+  "PCB_CamJoin": 0.0,
+  "PCB_CamSD": 1.0,
+  "PCB_CamSeat": 0.0,
+  "PCB_CamShield": 0.0,
+  "PCB_CamUSB": 0.0,
   "B_DockR1": -0.17999999999999994,
   "B_DockR2": -0.17999999999999994,
   "B_DockR3": -0.17999999999999994,
@@ -144,16 +195,28 @@
   "B_CrownF2": 0.09000000000000008,
   "B_CrownF3": 0.09000000000000008,
   "B_CrownF4": 0.09000000000000008,
+  "PCB_OLED_R": -2.0,
+  "PCB_OLEDglass_R": 1.0,
+  "PCB_OLED_L": -2.0,
+  "PCB_OLEDglass_L": 1.0,
+  "PCB_ToF_R": -2.5,
+  "PCB_ToF_F": -2.5,
+  "PCB_ToF_L": -2.5,
+  "PCB_Camera": -9.0,
+  "PCB_Barrel": 1.0,
   "B_SpineR1": -0.08999999999999997,
   "B_SpineR2": -0.08999999999999997,
   "B_SpineF1": -0.08999999999999997,
   "B_SpineF2": -0.08999999999999997
  },
- "total_added_g": -1.329546309333649,
- "delta_hardware_g": 3.7200000000000015,
- "overall_delta_g": 2.3904536906663525,
+ "total_added_g": 3.3419100509046493,
+ "delta_hardware_g": -7.403999999999998,
+ "overall_delta_g": -4.062089949095348,
  "sources": {
   "H": "849c95d6935d811bf2b7403affd91857dd8e56f9251ce57b110c91786929da30",
-  "J": "2bb40bef9ba431964417c0f5018f675307a4537680907c6157a52ede4252380b"
+  "J": "6ff7d013f9032e69d260a4451dfddd38d107fe93c8ad550e83936fba8675a0f0",
+  "J_pilot": "1a9e7f635aa9492fdd177607ddcec4d770daf3f842060f1a95d6296a11396ce2",
+  "J_meta": "7f90770bd955e04f8dfe0f46eb8bedd03711e09f3ec2cef8abec6ea56c30ef09",
+  "H_meta": "d95edf357f9345c887d5d9bf60563a386488618783315de597783422c3f74b3b"
  }
 }

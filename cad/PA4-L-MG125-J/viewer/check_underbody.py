@@ -21,7 +21,7 @@ def capture(p,key):
         count:document.querySelector('#count').textContent,overflow:document.documentElement.scrollWidth>innerWidth}
     }""")
     print(key,details,flush=True)
-    assert details['ok'] and int(details['solids'])==expected==954 and not details['overflow'] and 'H 대비' in details['count']
+    assert details['ok'] and int(details['solids'])==expected and not details['overflow'] and 'H 대비' in details['count']
     samples[key]=details
     if key=='underbody':
         p.screenshot(path=V/f'J-WebGL-{w}.png')

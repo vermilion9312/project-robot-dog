@@ -6,6 +6,7 @@
 
 |버전|주요 설계 파일|
 |---|---|
+|MG125-J 헤드 변경 전|[전신 원본](PA4-L-MG125-J-before-head/PA4-L-MG125-J.sc) · [몸통](PA4-L-MG125-J-before-head/frame.sc) · [변경 이력](PA4-L-MG125-J-before-head/README.md)|
 |archive|[B05-PA.sc](archive/B05-PA-r1/B05-PA.sc)|
 |B01|[B01.sc](B01/B01.sc)|
 |B02|[B02.sc](B02/B02.sc)|

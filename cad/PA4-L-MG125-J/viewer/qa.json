@@ -8,7 +8,7 @@
       "criticalFrame": "45",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "55.130853256382075",
       "signs": "inner,inner,inner,outer",
       "hkLength": "90.72266735431768",
@@ -23,39 +23,39 @@
     "walk": {
       "mode": "walk",
       "contact": "concentrated",
-      "peak": "0.25659381726609004",
+      "peak": "0.25659381726609",
       "criticalFrame": "47",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "52.60655763507116",
-      "signs": "inner,inner,outer,outer",
+      "signs": "inner,inner,inner,outer",
       "hkLength": "90.20110285497512",
       "springLength": "57.51379910895939",
       "hkExtension": "16.20110285497512",
       "springExtension": "13.51379910895939",
       "frame": "47",
-      "torque": "0.25659381726609004",
-      "margin": "20.711249813294575",
+      "torque": "0.25659381726609",
+      "margin": "20.711249813294597",
       "pathError": 2.0433228823955712e-09
     },
     "levelWalk": {
       "mode": "levelWalk",
       "contact": "concentrated",
-      "peak": "0.25886098863990037",
-      "criticalFrame": "46",
+      "peak": "0.2591349265099908",
+      "criticalFrame": "44",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "59.655061119433405",
-      "signs": "inner,inner,outer,inner",
-      "hkLength": "87.89149010847217",
+      "signs": "outer,outer,outer,inner",
+      "hkLength": "87.84337122252894",
       "springLength": "59.62565566050778",
-      "hkExtension": "13.89149010847217",
+      "hkExtension": "13.843371222528944",
       "springExtension": "15.625655660507789",
-      "frame": "46",
-      "torque": "0.25886098863990037",
-      "margin": "20.010682720120688",
+      "frame": "44",
+      "torque": "0.2591349265099908",
+      "margin": "19.92603457239952",
       "pathError": 1.9710998740831413e-09
     },
     "gaitTrot": {
@@ -65,7 +65,7 @@
       "criticalFrame": "23",
       "fixture": "false",
       "invalid": "78",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "52.13441115932041",
       "signs": "",
       "hkLength": "93.02953799276706",
@@ -84,7 +84,7 @@
       "criticalFrame": "24",
       "fixture": "false",
       "invalid": "78",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "52.784862243451215",
       "signs": "",
       "hkLength": "94.90033799624916",
@@ -103,7 +103,7 @@
       "criticalFrame": "18",
       "fixture": "false",
       "invalid": "97",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "52.12013344592473",
       "signs": "",
       "hkLength": "96.34789183286978",
@@ -118,11 +118,11 @@
     "gallop": {
       "mode": "gallop",
       "contact": "screen",
-      "peak": "0.6473090076902117",
+      "peak": "0.6450995466562046",
       "criticalFrame": "90",
       "fixture": "false",
       "invalid": "97",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "52.138586866707534",
       "signs": "",
       "hkLength": "92.84652320983488",
@@ -130,8 +130,8 @@
       "hkExtension": "18.846523209834885",
       "springExtension": "13.62476032221511",
       "frame": "90",
-      "torque": "0.6473090076902117",
-      "margin": "-100.02166362071617",
+      "torque": "0.6450995466562046",
+      "margin": "-99.33892930607375",
       "pathError": 2.0057227669247e-09
     },
     "wave": {
@@ -141,7 +141,7 @@
       "criticalFrame": "41",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "52.29473808563107",
       "signs": "off,inner,inner,inner",
       "hkLength": "97.64375789164929",
@@ -160,7 +160,7 @@
       "criticalFrame": "32",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "56.485763795622226",
       "signs": "inner,inner,inner,outer",
       "hkLength": "100.77032764360305",
@@ -179,7 +179,7 @@
       "criticalFrame": "60",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "52.319987062638276",
       "signs": "off,inner,inner,inner",
       "hkLength": "94.53895025848807",
@@ -194,11 +194,11 @@
     "look": {
       "mode": "look",
       "contact": "concentrated",
-      "peak": "0.2513291890378454",
+      "peak": "0.2499934048010281",
       "criticalFrame": "69",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "61.08272672924039",
       "signs": "inner,outer,inner,outer",
       "hkLength": "86.78071180107877",
@@ -206,8 +206,8 @@
       "hkExtension": "12.780711801078766",
       "springExtension": "13.52627484682953",
       "frame": "69",
-      "torque": "0.2513291890378454",
-      "margin": "22.338045801064975",
+      "torque": "0.2499934048010281",
+      "margin": "22.750809692981022",
       "pathError": 2.1043684922655314e-09
     },
     "pushup": {
@@ -217,7 +217,7 @@
       "criticalFrame": "15",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "56.485763795622226",
       "signs": "inner,inner,inner,inner",
       "hkLength": "98.48083335820098",
@@ -232,39 +232,39 @@
     "sway": {
       "mode": "sway",
       "contact": "concentrated",
-      "peak": "0.2615225550677638",
-      "criticalFrame": "59",
+      "peak": "0.26198546565738684",
+      "criticalFrame": "60",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "62.39713004893134",
-      "signs": "inner,outer,outer,outer",
-      "hkLength": "88.11373765430838",
-      "springLength": "60.39619846964639",
-      "hkExtension": "14.11373765430838",
-      "springExtension": "16.396198469646393",
-      "frame": "59",
-      "torque": "0.2615225550677638",
-      "margin": "19.188245617572186",
+      "signs": "inner,inner,inner,outer",
+      "hkLength": "88.11294432649923",
+      "springLength": "60.41044398243469",
+      "hkExtension": "14.112944326499232",
+      "springExtension": "16.410443982434685",
+      "frame": "60",
+      "torque": "0.26198546565738684",
+      "margin": "19.045203971088",
       "pathError": 1.8458407804208574e-09
     },
     "orbit": {
       "mode": "orbit",
       "contact": "concentrated",
-      "peak": "0.2444521397336048",
-      "criticalFrame": "47",
+      "peak": "0.2434672796361456",
+      "criticalFrame": "46",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "61.77017875311726",
       "signs": "outer,outer,inner,outer",
-      "hkLength": "89.46917645237055",
-      "springLength": "58.8222340324476",
-      "hkExtension": "15.469176452370547",
-      "springExtension": "14.822234032447597",
-      "frame": "47",
-      "torque": "0.2444521397336048",
-      "margin": "24.463087823180953",
+      "hkLength": "89.51705481491607",
+      "springLength": "58.78898029542962",
+      "hkExtension": "15.517054814916065",
+      "springExtension": "14.78898029542961",
+      "frame": "46",
+      "torque": "0.2434672796361456",
+      "margin": "24.767414431936764",
       "pathError": 1.9784135324452214e-09
     },
     "dance": {
@@ -274,7 +274,7 @@
       "criticalFrame": "52",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "59.72281128511837",
       "signs": "inner,inner,inner,inner",
       "hkLength": "91.61703841170677",
@@ -293,7 +293,7 @@
       "criticalFrame": "47",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "58.686607423808226",
       "signs": "inner,inner,inner,inner",
       "hkLength": "96.04200574842937",
@@ -308,58 +308,58 @@
     "back": {
       "mode": "back",
       "contact": "concentrated",
-      "peak": "0.25659381726609004",
-      "criticalFrame": "49",
+      "peak": "0.25659381726609",
+      "criticalFrame": "1",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "52.60655763507116",
-      "signs": "inner,inner,outer,outer",
-      "hkLength": "90.20110285497512",
-      "springLength": "57.51379910895939",
-      "hkExtension": "16.20110285497512",
-      "springExtension": "13.51379910895939",
-      "frame": "49",
-      "torque": "0.25659381726609004",
-      "margin": "20.711249813294575",
+      "signs": "inner,inner,outer,inner",
+      "hkLength": "92.47163013246015",
+      "springLength": "57.21542149385591",
+      "hkExtension": "18.47163013246015",
+      "springExtension": "13.215421493855906",
+      "frame": "1",
+      "torque": "0.25659381726609",
+      "margin": "20.711249813294597",
       "pathError": 2.043331175334679e-09
     },
     "left": {
       "mode": "left",
       "contact": "concentrated",
-      "peak": "0.2716126416916611",
+      "peak": "0.2684860527569807",
       "criticalFrame": "51",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "55.614559304402235",
-      "signs": "inner,inner,outer,outer",
+      "signs": "outer,inner,outer,outer",
       "hkLength": "86.83965374002312",
       "springLength": "58.10976399176523",
       "hkExtension": "12.839653740023124",
       "springExtension": "14.10976399176522",
       "frame": "51",
-      "torque": "0.2716126416916611",
-      "margin": "16.07035927795405",
+      "torque": "0.2684860527569807",
+      "margin": "17.03649061977558",
       "pathError": 1.944500266551882e-09
     },
     "right": {
       "mode": "right",
       "contact": "concentrated",
-      "peak": "0.27161266376908966",
+      "peak": "0.2684883527228984",
       "criticalFrame": "51",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "55.614559304402235",
-      "signs": "inner,outer,outer,outer",
+      "signs": "inner,outer,outer,inner",
       "hkLength": "91.24486800667168",
       "springLength": "58.268344142964395",
       "hkExtension": "17.24486800667168",
       "springExtension": "14.268344142964395",
       "frame": "51",
-      "torque": "0.27161266376908966",
-      "margin": "16.070352455920165",
+      "torque": "0.2684883527228984",
+      "margin": "17.03577991900721",
       "pathError": 1.944500266551882e-09
     },
     "turnleft": {
@@ -369,7 +369,7 @@
       "criticalFrame": "93",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "54.254572257040024",
       "signs": "inner,inner,inner,outer",
       "hkLength": "87.79108211265907",
@@ -388,7 +388,7 @@
       "criticalFrame": "93",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "54.254572257040024",
       "signs": "inner,inner,outer,inner",
       "hkLength": "93.35825132665552",
@@ -407,7 +407,7 @@
       "criticalFrame": "0",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "56.485763795622226",
       "signs": "inner,inner,inner,inner",
       "hkLength": "86.84612829596952",
@@ -426,7 +426,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "60.782352484390145",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -445,7 +445,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "60.782352484390145",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -464,7 +464,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "60.782352484390145",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -483,7 +483,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "60.782352484390145",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -502,7 +502,7 @@
       "criticalFrame": "32",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "60.78220317986823",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -521,7 +521,7 @@
       "criticalFrame": "32",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "56.485763795622226",
       "signs": "inner,inner,inner,inner",
       "hkLength": "98.48221049294813",
@@ -540,7 +540,7 @@
       "criticalFrame": "21",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "56.485764257209205",
       "signs": "",
       "hkLength": "89.87611952768131",
@@ -559,7 +559,7 @@
       "criticalFrame": "32",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "60.78220317986823",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -578,7 +578,7 @@
       "criticalFrame": "0",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "63.621490117069094",
       "signs": "",
       "hkLength": "86.84612829596952",
@@ -597,7 +597,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "56.485763795622226",
       "signs": "",
       "hkLength": "92.4363831999812",
@@ -616,7 +616,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "strokePercent": "56.485763795622226",
       "signs": "",
       "hkLength": "92.3992307896336",
@@ -635,7 +635,7 @@
       "criticalFrame": "0",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.5031176735918064",
+      "totalKg": "2.4967979855918063",
       "signs": "",
       "hkLength": "86.84612829596952",
       "springLength": "58.85575587824865",
@@ -714,18 +714,18 @@
     "repeat": true,
     "traces": false,
     "started": true,
-    "advancedMm": 398.6666666666667
+    "advancedMm": 245.375
   },
-  "solids": 954,
-  "sha256": "8546407aa27d8a0758c60e38fb0b11cd8db029ad503cb37f01a4ad12936c0442",
+  "solids": 971,
+  "sha256": "a9baaccc395327ad31e9fd3383b8f38db8d0abdc36e27f0350ebce43c75a4fe5",
   "sources": {
-    "frame.json": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
+    "frame.json": "e0a56db2e6de18c6a062fadb8ed05c5a09d68749ec90399cd292f146f0830d19",
     "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-    "loads.json": "a08969c361478210d1cdadf0727e1cd8d8ebe163b51fb2c1393106f25cd48722"
+    "loads.json": "c3f76a37b7f55ae429dd3acc6246b1249f89790cdd985a79f729590f32e89389"
   },
-  "manualMaxAbsNm": 5.10867737002485e-11,
+  "manualMaxAbsNm": 5.111663869961092e-11,
   "springCrosscheck": {
-    "delta": 5.10867737002485e-11,
+    "delta": 5.111663869961092e-11,
     "who": [
       "squat",
       26
@@ -887,34 +887,34 @@
     ],
     "optics": {
       "OLEDglass_L": [
-        192.55,
+        192.8,
         53.0,
         20.0
       ],
       "OLEDglass_R": [
-        192.55,
+        192.8,
         -53.0,
         20.0
       ],
       "Range_F": [
-        194.4,
+        193.08,
         0.0,
         -5.1
       ],
       "Range_L": [
-        192.4,
+        193.08,
         63.0,
         -5.1
       ],
       "Range_R": [
-        192.4,
+        193.08,
         -63.0,
         -5.1
       ],
       "Lens": [
-        202.1,
-        0.0,
-        20.0
+        203.45,
+        -0.0,
+        21.5
       ]
     },
     "roof": {
@@ -940,7 +940,7 @@
       "z": 20.0
     }
   },
-  "assemblyKg": 2.5031176735918064,
+  "assemblyKg": 2.4967979855918063,
   "gaitControls": {
     "gaitCrawl": {
       "period": "52 mm / 4.0 s",
@@ -1074,78 +1074,78 @@
     }
   },
   "edgeAxis": {
-    "roll": 0.1567702727683827,
+    "roll": 0.15600671669449626,
     "hip": 0.24159804187414083,
     "knee": 0.2502836506514564,
-    "max-roll": 0.15684941578169895,
-    "max-hip": 0.2538425881103071,
-    "max-knee": 0.25659381726609004
+    "max-roll": 0.15608579523118568,
+    "max-hip": 0.254889324938245,
+    "max-knee": 0.25659381726609
   },
   "reactionMarginsNm": {
     "right": [
-      0.052,
-      0.0276,
-      0.0033
+      0.0551,
+      0.0309,
+      0.0067
     ],
     "left": [
-      0.052,
-      0.0276,
-      0.0033
+      0.0551,
+      0.0309,
+      0.0067
     ],
     "crawl": [
       0.0464,
-      0.0387,
-      0.0139
-    ],
-    "turnright": [
-      0.0654,
-      0.0424,
-      0.0185
+      0.0386,
+      0.0138
     ],
     "levelWalk": [
-      0.0648,
-      0.0417,
-      0.0187
-    ],
-    "turnleft": [
-      0.0654,
-      0.0427,
-      0.0188
+      0.0645,
+      0.0414,
+      0.0183
     ],
     "gaitCrawl": [
       0.0542,
-      0.0435,
-      0.0196
+      0.0429,
+      0.0189
+    ],
+    "turnleft": [
+      0.0654,
+      0.0456,
+      0.0218
+    ],
+    "turnright": [
+      0.0654,
+      0.0456,
+      0.0219
     ],
     "look": [
-      0.0723,
-      0.0484,
-      0.0245
+      0.0736,
+      0.0498,
+      0.0259
     ],
     "walk": [
       0.067,
-      0.0536,
-      0.0309
+      0.0534,
+      0.0307
     ],
     "back": [
       0.067,
-      0.0536,
-      0.0309
+      0.0534,
+      0.0307
     ],
     "squat": [
       0.0341,
       0.0341,
       0.0341
     ],
-    "orbit": [
-      0.0792,
-      0.0576,
-      0.0359
-    ],
     "wave": [
       0.0363,
       0.0363,
       0.0363
+    ],
+    "orbit": [
+      0.0802,
+      0.0585,
+      0.0367
     ],
     "scrape": [
       0.0383,
@@ -1155,17 +1155,17 @@
     "dance": [
       0.0555,
       0.0555,
-      0.0395
+      0.04
     ],
     "sway": [
-      0.0621,
-      0.0621,
-      0.0422
+      0.0616,
+      0.0616,
+      0.0417
     ],
     "sit": [
       0.0792,
-      0.0677,
-      0.0459
+      0.0689,
+      0.0472
     ],
     "bow": [
       0.0489,
@@ -1175,7 +1175,7 @@
     "pushup": [
       0.0616,
       0.0616,
-      0.0582
+      0.0595
     ]
   },
   "manual": [
@@ -1236,8 +1236,8 @@
   ],
   "underbody": {
     "underbody": {
-      "caption": "평면 바닥 1.2 mm  ·  볼트 32개 모두 0.85 mm 안쪽  ·  H 대비 전신 출력물 +0.55 g",
-      "parts": 342,
+      "caption": "평면 바닥 1.2 mm  ·  볼트 32개 모두 0.85 mm 안쪽  ·  H 대비 전신 출력물 +5.36 g",
+      "parts": 359,
       "heads": 32,
       "section": {
         "cuts": "5",
@@ -1272,13 +1272,19 @@
   },
   "assembly": {
     "steps": 31,
-    "parts": 954,
+    "parts": 971,
+    "headSolids": 39,
+    "headModes": [
+      "inside",
+      "spread",
+      "front"
+    ],
     "receivers": {
-      "frame": 44,
+      "frame": 50,
       "leg": 46
     },
-    "totalReceivers": 228,
-    "totalTaps": 188,
+    "totalReceivers": 234,
+    "totalTaps": 194,
     "inserts": 40
   },
   "mobilePlayback": {
@@ -1286,14 +1292,14 @@
     "repeat": true,
     "traces": false,
     "started": true,
-    "advancedMm": 219.375
+    "advancedMm": 362.9166666666667
   },
   "mobile": {
     "layout": "whole",
-    "solids": "954",
-    "frameSha256": "40f29971686910a31e5a36cc8ccf629f19658be9ae7b07bab5e1fc51d739521e",
+    "solids": "971",
+    "frameSha256": "e0a56db2e6de18c6a062fadb8ed05c5a09d68749ec90399cd292f146f0830d19",
     "legSha256": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-    "loadsSha256": "a08969c361478210d1cdadf0727e1cd8d8ebe163b51fb2c1393106f25cd48722",
+    "loadsSha256": "c3f76a37b7f55ae429dd3acc6246b1249f89790cdd985a79f729590f32e89389",
     "fkError": "4.999799185778642e-12",
     "tab": "motion",
     "motion": "walk",
@@ -1433,8 +1439,8 @@
   },
   "mobileUnderbody": {
     "underbody": {
-      "caption": "평면 바닥 1.2 mm  ·  볼트 32개 모두 0.85 mm 안쪽  ·  H 대비 전신 출력물 +0.55 g",
-      "parts": 342,
+      "caption": "평면 바닥 1.2 mm  ·  볼트 32개 모두 0.85 mm 안쪽  ·  H 대비 전신 출력물 +5.36 g",
+      "parts": 359,
       "heads": 32,
       "section": {
         "cuts": "5",
@@ -1455,13 +1461,19 @@
   },
   "mobileAssembly": {
     "steps": 31,
-    "parts": 954,
+    "parts": 971,
+    "headSolids": 39,
+    "headModes": [
+      "inside",
+      "spread",
+      "front"
+    ],
     "receivers": {
-      "frame": 44,
+      "frame": 50,
       "leg": 46
     },
-    "totalReceivers": 228,
-    "totalTaps": 188,
+    "totalReceivers": 234,
+    "totalTaps": 194,
     "inserts": 40
   }
 }

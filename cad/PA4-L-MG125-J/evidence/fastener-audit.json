@@ -1,18 +1,18 @@
 {
-  "bolt_count": 276,
+  "bolt_count": 282,
   "M3": {
-    "8": 184,
+    "8": 190,
     "16": 28,
     "14": 44,
     "20": 20
   },
   "inserts": 40,
-  "hand_taps": 188,
+  "hand_taps": 194,
   "metal_horn_taps": 48,
   "separate_OEM_center_screws": 12,
   "gear_disc_screws": 32,
   "assembly_groups": 31,
-  "assembly_bodies": 954,
+  "assembly_bodies": 971,
   "inserts_g": 11.6,
   "locations": {
     "B_DockF2": {
@@ -1726,6 +1726,54 @@
       "part": "F07_Bow",
       "insert": "I_EndF2",
       "engagement_mm": 5.0
+    },
+    "B_Optic1": {
+      "step": 24,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F07_Bow",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_Optic2": {
+      "step": 24,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F07_Bow",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_Optic3": {
+      "step": 24,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F07_Bow",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_Optic4": {
+      "step": 24,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F07_Bow",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_Optic5": {
+      "step": 24,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F07_Bow",
+      "insert": "",
+      "engagement_mm": 6.4
+    },
+    "B_Optic6": {
+      "step": 24,
+      "process": "직접 손탭",
+      "length": 8,
+      "part": "F07_Bow",
+      "insert": "",
+      "engagement_mm": 6.4
     },
     "B_EndR1": {
       "step": 25,

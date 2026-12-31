@@ -22,7 +22,17 @@ def build(stem):
     inspect={'bodies':[],'sketches':[],'timeline':[]}
     agg={'schema':1,'unit':'mm','design':stem+'-pilot','parameters':[],'bodies':[],'edits':[],'failures':[]}
     for i,ns in enumerate(groups):
-        if "--floor-only" not in sys.argv or i<2:native.unit(m,i,ns)
+        if '--head-only' in sys.argv:
+            # Reuse the two large, unchanged floor jobs only after checking
+            # their closed solids against the saved pilot master.
+            assert stem=='frame'
+            if i<2:
+                old=read(E/'frame-pilot-inspect.json')['bodies']
+                assert read(path/(str(i)+'.inspect'))['bodies']==[v for v in old if v['name'] in ns]
+                prior=read(E/'frame-pilot-parts'/(str(i)+'.inspect'))
+                assert all(b['closed'] for b in prior['bodies'])
+            else:native.unit(m,i,ns)
+        elif "--floor-only" not in sys.argv or i<2:native.unit(m,i,ns)
         v=design(path/(str(i)+'.sc'))
         if i==0:
             model=deepcopy(v);model['name']='MG125-J-'+stem+'-pilot'
