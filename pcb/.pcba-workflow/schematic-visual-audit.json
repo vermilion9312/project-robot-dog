@@ -18,9 +18,25 @@
   },
   "protected_artifacts_unchanged": true,
   "protected_artifacts_evidence": {
-    "path": "pcb/RobotDog_Main/pcb/PCB1.epcb2",
-    "sha256": "9d2b6840172576fecd4aa8496c75a673ad7c6f5f7ba7fe50460d04ce94d68603",
-    "evidence": "Hash matches the archived v0.5 PCB. No PCB sync or routing changes."
+    "hashes": {
+      "RobotDog_Main/panel/Panel1.epan2": "2b48154d5134ab8ccb2bd38703f32a6b61aa1fa306207f72e062b598a143653c",
+      "RobotDog_Main/sch/Main/Main.ecfg": "826cbac773b8f02b3e20e67542b6eb2179bb29131d0d920bd7ad9ab98e06180c"
+    },
+    "evidence": "패널과 회로도 설정 파일의 해시가 v0.5 보관본과 일치합니다."
+  },
+  "pcb_layout": {
+    "revision": "0.6",
+    "copper_layers": [
+      1,
+      15,
+      16,
+      2
+    ],
+    "components": 68,
+    "pads": 296,
+    "routing": "unrouted",
+    "fabrication_ready": false,
+    "sha256": "5b3170870d34178462dda5082efde6830f64763a4ee2a20b73c7ee38cb3e08b5"
   },
   "sheets": [
     {
@@ -101,7 +117,7 @@
     }
   ],
   "remaining_limitations": [
-    "PCB and manufacturing exports are still v0.5. Re-layout and verify before fabrication.",
+    "4층 PCB의 부품 배치와 실크 작업을 마쳤습니다. 미배선 상태이며 제조 파일은 없습니다. 배선 후 DRC와 제조 검토가 필요합니다.",
     "Confirm harness fit, pin 1 and enclosure clearance on the assembled board.",
     "Measure ADC settling, 3.3 V servo input recognition, HSE load capacitance and LDO temperature."
   ],

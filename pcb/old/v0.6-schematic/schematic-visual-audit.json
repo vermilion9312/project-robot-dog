@@ -1,0 +1,109 @@
+{
+  "schema": "schematic-visual-audit-v1",
+  "status": "PASS",
+  "source_type": "Native EasyEDA Pro schematic v0.6, STDC14 with SWO and USART2, PA4 current sense",
+  "adapter": "EasyEDA Pro CLI and eprj3. Native JLCEDA netlist normalized to schematic-connectivity-v1.",
+  "authoritative_sources": [
+    "pcb/RobotDog_Main/RobotDog_Main.eprj3",
+    "pcb/RobotDog_Main/sch/Main/*.esch2"
+  ],
+  "baseline_connectivity": "pcb/old/v0.5-Molex/actual-connectivity.json",
+  "expected_connectivity": "pcb/exports/expected-connectivity.json",
+  "approved_changes": "J11 and MCU pins 12, 13, 14 and 39 only. All other pin assignments and parts match v0.5.",
+  "final_connectivity": "pcb/exports/actual-connectivity.json",
+  "connectivity_result": "PASS",
+  "erc_or_lint": {
+    "before": "v0.5 native strict ERC passed with zero issues.",
+    "after": "Native strict ERC passed with zero issues. Verified 68 components, 73 nets and all 296 pins."
+  },
+  "protected_artifacts_unchanged": true,
+  "protected_artifacts_evidence": {
+    "path": "pcb/RobotDog_Main/pcb/PCB1.epcb2",
+    "sha256": "9d2b6840172576fecd4aa8496c75a673ad7c6f5f7ba7fe50460d04ce94d68603",
+    "evidence": "Hash matches the archived v0.5 PCB. No PCB sync or routing changes."
+  },
+  "sheets": [
+    {
+      "name": "01_Power_MCU",
+      "full_page_render": "pcb/exports/pages/SCH_Main_1-01_Power_MCU_2026-12-30.png",
+      "pdf_render": "pcb/exports/pdf-check/sheet-1.png",
+      "status": "PASS"
+    },
+    {
+      "name": "02_Servo_PWM",
+      "full_page_render": "pcb/exports/pages/SCH_Main_2-02_Servo_PWM_2026-12-30.png",
+      "pdf_render": "pcb/exports/pdf-check/sheet-2.png",
+      "status": "PASS"
+    },
+    {
+      "name": "03_Feedback_ADC",
+      "full_page_render": "pcb/exports/pages/SCH_Main_3-03_Feedback_ADC_2026-12-30.png",
+      "pdf_render": "pcb/exports/pdf-check/sheet-3.png",
+      "status": "PASS"
+    },
+    {
+      "name": "04_IMU_Interfaces",
+      "full_page_render": "pcb/exports/pages/SCH_Main_4-04_IMU_Interfaces_2026-12-30.png",
+      "pdf_render": "pcb/exports/pdf-check/sheet-4.png",
+      "status": "PASS"
+    }
+  ],
+  "dense_crops": [
+    {
+      "region": "1-ldo",
+      "render": "pcb/exports/dense-crops/1-ldo.png",
+      "status": "PASS"
+    },
+    {
+      "region": "1-mcu-clock",
+      "render": "pcb/exports/dense-crops/1-mcu-clock.png",
+      "status": "PASS"
+    },
+    {
+      "region": "1-reset-boot",
+      "render": "pcb/exports/dense-crops/1-reset-boot.png",
+      "status": "PASS"
+    },
+    {
+      "region": "2-pwm-connectors",
+      "render": "pcb/exports/dense-crops/2-pwm-connectors.png",
+      "status": "PASS"
+    },
+    {
+      "region": "2-pwm-driver",
+      "render": "pcb/exports/dense-crops/2-pwm-driver.png",
+      "status": "PASS"
+    },
+    {
+      "region": "3-feedback-inputs",
+      "render": "pcb/exports/dense-crops/3-feedback-inputs.png",
+      "status": "PASS"
+    },
+    {
+      "region": "3-feedback-mux",
+      "render": "pcb/exports/dense-crops/3-feedback-mux.png",
+      "status": "PASS"
+    },
+    {
+      "region": "4-adc-swd",
+      "render": "pcb/exports/dense-crops/4-adc-swd.png",
+      "status": "PASS"
+    },
+    {
+      "region": "4-external-harnesses",
+      "render": "pcb/exports/dense-crops/4-external-harnesses.png",
+      "status": "PASS"
+    },
+    {
+      "region": "4-imu",
+      "render": "pcb/exports/dense-crops/4-imu.png",
+      "status": "PASS"
+    }
+  ],
+  "remaining_limitations": [
+    "PCB and manufacturing exports are still v0.5. Re-layout and verify before fabrication.",
+    "Confirm harness fit, pin 1 and enclosure clearance on the assembled board.",
+    "Measure ADC settling, 3.3 V servo input recognition, HSE load capacitance and LDO temperature."
+  ],
+  "final_snapshot": "pcb/main-board.html"
+}
