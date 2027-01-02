@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "projectId": "16b3c416279bdc7c8fbe0bd083290d394447902def6cb6439756dd53972230d7",
+  "projectId": "809b5ef07cc075f5b575eab1812e00af5ec88754dca3d84fe9e622a9cae8075d",
   "components": {
     "gge2": {
       "props": {
@@ -6576,36 +6576,36 @@
         "Symbol": "69ca71acc7c9a4de",
         "Designator": "U5",
         "Unique ID": "gge57",
-        "LCSC Part Name": "MPU-6000",
-        "Supplier Part": "C92401",
-        "Manufacturer": "TDK InvenSense(应美盛)",
-        "Manufacturer Part": "MPU-6000",
-        "Supplier Footprint": "QFN-24-EP(4x4)",
+        "LCSC Part Name": "LSM6DSVETR",
+        "Supplier Part": "C41785564",
+        "Manufacturer": "ST(意法半导体)",
+        "Manufacturer Part": "LSM6DSVETR",
+        "Supplier Footprint": "LGA-14L(2.5x3)",
         "JLCPCB Part Class": "Extended Part",
-        "Datasheet": "https://item.szlcsc.com/datasheet/MPU-6000/93594.html",
+        "Datasheet": "https://item.szlcsc.com/datasheet/LSM6DSVETR/43655008.html",
         "Supplier": "LCSC",
-        "3D Model": "44c25c28ff7644d2af30aa63ffb9dd1f",
-        "3D Model Title": "QFN-24_L4.0-W4.0-P0.50-BL-EP2.7",
-        "3D Model Transform": "158.267,158.267,0,0,0,0,0,0,0",
+        "3D Model": "ba71f3cdab504178a9a45bd067d2295b",
+        "3D Model Title": "LGA-14_L2.5-W3.0-H0.9-P0.50",
+        "3D Model Transform": "118.11,98.425,0,0,0,0,-0.005,0.0005,0",
         "Accelerometer Sensing Axis": "X,Y,Z",
         "Acceleration Measurement Range (MAX)": "±16g",
         "Gyroscope Sensing Axis": "X,Y,Z",
-        "Gyroscope Measurement Range (MAX)": "±2000dps",
+        "Gyroscope Measurement Range (MAX)": "±4000dps",
         "Sensor Type": "IMU (accelerometer + gyroscope)",
         "Output Bits": "16bit",
-        "Interface": "I2C；SPI",
-        "Voltage - Supply": "2.375V~3.46V",
-        "Cache Size": "1KB",
-        "Standby Current": "5uA",
+        "Interface": "I3C；I2C；SPI",
+        "Voltage - Supply": "1.71V~3.6V",
+        "Cache Size": "4.5KB",
+        "Standby Current": "2.6uA",
         "Operating Temperature": "-40℃~+85℃",
-        "Features": "Motion event detection；Synchronization and timestamp",
+        "Features": "-",
         "Name": "={Manufacturer Part}",
-        "Description": "Accelerometer Sensing Axis:X,Y,Z Acceleration Measurement Range (MAX):±16g Acceleration Measurement Range (MAX):±16g Gyroscope Sensing Axis:X,Y,Z Gyroscope Measurement Range (MAX):±2000dps Gyroscope Measurement Range (MAX):±2000dps Sensor Type:IMU (accele",
+        "Description": "LSM6DSVETR 6-axis IMU, Mode 1 (I2C)",
         "Reuse Block": "",
         "Group ID": "",
         "Channel ID": "$4I2",
-        "DeviceName": "MPU-6000",
-        "FootprintName": "QFN-24_L4.0-W4.0-P0.50-BL-EP2.7"
+        "DeviceName": "LSM6DSVETR",
+        "FootprintName": "LGA-14_L3.0-W2.5-P0.50-TL"
       },
       "altLibs": {
         "devices": [],
@@ -6613,7 +6613,7 @@
       },
       "pinInfoMap": {
         "1": {
-          "name": "CLKIN",
+          "name": "SDO/SA0",
           "number": "1",
           "net": "GND",
           "pinClass": "",
@@ -6623,9 +6623,9 @@
           }
         },
         "2": {
-          "name": "NC",
+          "name": "SDx",
           "number": "2",
-          "net": "",
+          "net": "GND",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -6633,9 +6633,9 @@
           }
         },
         "3": {
-          "name": "NC",
+          "name": "SCx",
           "number": "3",
-          "net": "",
+          "net": "GND",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -6643,9 +6643,9 @@
           }
         },
         "4": {
-          "name": "NC",
+          "name": "INT1",
           "number": "4",
-          "net": "",
+          "net": "IMU_INT",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -6653,9 +6653,9 @@
           }
         },
         "5": {
-          "name": "NC",
+          "name": "VDDIO",
           "number": "5",
-          "net": "",
+          "net": "MAIN_3V3",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -6663,9 +6663,9 @@
           }
         },
         "6": {
-          "name": "AUX_DA",
+          "name": "GND",
           "number": "6",
-          "net": "",
+          "net": "GND",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -6673,9 +6673,9 @@
           }
         },
         "7": {
-          "name": "AUX_CL",
+          "name": "GND",
           "number": "7",
-          "net": "",
+          "net": "GND",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -6683,7 +6683,7 @@
           }
         },
         "8": {
-          "name": "/CS",
+          "name": "VDD",
           "number": "8",
           "net": "MAIN_3V3",
           "pinClass": "",
@@ -6693,9 +6693,9 @@
           }
         },
         "9": {
-          "name": "AD0/SDO",
+          "name": "INT2",
           "number": "9",
-          "net": "GND",
+          "net": "",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -6703,9 +6703,9 @@
           }
         },
         "10": {
-          "name": "REGOUT",
+          "name": "OCS_AUX",
           "number": "10",
-          "net": "IMU_REGOUT",
+          "net": "",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -6713,9 +6713,9 @@
           }
         },
         "11": {
-          "name": "FSYNC",
+          "name": "SDO_AUX",
           "number": "11",
-          "net": "GND",
+          "net": "",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -6723,9 +6723,9 @@
           }
         },
         "12": {
-          "name": "INT",
+          "name": "CS",
           "number": "12",
-          "net": "IMU_INT",
+          "net": "MAIN_3V3",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -6733,9 +6733,9 @@
           }
         },
         "13": {
-          "name": "VDD",
+          "name": "SCL",
           "number": "13",
-          "net": "MAIN_3V3",
+          "net": "MAIN_I2C_SCL",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
@@ -6743,123 +6743,13 @@
           }
         },
         "14": {
-          "name": "NC",
+          "name": "SDA",
           "number": "14",
-          "net": "",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "14"
-          }
-        },
-        "15": {
-          "name": "NC",
-          "number": "15",
-          "net": "",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "15"
-          }
-        },
-        "16": {
-          "name": "NC",
-          "number": "16",
-          "net": "",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "16"
-          }
-        },
-        "17": {
-          "name": "NC",
-          "number": "17",
-          "net": "",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "17"
-          }
-        },
-        "18": {
-          "name": "GND",
-          "number": "18",
-          "net": "GND",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "18"
-          }
-        },
-        "19": {
-          "name": "RESV",
-          "number": "19",
-          "net": "",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "19"
-          }
-        },
-        "20": {
-          "name": "CPOUT",
-          "number": "20",
-          "net": "IMU_CPOUT",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "20"
-          }
-        },
-        "21": {
-          "name": "RESV",
-          "number": "21",
-          "net": "",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "21"
-          }
-        },
-        "22": {
-          "name": "RESV",
-          "number": "22",
-          "net": "",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "22"
-          }
-        },
-        "23": {
-          "name": "SCL/SCLK",
-          "number": "23",
-          "net": "MAIN_I2C_SCL",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "23"
-          }
-        },
-        "24": {
-          "name": "SDA/SDI",
-          "number": "24",
           "net": "MAIN_I2C_SDA",
           "pinClass": "",
           "pinDifferentialPairClass": "",
           "props": {
-            "Pin Number": "24"
-          }
-        },
-        "25": {
-          "name": "EP",
-          "number": "25",
-          "net": "GND",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "25"
+            "Pin Number": "14"
           }
         }
       }
@@ -6895,126 +6785,6 @@
         "Group ID": "",
         "Channel ID": "$4I3",
         "DeviceName": "CC0603KRX7R9BB104",
-        "FootprintName": "C0603"
-      },
-      "altLibs": {
-        "devices": [],
-        "footprints": []
-      },
-      "pinInfoMap": {
-        "1": {
-          "name": "1",
-          "number": "1",
-          "net": "GND",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "1"
-          }
-        },
-        "2": {
-          "name": "2",
-          "number": "2",
-          "net": "IMU_REGOUT",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "2"
-          }
-        }
-      }
-    },
-    "gge59": {
-      "props": {
-        "Add into BOM": "yes",
-        "Convert to PCB": "yes",
-        "Device": "c78671dd1706e5d4",
-        "Footprint": "e9df6615df73f3d1",
-        "PCB Layer": "Default",
-        "Symbol": "15490ed9a81605a6",
-        "Designator": "C17",
-        "Unique ID": "gge59",
-        "LCSC Part Name": "2.2nF ±10% 50V",
-        "Supplier Part": "C16033",
-        "Manufacturer": "SAMSUNG(三星)",
-        "Manufacturer Part": "CL10B222KB8NNNC",
-        "Supplier Footprint": "0603",
-        "JLCPCB Part Class": "Extended Part",
-        "Datasheet": "https://item.szlcsc.com/datasheet/CL10B222KB8NNNC/16715.html",
-        "Supplier": "LCSC",
-        "3D Model": "624118aa3cc7497086c383c2d72e0852",
-        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
-        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
-        "Value": "2.2nF",
-        "Tolerance": "±10%",
-        "Voltage Rating": "50V",
-        "Temperature Coefficient": "X7R",
-        "Name": "={Value}",
-        "Description": "Capacitance:2.2nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R ",
-        "Reuse Block": "",
-        "Group ID": "",
-        "Channel ID": "$4I4",
-        "DeviceName": "CL10B222KB8NNNC",
-        "FootprintName": "C0603"
-      },
-      "altLibs": {
-        "devices": [],
-        "footprints": []
-      },
-      "pinInfoMap": {
-        "1": {
-          "name": "1",
-          "number": "1",
-          "net": "IMU_CPOUT",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "1"
-          }
-        },
-        "2": {
-          "name": "2",
-          "number": "2",
-          "net": "GND",
-          "pinClass": "",
-          "pinDifferentialPairClass": "",
-          "props": {
-            "Pin Number": "2"
-          }
-        }
-      }
-    },
-    "gge60": {
-      "props": {
-        "Add into BOM": "yes",
-        "Convert to PCB": "yes",
-        "Device": "9f2976532fab920e",
-        "Footprint": "e9df6615df73f3d1",
-        "PCB Layer": "Default",
-        "Symbol": "602fef8c37e70fff",
-        "Designator": "C18",
-        "Unique ID": "gge60",
-        "LCSC Part Name": "10nF ±10% 50V",
-        "Supplier Part": "C1589",
-        "Manufacturer": "SAMSUNG(三星)",
-        "Manufacturer Part": "CL10B103KB8NNNC",
-        "Supplier Footprint": "0603",
-        "JLCPCB Part Class": "Extended Part",
-        "Datasheet": "https://item.szlcsc.com/datasheet/CL10B103KB8NNNC/1941.html",
-        "Supplier": "LCSC",
-        "3D Model": "624118aa3cc7497086c383c2d72e0852",
-        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
-        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
-        "Value": "10nF",
-        "Tolerance": "±10%",
-        "Voltage Rating": "50V",
-        "Temperature Coefficient": "X7R",
-        "Name": "={Value}",
-        "Description": "Capacitance:10nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R ",
-        "Reuse Block": "",
-        "Group ID": "",
-        "Channel ID": "$4I5",
-        "DeviceName": "CL10B103KB8NNNC",
         "FootprintName": "C0603"
       },
       "altLibs": {
@@ -7073,7 +6843,7 @@
         "Description": "Capacitance:100nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R ",
         "Reuse Block": "",
         "Group ID": "",
-        "Channel ID": "$4I6",
+        "Channel ID": "$4I4",
         "DeviceName": "CC0603KRX7R9BB104",
         "FootprintName": "C0603"
       },
@@ -7136,7 +6906,7 @@
         "Description": "Type:Thick Film Resistor Resistance:1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ ",
         "Reuse Block": "",
         "Group ID": "",
-        "Channel ID": "$4I7",
+        "Channel ID": "$4I5",
         "DeviceName": "0603WAF1001T5E",
         "FootprintName": "R0603"
       },
@@ -7197,7 +6967,7 @@
         "Description": "Capacitance:1nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R Operating Temperature:-55℃~+125℃ Operating Temperature:-55℃~+125℃ ",
         "Reuse Block": "",
         "Group ID": "",
-        "Channel ID": "$4I8",
+        "Channel ID": "$4I6",
         "DeviceName": "CL10B102KB8NNNC",
         "FootprintName": "C0603"
       },
@@ -7260,7 +7030,7 @@
         "Description": "Type:Thick Film Resistor Resistance:1kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ ",
         "Reuse Block": "",
         "Group ID": "",
-        "Channel ID": "$4I9",
+        "Channel ID": "$4I7",
         "DeviceName": "0603WAF1001T5E",
         "FootprintName": "R0603"
       },
@@ -7321,7 +7091,7 @@
         "Description": "Capacitance:1nF Tolerance:±10% Tolerance:±10% Voltage Rating:50V Temperature Coefficient:X7R Operating Temperature:-55℃~+125℃ Operating Temperature:-55℃~+125℃ ",
         "Reuse Block": "",
         "Group ID": "",
-        "Channel ID": "$4I10",
+        "Channel ID": "$4I8",
         "DeviceName": "CL10B102KB8NNNC",
         "FootprintName": "C0603"
       },
@@ -7384,7 +7154,7 @@
         "Description": "Type:Thick Film Resistor Resistance:10kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature:-55℃~+155℃ Operating Temperature:-55℃~+155℃ ",
         "Reuse Block": "",
         "Group ID": "",
-        "Channel ID": "$4I11",
+        "Channel ID": "$4I9",
         "DeviceName": "0603WAF1002T5E",
         "FootprintName": "R0603"
       },
@@ -7453,7 +7223,7 @@
         "Description": "Pin Structure:2x7P Pitch:1.27mm Circluar Pins/Square Pins:Square pin Mounting Type:Surface Mount,Vertical Number of Rows:2 Number of Pins:14P Current Rating:3.4A Length of Mating Pin:3.05mm Length of End Connection Pin:- Contact Material:Phosphor bronze C",
         "Reuse Block": "",
         "Group ID": "",
-        "Channel ID": "$4I19",
+        "Channel ID": "$4I17",
         "DeviceName": "FTSH-107-01-L-DV-K-A",
         "FootprintName": "HDR-SMD_14P-P1.27_FTSH-107-01-L-DV-K-A"
       },
@@ -10066,16 +9836,20 @@
         "Designator": "D21",
         "Unique ID": "7afae5a1b6ab628e",
         "Name": "12V Zener",
-        "Manufacturer Part": "BZT52C12-7-F",
+        "Manufacturer Part": "BZT52B12",
         "Supplier Footprint": "SOD123",
         "Value": "12V Zener",
         "3D Model": "31ae3d5c025440ebafdeabfabec0ebeb",
         "3D Model Title": "SOD-123_L2.7-W1.6-H1.4-LS3.7",
         "3D Model Transform": "146.026,62.992,0,180,0,0,0,0,0",
+        "Manufacturer": "HJC",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C22395569",
+        "LCSC Part #": "C22395569",
         "Group ID": "",
         "Channel ID": "$2I10",
         "Reuse Block": "",
-        "DeviceName": "BZT52C12-7-F",
+        "DeviceName": "BZT52B12",
         "FootprintName": "RD_SOD123"
       },
       "altLibs": {
@@ -11356,16 +11130,20 @@
         "Designator": "C107",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "e237f0f7653e6f73",
-        "Manufacturer Part": "CL10B103KB8NNNC",
+        "Manufacturer Part": "0603B103K500NT",
         "Supplier Footprint": "C0603",
         "Value": "10nF",
         "3D Model": "624118aa3cc7497086c383c2d72e0852",
         "3D Model Title": "C0603_L1.6-W0.8-H0.8",
         "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Manufacturer": "FH",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C57112",
+        "LCSC Part #": "C57112",
         "Group ID": "",
         "Channel ID": "$2I34",
         "Reuse Block": "",
-        "DeviceName": "CL10B103KB8NNNC",
+        "DeviceName": "0603B103K500NT",
         "FootprintName": "C0603"
       },
       "altLibs": {
@@ -11600,16 +11378,20 @@
         "Designator": "C109",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "3c18c7310d1bf1e2",
-        "Manufacturer Part": "GRM32ER71H106KA12L",
+        "Manufacturer Part": "CL32B106KBJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "10uF 50V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C138687",
+        "LCSC Part #": "C138687",
         "Group ID": "",
         "Channel ID": "$1I4",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71H106KA12L",
+        "DeviceName": "CL32B106KBJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -11650,16 +11432,20 @@
         "Designator": "C110",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "01bde7465e3288f3",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$1I5",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -11700,16 +11486,20 @@
         "Designator": "C111",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "300fba1bdf5a9d3a",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$1I6",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -11899,17 +11689,21 @@
         "Designator": "R116",
         "Symbol": "f8a157c33f1905f8",
         "Unique ID": "04ce0e77c1fda372",
-        "Name": "13.3k",
-        "Manufacturer Part": "0603WAF1332T5E",
+        "Name": "13k",
+        "Manufacturer Part": "0603WAF1302T5E",
         "Supplier Footprint": "R0603",
-        "Value": "13.3k",
+        "Value": "13k",
         "3D Model": "112863783b5b41f1b5254f87eedc7932",
         "3D Model Title": "R0603",
         "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Manufacturer": "UNI-ROYAL",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C22797",
+        "LCSC Part #": "C22797",
         "Group ID": "",
         "Channel ID": "$1I10",
         "Reuse Block": "",
-        "DeviceName": "0603WAF1332T5E",
+        "DeviceName": "0603WAF1302T5E",
         "FootprintName": "R0603"
       },
       "altLibs": {
@@ -11949,17 +11743,21 @@
         "Designator": "R117",
         "Symbol": "f8a157c33f1905f8",
         "Unique ID": "40827eb36a2487ff",
-        "Name": "270R",
-        "Manufacturer Part": "0603WAF2700T5E",
+        "Name": "560R",
+        "Manufacturer Part": "0603WAF5600T5E",
         "Supplier Footprint": "R0603",
-        "Value": "270R",
+        "Value": "560R",
         "3D Model": "112863783b5b41f1b5254f87eedc7932",
         "3D Model Title": "R0603",
         "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Manufacturer": "UNI-ROYAL",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C23204",
+        "LCSC Part #": "C23204",
         "Group ID": "",
         "Channel ID": "$1I11",
         "Reuse Block": "",
-        "DeviceName": "0603WAF2700T5E",
+        "DeviceName": "0603WAF5600T5E",
         "FootprintName": "R0603"
       },
       "altLibs": {
@@ -12384,16 +12182,20 @@
         "Designator": "C120",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "dd65151775c0839e",
-        "Manufacturer Part": "GRM32ER71H106KA12L",
+        "Manufacturer Part": "CL32B106KBJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "10uF 50V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C138687",
+        "LCSC Part #": "C138687",
         "Group ID": "",
         "Channel ID": "$5I8",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71H106KA12L",
+        "DeviceName": "CL32B106KBJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -12434,16 +12236,20 @@
         "Designator": "C121",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "abe249b3d8f626a5",
-        "Manufacturer Part": "GRM32ER71H106KA12L",
+        "Manufacturer Part": "CL32B106KBJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "10uF 50V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C138687",
+        "LCSC Part #": "C138687",
         "Group ID": "",
         "Channel ID": "$5I9",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71H106KA12L",
+        "DeviceName": "CL32B106KBJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -12484,16 +12290,20 @@
         "Designator": "C122",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "5c747c28f4226ccd",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$5I10",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -12534,16 +12344,20 @@
         "Designator": "C123",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "423babfc238061e3",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$5I11",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -12584,16 +12398,20 @@
         "Designator": "C124",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "e1b62386a2fc176e",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$5I12",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -13168,16 +12986,20 @@
         "Designator": "C128",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "7eebab7c4e7cfbea",
-        "Manufacturer Part": "GRM32ER71H106KA12L",
+        "Manufacturer Part": "CL32B106KBJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "10uF 50V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C138687",
+        "LCSC Part #": "C138687",
         "Group ID": "",
         "Channel ID": "$5I22",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71H106KA12L",
+        "DeviceName": "CL32B106KBJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -13218,16 +13040,20 @@
         "Designator": "C129",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "447236715e98b424",
-        "Manufacturer Part": "GRM32ER71H106KA12L",
+        "Manufacturer Part": "CL32B106KBJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "10uF 50V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C138687",
+        "LCSC Part #": "C138687",
         "Group ID": "",
         "Channel ID": "$5I23",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71H106KA12L",
+        "DeviceName": "CL32B106KBJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -13268,16 +13094,20 @@
         "Designator": "C130",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "7d90fcf3c084bc1d",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$5I24",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -13318,16 +13148,20 @@
         "Designator": "C131",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "73a2fab82c3c4dfc",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$5I25",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -13368,16 +13202,20 @@
         "Designator": "C132",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "c88a108a01d80b47",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$5I26",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -13952,16 +13790,20 @@
         "Designator": "C136",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "2a2a6fabfe08b186",
-        "Manufacturer Part": "GRM32ER71H106KA12L",
+        "Manufacturer Part": "CL32B106KBJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "10uF 50V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C138687",
+        "LCSC Part #": "C138687",
         "Group ID": "",
         "Channel ID": "$6I8",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71H106KA12L",
+        "DeviceName": "CL32B106KBJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -14002,16 +13844,20 @@
         "Designator": "C137",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "be61a4be584cd68f",
-        "Manufacturer Part": "GRM32ER71H106KA12L",
+        "Manufacturer Part": "CL32B106KBJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "10uF 50V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C138687",
+        "LCSC Part #": "C138687",
         "Group ID": "",
         "Channel ID": "$6I9",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71H106KA12L",
+        "DeviceName": "CL32B106KBJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -14052,16 +13898,20 @@
         "Designator": "C138",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "aa5496baf4974b96",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$6I10",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -14102,16 +13952,20 @@
         "Designator": "C139",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "5777064fd1589c71",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$6I11",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -14152,16 +14006,20 @@
         "Designator": "C140",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "44ef802d608a9685",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$6I12",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -14736,16 +14594,20 @@
         "Designator": "C144",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "b43bb250a6501e7b",
-        "Manufacturer Part": "GRM32ER71H106KA12L",
+        "Manufacturer Part": "CL32B106KBJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "10uF 50V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C138687",
+        "LCSC Part #": "C138687",
         "Group ID": "",
         "Channel ID": "$6I22",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71H106KA12L",
+        "DeviceName": "CL32B106KBJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -14786,16 +14648,20 @@
         "Designator": "C145",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "79a6dd7d4d7e44c6",
-        "Manufacturer Part": "GRM32ER71H106KA12L",
+        "Manufacturer Part": "CL32B106KBJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "10uF 50V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C138687",
+        "LCSC Part #": "C138687",
         "Group ID": "",
         "Channel ID": "$6I23",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71H106KA12L",
+        "DeviceName": "CL32B106KBJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -14836,16 +14702,20 @@
         "Designator": "C146",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "9301e6aeb57a346a",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$6I24",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -14886,16 +14756,20 @@
         "Designator": "C147",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "5f53880bba5d00d9",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$6I25",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -14936,16 +14810,20 @@
         "Designator": "C148",
         "Symbol": "f9f7ec172252ca69",
         "Unique ID": "1533c1944ee0f19e",
-        "Manufacturer Part": "GRM32ER71E226KE15L",
+        "Manufacturer Part": "CL32B226KAJNNNE",
         "Supplier Footprint": "C1210",
         "Value": "22uF 25V",
         "3D Model": "9bc01558702f4bd6b0b47bb74017b6c5",
         "3D Model Title": "C1210_L3.2-W2.5-H2.5",
         "3D Model Transform": "125.984,98.425,0,0,0,0,0,0,0",
+        "Manufacturer": "Samsung",
+        "Supplier": "LCSC",
+        "Datasheet": "https://jlcpcb.com/partdetail/C309062",
+        "LCSC Part #": "C309062",
         "Group ID": "",
         "Channel ID": "$6I26",
         "Reuse Block": "",
-        "DeviceName": "GRM32ER71E226KE15L",
+        "DeviceName": "CL32B226KAJNNNE",
         "FootprintName": "RD_C1210"
       },
       "altLibs": {
@@ -15660,18 +15538,6 @@
       },
       "FB_11": {
         "net": "FB_11",
-        "ruleMap": {
-          "TrackPhysics": ""
-        }
-      },
-      "IMU_REGOUT": {
-        "net": "IMU_REGOUT",
-        "ruleMap": {
-          "TrackPhysics": ""
-        }
-      },
-      "IMU_CPOUT": {
-        "net": "IMU_CPOUT",
         "ruleMap": {
           "TrackPhysics": ""
         }

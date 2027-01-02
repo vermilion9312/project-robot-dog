@@ -1,10 +1,10 @@
-RobotDog Main v0.9.6
+RobotDog Main v0.9.7
 Fabrication review notes
 
 Use FR-4, 1.60 mm finished board, four copper layers, 1 oz copper on
 both outer and both inner layers. Use blue or green solder mask with
 white silkscreen. Minimum solder mask web in the design is approximately 0.162 mm.
-Tent all 600 vias on both sides. Preserve the mask webs on U26-U29.
+Tent all 595 vias on both sides. Preserve the mask webs on U26-U29.
 Confirm LDI mask registration and full land exposure on U26-U29 before
 production. Nominal per-side expansion is 0.025 mm at pins 1-4, 0.026 mm
 at pins 5/10, 0.042 mm at VIN and 0.040 mm at the remaining contacts.
@@ -23,14 +23,14 @@ Contact us before changing any drill size or tolerance.
 
 2 JP1 holes, 2.54 mm pitch, 1.10 mm plated holes.
 
-Use RobotDog_Main_v0.9.6_4L_1oz.zip. The plated drill file contains 684
-unique holes, including all 600 vias. The non-plated drill file contains
+Use RobotDog_Main_v0.9.7_4L_1oz.zip. The plated drill file contains 679
+unique holes, including all 595 vias. The non-plated drill file contains
 10 holes, J11 locating holes (2 x 1.02 mm) and H1-H8 (8 x 3.56 mm).
 Route H9-H10 as two unplated 13.00 mm internal cutouts per the GKO layer.
 The nearest J11 locating hole to via drill edge clearance is 0.532 mm.
 
-For engineering review, use the supplied top paste layer with 636 openings
-for 622 soldered SMD lands. Review at 0.10 mm stencil thickness. Keep
+For engineering review, use the supplied top paste layer with 622 openings
+for 608 soldered SMD lands. Review at 0.10 mm stencil thickness. Keep
 Q20's four centre windows, the split apertures on pins 6 and 9 of U26-U29
 and the polygonal VIN opening on pin 8. Q20 has 15 paste windows on three
 exposed terminals. Check the common source and drain lands against
@@ -49,9 +49,10 @@ the final stencil and placement file before assembly. Inspect paste
 registration and volume, then X-ray the joints under all five packages
 on the first assembly. Check for opens, bridging and excessive voiding.
 
-U5 is an MPU-6000. Leave its central paddle (25) unsoldered, completely
-covered with solder mask. No paste and no mask opening on this paddle.
-Keep all 24 perimeter pads exposed and pasted.
+U5 is an LSM6DSVETR in LGA-14. Expose and paste all 14 pads.
+Pin 1 is at lower right on the top view with the head connectors up.
+Verify orientation against the pin 1 dot before placement.
+For J11 option -P remove the pickup pad after assembly.
 
 L1-L5 use FEXU0660S, maximum body height 6.0 mm. Check assembled
 height against the 6.5 mm limit. Confirm exact manufacturer part numbers.

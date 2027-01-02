@@ -48,9 +48,9 @@ def resistor(n, code, value, start, end, section):
 caps = {
     '100nF': ('CC0603KRX7R9BB104', 'C0603'),
     '1uF': ('CL10A105KB8NNNC', 'C0603'),
-    '10nF': ('CL10B103KB8NNNC', 'C0603'),
-    '10uF 50V': ('GRM32ER71H106KA12L', 'C1210'),
-    '22uF 25V': ('GRM32ER71E226KE15L', 'C1210'),
+    '10nF': ('0603B103K500NT', 'C0603'),
+    '10uF 50V': ('CL32B106KBJNNNE', 'C1210'),
+    '22uF 25V': ('CL32B226KAJNNNE', 'C1210'),
     '47nF': ('CL10B473KB8NNNC', 'C0603'),
     '150pF': ('CL10C151JB8NNNC', 'C0603'),
     '68pF': ('CL10C680JB8NNNC', 'C0603'),
@@ -85,7 +85,7 @@ add('D20', 'SMAJ15A-13-F', 'SMA', 'SMAJ15A', ['SHUNT_HI', G], s)
 add('U21', 'TPS3700DDCR', 'SOT23-6', 'TPS3700',
     [EN, G, 'BAT_UV', 'BAT_OV', 'MON_VDD', EN], s)
 resistor(100, '3301', '3.3k', VIN, 'MON_VDD', s)
-add('D21', 'BZT52C12-7-F', 'SOD123', '12V Zener', ['MON_VDD', G], s)
+add('D21', 'BZT52B12', 'SOD123', '12V Zener', ['MON_VDD', G], s)
 cap(102, '100nF', 'MON_VDD', G, s)
 resistor(101, '2673', '267k', VIN, 'BAT_UV', s)
 resistor(102, '1002', '10k', 'BAT_UV', G, s)
@@ -124,8 +124,8 @@ cap(111, '22uF 25V', L5, G, s)
 cap(112, '100nF', 'V5_BOOT', 'V5_SW', s)
 cap(113, '68pF', L5, 'V5_FB', s)
 resistor(115, '1003', '100k', L5, 'V5_FB', s)
-resistor(116, '1332', '13.3k', 'V5_FB', 'V5_TRIM', s)
-resistor(117, '2700', '270R', 'V5_TRIM', G, s)
+resistor(116, '1302', '13k', 'V5_FB', 'V5_TRIM', s)
+resistor(117, '5600', '560R', 'V5_TRIM', G, s)
 
 # PG outputs share the MCU's existing R27 pull-up. Sense before each branch fuse.
 for i,s in enumerate(['FL','FR','RL','RR']):

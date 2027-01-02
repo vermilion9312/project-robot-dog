@@ -1,4 +1,4 @@
-"""Summarize a v0.9.6 CAM work folder without touching the released design.
+"""Summarize a v0.9.7 CAM work folder without touching the released design.
 
 Run after the Gerber-specific copper, nets, mask, paste, silk and dfm_plot
 checks in the same work folder.  Pass the folder path or its basename.
@@ -46,7 +46,7 @@ class Hole:
 def drill_geometry(cam, board, nets):
     """Verify an actual concentric flash on each layer of every plated hole."""
     drills = {(x, y): d for x, y, d in cam.pth}
-    assert len(drills) == len(cam.pth) == 684
+    assert len(drills) == len(cam.pth) == 679
     lands = {}
     for layer in cam.layers:
         current = {}
@@ -71,7 +71,7 @@ def drill_geometry(cam, board, nets):
         assert abs(drills[xy] - v['holeDiameter'] * MM) < 0.00001
         assert abs(lands[xy][0] - v['viaDiameter'] * MM) < 0.00001
         holes.append(Hole(xy, drills[xy], 'VIA', f'via{n}', v['netName'], *lands[xy]))
-    assert not actual and len(via_xy) == len(cam.via) == 600
+    assert not actual and len(via_xy) == len(cam.via) == 595
     for xy in sorted(drills.keys() - via_xy):
         key = cam.nearest(cam.Point(xy))
         assert cam.pins[key][5] == 'DIP'
@@ -95,7 +95,7 @@ def drill_geometry(cam, board, nets):
             name = ids.pop((round(x, 5), round(y, 5), round(d, 5)))
         kind = 'CUTOUT' if (x, y, d) in cam.cutouts else 'NPTH'
         holes.append(Hole((x, y), d, kind, name))
-    assert len(holes) == 696 and not ids and peg == 2
+    assert len(holes) == 691 and not ids and peg == 2
     return holes
 
 
@@ -133,7 +133,7 @@ def drill_minima(cam, holes):
 
 def silk_checks(cam, holes, silk, nets, labels):
     gaps = {k: m for m, k, *_ in silk['mask']}
-    assert set(gaps) == set(nets) - {'U5_25'}
+    assert set(gaps) == set(nets)
     assert set(nets) == {k for _, k, *_ in silk['pad']} == set(cam.names)
     centers = dict(zip(cam.names, cam.pts))
     with (cam.D / 'dfm-silk.csv').open('w', encoding='utf-8-sig', newline='') as out:
@@ -244,7 +244,7 @@ def audit(folder):
     used = Counter(i for indexes in windows.values() for i in indexes)
     assert len(used) == len(pasted) and max(used.values()) == 1
     dry = {k for k, indexes in windows.items() if not indexes}
-    assert dry == {'U5_25'}, dry
+    assert not dry, dry
     mask_tree = cam.STRtree(list(cam.objs('GTS')))
     for k, g in pad_shapes.items():
         assert bool(len(mask_tree.query(g, predicate='intersects'))) == (k not in dry), k
@@ -258,7 +258,7 @@ def audit(folder):
         min_web=min(cam.metric(pasted[i], pasted[j]) for i, j in cam.pairs(pasted, 0.5)),
         deliberately_masked=sorted(dry),
         paste_pads=len(smd) - len(dry),
-        missing=len(dry - {'U5_25'}),
+        missing=len(dry),
         power_pads=power,
     )
     (revision,) = [

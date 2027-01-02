@@ -41,7 +41,7 @@
     "title": "SMA_L4.4-W2.6-LS5.0-RD",
     "transform": "204.724,98.425,0,0,0,0,0,0,0"
   },
-  "BZT52C12-7-F": {
+  "BZT52B12": {
     "source": "C124196",
     "uuid": "31ae3d5c025440ebafdeabfabec0ebeb",
     "title": "SOD-123_L2.7-W1.6-H1.4-LS3.7",
@@ -53,13 +53,13 @@
     "title": "FUSE-SMD_L6.1-W2.7-H2.7",
     "transform": "240.157,106.299,0,0,0,0,0,0,0"
   },
-  "GRM32ER71H106KA12L": {
+  "CL32B106KBJNNNE": {
     "source": "C77102",
     "uuid": "9bc01558702f4bd6b0b47bb74017b6c5",
     "title": "C1210_L3.2-W2.5-H2.5",
     "transform": "125.984,98.425,0,0,0,0,0,0,0"
   },
-  "GRM32ER71E226KE15L": {
+  "CL32B226KAJNNNE": {
     "source": "C21397",
     "uuid": "9bc01558702f4bd6b0b47bb74017b6c5",
     "title": "C1210_L3.2-W2.5-H2.5",

@@ -3,7 +3,7 @@ from integrate import ROOT,OLD,OUT,csv,json
 from board_dxf import extent,board,keepouts
 from shapely.geometry import Point
 from itertools import combinations
-import head_block,power_block,direct_schematic
+import head_block,power_block,direct_schematic,imu_pcb
 
 def table(name):
     with (OLD/'exports'/name).open(encoding='utf-8-sig') as f:return list(csv.DictReader(f))
@@ -16,7 +16,9 @@ for pin in table('main-pin-net.csv'):
         n=int(pin['pin'])
         while len(main[r]['nets'])<n:main[r]['nets'].append('')
         main[r]['nets'][n-1]=pin['net']
-main['U5'].update(value='MPU-6000',mpn='MPU-6000',lcsc='C92401')
+main['U5'].update(value='LSM6DSVETR',mpn='LSM6DSVETR',lcsc='C41785564',pkg=imu_pcb.FP_NAME,nets=imu_pcb.NETS)
+main['C16']['nets']=['GND','MAIN_3V3']
+del main['C17'],main['C18']
 del main['R4']
 main['JP1']=dict(ref='JP1',value='BOOT0',mpn='B-2100S02P-A110',pkg='HDR-TH_2P-P2.54-V-M-1',
                  section='CONTROL',populate='FIT',lcsc='C124375',nets=['BOOT0','MAIN_3V3'])
@@ -27,7 +29,7 @@ sizes={'R0603':(2.82,1.46,.65),'C0603':(2.32,1.52,1.1),'C1210':(4.68,2.84,2.8),
        'SMA':(5.85,3,2.6),'RPA10':(3.6,3.6,1.2),'FEXU0660S':(6.4,6.2,6.0),
        'TDSON8':(5.4,6.85,1.4),'TSSOP24':(7.55,8,1.4)}
 special={'JP1':(5.08,2.54,8.54),'U1':(10.2,10.2,1.65),'U2':(3.1,3.9,1.5),'U3':(8.3,9.9,1.35),
-         'U4':(15.7,12.2,2.7),'U5':(5.3,5.3,1.2),'Y1':(14.6,5.05,4.8),
+         'U4':(15.7,12.2,2.7),'U5':(3.1,2.6,1.0),'Y1':(14.6,5.05,4.8),
          'D1':(3.25,1.7,1.2),'SW1':(5.8,3.25,3.5),'J11':(9.6,7.35,5.5)}
 def put(ref,x,y,a=0):
     p=parts[ref]
@@ -76,8 +78,8 @@ for c in prev['placements']:
 for ref,q in {
  'U3':(23.5,33.1),'C13':(29.8,29,180),'R10':(29.8,31.2),'R7':(36.25,30,90),'R8':(36.25,34.1,90),
  'U4':(65.4,51.4,180),'C14':(75.55,56.2,180),'R23':(63.2,60.2,90),
- 'U5':(52,63.9),'C16':(56.4,63.5,180),'C17':(47.65,63.1,180),'C18':(56.4,65.45,180),
- 'C19':(53.25,59.5,270),'SW1':(20.2,63.7),'D1':(18.3,69.3),'R6':(22.1,69.3),
+ 'U5':(52,63.9,180),'C16':(52.8,60.55,270),
+ 'C19':(50.8,60.55,270),'SW1':(20.2,63.7),'D1':(18.3,69.3),'R6':(22.1,69.3),
  'U2':(41.7,68.5),'C1':(38.4,69.8),'C2':(38.4,67.2),'C3':(41.7,65.1,180),
  'R1':(45.25,69.8),'R27':(54,50.5,90)
 }.items():put(ref,*q)

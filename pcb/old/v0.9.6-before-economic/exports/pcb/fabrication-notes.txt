@@ -1,0 +1,61 @@
+RobotDog Main v0.9.6
+Fabrication review notes
+
+Use FR-4, 1.60 mm finished board, four copper layers, 1 oz copper on
+both outer and both inner layers. Use blue or green solder mask with
+white silkscreen. Minimum solder mask web in the design is approximately 0.162 mm.
+Tent all 600 vias on both sides. Preserve the mask webs on U26-U29.
+Confirm LDI mask registration and full land exposure on U26-U29 before
+production. Nominal per-side expansion is 0.025 mm at pins 1-4, 0.026 mm
+at pins 5/10, 0.042 mm at VIN and 0.040 mm at the remaining contacts.
+These margins are tighter than the TI RPA0010A drawing example.
+
+Please confirm the finished plated hole limits below before production.
+Contact us before changing any drill size or tolerance.
+
+80 Molex 5267 contact holes, 2.50 mm pitch
+  Nominal drill file entry 0.85 mm. Finished hole 0.80 to 0.90 mm.
+  Target finished diameter 0.85 mm +/-0.05 mm.
+
+2 XT60PB-M contact holes on J20, 7.20 mm pitch
+  Nominal drill file entry 4.60 mm. Finished hole 4.60 to 4.70 mm.
+  Target finished diameter 4.65 mm +/-0.05 mm.
+
+2 JP1 holes, 2.54 mm pitch, 1.10 mm plated holes.
+
+Use RobotDog_Main_v0.9.6_4L_1oz.zip. The plated drill file contains 684
+unique holes, including all 600 vias. The non-plated drill file contains
+10 holes, J11 locating holes (2 x 1.02 mm) and H1-H8 (8 x 3.56 mm).
+Route H9-H10 as two unplated 13.00 mm internal cutouts per the GKO layer.
+The nearest J11 locating hole to via drill edge clearance is 0.532 mm.
+
+For engineering review, use the supplied top paste layer with 636 openings
+for 622 soldered SMD lands. Review at 0.10 mm stencil thickness. Keep
+Q20's four centre windows, the split apertures on pins 6 and 9 of U26-U29
+and the polygonal VIN opening on pin 8. Q20 has 15 paste windows on three
+exposed terminals. Check the common source and drain lands against
+Infineon BSC010N04LS6, Fig. 2. Review the four TPS56837 devices against
+TI RPA0010A 4224047/A, including all side and inner lead clearances.
+
+Request engineering approval for the following stencil adjustments.
+Do not automatically widen, shrink, merge or recenter the power apertures.
+For U26-U29 pins 1-4 use 0.71 x 0.28 mm copper and 0.56 x 0.28 mm
+paste, with rounded corners. Pins 6 and 9 have separate paired apertures
+with 0.20 mm webs. Q20 gate land is 0.54 x 1.055 mm. Its 0.43 x 0.79 mm
+aperture is centred 2.730 mm towards the battery end from the package
+centre, 0.145 mm inboard of the Infineon example. Retain all 15 windows.
+Use 0.10 mm laser-cut stencil thickness for these five devices. Confirm
+the final stencil and placement file before assembly. Inspect paste
+registration and volume, then X-ray the joints under all five packages
+on the first assembly. Check for opens, bridging and excessive voiding.
+
+U5 is an MPU-6000. Leave its central paddle (25) unsoldered, completely
+covered with solder mask. No paste and no mask opening on this paddle.
+Keep all 24 perimeter pads exposed and pasted.
+
+L1-L5 use FEXU0660S, maximum body height 6.0 mm. Check assembled
+height against the 6.5 mm limit. Confirm exact manufacturer part numbers.
+Hold assembly pending updated PCB and SMT DFM and engineering review.
+The JLCDFM CPL is for model alignment during inspection only. Confirm
+machine origins and polarity before assembly, including J20 pin 1 (+).
+Please confirm any changes before drilling or cutting a stencil.

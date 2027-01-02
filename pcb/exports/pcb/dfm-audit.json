@@ -1,7 +1,7 @@
 {
-  "revision": "0.9.6",
-  "board_sha256": "7f69fa92da2100690f2873c9adfc302859b22e45503e2c42a4d95bf01d46f803",
-  "gerber_sha256": "d22254c4c97f76eba9fe6725bcbec90e046c4479847f93f37991d0f59669c93b",
+  "revision": "0.9.7",
+  "board_sha256": "d57b2521bfc269d59e96fbf36deca0caba8625fc86f4dea870b40360d079aabb",
+  "gerber_sha256": "287eb6fdd7c92135a1b4936f7b9a04ba25e06292114dbd170d522810d92ed0aa",
   "scope": "Local Gerber and drill checks. Excludes manufacturer approval and physical testing.",
   "units": "mm",
   "mask_color": "blue or green",
@@ -12,7 +12,7 @@
     1
   ],
   "drills": {
-    "VIA 0.3": 500,
+    "VIA 0.3": 495,
     "VIA 0.4": 100,
     "PTH 0.85": 80,
     "PTH 1.1": 2,
@@ -76,21 +76,21 @@
       "value": 0.5062258,
       "at": [
         "via10 LOGIC_5V (22.1, 94.5)",
-        "via585 LOGIC_5V (22.0, 95.3)"
+        "via573 LOGIC_5V (22.0, 95.3)"
       ]
     },
     "VIA_VIA_pad_gap_same_net": {
       "value": 0.1912258,
       "at": [
         "via10 LOGIC_5V (22.1, 94.5)",
-        "via585 LOGIC_5V (22.0, 95.3)"
+        "via573 LOGIC_5V (22.0, 95.3)"
       ]
     },
     "VIA_VIA_pad_gap_other_net": {
       "value": 0.2096211,
       "at": [
         "via161 GND (61.6, 106.4)",
-        "via526 PWM_11 (61.8, 105.6)"
+        "via514 PWM_11 (61.8, 105.6)"
       ]
     },
     "PTH_VIA_drill_gap": {
@@ -108,30 +108,30 @@
       ]
     },
     "NPTH_VIA_drill_gap": {
-      "value": 0.5319116,
+      "value": 0.5319126,
       "at": [
-        "via430 SWDIO (65.2, 30.0)",
-        "J11.peg1  (65.000076, 28.824975)"
+        "via418 SWDIO (65.2, 30.0)",
+        "J11.peg1  (65.000076, 28.824974)"
       ]
     },
     "NPTH_VIA_pad_to_npth": {
-      "value": 0.3744116,
+      "value": 0.3744126,
       "at": [
-        "via430 SWDIO (65.2, 30.0)",
-        "J11.peg1  (65.000076, 28.824975)"
+        "via418 SWDIO (65.2, 30.0)",
+        "J11.peg1  (65.000076, 28.824974)"
       ]
     },
     "CUTOUT_VIA_drill_gap": {
       "value": 0.6998299,
       "at": [
-        "via589 SERVO_FB_06 (47.9, 80.6)",
+        "via577 SERVO_FB_06 (47.9, 80.6)",
         "H9  (55.0, 82.5)"
       ]
     },
     "CUTOUT_VIA_pad_to_cutout": {
       "value": 0.5423299,
       "at": [
-        "via589 SERVO_FB_06 (47.9, 80.6)",
+        "via577 SERVO_FB_06 (47.9, 80.6)",
         "H9  (55.0, 82.5)"
       ]
     },
@@ -194,8 +194,8 @@
     "NPTH_NPTH_drill_gap": {
       "value": 5.33,
       "at": [
-        "J11.peg1  (65.000076, 28.824975)",
-        "J11.peg2  (65.000076, 35.174975)"
+        "J11.peg1  (65.000076, 28.824974)",
+        "J11.peg2  (65.000076, 35.174974)"
       ]
     },
     "CUTOUT_NPTH_drill_gap": {
@@ -216,8 +216,8 @@
   "copper": {
     "opens": {},
     "shorts": {},
-    "nets": 195,
-    "nc": 50,
+    "nets": 183,
+    "nc": 40,
     "orphan_groups": [],
     "layers": {
       "GTL": {
@@ -276,7 +276,7 @@
             28.825
           ],
           "-",
-          "NC_J11_02"
+          "SWDIO"
         ],
         "mask_foreign_copper": [
           0.1592,
@@ -493,7 +493,7 @@
     }
   },
   "silkscreen": {
-    "labels": 247,
+    "labels": 246,
     "pin_labels": 98,
     "min_text_ink_height": 1.0055,
     "min_stroke": 0.18,
@@ -503,8 +503,8 @@
     "drill_clearances": {
       "VIA": {
         "minimum": [
-          0.20116,
-          "via123 GND (20.8, 106.4)"
+          0.15294,
+          "via530 MUX_EN_N (55.8, 59.1)"
         ],
         "overlaps": 0,
         "under_0_15": 0
@@ -519,8 +519,8 @@
       },
       "NPTH": {
         "minimum": [
-          1.04497,
-          "J11.peg1  (65.000076, 28.824975)"
+          1.04498,
+          "J11.peg1  (65.000076, 28.824974)"
         ],
         "overlaps": 0,
         "under_0_15": 0
@@ -536,29 +536,29 @@
     }
   },
   "different_net_pad_min": [
-    0.21199,
-    "U5_17",
-    "U5_18"
+    0.21455,
+    "U26_1",
+    "U26_10"
   ],
   "mask": {
     "GTS": {
-      "openings": 700,
+      "openings": 686,
       "mask_dams_under_0.1": [],
       "mask_dam_min": [
         [
-          0.16199,
+          0.16356,
           [
-            "U5_17",
+            "U26_1",
             [
-              51.2499,
-              61.9
+              24.655,
+              108.25
             ]
           ],
           [
-            "U5_18",
+            "U26_10",
             [
-              50.7579,
-              61.9
+              25.07,
+              107.6
             ]
           ]
         ]
@@ -604,14 +604,14 @@
         ]
       ],
       "silk_outside_outline": 0,
-      "paste_apertures": 636,
-      "paste_valid_centers": 610,
-      "mask_valid_centers": 706,
+      "paste_apertures": 622,
+      "paste_valid_centers": 596,
+      "mask_valid_centers": 692,
       "silk_apertures_mm": {
-        "0.18": 7870,
+        "0.18": 7830,
         "0.19": 1584,
         "0.2": 354,
-        "0.22": 19,
+        "0.22": 17,
         "0.24": 2,
         "0.26": 4
       }
@@ -658,13 +658,11 @@
     }
   },
   "stencil": {
-    "smd_pads": 623,
-    "openings": 636,
+    "smd_pads": 608,
+    "openings": 622,
     "min_web": 0.2,
-    "deliberately_masked": [
-      "U5_25"
-    ],
-    "paste_pads": 622,
+    "deliberately_masked": [],
+    "paste_pads": 608,
     "missing": 0,
     "power_pads": {
       "Q20_1": {
@@ -963,7 +961,7 @@
       }
     }
   },
-  "quote_zip_sha256": "d8e28996883d07a7bf6bc622c058b150a375dab1cadf5e1566cff1b6a37b6887",
-  "online_pcb_dfm": "Pending for v0.9.6",
-  "online_smt_dfm": "Pending for v0.9.6"
+  "quote_zip_sha256": "cc3ef713d34f2fe39f9eb9ca2155b4b2ec3ff7ba9b231c58e27da22d6fd14615",
+  "online_pcb_dfm": "Pending for v0.9.7",
+  "online_smt_dfm": "Pending for v0.9.7"
 }

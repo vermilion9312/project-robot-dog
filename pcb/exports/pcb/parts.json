@@ -972,45 +972,34 @@
   },
   {
     "ref": "U5",
-    "value": "MPU-6000",
-    "pkg": "QFN-24_L4.0-W4.0-P0.50-BL-EP2.7",
-    "mpn": "MPU-6000",
+    "value": "LSM6DSVETR",
+    "pkg": "LGA-14_L3.0-W2.5-P0.50-TL",
+    "mpn": "LSM6DSVETR",
     "nets": [
       "GND",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "",
-      "MAIN_3V3",
       "GND",
-      "IMU_REGOUT",
       "GND",
       "IMU_INT",
       "MAIN_3V3",
-      "",
-      "",
-      "",
-      "",
       "GND",
+      "GND",
+      "MAIN_3V3",
       "",
-      "IMU_CPOUT",
       "",
       "",
+      "MAIN_3V3",
       "MAIN_I2C_SCL",
-      "MAIN_I2C_SDA",
-      "GND"
+      "MAIN_I2C_SDA"
     ],
     "section": "CONTROL",
     "populate": "FIT",
-    "lcsc": "C92401",
+    "lcsc": "C41785564",
     "x": 52,
     "y": 63.9,
-    "a": 0,
-    "w": 5.3,
-    "h": 5.3,
-    "z": 1.2
+    "a": 180,
+    "w": 3.1,
+    "h": 2.6,
+    "z": 1.0
   },
   {
     "ref": "C16",
@@ -1019,52 +1008,14 @@
     "mpn": "CC0603KRX7R9BB104",
     "nets": [
       "GND",
-      "IMU_REGOUT"
-    ],
-    "section": "CONTROL",
-    "populate": "FIT",
-    "lcsc": "C14663",
-    "x": 56.4,
-    "y": 63.5,
-    "a": 180,
-    "w": 2.32,
-    "h": 1.52,
-    "z": 1.1
-  },
-  {
-    "ref": "C17",
-    "value": "2.2nF",
-    "pkg": "C0603",
-    "mpn": "CL10B222KB8NNNC",
-    "nets": [
-      "IMU_CPOUT",
-      "GND"
-    ],
-    "section": "CONTROL",
-    "populate": "FIT",
-    "lcsc": "C16033",
-    "x": 47.65,
-    "y": 63.1,
-    "a": 180,
-    "w": 2.32,
-    "h": 1.52,
-    "z": 1.1
-  },
-  {
-    "ref": "C18",
-    "value": "10nF",
-    "pkg": "C0603",
-    "mpn": "CL10B103KB8NNNC",
-    "nets": [
-      "GND",
       "MAIN_3V3"
     ],
     "section": "CONTROL",
     "populate": "FIT",
-    "lcsc": "C1589",
-    "x": 56.4,
-    "y": 65.45,
-    "a": 180,
+    "lcsc": "C14663",
+    "x": 52.8,
+    "y": 60.55,
+    "a": 270,
     "w": 2.32,
     "h": 1.52,
     "z": 1.1
@@ -1081,8 +1032,8 @@
     "section": "CONTROL",
     "populate": "FIT",
     "lcsc": "C14663",
-    "x": 53.25,
-    "y": 59.5,
+    "x": 50.8,
+    "y": 60.55,
     "a": 270,
     "w": 2.32,
     "h": 1.52,
@@ -1924,7 +1875,7 @@
   },
   {
     "ref": "D21",
-    "mpn": "BZT52C12-7-F",
+    "mpn": "BZT52B12",
     "pkg": "SOD123",
     "value": "12V Zener",
     "nets": [
@@ -2321,7 +2272,7 @@
   },
   {
     "ref": "C107",
-    "mpn": "CL10B103KB8NNNC",
+    "mpn": "0603B103K500NT",
     "pkg": "C0603",
     "value": "10nF",
     "nets": [
@@ -2414,7 +2365,7 @@
   },
   {
     "ref": "C109",
-    "mpn": "GRM32ER71H106KA12L",
+    "mpn": "CL32B106KBJNNNE",
     "pkg": "C1210",
     "value": "10uF 50V",
     "nets": [
@@ -2431,7 +2382,7 @@
   },
   {
     "ref": "C110",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -2448,7 +2399,7 @@
   },
   {
     "ref": "C111",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -2516,9 +2467,9 @@
   },
   {
     "ref": "R116",
-    "mpn": "0603WAF1332T5E",
+    "mpn": "0603WAF1302T5E",
     "pkg": "R0603",
-    "value": "13.3k",
+    "value": "13k",
     "nets": [
       "V5_FB",
       "V5_TRIM"
@@ -2533,9 +2484,9 @@
   },
   {
     "ref": "R117",
-    "mpn": "0603WAF2700T5E",
+    "mpn": "0603WAF5600T5E",
     "pkg": "R0603",
-    "value": "270R",
+    "value": "560R",
     "nets": [
       "V5_TRIM",
       "GND"
@@ -2661,7 +2612,7 @@
   },
   {
     "ref": "C120",
-    "mpn": "GRM32ER71H106KA12L",
+    "mpn": "CL32B106KBJNNNE",
     "pkg": "C1210",
     "value": "10uF 50V",
     "nets": [
@@ -2678,7 +2629,7 @@
   },
   {
     "ref": "C121",
-    "mpn": "GRM32ER71H106KA12L",
+    "mpn": "CL32B106KBJNNNE",
     "pkg": "C1210",
     "value": "10uF 50V",
     "nets": [
@@ -2695,7 +2646,7 @@
   },
   {
     "ref": "C122",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -2712,7 +2663,7 @@
   },
   {
     "ref": "C123",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -2729,7 +2680,7 @@
   },
   {
     "ref": "C124",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -2908,7 +2859,7 @@
   },
   {
     "ref": "C128",
-    "mpn": "GRM32ER71H106KA12L",
+    "mpn": "CL32B106KBJNNNE",
     "pkg": "C1210",
     "value": "10uF 50V",
     "nets": [
@@ -2925,7 +2876,7 @@
   },
   {
     "ref": "C129",
-    "mpn": "GRM32ER71H106KA12L",
+    "mpn": "CL32B106KBJNNNE",
     "pkg": "C1210",
     "value": "10uF 50V",
     "nets": [
@@ -2942,7 +2893,7 @@
   },
   {
     "ref": "C130",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -2959,7 +2910,7 @@
   },
   {
     "ref": "C131",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -2976,7 +2927,7 @@
   },
   {
     "ref": "C132",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -3155,7 +3106,7 @@
   },
   {
     "ref": "C136",
-    "mpn": "GRM32ER71H106KA12L",
+    "mpn": "CL32B106KBJNNNE",
     "pkg": "C1210",
     "value": "10uF 50V",
     "nets": [
@@ -3172,7 +3123,7 @@
   },
   {
     "ref": "C137",
-    "mpn": "GRM32ER71H106KA12L",
+    "mpn": "CL32B106KBJNNNE",
     "pkg": "C1210",
     "value": "10uF 50V",
     "nets": [
@@ -3189,7 +3140,7 @@
   },
   {
     "ref": "C138",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -3206,7 +3157,7 @@
   },
   {
     "ref": "C139",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -3223,7 +3174,7 @@
   },
   {
     "ref": "C140",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -3402,7 +3353,7 @@
   },
   {
     "ref": "C144",
-    "mpn": "GRM32ER71H106KA12L",
+    "mpn": "CL32B106KBJNNNE",
     "pkg": "C1210",
     "value": "10uF 50V",
     "nets": [
@@ -3419,7 +3370,7 @@
   },
   {
     "ref": "C145",
-    "mpn": "GRM32ER71H106KA12L",
+    "mpn": "CL32B106KBJNNNE",
     "pkg": "C1210",
     "value": "10uF 50V",
     "nets": [
@@ -3436,7 +3387,7 @@
   },
   {
     "ref": "C146",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -3453,7 +3404,7 @@
   },
   {
     "ref": "C147",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [
@@ -3470,7 +3421,7 @@
   },
   {
     "ref": "C148",
-    "mpn": "GRM32ER71E226KE15L",
+    "mpn": "CL32B226KAJNNNE",
     "pkg": "C1210",
     "value": "22uF 25V",
     "nets": [

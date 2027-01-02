@@ -9,7 +9,7 @@ from pack_connector import board_pads
 
 OUT = ROOT / "exports" / "pcb"
 BODY = {"U1": (7, 7), "U2": (2.9, 1.6), "U3": (4.4, 9.7), "U4": (15.4, 7.5),
-        "U5": (4, 4), "U10": (4.4, 7.8), "U11": (2.9, 1.6),
+        "U5": (3, 2.5), "U10": (4.4, 7.8), "U11": (2.9, 1.6),
         "SW1": (3.9, 3), "Y1": (11.5, 4.8), "J11": (8.89, 3.43)}
 PASSIVES = {"0402": (1, .5), "0603": (1.6, .8), "0805": (2, 1.25),
             "1206": (3.2, 1.6), "1210": (3.2, 2.5), "2512": (6.35, 3.2)}
@@ -147,7 +147,7 @@ def data(source=ROOT / "RobotDog_Main" / "pcb" / "PCB1.epcb2"):
 
 PAGE = r"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RobotDog v0.9.6 · 통합 기판 배치와 배선</title>
+<title>RobotDog v0.9.7 · 통합 기판 배치와 배선</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#edf2f3;color:#172f37;font:14px/1.5 "Segoe UI","Malgun Gothic",sans-serif;word-break:keep-all}
 main{max-width:1800px;margin:auto;padding:16px clamp(12px,2.2vw,40px)}
@@ -197,7 +197,7 @@ select{width:100%;margin:12px 0;font-size:13px}
 @media(max-width:660px){.layout{display:flex;flex-direction:column}.layout>*{width:100%}main{padding:11px}#groups{grid-template-columns:repeat(3,minmax(0,1fr))}svg{height:68svh}.sub{font-size:11px}nav button{padding:5px}#info{order:3}section{order:1}.guide{order:2}}
 </style></head><body><main>
 <header><div><div class="brand">ROBOTDOG　/　PA4-L MG125-J</div><h1>통합 기판 배치와 배선</h1></div>
-<div class="row"><span class="sub" id="status"></span><span class="state">v0.9.6 · 배선 검토본</span></div></header>
+<div class="row"><span class="sub" id="status"></span><span class="state">v0.9.7 · 배선 검토본</span></div></header>
 <div class="layout">
 <aside class="guide"><h2>영역별 확대</h2><div id="groups"></div>
 <p class="note">위쪽이 머리입니다. 다리마다 앞에서 뒤로 벌림(HAA), 엉덩관절 굽힘(HFE), 무릎 굽힘(KFE) 순서입니다.</p>
@@ -283,7 +283,7 @@ for(const [r,p] of Object.entries(parts)){
    const id=key(r,q.n),rad=q.kind==='RECT'?(r==='J11' ? .11 : 0):Math.min(q.w,q.h)/2;
    const trans=xy(q.x,q.y,q.a);
    const shape=(margin,color)=>q.poly.length?'<polygon points="'+q.poly.map(a=>a.join(',')).join(' ')+'" fill="'+color+'"/>':rect(q.w+margin,q.h+margin,rad,color);
-   const surface=r==='U5'&&q.n==='25'?'#135348':'url(#gold)';
+   const surface='url(#gold)';
    pads+='<g transform="'+trans+'">'+shape(0,surface)+(q.hole?dot(0,0,q.hole/2,'#113130'):'')+'</g>';
    if(r==='JP1')pads+='<g class="body" transform="'+trans+'">'+rect(.64,.64,.03,'#ffe18d')+'</g>';
    if(r==='J20'){
@@ -373,7 +373,6 @@ $('groups').innerHTML=groups.map((g,i)=>(groups[i-1]?.category===g.category?'':'
  '<button data-index="'+i+'">'+g.name+'<span>'+g.tag+'</span></button>').join('');
 $('picker').innerHTML=refs.map(r=>'<option value="'+r+'">'+r+'　'+esc(short(r))+(parts[r].dnp?' · 미실장':'')+'</option>').join('');
 function meaning(r,n){
- if(r==='U5'&&n===25)return '접지 차폐 · 마스크로 덮음 · 납땜 금지';
  if(r==='Q20')return n===4?'게이트':n<4?'소스 공통 접점':'드레인 공통 접점';
  const i=Number(r.slice(1)),j=n-1;
  if(!r.startsWith('J'))return '';

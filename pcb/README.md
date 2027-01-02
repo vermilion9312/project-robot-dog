@@ -1,10 +1,12 @@
-# RobotDog Main v0.9.6 · MG125-J 통합 기판
+# RobotDog Main v0.9.7 · MG125-J 통합 기판
 
 **3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. 실물로 12개 모터를 동시에 구동하는 부하·발열 시험은 남아 있다.
 
-**[5장 실장 견적](exports/pcba-quote.md)** · [거버 ZIP](exports/pcb/RobotDog_Main_v0.9.6_4L_1oz.zip) · [설계 BOM](exports/smt-dfm/RobotDog_BOM_v0.9.6.csv) · [검토용 좌표](exports/smt-dfm/JLCDFM_CPL_v0.9.6.csv)
+**[5장 제작·2장 전체 실장 견적 234.25달러](exports/pcba-quote.md)** · [거버 ZIP](exports/pcb/RobotDog_Main_v0.9.7_4L_1oz.zip) · [설계 BOM](exports/smt-dfm/RobotDog_BOM_v0.9.7.csv) · [검토용 좌표](exports/smt-dfm/JLCDFM_CPL_v0.9.7.csv)
 
-L1~L5는 [CJIANG FEXU0660S](POWER.md)로 변경했다. U5는 [MPU-6000](https://cdn.sparkfun.com/assets/a/4/6/8/e/MPU_6050.pdf#page=21)이다. 8번 /CS를 3.3 V, 9번 AD0를 GND로 고정했다. 3.3 V I²C 주소 0x68과 [WHO_AM_I](https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Register-Map.pdf#page=45) 값 0x68, 가속도계 ±16 g, 자이로 ±2,000 °/s 최대 범위와 16비트 출력을 유지한다. C18은 3.3 V에 병렬인 10 nF다. 두 센서 모두 [단종 공지 대상](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5488/PCN-000614.pdf)이다. 시제품에서 6축 방향, 영점과 인터럽트를 확인한다.
+전원부는 [다리당 8 A 강압기 4개와 보호 회로](POWER.md)를 유지했다. J11은 키와 고정핀이 있는 STDC14다. 녹색 기판 5장을 만들고 2장에 221개씩 모두 실장하는 조건으로 견적을 냈다.
+
+**U5를 사용하려면 기존 MPU용 드라이버를 교체해야 한다.** [ST LSM6DSVETR](https://www.st.com/resource/en/datasheet/lsm6dsv.pdf#page=44)용 드라이버로 바꾼다. 12번 CS는 3.3 V, 1번 SA0은 GND다. I²C 7비트 주소는 `0x6A`다. `WHO_AM_I` 레지스터 `0x0F`의 응답을 확인한 뒤 가속도계와 자이로의 출력 속도와 범위를 설정한다. [공급사 사양](https://www.lcsc.com/product-detail/C41785564.html)은 최대 ±16 g와 ±4,000 °/s다. ETR 전용 제조사 원문을 확인하지 못해 LSM6DSV 제품군의 연결 예와 ETR 라이브러리를 대조했다. 발주 전 세부 사양과 레지스터 호환성을 공급사에 확인한다. 4번 INT1은 PB14에 연결된다. U5를 180° 회전 배치했으므로 실물에서 기체 축에 대한 각 축의 방향과 영점, 인터럽트를 확인한다. C16과 C19는 VDDIO와 VDD의 100 nF 바이패스다. 이전 IMU 전용 C17·C18은 제거했다.
 
 [JLCDFM 온라인 PCB](JLCDFM.md)와 [SMT 검사](SMT-DFM.md)는 이번 버전으로 다시 진행해야 한다. 발주 전에 조립사와 홀 공차, 전원부 마스크 정렬 및 스텐실, 부품 방향을 확인한다.
 
@@ -31,13 +33,13 @@ L1~L5는 [CJIANG FEXU0660S](POWER.md)로 변경했다. U5는 [MPU-6000](https://
 
 ## EasyEDA Pro 3D 실장 확인
 
-L1~L5는 공급 라이브러리에서 연결한 FEXU0640S 공용 외형을 쓴다. 높이 간섭은 화면 형상 대신 실제 FEXU0660S의 최대 6.0 mm를 적용했다.
+L1~L5는 공급 라이브러리에서 연결한 FEXU0640S 공용 외형을 쓴다. 높이 간섭은 화면 형상 대신 실제 FEXU0660S의 최대 6.0 mm를 적용했다. D21과 1210 커패시터는 같은 패키지의 외형 모델을 유지했다.
 
 [실장 미리보기](exports/pcb/assembly-3d.png) · [기판과 부품이 포함된 STEP 압축 파일](exports/pcb/RobotDog_Main_STEP.zip) · [3D 모델 연결 정보](models-3d.json)
 
 기존에 가져온 사본은 그대로 남을 수 있다. 작업 중인 다른 변경을 저장한 뒤 위의 최신 프로젝트를 다시 열거나 새 폴더에 최신 ZIP을 풀고 RobotDog_Main.eprj3을 연다. PCB의 3D 보기에서 JP1의 두 핀, 오른쪽 뒤 XT60, 인덕터 L1~L5와 퓨즈 F1~F4가 표시되는지 확인한다. 라이브러리 접속 없이 형상을 확인하려면 STEP 압축 파일을 사용한다.
 
-회로도와 PCB 양쪽에 모델을 연결했다. EasyEDA에서 자동 대체 형상을 끄고 내보낸 STEP의 부품 번호를 대조해 실장 대상 **223개 모두** 확인했다. JP1은 캡을 뺀 상태로 표시된다. 조립 기준은 [부품표](exports/main-bom.csv)의 populate 열이다. 실장 미리보기는 실제 내보낸 OBJ 부품의 배치와 방향을 볼 수 있도록 렌더링한 그림이다. 패드와 실크는 [배치도](exports/pcb/placement.html)에서 확인한다.
+회로도와 PCB 양쪽에 모델을 연결했다. EasyEDA에서 자동 대체 형상을 끄고 내보낸 STEP의 부품 번호를 대조해 실장 대상 **221개 모두** 확인했다. JP1은 캡을 뺀 상태로 표시된다. 조립 기준은 [부품표](exports/main-bom.csv)의 populate 열이다. 실장 미리보기는 실제 내보낸 OBJ 부품의 배치와 방향을 볼 수 있도록 렌더링한 그림이다. 패드와 실크는 [배치도](exports/pcb/placement.html)에서 확인한다.
 
 [모델 연결 코드](component_models.py)는 기판의 패드와 부품 좌표를 유지한 채 기기별 모델 정보만 적용한다. 0603 저항과 커패시터는 같은 외형을 공유한다. XT60은 원본 모델의 단자 방향을 180° 돌려 1번 양극을 꼬리 쪽에 맞췄다. 일부 IC도 1번 패드에 맞춰 회전했다. 라이브러리 모형은 실물 치수와 다를 수 있으므로 [기구 검사](MECHANICAL.md)에 쓰는 여유 공간은 유지한다.
 
@@ -77,9 +79,9 @@ L1~L5는 공급 라이브러리에서 연결한 FEXU0640S 공용 외형을 쓴�
 
 3S 팩(만충 12.6 V)의 셀 보호, 배터리 가까이의 주 퓨즈와 수동 차단기는 외부 구성으로 가정했다. 충전 회로는 없다. 전압이 회복되면 전원부가 자동 재기동할 수 있다. 회로 계산과 부품 정격만으로 연속 출력 전류를 확정하지 않는다. [전원 검토서](POWER.md)에 입력 조건, 시험 항목과 제조사 도면을 정리했다.
 
-회로도와 PCB의 배치 항목 223개, 넷 145개와 패드 707개를 대조했다. 선분 1,434개, 비아 600개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 21곳과 98핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 부품 86개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
+회로도와 PCB의 배치 항목 221개, 넷 143개와 패드 692개를 대조했다. 선분 1,442개, 비아 595개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 21곳과 98핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 부품 85개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
 
-[기구 검사](exports/pcb/mechanical.json)에서 부품 223개와 점퍼 캡을 포함한 결합 공간 20곳, 아랫면 돌출 20곳이 고정 프레임을 피했다. **CAD에 누워 있는 배터리 플러그는 보관 위치에서 옮겨 J20에 세워 꽂아야 한다.** 손가락 공간과 케이블 굽힘을 확인한다. 거버와 드릴의 [DFM 재검사](DFM.md)를 마쳤다. 청색 또는 녹색 솔더마스크를 사용하고 발주 전 Molex 5267과 XT60PB-M의 완성홀 공차를 제조사에 확인한다.
+[기구 검사](exports/pcb/mechanical.json)에서 부품 221개와 점퍼 캡을 포함한 결합 공간 20곳, 아랫면 돌출 20곳이 고정 프레임을 피했다. **CAD에 누워 있는 배터리 플러그는 보관 위치에서 옮겨 J20에 세워 꽂아야 한다.** 손가락 공간과 케이블 굽힘을 확인한다. 거버와 드릴의 [DFM 재검사](DFM.md)를 마쳤다. 청색 또는 녹색 솔더마스크를 사용하고 발주 전 Molex 5267과 XT60PB-M의 완성홀 공차를 제조사에 확인한다.
 
 ## 검사 재현
 
@@ -99,11 +101,12 @@ python -B pcb/plane_sections.py
 
 ### 설계 변경 재현
 
-[보관한 v0.9.5](old/v0.9.5-before-cost-down/RobotDog_Main_EasyEDA_Pro.zip)에 [인덕터와 IMU 교체](cost_update.py)를 적용했다. 아래 명령은 pcb/automation 아래 새 폴더에 작업본을 만들고 동박면을 재계산한다. trial096은 사용하지 않은 폴더 이름으로 바꾼다.
+[보관한 v0.9.6](old/v0.9.6-before-economic/RobotDog_Main_EasyEDA_Pro.zip)에 [IMU 및 부품 변경](economic_update.py)을 적용했다. 아래 명령은 pcb/automation 아래 새 폴더에 작업본을 만들고 동박면을 재계산한다. trial097은 사용하지 않은 폴더 이름으로 바꾼다.
 
 ```powershell
-python -B pcb/cost_update.py trial096
-python -B pcb/check_editor.py --rebuild trial096
+python -B pcb/economic_update.py trial097
+python -B pcb/check_editor.py --sync trial097
+python -B pcb/check_editor.py --rebuild trial097
 ```
 
-[전원 배선](battery_routes.py) · [서보 배전](servo_routes.py) · [로직 전원](logic_routes.py) · [초기 신호 경로](signal-paths.json) · [이전 버전 제작 절차](old/v0.9.5-before-cost-down/README.md) · [버전 이력](old/README.md)
+[전원 배선](battery_routes.py) · [서보 배전](servo_routes.py) · [로직 전원](logic_routes.py) · [초기 신호 경로](signal-paths.json) · [이전 버전 제작 절차](old/v0.9.6-before-economic/README.md) · [버전 이력](old/README.md)

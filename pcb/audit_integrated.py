@@ -27,11 +27,11 @@ def audit(proj,captures):
     layers=g['stackup']['layers']
     copper=[l['layerId'] for l in layers if l['kind']=='copper']
     check(copper==[1,15,16,2] and mm(g['stackup']['totalThickness'])==1.6,'stackup')
-    check(len(g['parts'])==len(parts)==len(n['components'])==223,'component count')
+    check(len(g['parts'])==len(parts)==len(n['components'])==221,'component count')
     pads={(p['ref'],int(q['num'])):q['net'] for p in g['parts'] for q in p['pads']}
     sch={(c['props']['Designator'],int(k)):v['net'] for c in n['components'].values() for k,v in c['pinInfoMap'].items()}
     pinlist={(ref,i+1):net for ref,p in parts.items() for i,net in enumerate(p['nets'])}
-    check(pads==sch==pinlist and len(pads)==707,'Schematic, design list or PCB net mismatch')
+    check(pads==sch==pinlist and len(pads)==692,'Schematic, design list or PCB net mismatch')
     check('R4' not in parts and parts['JP1']['populate']=='FIT' and parts['JP1']['mpn']=='B-2100S02P-A110','BOOT jumper')
     check(pads['JP1',1]==pads['R3',2]==pads['U1',44]=='BOOT0' and pads['JP1',2]=='MAIN_3V3'
           and pads['R3',1]==pads['R5',1]=='GND' and pads['R5',2]==pads['U1',20]=='BOOT1'
@@ -80,7 +80,9 @@ def audit(proj,captures):
             item=next(c for c in n['components'].values() if c['props']['Designator']==r)
             check(item['props']['Manufacturer Part']==t['mpn'] and item['props']['Supplier Part' if r=='U5' else 'LCSC Part #']==t['lcsc'],r+' sourcing')
             if r=='U5':
-                check(item['pinInfoMap']['8']['name']=='/CS' and pads[r,8]=='MAIN_3V3' and pads[r,9]=='GND','I2C straps')
+                check(item['pinInfoMap']['12']['name']=='CS' and pads[r,12]=='MAIN_3V3' and
+                      pads[r,1]=='GND' and pads[r,4]=='IMU_INT' and pads[r,13]=='MAIN_I2C_SCL' and
+                      pads[r,14]=='MAIN_I2C_SDA','I2C straps')
             else:
                 dx,w,h=(2.125,2.25,6.30)
                 for q in p['pads']:
@@ -132,7 +134,7 @@ def audit(proj,captures):
           and not mechanical['envelope_errors'] and not mechanical['frame_contacts'],'CAD envelope')
     silk=load((captures if (captures/'silk.json').exists() else OUT)/'silk.json')
     revision=next((l['text'].split()[1][1:] for l in silk['labels'] if l['text'].startswith('J V0.9.')), '0.9.1')
-    dfm_revision=revision in ('0.9.2','0.9.3','0.9.4','0.9.5','0.9.6')
+    dfm_revision=revision in ('0.9.2','0.9.3','0.9.4','0.9.5','0.9.6','0.9.7')
     texts=Counter((v.get('text',v.get('value')),mm(v['x']),-mm(v['y']),v['angle']%360,mm(v['fontSize']))
         for k,v in active if (k=='STRING' or k=='ATTR' and v['key']=='Designator' and v['valueVisible'])
         and v['layerId']==3 and not v['mirror'] and v['origin']=='CENTER_MIDDLE')

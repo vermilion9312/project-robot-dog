@@ -633,18 +633,18 @@
     {
       "id": "a9490cfb8a0c7cd8",
       "ref": "C16",
-      "x": 2220.47244,
-      "y": -2500,
-      "rotation": 180,
+      "x": 2078.740157,
+      "y": -2383.858268,
+      "rotation": -90.00000000000001,
       "layer": 1,
       "pads": [
         {
           "id": "a9490cfb8a0c7cd8e14",
           "num": "2",
-          "net": "IMU_REGOUT",
-          "x": 2192.9,
-          "y": -2500,
-          "rotation": 180,
+          "net": "MAIN_3V3",
+          "x": 2078.7,
+          "y": -2411.4,
+          "rotation": -90.00000000000001,
           "shape": [
             "RECT",
             31.5,
@@ -658,93 +658,9 @@
           "id": "a9490cfb8a0c7cd8e15",
           "num": "1",
           "net": "GND",
-          "x": 2248,
-          "y": -2500,
-          "rotation": 180,
-          "shape": [
-            "RECT",
-            31.5,
-            35.4,
-            0
-          ],
-          "hole": null,
-          "layer": 1
-        }
-      ]
-    },
-    {
-      "id": "0df5df27c4681173",
-      "ref": "C17",
-      "x": 1875.98425,
-      "y": -2484.25197,
-      "rotation": 180,
-      "layer": 1,
-      "pads": [
-        {
-          "id": "0df5df27c4681173e14",
-          "num": "2",
-          "net": "GND",
-          "x": 1848.4,
-          "y": -2484.3,
-          "rotation": 180,
-          "shape": [
-            "RECT",
-            31.5,
-            35.4,
-            0
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0df5df27c4681173e15",
-          "num": "1",
-          "net": "IMU_CPOUT",
-          "x": 1903.5,
-          "y": -2484.3,
-          "rotation": 180,
-          "shape": [
-            "RECT",
-            31.5,
-            35.4,
-            0
-          ],
-          "hole": null,
-          "layer": 1
-        }
-      ]
-    },
-    {
-      "id": "90fa6abad7b2c490",
-      "ref": "C18",
-      "x": 2220.47244,
-      "y": -2576.77165,
-      "rotation": 180,
-      "layer": 1,
-      "pads": [
-        {
-          "id": "90fa6abad7b2c490e14",
-          "num": "2",
-          "net": "MAIN_3V3",
-          "x": 2192.9,
-          "y": -2576.8,
-          "rotation": 180,
-          "shape": [
-            "RECT",
-            31.5,
-            35.4,
-            0
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "90fa6abad7b2c490e15",
-          "num": "1",
-          "net": "GND",
-          "x": 2248,
-          "y": -2576.8,
-          "rotation": 180,
+          "x": 2078.7,
+          "y": -2356.3,
+          "rotation": -90.00000000000001,
           "shape": [
             "RECT",
             31.5,
@@ -759,18 +675,18 @@
     {
       "id": "1778c0bd4e963788",
       "ref": "C19",
-      "x": 2096.45669,
-      "y": -2342.51969,
-      "rotation": -90.00000000000001,
+      "x": 2000,
+      "y": -2383.8583,
+      "rotation": -90,
       "layer": 1,
       "pads": [
         {
           "id": "1778c0bd4e963788e14",
           "num": "2",
           "net": "MAIN_3V3",
-          "x": 2096.5,
-          "y": -2370.1,
-          "rotation": -90.00000000000001,
+          "x": 2000,
+          "y": -2411.4,
+          "rotation": -90,
           "shape": [
             "RECT",
             31.5,
@@ -784,9 +700,9 @@
           "id": "1778c0bd4e963788e15",
           "num": "1",
           "net": "GND",
-          "x": 2096.5,
-          "y": -2315,
-          "rotation": -90.00000000000001,
+          "x": 2000,
+          "y": -2356.3,
+          "rotation": -90,
           "shape": [
             "RECT",
             31.5,
@@ -801,8 +717,8 @@
     {
       "id": "5108e4dce148fdaa",
       "ref": "C20",
-      "x": 1517.71654,
-      "y": -2196.85039,
+      "x": 1517.7165,
+      "y": -2196.8504,
       "rotation": 90,
       "layer": 1,
       "pads": [
@@ -844,7 +760,7 @@
       "id": "1d9a01ab8ac17e0d",
       "ref": "C21",
       "x": 1600.3937,
-      "y": -2196.85039,
+      "y": -2196.8504,
       "rotation": 90,
       "layer": 1,
       "pads": [
@@ -2314,8 +2230,8 @@
     {
       "id": "bee4941204c29ec7",
       "ref": "R25",
-      "x": 1517.71654,
-      "y": -2417.32283,
+      "x": 1517.7165,
+      "y": -2417.3228,
       "rotation": 90,
       "layer": 1,
       "pads": [
@@ -2357,7 +2273,7 @@
       "id": "0f24e77452d8f79f",
       "ref": "R26",
       "x": 1600.3937,
-      "y": -2417.32283,
+      "y": -2417.3228,
       "rotation": 90,
       "layer": 1,
       "pads": [
@@ -2398,8 +2314,8 @@
     {
       "id": "bc7f1c7d80126a05",
       "ref": "R27",
-      "x": 2125.98425,
-      "y": -1988.18898,
+      "x": 2125.9843,
+      "y": -1988.189,
       "rotation": 90,
       "layer": 1,
       "pads": [
@@ -4104,380 +4020,228 @@
       "ref": "U5",
       "x": 2047.2440899999997,
       "y": -2515.74803,
-      "rotation": 0,
+      "rotation": 180,
       "layer": 1,
       "pads": [
         {
-          "id": "0c9665a61cc474d6e38",
+          "id": "0c9665a61cc474d6e13",
           "num": "1",
           "net": "GND",
-          "x": 1998,
-          "y": -2594.5,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e39",
-          "num": "2",
-          "net": "",
-          "x": 2017.7,
-          "y": -2594.5,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e40",
-          "num": "3",
-          "net": "",
-          "x": 2037.4,
-          "y": -2594.5,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e41",
-          "num": "4",
-          "net": "",
-          "x": 2057.1,
-          "y": -2594.5,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e42",
-          "num": "5",
-          "net": "",
-          "x": 2076.8,
-          "y": -2594.5,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e43",
-          "num": "6",
-          "net": "",
-          "x": 2096.5,
-          "y": -2594.5,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e44",
-          "num": "7",
-          "net": "",
-          "x": 2126,
-          "y": -2565,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e45",
-          "num": "8",
-          "net": "MAIN_3V3",
-          "x": 2126,
+          "x": 2093,
           "y": -2545.3,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e46",
-          "num": "9",
-          "net": "GND",
-          "x": 2126,
-          "y": -2525.6,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e47",
-          "num": "10",
-          "net": "IMU_REGOUT",
-          "x": 2126,
-          "y": -2505.9,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e48",
-          "num": "11",
-          "net": "GND",
-          "x": 2126,
-          "y": -2486.2,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e49",
-          "num": "12",
-          "net": "IMU_INT",
-          "x": 2126,
-          "y": -2466.5,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e50",
-          "num": "13",
-          "net": "MAIN_3V3",
-          "x": 2096.5,
-          "y": -2437,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e51",
-          "num": "14",
-          "net": "",
-          "x": 2076.8,
-          "y": -2437,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e52",
-          "num": "15",
-          "net": "",
-          "x": 2057.1,
-          "y": -2437,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e53",
-          "num": "16",
-          "net": "",
-          "x": 2037.4,
-          "y": -2437,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e54",
-          "num": "17",
-          "net": "",
-          "x": 2017.7,
-          "y": -2437,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e55",
-          "num": "18",
-          "net": "GND",
-          "x": 1998.3,
-          "y": -2437,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            11,
-            31.5
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e56",
-          "num": "19",
-          "net": "",
-          "x": 1968.5,
-          "y": -2466.5,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e57",
-          "num": "20",
-          "net": "IMU_CPOUT",
-          "x": 1968.5,
-          "y": -2486.2,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e58",
-          "num": "21",
-          "net": "",
-          "x": 1968.5,
-          "y": -2505.9,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e59",
-          "num": "22",
-          "net": "",
-          "x": 1968.5,
-          "y": -2525.6,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e60",
-          "num": "23",
-          "net": "MAIN_I2C_SCL",
-          "x": 1968.5,
-          "y": -2545.3,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e61",
-          "num": "24",
-          "net": "MAIN_I2C_SDA",
-          "x": 1968.5,
-          "y": -2565,
-          "rotation": 0,
-          "shape": [
-            "OVAL",
-            31.5,
-            11
-          ],
-          "hole": null,
-          "layer": 1
-        },
-        {
-          "id": "0c9665a61cc474d6e62",
-          "num": "25",
-          "net": "GND",
-          "x": 2047.7,
-          "y": -2515.7,
-          "rotation": 0,
+          "rotation": 180,
           "shape": [
             "RECT",
-            106.3,
-            106.3,
+            22.6,
+            11,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e14",
+          "num": "2",
+          "net": "GND",
+          "x": 2093,
+          "y": -2525.6,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            22.6,
+            11,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e15",
+          "num": "3",
+          "net": "GND",
+          "x": 2093,
+          "y": -2505.9,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            22.6,
+            11,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e16",
+          "num": "4",
+          "net": "IMU_INT",
+          "x": 2093,
+          "y": -2486.2,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            22.6,
+            11,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e17",
+          "num": "5",
+          "net": "MAIN_3V3",
+          "x": 2066.9,
+          "y": -2479.8,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            11,
+            22.6,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e18",
+          "num": "6",
+          "net": "GND",
+          "x": 2047.2,
+          "y": -2479.8,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            11,
+            22.6,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e19",
+          "num": "7",
+          "net": "GND",
+          "x": 2027.6,
+          "y": -2479.8,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            11,
+            22.6,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e20",
+          "num": "8",
+          "net": "MAIN_3V3",
+          "x": 2001.5,
+          "y": -2486.2,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            22.6,
+            11,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e21",
+          "num": "9",
+          "net": "",
+          "x": 2001.5,
+          "y": -2505.9,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            22.6,
+            11,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e22",
+          "num": "10",
+          "net": "",
+          "x": 2001.5,
+          "y": -2525.6,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            22.6,
+            11,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e23",
+          "num": "11",
+          "net": "",
+          "x": 2001.5,
+          "y": -2545.3,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            22.6,
+            11,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e24",
+          "num": "12",
+          "net": "MAIN_3V3",
+          "x": 2027.6,
+          "y": -2551.7,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            11,
+            22.6,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e25",
+          "num": "13",
+          "net": "MAIN_I2C_SCL",
+          "x": 2047.2,
+          "y": -2551.7,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            11,
+            22.6,
+            0
+          ],
+          "hole": null,
+          "layer": 1
+        },
+        {
+          "id": "0c9665a61cc474d6e26",
+          "num": "14",
+          "net": "MAIN_I2C_SDA",
+          "x": 2066.9,
+          "y": -2551.7,
+          "rotation": 180,
+          "shape": [
+            "RECT",
+            11,
+            22.6,
             0
           ],
           "hole": null,
@@ -4530,9 +4294,9 @@
     {
       "id": "8de6fde20e4d4ab8",
       "ref": "J11",
-      "x": 2559.05512,
-      "y": -1259.84252,
-      "rotation": -90.00000000000001,
+      "x": 2559.0551,
+      "y": -1259.8425,
+      "rotation": -90,
       "layer": 1,
       "pads": [
         {
@@ -4541,7 +4305,7 @@
           "net": "",
           "x": 2478.9,
           "y": -1109.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4557,7 +4321,7 @@
           "net": "",
           "x": 2639.2,
           "y": -1109.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4573,7 +4337,7 @@
           "net": "MAIN_3V3",
           "x": 2478.9,
           "y": -1159.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4589,7 +4353,7 @@
           "net": "SWDIO",
           "x": 2639.2,
           "y": -1159.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4605,7 +4369,7 @@
           "net": "GND",
           "x": 2478.9,
           "y": -1209.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4621,7 +4385,7 @@
           "net": "SWCLK",
           "x": 2639.2,
           "y": -1209.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4637,7 +4401,7 @@
           "net": "GND",
           "x": 2478.9,
           "y": -1259.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4653,7 +4417,7 @@
           "net": "SWO",
           "x": 2639.2,
           "y": -1259.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4669,7 +4433,7 @@
           "net": "",
           "x": 2478.9,
           "y": -1309.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4685,7 +4449,7 @@
           "net": "",
           "x": 2639.2,
           "y": -1309.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4701,7 +4465,7 @@
           "net": "",
           "x": 2478.9,
           "y": -1359.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4717,7 +4481,7 @@
           "net": "NRST",
           "x": 2639.2,
           "y": -1359.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4733,7 +4497,7 @@
           "net": "USART2_RX",
           "x": 2478.9,
           "y": -1409.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,
@@ -4749,7 +4513,7 @@
           "net": "USART2_TX",
           "x": 2639.2,
           "y": -1409.8,
-          "rotation": -90.00000000000001,
+          "rotation": -90,
           "shape": [
             "RECT",
             29.1,

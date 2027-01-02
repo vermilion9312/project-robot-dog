@@ -48,7 +48,7 @@ def overlay():
     apertures = list(objs('GTP'))
     paste_tree = sh.STRtree(apertures)
     drills = sh.union_all([sh.Point(x, y).buffer(d / 2) for x, y, d in pth])
-    cpl = D / 'JLCDFM_CPL_v0.9.6.csv'
+    cpl = D / 'JLCDFM_CPL_v0.9.7.csv'
     if not cpl.is_file():
         cpl = root / 'exports/smt-dfm' / cpl.name
     seen = set()

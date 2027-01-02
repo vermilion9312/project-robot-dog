@@ -1,6 +1,6 @@
 {
-  "revision": "0.9.6",
-  "board_sha256": "7f69fa92da2100690f2873c9adfc302859b22e45503e2c42a4d95bf01d46f803",
+  "revision": "0.9.7",
+  "board_sha256": "d57b2521bfc269d59e96fbf36deca0caba8625fc86f4dea870b40360d079aabb",
   "stage": "Routed, bench verification pending",
   "fabrication_ready": false,
   "outline_mm": [
@@ -16,14 +16,14 @@
   ],
   "dxf_sha256": "e89f080c34d7cb01a0978a5d98ecdb5f9ffb941aee0a3771f27ac433538bdd88",
   "schematic_pages": 9,
-  "placement_items": 223,
-  "nets": 145,
-  "pads": 707,
-  "NC": 50,
+  "placement_items": 221,
+  "nets": 143,
+  "pads": 692,
+  "NC": 40,
   "connector_groups": 21,
   "labeled_connector_pins": 98,
-  "tracks": 1434,
-  "vias": 600,
+  "tracks": 1442,
+  "vias": 595,
   "fills": 50,
   "pours": 6,
   "copper_um": [
@@ -45,12 +45,12 @@
     "short": "SHORT: BOOT"
   },
   "models_3d": {
-    "fitted": 223,
+    "fitted": 221,
     "dnp": [],
-    "linked": 223,
+    "linked": 221,
     "unique_models": 27,
     "missing": [],
-    "step_fitted": 223,
+    "step_fitted": 221,
     "step_dnp": []
   },
   "servo_ports": [
@@ -140,7 +140,6 @@
     "C10",
     "C11",
     "C14",
-    "C18",
     "C20",
     "C21",
     "C32",

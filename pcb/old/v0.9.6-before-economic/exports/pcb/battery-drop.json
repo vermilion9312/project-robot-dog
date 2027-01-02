@@ -1,0 +1,79 @@
+{
+  "reproduce": "python -B pcb/battery_drop.py",
+  "dependencies": [
+    "Python >=3.9",
+    "NumPy",
+    "Shapely >=2"
+  ],
+  "inputs_sha256": {
+    "exports/pcb/geometry.json": "1cc15fd2a8c928627e4cf758858765c1ce835f0f07503565fbf343cf77629ca9",
+    "pack_connector.py": "347c8ea064264b21ef45ed79b423104b496fead8f8f4ad68b1eab5744b03edba",
+    "battery_routes.py": "c5827c1aa84305a4b0cea24caf4162f6ca1b28b65b24ac71eed5807b05ec8e4e",
+    "battery_drop.py": "c51b57eced640e2e20b9a92b78351e23e77e07b6a173fc0752a2b56537b70d88"
+  },
+  "assumptions": {
+    "copper_ohm_m": 1.724e-08,
+    "outer_copper_um": 35,
+    "via_plating_um": 18,
+    "via_length_mm": 1.6,
+    "each_shunt_mOhm": 10,
+    "temperature_C": 20
+  },
+  "scope": [
+    "오른쪽 뒤의 XT60PB-M 양극부터 Q20 소스까지, Q20 드레인부터 션트를 거쳐 L3 주입 비아까지 계산한다.",
+    "두 외층의 동박을 정사각형 저항망으로 근사한다. 비아 홀 지름은 배선 원본을 따르고 L3까지의 길이도 기판 전체 두께로 잡는다.",
+    "각 패드와 Q20의 소스끼리, 드레인끼리, L3는 각각 등전위로 본다. 제어 회로와 검출 입력의 소비 전류는 무시한다.",
+    "Q20 내부, L3 분배, 접지 귀환, 접촉부와 배선 하네스의 손실은 제외한다. 동박 손실에는 션트 저항의 발열이 포함되지 않는다.",
+    "회로 설계 원본의 직류 추정치다. 제작 공차, 과도 응답, 온도 상승과 연속 허용 전류는 시제품으로 확인한다."
+  ],
+  "result": {
+    "grid_mm": 0.1,
+    "J20_to_Q20_mOhm": 1.54174,
+    "Q20_to_L3_with_shunts_mOhm": 2.95468,
+    "copper_and_vias_only_mOhm": 1.99638,
+    "U23_sensed_mOhm": 2.50407,
+    "cases": [
+      {
+        "input_A": 12.2,
+        "copper_drop_mV": 24.356,
+        "copper_loss_W": 0.2971,
+        "shunt_loss_W": 0.3721,
+        "sense_mV": 30.55,
+        "shunt_A": {
+          "R107": 3.0626,
+          "R108": 3.0605,
+          "R109": 3.046,
+          "R110": 3.0309
+        },
+        "peak_via_A": {
+          "VBAT_RAW": 1.0343,
+          "SHUNT_HI": 0.6596,
+          "VBAT_PROTECTED": 0.7327
+        }
+      },
+      {
+        "input_A": 15.0,
+        "copper_drop_mV": 29.946,
+        "copper_loss_W": 0.4492,
+        "shunt_loss_W": 0.5625,
+        "sense_mV": 37.561,
+        "shunt_A": {
+          "R107": 3.7655,
+          "R108": 3.7629,
+          "R109": 3.7451,
+          "R110": 3.7265
+        },
+        "peak_via_A": {
+          "VBAT_RAW": 1.2717,
+          "SHUNT_HI": 0.811,
+          "VBAT_PROTECTED": 0.9008
+        }
+      }
+    ]
+  },
+  "mesh_check": {
+    "grid_mm": 0.125,
+    "copper_and_vias_only_mOhm": 1.98808,
+    "difference_percent": 0.416
+  }
+}

@@ -53,4 +53,4 @@ def online_zip(work, dest):
 if __name__ == '__main__':
     directory = ROOT / 'automation' / sys.argv[1]
     prepare(directory)
-    online_zip(directory, directory / 'RobotDog_Main_v0.9.6_4L_1oz.zip')
+    online_zip(directory, directory / 'RobotDog_Main_v0.9.7_4L_1oz.zip')

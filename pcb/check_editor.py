@@ -39,7 +39,7 @@ def inspect(folder,sync=False,step=False,rebuild=False,gerber=False):
             r=capture("""const p=await eda.dmt_Project.getCurrentProjectInfo();
               const imp=await eda.pcb_Document.importChanges(p.data[0].schematic.uuid,true);
               return [imp,(await eda.pcb_PrimitiveComponent.getAll()).length,await eda.pcb_Document.save()];""",'sync')
-            if r!=[True,223,True]:raise ValueError(r)
+            if r!=[True,221,True]:raise ValueError(r)
             return
         if rebuild:
             poured=capture("""const result=[];

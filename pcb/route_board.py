@@ -139,9 +139,6 @@ class Board:
         self.line(v,1,.48,[(27.65,10.3),(27.65,11.35),(30.45,11.35),(30.45,10.25),
                            (31.65,9.05),(31.65,5),(31.15,4.5)])
         self.line('HEAD_3V3',1,.55,[(26.8,7.7),(28.55,7.7)])
-        # Stitch exposed GND under IMU to GND lead, escape outside paste.
-        self.line('GND',1,.25,[(50.75,61.9),(50.75,63.15),(54,63.15)])
-        self.done.add('U5.25')
         self.line('OSC_IN',1,.16,[(38.25,48.25),(37.45,48.25),(37.2,48),(37.2,44.2),
                                   (36.55,43.55),(35.9,43.55),(34.9,42.55)])
         self.done.add('U1.5')
@@ -235,7 +232,7 @@ def tasks(b):
                       for i,a in linked for j,c in pins)
             width=2 if n=='XIAO_5V' else 1 if n in ('VDDA','LOGIC_5V','POWER_3V3') else 0
             pr=10+.5*length
-            if n in ('OSC_IN','OSC_OUT','IMU_CPOUT','IMU_REGOUT','VDDA'):pr=1
+            if n in ('OSC_IN','OSC_OUT','VDDA'):pr=1
             if n in ('SWDIO','SWCLK','MAIN_I2C_SCL','MAIN_I2C_SDA'):pr=17
             if n in ('VBAT_SENSE','CURRENT_SENSE'):pr=25
             if n in ('FB_ADC','VBAT_ADC','CURRENT_ADC'):pr=8
@@ -262,7 +259,7 @@ def solve(b,folder,jobs,max_passes=16):
         jobs=sorted(jobs,key=lambda j:(priority[j[0]],j[0]))
         rows=[]
         for key,n,w,p,q,plane,pr in jobs:
-            bot=10 if n in ('OSC_IN','OSC_OUT','IMU_CPOUT','IMU_REGOUT') else int(n in
+            bot=10 if n in ('OSC_IN','OSC_OUT') else int(n in
                    ('SWDIO','SWCLK','MAIN_I2C_SCL','MAIN_I2C_SDA','HEAD_SDA','HEAD_SCL','VDDA'))
             rows.append(' '.join(map(str,[b.ids[n],w,*p,*q,plane,bot])))
         rows=[row+'|'+cache.get(json.dumps(j[:6]),'-') for j,row in zip(jobs,rows)]
