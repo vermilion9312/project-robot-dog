@@ -72,6 +72,9 @@ def audit(proj,captures):
             poly=[(round(x*MM-t['x'],3),round(-y*MM-t['y'],3)) for x,y in zip(path[::2],path[1::2])]
             check(poly[:-1]==power_block.rpa8_polygon and poly[-1]==poly[0],'RPA VIN polygon offsets')
     pcb=proj/'pcb/PCB1.epcb2';docs=read(pcb);d=docs[-1]
+    from component_models import check_models
+    step=captures/'Board.step'
+    models=check_models(proj,docs,parts,load(captures/'models.json'),step if step.is_file() else None)
     active=[(h['type'],v) for h,v in d if v]
     counts=Counter(k for k,v in active)
     check(all(abs(l['thickness']*MM-.035)<.0001 for l in layers if l['kind']=='copper'),'1 oz on all layers')
@@ -131,7 +134,7 @@ def audit(proj,captures):
         connector_groups=len(groups),labeled_connector_pins=len(labels),tracks=counts['LINE'],vias=counts['VIA'],
         fills=counts['FILL'],pours=counts['POUR'],copper_um=[35,35,35,35],
         erc=0,drc={'No Connection':drc['totalCount'],'other':0},ratlines=rats['total'],
-        servo_ports=ports,pack_input='J20 XT60PB-M',hidden_designators=silk['hidden_refs'],frame_contacts=mechanical['frame_contacts'])
+        models_3d=models,servo_ports=ports,pack_input='J20 XT60PB-M',hidden_designators=silk['hidden_refs'],frame_contacts=mechanical['frame_contacts'])
     print(summary)
     return summary,n,g,labels
 def release(proj,captures):
@@ -150,6 +153,9 @@ def release(proj,captures):
     save(E/'native-netlist.json',n);save(E/'native-erc.json',[])
     save(OUT/'geometry.json',g);save(OUT/'routing-audit.json',summary);save(OUT/'native-drc.json',load(captures/'drc.json'))
     save(E/'native-source-sha256.json',{p.relative_to(proj.parent).as_posix():sha(p) for p in sorted(proj.rglob('*')) if p.is_file()})
+    if (captures/'Board.step').is_file():
+        with zipfile.ZipFile(OUT/'RobotDog_Main_STEP.zip','w',zipfile.ZIP_DEFLATED) as z:
+            z.write(captures/'Board.step','RobotDog_Main.step')
     with zipfile.ZipFile(ROOT/'RobotDog_Main_EasyEDA_Pro.zip','w',zipfile.ZIP_DEFLATED) as z:
         for f in sorted(proj.rglob('*')):
             if f.is_file():z.write(f,f.relative_to(proj.parent))

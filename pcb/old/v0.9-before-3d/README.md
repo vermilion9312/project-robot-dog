@@ -1,0 +1,77 @@
+# RobotDog Main v0.9 · MG125-J 통합 기판
+
+**3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. MG996R 12개 동시 부하를 가정했다. 실물 부하·발열 시험 전의 검토본이며 제작용 Gerber와 조립 파일은 발행하지 않았다.
+
+[배선도 PNG](exports/pcb/routing.png) · [모터 전류와 전압 강하](CURRENT.md) · [피드백 회로와 측정법](FEEDBACK.md) · [EasyEDA DRC](exports/pcb/native-drc.json)
+
+[단자·핀 및 외층 배선 탐색](exports/pcb/placement.html) · [상면 배치도](exports/pcb/placement.png) · [회로도 PDF 9장](exports/RobotDog_Main.pdf) · [EasyEDA 프로젝트](RobotDog_Main/RobotDog_Main.eprj3) · [전체 원본 ZIP](RobotDog_Main_EasyEDA_Pro.zip)
+
+[부품과 좌표](exports/main-bom.csv) · [핀별 넷과 실크](exports/main-pin-net.csv) · [헤드 하네스](HEAD.md) · [전원 설계](POWER.md) · [기구 검토](MECHANICAL.md) · [검사 결과](exports/pcb/routing-audit.json)
+
+## 배선과 전류 조건
+
+- L1에는 부품, 신호 배선 및 강압기 주변의 출력 동박이 있다. L2는 전체 GND다. L3 전면은 헤드와 제어부의 3.3 V 전원면으로 나누고 후면은 보호된 배터리 입력으로 채웠다. L4에는 다리별 6 V 배전, 5 V 배전, 보조 신호와 고전류 보강 동박을 두었다. L1과 L4 후방에서 GND 동박을 추가로 채웠다.
+- 전 층 35 µm(1 oz), 완성 두께 1.6 mm를 가정한다. **JLCPCB 주문 시 내층도 1 oz로 견적을 확인한다.** 내층 0.5 oz로 변경하면 전원과 귀환 경로를 다시 검토한다.
+- 6.06 V 출력은 다리당 4.2 A, 네 다리 합계 16.8 A다. 3S 입력은 10.2 V, 효율 90%, 로직 10 W 기준 약 12.2 A다. J20 양극의 가로 주 경로는 상면 5.05 mm, 하면 10.50 mm이고 션트 뒤에는 Ø0.40 mm 드릴의 비아 18개를 분산했다. IC·퓨즈·패드 접속부의 국소 폭과 손실은 [전류 검토서](CURRENT.md)에서 구분했다.
+- 대화형 배치도에서 L1과 L4를 켜고 끄거나 단자 핀과 배선을 선택해 같은 넷을 따라갈 수 있다. 내층 및 외층의 자동 접지 채움은 EasyEDA 원본에서 확인한다.
+
+## 설치 방향과 단자
+
+부품면을 보고 머리가 위로 오도록 놓는다. [MG125-J DXF](../cad/PA4-L-MG125-J/PCB-168x90.dxf)에서 외곽 168 × 90 mm, 양쪽 18 mm 홈과 R1 안쪽 모서리 4곳, Ø3.56 체결홀 8개, Ø13 기둥 통과홀 2개를 읽었다. 두께 1.6 mm이며 동박 순서는 Top → Inner1 → Inner2 → Bottom이다.
+
+| 다리 | 실크 | 벌림 HAA | 허벅지 HFE | 무릎 KFE | PWM과 FB 채널 |
+|---|---|---|---|---|---|
+| 왼쪽 앞 | FL | J1 | J31 | J32 | 00, 01, 02 |
+| 오른쪽 앞 | FR | J2 | J33 | J34 | 03, 04, 05 |
+| 왼쪽 뒤 | RL | J3 | J35 | J36 | 06, 07, 08 |
+| 오른쪽 뒤 | RR | J4 | J37 | J38 | 09, 10, 11 |
+
+- 각 다리에서 머리 쪽부터 HAA, HFE, KFE 순서다. 서보 단자는 모두 **1 GND · 2 +6V · 3 PWM · 4 FB**다. 사각 1번 패드는 왼쪽 단자에서는 머리 쪽, 오른쪽에서는 꼬리 쪽이다. FB는 서보 내부 가변저항에서 뽑은 위치 전압이다. 채널별 56 kΩ과 47 kΩ으로 전압을 낮춘다.
+- 보드에는 [Molex 5267 4핀](https://www.molex.com/en-us/products/part-detail/22035045) 12개를 쓴다. 개조한 서보 선마다 [5264 4핀 하우징](https://www.molex.com/en-us/products/part-detail/50375043)과 전선 굵기에 맞는 암단자 4개가 필요하다. 기존 3핀 플러그는 교체한다. 헤더 피치는 2.50 mm, 도금홀은 Ø0.85 mm다. **J12·J13 OLED도 같은 4핀 외형이지만 전원은 3.3 V다.** 하네스에 구분 표시를 한다.
+- 배터리는 오른쪽 뒤 J20 [XT60PB-M](https://www.china-amass.net/xt60pb-m-product/) 한 곳만 쓴다. 1번 +VB는 꼬리 쪽, 2번 GND는 머리 쪽이다. 배터리 쪽 XT60 암플러그를 위에서 꽂는다. 사출 극성 표시와 실제 전압을 대조한다. 이전의 분리형 피드백 단자 J5~J8과 다리 전원 단자 J21~J24는 제거했다.
+- J9는 중앙 카메라 모듈의 전원·UART·I²C, J12·J13은 좌우 OLED, J14~J16은 좌·중·우 ToF다. 여섯 모듈 모두 앞 범퍼에 남는다. 같은 I²C 주소를 쓰는 모듈은 U10에서 채널을 한 번에 하나씩 선택한다. **이전 J9 케이블은 교체한다.** 5번 GND와 6번 NC가 각각 SDA와 SCL로 변경됐다. 거리 센서의 5·6번은 NC이며 모듈의 XSHUT 풀업을 확인한다.
+- 전원 보드 연결용 J10은 제거했다. 로직 5 V, 전압·전류 감시와 전원 고장 신호는 같은 기판의 넷이다. J11은 STDC14 디버그와 USART2용이다. 전류 감지는 기존 PA4를 유지한다.
+
+## 회로와 검증 범위
+
+| 시트 | 회로 |
+|---|---|
+| 01~04 | STM32F103, 12채널 PWM, 12채널 피드백, IMU, 디버그와 전원 감시 입력 |
+| 05 | XIAO ESP32S3 Sense 인터페이스, TCA9548A, 전용 3.3 V 전원 |
+| 06 | 3S 입력 역극성 보호, 저·과전압 감시와 강압기 정지, 션트 전류 및 전압 측정 |
+| 07 | 로직용 TPS54302 5 V 강압기 |
+| 08~09 | 다리별 TPS56837 강압기 4개와 분기 퓨즈. 명목 6.06 V 출력은 서로 독립이다. |
+
+3S 팩(만충 12.6 V)의 셀 보호, 배터리 가까이의 주 퓨즈와 수동 차단기는 외부 구성으로 가정했다. 충전 회로는 없다. 전압이 회복되면 전원부가 자동 재기동할 수 있다. 회로 계산과 부품 정격만으로 연속 출력 전류를 확정하지 않는다. [전원 검토서](POWER.md)에 입력 조건, 시험 항목과 제조사 도면을 정리했다.
+
+회로도와 PCB의 배치 항목 223개, 넷 145개와 패드 707개를 대조했다. R4는 미실장이다. 선분 1,417개, 비아 597개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 20곳과 96핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 수동 부품 23개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
+
+[기구 검사](exports/pcb/mechanical.json)에서 부품 223개와 플러그 19개, 아랫면 돌출 19곳이 고정 프레임을 피했다. **CAD에 누워 있는 배터리 플러그는 보관 위치에서 옮겨 J20에 세워 꽂아야 한다.** 손가락 공간과 케이블 굽힘을 확인한다. 발주 전 전력 부품과 커넥터의 권장 랜드·스텐실·완성 홀 공차를 대조하고 제조 파일의 DFM 검사를 진행한다.
+
+## 검사 재현
+
+저장소 루트에서 Python, ezdxf, NumPy, Shapely와 EasyEDA Pro가 설치된 환경을 사용한다. 원본을 직접 열 때는 프로젝트 하위의 sch, pcb, panel 폴더를 함께 유지한다.
+
+```powershell
+python -B pcb/board_dxf.py --parts pcb/exports/pcb/parts.json
+python -B pcb/check_editor.py
+python -B pcb/battery_drop.py
+python -B pcb/servo_drop.py
+python -B pcb/plane_sections.py
+```
+
+두 번째 명령은 프로젝트와 ZIP의 바이트 일치를 확인하고 별도 사본을 EasyEDA에서 열어 넷·좌표·실크·DRC를 검사한다. 검증용 사본은 로컬 automation 아래에 둔다. 기판 재생성에는 [4선 회로 생성기](direct_schematic.py), [헤드 정의](head_block.py), [전원 정의](power_block.py), [배치 좌표](layout.py), [실크 배치](place_integrated.py)를 사용했다.
+
+[배터리](battery_routes.py), [모터](servo_routes.py), [5 V 강압기](logic_routes.py), [공통 배선](route_board.py)과 [신호 경로](signal-paths.json)를 함께 보관한다. 신호 경로는 0.1 mm 격자로 기록했다. `python -B pcb/route_board.py trial`은 새 작업 폴더에 현재 배치와 저장한 배선을 복원한다. `--reroute` 옵션은 Windows .NET Framework의 C# 컴파일러로 [경로 탐색기](signals.cs)를 실행한다. 생성한 사본은 EasyEDA에서 구리면을 재계산하고 DRC를 다시 검사해야 한다. 배포 ZIP에는 계산한 구리면이 포함돼 있다.
+
+회로도 변경부터 재현하려면 아래 순서로 별도 작업 사본을 만든다. 기존 폴더와 겹치지 않는 이름을 쓴다. 배치 단계는 실크 좌표 파일도 갱신한다.
+
+```powershell
+python -B pcb/direct_schematic.py schematic09
+python -B pcb/check_editor.py --sync schematic09
+python -B pcb/direct_schematic.py parts09 --from-synced schematic09
+python -B pcb/place_integrated.py parts09 placed09
+python -B pcb/route_board.py routed09 placed09
+```
+
+[이전 v0.8 원본](old/v0.8-routed/RobotDog_Main_EasyEDA_Pro.zip) · [버전 이력](old/README.md)

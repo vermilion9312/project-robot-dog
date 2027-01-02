@@ -8,6 +8,16 @@
 
 [부품과 좌표](exports/main-bom.csv) · [핀별 넷과 실크](exports/main-pin-net.csv) · [헤드 하네스](HEAD.md) · [전원 설계](POWER.md) · [기구 검토](MECHANICAL.md) · [검사 결과](exports/pcb/routing-audit.json)
 
+## EasyEDA Pro 3D 실장 확인
+
+[실장 미리보기](exports/pcb/assembly-3d.png) · [기판과 부품이 포함된 STEP 압축 파일](exports/pcb/RobotDog_Main_STEP.zip) · [3D 모델 연결 정보](models-3d.json)
+
+기존에 가져온 사본은 그대로 남을 수 있다. 작업 중인 다른 변경을 저장한 뒤 위의 최신 프로젝트를 다시 열거나 새 폴더에 최신 ZIP을 풀고 RobotDog_Main.eprj3을 연다. PCB의 3D 보기에서 오른쪽 뒤 XT60, 인덕터 L1~L5와 퓨즈 F1~F4가 표시되는지 확인한다. 라이브러리 접속 없이 형상을 확인하려면 STEP 압축 파일을 사용한다.
+
+회로도와 PCB 양쪽에 모델을 연결했다. EasyEDA에서 자동 대체 형상을 끄고 내보낸 STEP의 부품 번호를 대조해 실장 대상 **222개 모두** 확인했다. **R4는 미실장(DNP)** 이지만 3D 보기와 STEP에는 표시될 수 있다. 조립 기준은 [부품표](exports/main-bom.csv)의 populate 열이다. 실장 미리보기는 실제 내보낸 OBJ 부품의 배치와 방향을 볼 수 있도록 렌더링한 그림이다. 패드와 실크는 [배치도](exports/pcb/placement.html)에서 확인한다.
+
+[모델 연결 코드](component_models.py)는 기판의 패드와 부품 좌표를 유지한 채 기기별 모델 정보만 적용한다. 0603 저항과 커패시터는 같은 외형을 공유한다. XT60은 원본 모델의 단자 방향을 180° 돌려 1번 양극을 꼬리 쪽에 맞췄다. 일부 IC도 1번 패드에 맞춰 회전했다. 라이브러리 모형은 실물 치수와 다를 수 있으므로 [기구 검사](MECHANICAL.md)에 쓰는 여유 공간은 유지한다.
+
 ## 배선과 전류 조건
 
 - L1에는 부품, 신호 배선 및 강압기 주변의 출력 동박이 있다. L2는 전체 GND다. L3 전면은 헤드와 제어부의 3.3 V 전원면으로 나누고 후면은 보호된 배터리 입력으로 채웠다. L4에는 다리별 6 V 배전, 5 V 배전, 보조 신호와 고전류 보강 동박을 두었다. L1과 L4 후방에서 GND 동박을 추가로 채웠다.
@@ -54,13 +64,13 @@
 
 ```powershell
 python -B pcb/board_dxf.py --parts pcb/exports/pcb/parts.json
-python -B pcb/check_editor.py
+python -B pcb/check_editor.py --step
 python -B pcb/battery_drop.py
 python -B pcb/servo_drop.py
 python -B pcb/plane_sections.py
 ```
 
-두 번째 명령은 프로젝트와 ZIP의 바이트 일치를 확인하고 별도 사본을 EasyEDA에서 열어 넷·좌표·실크·DRC를 검사한다. 검증용 사본은 로컬 automation 아래에 둔다. 기판 재생성에는 [4선 회로 생성기](direct_schematic.py), [헤드 정의](head_block.py), [전원 정의](power_block.py), [배치 좌표](layout.py), [실크 배치](place_integrated.py)를 사용했다.
+두 번째 명령은 프로젝트와 ZIP의 바이트 일치를 확인하고 별도 사본을 EasyEDA에서 열어 넷·좌표·실크·DRC와 3D 모델 연결을 검사한다. `--step`을 지정하면 자동 생성 모델 없이 STEP을 새로 내보내고 실장 대상 부품 번호를 대조한다. 검증용 사본은 로컬 automation 아래에 둔다. 기판 재생성에는 [4선 회로 생성기](direct_schematic.py), [헤드 정의](head_block.py), [전원 정의](power_block.py), [배치 좌표](layout.py), [실크 배치](place_integrated.py)를 사용했다.
 
 [배터리](battery_routes.py), [모터](servo_routes.py), [5 V 강압기](logic_routes.py), [공통 배선](route_board.py)과 [신호 경로](signal-paths.json)를 함께 보관한다. 신호 경로는 0.1 mm 격자로 기록했다. `python -B pcb/route_board.py trial`은 새 작업 폴더에 현재 배치와 저장한 배선을 복원한다. `--reroute` 옵션은 Windows .NET Framework의 C# 컴파일러로 [경로 탐색기](signals.cs)를 실행한다. 생성한 사본은 EasyEDA에서 구리면을 재계산하고 DRC를 다시 검사해야 한다. 배포 ZIP에는 계산한 구리면이 포함돼 있다.
 

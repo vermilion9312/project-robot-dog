@@ -1,6 +1,6 @@
 {
   "revision": "0.9",
-  "board_sha256": "173cad0ec573ec1fcbd76fac93963a021e30bc5dcb8002512db7ff1d07a9f493",
+  "board_sha256": "2a6a99eb6e92bd782fe2e56faa3586de691b33125964d1adbc417e415f902c3f",
   "stage": "Routed, bench verification pending",
   "fabrication_ready": false,
   "outline_mm": [
@@ -38,6 +38,19 @@
     "other": 0
   },
   "ratlines": 0,
+  "models_3d": {
+    "fitted": 222,
+    "dnp": [
+      "R4"
+    ],
+    "linked": 223,
+    "unique_models": 26,
+    "missing": [],
+    "step_fitted": 222,
+    "step_dnp": [
+      "R4"
+    ]
+  },
   "servo_ports": [
     {
       "ref": "J1",

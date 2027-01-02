@@ -179,7 +179,7 @@ def pack_envelope(fp):
 
 
 def refresh_envelope(source,dest):
-    """Clone a synced project, updating only embedded J20 mechanical boxes."""
+    """Clone the synchronized project and restore the J20 envelope and model links."""
     base=dest/'RobotDog_Main'
     shutil.copytree(source/'RobotDog_Main',base)
     profile=base/'RobotDog_Main.eprj3'
@@ -193,6 +193,8 @@ def refresh_envelope(source,dest):
         write(base/file,docs)
         meta['profile'][kind][docid(docs[-1])].update(version=str(stamp),updateTime=stamp)
     profile.write_bytes(json.dumps(meta,ensure_ascii=False,indent=2).encode())
+    from component_models import bind_models
+    bind_models(base)
     print(profile)
 
 

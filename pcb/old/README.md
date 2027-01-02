@@ -2,6 +2,8 @@
 
 [현재 v0.9](../README.md)은 MG125-J용 168 × 90 mm 통합 기판이다. 이전 제조 파일을 이 설계에 사용하지 않는다.
 
+- [v0.9 3D 모델 보완 전](v0.9-before-3d/RobotDog_Main_EasyEDA_Pro.zip) · 153개 부품의 3D 모델이 빠진 사본이다. 전기적 연결과 부품 좌표는 현재 v0.9와 동일하다.
+
 - [v0.8 분리형 신호·전원 단자 배선본](v0.8-routed/RobotDog_Main_EasyEDA_Pro.zip) · [배치도](v0.8-routed/exports/pcb/placement.html) · [회로도](v0.8-routed/exports/RobotDog_Main.pdf) · [검사 결과](v0.8-routed/exports/pcb/routing-audit.json)
 
 - [v0.7 미배선 통합 기판](v0.7-unrouted/RobotDog_Main_EasyEDA_Pro.zip) · [배치도](v0.7-unrouted/exports/pcb/placement.html) · [검사 결과](v0.7-unrouted/exports/pcb/placement-audit.json)

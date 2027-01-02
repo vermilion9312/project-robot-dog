@@ -11,7 +11,7 @@ def run(folder,s,code,name,timeout=90000):
     (folder/(name+'.json')).write_text(json.dumps(v,ensure_ascii=False,indent=2),encoding='utf8')
     return v
 
-def inspect(folder,sync=False):
+def inspect(folder,sync=False,step=False):
     project=folder/'RobotDog_Main/RobotDog_Main.eprj3'
     session=call(['open','--path',project.as_posix(),'--headless','true'])['value']
     if not session['headless'] or Path(session['path']).resolve()!=project.resolve():
@@ -52,6 +52,21 @@ def inspect(folder,sync=False):
             return {parts,stackup:await eda.pcb_Layer.getStackup(),ratlines:await eda.pcb_Document.getRatlines({limit:1000}),
                     rules:await eda.pcb_Drc.getCurrentRuleConfiguration()};""",'geometry')
         capture("return await eda.pcb_Drc.checkDetailed({includeGroups:true});","drc")
+        capture("""const models={};
+            for(const c of await eda.pcb_PrimitiveComponent.getAll()){
+              models[c.getState_Designator()]=c.getState_Model3D() || null;
+            }
+            return models;""","models")
+        if step:
+            # Verify real model files. Don't let automatic height boxes mask missing links.
+            dest=json.dumps((folder/'Board.step').as_posix())
+            result=capture("""const f=await eda.pcb_ManufactureData.get3DFile(
+                'Board','step',['Component Model'],'Outfit',false);
+                if (!f) return false;
+                return await eda.sys_FileSystem.saveFileToFileSystem(DEST,f);""".replace('DEST',dest),
+                "step_export",360000)
+            if not result or not (folder/'Board.step').is_file():
+                raise ValueError('3D export failed')
         audit(project.parent,folder)
     finally:
         call(['session','close','--session',sid])
@@ -68,4 +83,4 @@ if __name__=='__main__':
             if sorted(z.namelist())!=sorted(files) or not all(z.read(n)==p.read_bytes() for n,p in files.items()):
                 raise ValueError('Working tree and EasyEDA ZIP differ')
             z.extractall(folder)
-        inspect(folder)
+        inspect(folder,step='--step' in sys.argv)
