@@ -1,0 +1,391 @@
+{
+ "motion": "turnleft",
+ "frames": 97,
+ "station_placements": 388,
+ "distinct_angle_triples": 384,
+ "rigid_leg_bodies": 179,
+ "sha256": {
+  "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
+  "leg-meta.json": "780e1acf5df849b2d61c4dd80be7c67fdfbe2e781645761bdd22d13a90189148",
+  "poses.json": "7743ce597e3c84faa7eb9155934cae1901826698f82c41b6f100d36900c69d7a"
+ },
+ "counts": {
+  "body_pairs": 13642,
+  "unique_relative_placements": 5238528,
+  "box_separated": 5142352,
+  "candidate_pairs": 260,
+  "boolean_checks": 2907,
+  "gap_checks": 384,
+  "gap_separated": 10003,
+  "cylinder_separated": 83266
+ },
+ "group_pairs": {
+  "Base / Coupler": {
+   "body_pairs": 105,
+   "unique_relative_placements": 40320,
+   "box_separated": 40320
+  },
+  "Base / Crank": {
+   "body_pairs": 665,
+   "unique_relative_placements": 255360,
+   "box_separated": 254852,
+   "candidate_pairs": 3,
+   "boolean_checks": 5,
+   "gap_checks": 5,
+   "gap_separated": 503
+  },
+  "Base / HInput": {
+   "body_pairs": 315,
+   "unique_relative_placements": 120960,
+   "box_separated": 120960
+  },
+  "Base / Hip": {
+   "body_pairs": 1610,
+   "unique_relative_placements": 618240,
+   "box_separated": 597888,
+   "candidate_pairs": 53,
+   "boolean_checks": 15,
+   "gap_checks": 15,
+   "gap_separated": 2673,
+   "cylinder_separated": 17664
+  },
+  "Base / KInput": {
+   "body_pairs": 315,
+   "unique_relative_placements": 120960,
+   "box_separated": 120960
+  },
+  "Base / Link": {
+   "body_pairs": 105,
+   "unique_relative_placements": 40320,
+   "box_separated": 40320
+  },
+  "Base / RInput": {
+   "body_pairs": 315,
+   "unique_relative_placements": 120960,
+   "box_separated": 114048,
+   "candidate_pairs": 18,
+   "cylinder_separated": 6528,
+   "boolean_checks": 312,
+   "gap_checks": 2,
+   "gap_separated": 72
+  },
+  "Base / Rocker": {
+   "body_pairs": 385,
+   "unique_relative_placements": 147840,
+   "box_separated": 147840
+  },
+  "Base / Shin": {
+   "body_pairs": 420,
+   "unique_relative_placements": 161280,
+   "box_separated": 161280
+  },
+  "Base / Thigh": {
+   "body_pairs": 805,
+   "unique_relative_placements": 309120,
+   "box_separated": 309105,
+   "candidate_pairs": 1,
+   "boolean_checks": 1,
+   "gap_checks": 1,
+   "gap_separated": 14
+  },
+  "Coupler / Crank": {
+   "body_pairs": 57,
+   "unique_relative_placements": 21888,
+   "box_separated": 18816,
+   "candidate_pairs": 8,
+   "cylinder_separated": 3072
+  },
+  "Coupler / HInput": {
+   "body_pairs": 27,
+   "unique_relative_placements": 10368,
+   "box_separated": 10368
+  },
+  "Coupler / Hip": {
+   "body_pairs": 138,
+   "unique_relative_placements": 52992,
+   "box_separated": 52992
+  },
+  "Coupler / KInput": {
+   "body_pairs": 27,
+   "unique_relative_placements": 10368,
+   "box_separated": 10368
+  },
+  "Coupler / Link": {
+   "body_pairs": 9,
+   "unique_relative_placements": 3456,
+   "box_separated": 3456
+  },
+  "Coupler / RInput": {
+   "body_pairs": 27,
+   "unique_relative_placements": 10368,
+   "box_separated": 10368
+  },
+  "Coupler / Rocker": {
+   "body_pairs": 33,
+   "unique_relative_placements": 12672,
+   "box_separated": 8832,
+   "candidate_pairs": 10,
+   "boolean_checks": 24,
+   "gap_checks": 24,
+   "gap_separated": 360,
+   "cylinder_separated": 3456
+  },
+  "Coupler / Shin": {
+   "body_pairs": 36,
+   "unique_relative_placements": 13824,
+   "box_separated": 13824
+  },
+  "Coupler / Thigh": {
+   "body_pairs": 69,
+   "unique_relative_placements": 26496,
+   "box_separated": 26112,
+   "candidate_pairs": 1,
+   "boolean_checks": 6,
+   "gap_checks": 6,
+   "gap_separated": 378
+  },
+  "Crank / HInput": {
+   "body_pairs": 171,
+   "unique_relative_placements": 65664,
+   "box_separated": 65664
+  },
+  "Crank / Hip": {
+   "body_pairs": 874,
+   "unique_relative_placements": 335616,
+   "box_separated": 320828,
+   "candidate_pairs": 39,
+   "boolean_checks": 62,
+   "gap_checks": 62,
+   "gap_separated": 1286,
+   "cylinder_separated": 13440
+  },
+  "Crank / KInput": {
+   "body_pairs": 171,
+   "unique_relative_placements": 65664,
+   "box_separated": 64268,
+   "candidate_pairs": 5,
+   "boolean_checks": 757,
+   "gap_checks": 26,
+   "gap_separated": 395,
+   "cylinder_separated": 244
+  },
+  "Crank / Link": {
+   "body_pairs": 57,
+   "unique_relative_placements": 21888,
+   "box_separated": 21888
+  },
+  "Crank / RInput": {
+   "body_pairs": 171,
+   "unique_relative_placements": 65664,
+   "box_separated": 65664
+  },
+  "Crank / Rocker": {
+   "body_pairs": 209,
+   "unique_relative_placements": 80256,
+   "box_separated": 80256
+  },
+  "Crank / Shin": {
+   "body_pairs": 228,
+   "unique_relative_placements": 87552,
+   "box_separated": 87552
+  },
+  "Crank / Thigh": {
+   "body_pairs": 437,
+   "unique_relative_placements": 167808,
+   "box_separated": 167697,
+   "candidate_pairs": 2,
+   "boolean_checks": 3,
+   "gap_checks": 3,
+   "gap_separated": 104,
+   "cylinder_separated": 4
+  },
+  "HInput / Hip": {
+   "body_pairs": 414,
+   "unique_relative_placements": 158976,
+   "box_separated": 151680,
+   "candidate_pairs": 19,
+   "cylinder_separated": 6912,
+   "boolean_checks": 351,
+   "gap_checks": 2,
+   "gap_separated": 33
+  },
+  "HInput / KInput": {
+   "body_pairs": 81,
+   "unique_relative_placements": 31104,
+   "box_separated": 31104
+  },
+  "HInput / Link": {
+   "body_pairs": 27,
+   "unique_relative_placements": 10368,
+   "box_separated": 10368
+  },
+  "HInput / RInput": {
+   "body_pairs": 81,
+   "unique_relative_placements": 31104,
+   "box_separated": 31104
+  },
+  "HInput / Rocker": {
+   "body_pairs": 99,
+   "unique_relative_placements": 38016,
+   "box_separated": 38016
+  },
+  "HInput / Shin": {
+   "body_pairs": 108,
+   "unique_relative_placements": 41472,
+   "box_separated": 41472
+  },
+  "HInput / Thigh": {
+   "body_pairs": 207,
+   "unique_relative_placements": 79488,
+   "box_separated": 76800,
+   "candidate_pairs": 7,
+   "boolean_checks": 400,
+   "gap_checks": 16,
+   "gap_separated": 368,
+   "cylinder_separated": 1920
+  },
+  "Hip / KInput": {
+   "body_pairs": 414,
+   "unique_relative_placements": 158976,
+   "box_separated": 151680,
+   "candidate_pairs": 19,
+   "cylinder_separated": 6912,
+   "boolean_checks": 365,
+   "gap_checks": 2,
+   "gap_separated": 19
+  },
+  "Hip / Link": {
+   "body_pairs": 138,
+   "unique_relative_placements": 52992,
+   "box_separated": 52992
+  },
+  "Hip / RInput": {
+   "body_pairs": 414,
+   "unique_relative_placements": 158976,
+   "box_separated": 158208,
+   "candidate_pairs": 2,
+   "boolean_checks": 388,
+   "gap_checks": 4,
+   "gap_separated": 380
+  },
+  "Hip / Rocker": {
+   "body_pairs": 506,
+   "unique_relative_placements": 194304,
+   "box_separated": 193920,
+   "candidate_pairs": 1,
+   "boolean_checks": 10,
+   "gap_checks": 10,
+   "gap_separated": 374
+  },
+  "Hip / Shin": {
+   "body_pairs": 552,
+   "unique_relative_placements": 211968,
+   "box_separated": 211968
+  },
+  "Hip / Thigh": {
+   "body_pairs": 1058,
+   "unique_relative_placements": 406272,
+   "box_separated": 395298,
+   "candidate_pairs": 30,
+   "boolean_checks": 96,
+   "gap_checks": 96,
+   "gap_separated": 786,
+   "cylinder_separated": 10092
+  },
+  "KInput / Link": {
+   "body_pairs": 27,
+   "unique_relative_placements": 10368,
+   "box_separated": 10368
+  },
+  "KInput / RInput": {
+   "body_pairs": 81,
+   "unique_relative_placements": 31104,
+   "box_separated": 31104
+  },
+  "KInput / Rocker": {
+   "body_pairs": 99,
+   "unique_relative_placements": 38016,
+   "box_separated": 38016
+  },
+  "KInput / Shin": {
+   "body_pairs": 108,
+   "unique_relative_placements": 41472,
+   "box_separated": 41472
+  },
+  "KInput / Thigh": {
+   "body_pairs": 207,
+   "unique_relative_placements": 79488,
+   "box_separated": 77040,
+   "candidate_pairs": 7,
+   "cylinder_separated": 2448
+  },
+  "Link / RInput": {
+   "body_pairs": 27,
+   "unique_relative_placements": 10368,
+   "box_separated": 10368
+  },
+  "Link / Rocker": {
+   "body_pairs": 33,
+   "unique_relative_placements": 12672,
+   "box_separated": 9600,
+   "candidate_pairs": 8,
+   "cylinder_separated": 3072
+  },
+  "Link / Shin": {
+   "body_pairs": 36,
+   "unique_relative_placements": 13824,
+   "box_separated": 10752,
+   "candidate_pairs": 8,
+   "cylinder_separated": 3072
+  },
+  "Link / Thigh": {
+   "body_pairs": 69,
+   "unique_relative_placements": 26496,
+   "box_separated": 26496
+  },
+  "RInput / Rocker": {
+   "body_pairs": 99,
+   "unique_relative_placements": 38016,
+   "box_separated": 38016
+  },
+  "RInput / Shin": {
+   "body_pairs": 108,
+   "unique_relative_placements": 41472,
+   "box_separated": 41472
+  },
+  "RInput / Thigh": {
+   "body_pairs": 207,
+   "unique_relative_placements": 79488,
+   "box_separated": 79488
+  },
+  "Rocker / Shin": {
+   "body_pairs": 132,
+   "unique_relative_placements": 50688,
+   "box_separated": 50688
+  },
+  "Rocker / Thigh": {
+   "body_pairs": 253,
+   "unique_relative_placements": 97152,
+   "box_separated": 94192,
+   "candidate_pairs": 9,
+   "boolean_checks": 112,
+   "gap_checks": 110,
+   "gap_separated": 2258,
+   "cylinder_separated": 590
+  },
+  "Shin / Thigh": {
+   "body_pairs": 276,
+   "unique_relative_placements": 105984,
+   "box_separated": 102144,
+   "candidate_pairs": 10,
+   "cylinder_separated": 3840
+  }
+ },
+ "intersections": {},
+ "max_mesh_overlap_mm3": 0.0,
+ "threshold_mm3": 0.001,
+ "box_touch_threshold_mm": 1e-06,
+ "seconds": 414.973,
+ "scope": "Intra-leg SolidCraft meshes at the listed poses. Same rigid group pairs omitted. Flexible springs, inter-module checks, interpolation, tolerance and physical deflection outside this test.",
+ "method": "Common placement and reflection cancel. Relative transforms shared to 10 decimals. Opposing local boxes, empty intersections with circumscribed axial prisms, and empty intersection plus a displacement bound in either relative frame certify separation. Remaining poses use mesh Boolean volume."
+}

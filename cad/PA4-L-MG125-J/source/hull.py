@@ -21,14 +21,19 @@ def ends(a):
  # Lateral front sockets clear the central camera. Paired rear sockets fit inside the spring returns.
  x,y = (192,20) if a>0 else (191.35,6.5)
  return [(a*x,s*y) for s in S]
-def board(a):
- return {0:('PCB_Main',4,75,90,4,32),1:('PCB_Head',90,60,56,4,22),-1:('PCB_Power',-141,70,60,21,75)}[a]
+from pcb_outline import OUTLINE, MOUNTS, POSTS, THICKNESS, RADIUS, POST_D, MOUNT_D, AREA
+PCB_X, PCB_Z = -34., 4.
+def on_frame(p):return (PCB_X+p[0],p[1])
 def pads(a):
- n,x,w,h,z,g=board(a)
- # The front pair passes inside the roll spring anchors.
- if a==0:return [(u,j*v) for u,v in [(-25,40.5),(35,14)] for j in S]
- # Rear power-board pair at y=±15 clears the inboard RS tie wall.
- return [(x+i*(w/2-4.5),j*(15 if a<0 and i<0 else h/2-12.5)) for i in S for j in S]
+ # Preserve the four rear pedestals for drop-in retrofits. No threads or fasteners there.
+ if a==-1:return [(x,s*y) for x,y in [(-171.5,15),(-110.5,17.5)] for s in S]
+ return [on_frame(p) for p in MOUNTS[4*a:4*a+4]]
+def pcb_mass():
+ # Preserve the existing fitted component budget and charge only the bare-area change.
+ rho=.00185
+ def bare(w,h):return (w*h-(4-pi)*3**2-4*pi*(MOUNT_D/2)**2)*THICKNESS*rho
+ return dict(substrate=AREA*THICKNESS*rho,logic=32-bare(75,90),
+             interface=22-bare(60,56),power=75-bare(70,60))
 def rounded(points,r=4):
  return Polygon(points).buffer(-r).buffer(r,quad_segs=6)
 def uni(lst):return unary_union(lst)
@@ -52,9 +57,9 @@ class Hull(CAD):
                              kind='insert' if insert else 'tap',socket_depth=6. if insert else None))
  def tap_record(self):
   db={b['id'][2:]:b for b in self.bolts}
-  assert len(self.frame_taps)==50 and len(db)==66 and not self.seats
+  assert len(self.frame_taps)==46 and len(db)==62 and not self.seats
   assert sum(r['kind']=='insert' for r in self.frame_taps)==24
-  assert Counter(b['length'] for b in self.bolts)=={8:58,14:8}
+  assert Counter(b['length'] for b in self.bolts)=={8:54,14:8}
   assert not any(v.get('category')=='nut' for v in self.meta.values())
   records=[]
   for row in self.frame_taps:
@@ -108,11 +113,13 @@ class Hull(CAD):
      self.bolt(key,'옆구리' if family=='Wing' else '범퍼',p,-25,1,8,receiver,True)
   # Integral board columns replace both purchased tubes and through-bolts.
   for slot in (a,0):
-   tag,x,w,h,z,g=board(slot)
+   z=21. if slot<0 else PCB_Z
    for idx,p in enumerate(pads(slot),1):
     if a*p[0]<0:continue
     self.cyl(n,'Z',deck+.7,z,p,3.15,'join')
-    self.pilot(n,p,z,-1,'PCB'+tag[4:]+str(idx),9.)
+    if slot<0:
+     self.cyl(n,'Z',z+.23,z-9.,p,1.25,'cut')
+    else:self.pilot(n,p,z,-1,('PCBHead' if slot else 'PCBMain')+str(idx),9.)
   for i,p in enumerate(posts(a)):
    self.cyl(n,'Z',deck-.4,47.8,p,4.65,'join')
    # Inboard vent, above the belly, keeps the unthreaded lightening bore
@@ -229,32 +236,35 @@ class Hull(CAD):
    self.cyl(b,'Z',-35,60,(cx,0),r-1.67,'intersect')
    self.cyl(b,'Z',-35,60,(cx,0),r-3.15,'cut')
    for i in range(-5,6):self.shape(b,'X',-207,-191,arcslot((i*7-2,7),(i*7+2,17),3.6),mode='cut')
- def electronics(self,a):
+ def electronics(self):
   self.stage=4
-  n,x,w,h,z,g=board(a)
-  name={0:'주 제어 및 PWM 보드',1:'헤드 인터페이스',-1:'전원 분배 및 6V 변환'}[a]
-  self.register(n,name+' · 가정 외형','#126156','pcb',(0,0,64),g=g)
-  self.shape(n,'Z',z,z+1.6,rect((x,0),w,h,3),*[ring(p,1.78) for p in pads(a)])
-  for i,p in enumerate(pads(a)):
-   key='PCB'+n[4:]+str(i+1)
-   self.bolt(key,'기판 일체형 기둥',p,z+1.6,-1,8,'F01_Front' if p[0]>0 else 'F02_Rear')
+  n='PCB_Unified'
+  z=PCB_Z+THICKNESS
+  masses=pcb_mass()
+  self.register(n,'통합 PCB · 168×90×1.6','#126156','pcb',(0,0,64),g=masses['substrate'])
+  assert [on_frame(q) for q in POSTS]==posts(1)[:2]
+  self.shape(n,'Z',PCB_Z,z,[on_frame(p) for p in OUTLINE],
+             *[ring(on_frame(p),MOUNT_D/2) for p in MOUNTS],
+             *[ring(on_frame(p),POST_D/2) for p in POSTS])
+  self.c('solid.fillet',name='PCB_NotchRoots',body=n,radius=RADIUS,
+         edges=[[*on_frame(p),PCB_Z+THICKNESS/2] for p in OUTLINE if abs(p[1])==27])
+  for slot,key in enumerate(['PCBMain','PCBHead']):
+   for i,p in enumerate(pads(slot),1):
+    self.bolt(key+str(i),'통합 기판 받침',p,z,-1,8,'F01_Front' if p[0]>0 else 'F02_Rear')
   def chip(key,u,v,W,H,ht,col=BK,g=0):
    part='PCB_'+key
-   self.register(part,key+' · 부품 공간',col,'pcb',(0,0,70),g=g)
-   self.shape(part,'Z',z+1.6,z+1.6+ht,rect((x+u,v),W,H,.75))
-  if a==0:
-   chip('CPU',-10,3,23,29,3.2,AL)
-   chip('PWM',15,3,12,17,2)
-   for k in S:
-    for j in range(6):chip('Port'+str(k*10+11+j),-20+8*j,33*k,6.8,8,6.5,DARK)
-   chip('Loom',-2,-19,42,9,6.6,'#b53929',70)
-  elif a<0:
-   for s in S:
-    for i in range(6):chip('Fin'+str(s*10+11+i),-18+7*i,s*13,4.7,17,11,AL)
-   chip('Bus',26,0,8,28,8,'#bb563f')
-  else:
-   chip('Vision',0,0,24,24,5.1,AL)
-   for s in S:chip('FFC'+str(2+s),s*16.75,0,8,34,4.5,LIGHT)
+   self.register(part,key+' · 실장 예시',col,'pcb',(0,0,70),g=g)
+   self.shape(part,'Z',z,z+ht,rect((u,v),W,H,.75))
+  chip('CPU',-6,3,23,29,3.2,AL,masses['logic']*.6)
+  chip('PWM',19,3,12,17,2,BK,masses['logic']*.4)
+  chip('Loom',2,-19,42,9,6.5,'#b53929',70)
+  chip('Vision',0,31,24,24,5.1,AL,masses['interface']*.8)
+  for k in S:
+   chip('FFC'+str(2+k),127,k*21,8,34,4.5,LIGHT,masses['interface']*.1)
+   for j in range(6):
+    chip('Port'+str(k*10+11+j),67+8*j,35*k,6.8,8,6.5,DARK)
+    chip('Fin'+str(k*10+11+j),71+6.6*j,k*14,4.7,17,11,AL,masses['power']/15)
+  chip('Bus',88,0,28,8,8,'#bb563f',masses['power']*.2)
  def spine(self):
   self.stage=6
   n='F13_Spine'
@@ -303,8 +313,8 @@ class Hull(CAD):
   self.shape(cell('XH','밸런스 플러그',IV,1),'Z',16.7,22.7,rect((-10,31),12,13,1))
  def geometry(self):
   for a in S:
-   self.floor(a);self.crown(a);self.waist(a);self.fascia(a);self.electronics(a)
-  self.splice();self.electronics(0);self.spine()
+   self.floor(a);self.crown(a);self.waist(a);self.fascia(a)
+  self.splice();self.electronics();self.spine()
   for n,m in self.meta.items():
    if m['category']=='print':
     m['print_class']='structure' if n.startswith(('F01','F02','F19','F13')) else 'shell'

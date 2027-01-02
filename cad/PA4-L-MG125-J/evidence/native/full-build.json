@@ -1,7 +1,7 @@
 {
- "features": 2074,
- "sketches": 518,
- "bodies": 971,
+ "features": 2051,
+ "sketches": 512,
+ "bodies": 965,
  "closed": true,
  "warnings": 0,
  "errors": 0,
@@ -9,20 +9,20 @@
  "joints": 48,
  "motion_links": 12,
  "drive_axes": 12,
- "step_breps": 971,
- "step_closed_shells": 971,
- "step_advanced_faces": 23137,
+ "step_breps": 965,
+ "step_closed_shells": 965,
+ "step_advanced_faces": 23071,
  "verification": "Native regeneration and STEP export in partitions, all 41 occurrences and every joint in each leg partition. The full SC container was verified structurally, not re-opened monolithically.",
  "step_children": [
   {
    "name": "AftDeck",
-   "entities": 70518,
-   "sha256": "fdea2541a7a2858741cfb2dec68989a6210fd880b61e6a437b87c1ce8a47947e"
+   "entities": 70524,
+   "sha256": "dd6e060a4b406ca8fa09d6242a3b33973ee7ca6fbff6241b7c62d25562acff25"
   },
   {
    "name": "AftShell_RightWaist",
-   "entities": 42838,
-   "sha256": "4313d1490811173f76656d7dc8b5e758abade956e78fed435e6fa93a41f84401"
+   "entities": 36977,
+   "sha256": "e1a47ea81ae3cacd4db9c66d00eb1abd2bd0b7d3e42ee878ad4e1e0fc901a70c"
   },
   {
    "name": "FrontDeck",
@@ -31,13 +31,13 @@
   },
   {
    "name": "FrontShell_LeftWaist",
-   "entities": 75776,
-   "sha256": "2ee2b6de80540ca5d6218d8bf21b3eb36c039e6fc6ceef980fbd71e89c8c1d42"
+   "entities": 72699,
+   "sha256": "dc58c11c92c6f29fa6b710b05c3df331d5b265a999dccf9d601b65acd5af1145"
   },
   {
    "name": "SpineAndElectronics",
-   "entities": 22869,
-   "sha256": "d8c6abc9c21b98b9e4407ecb4524e4a420f42791b7f03697f138b789b49da413"
+   "entities": 29859,
+   "sha256": "f6d48b34cc9d7d1822f30e12bdaeea1f1ad4e49db3330e2e1a797e0c3015b77b"
   },
   {
    "name": "LegSet00",
@@ -128,7 +128,8 @@
   "Left": 97,
   "Right": 97,
   "TurnLeft": 97,
-  "TurnRight": 97
+  "TurnRight": 97,
+  "LevelWalk": 97
  },
  "motion_checks": {
   "Crawl": {
@@ -847,16 +848,16 @@
   },
   "Left": {
    "samples": 97,
-   "max_FK_delta": 1.770295376957165e-07,
+   "max_FK_delta": 1.747760407511123e-07,
    "spring_keyframe_ranges": {
     "Roll": {
      "pin_span_mm": [
-      56.79524600928765,
-      58.62662831339582
+      56.79210549641584,
+      58.62777764111816
      ],
      "inside_hook_mm": [
-      62.79524600928765,
-      64.62662831339583
+      62.79210549641584,
+      64.62777764111816
      ],
      "min_leg_step": [
       "FR",
@@ -869,12 +870,12 @@
     },
     "Knee": {
      "pin_span_mm": [
-      84.53315645876165,
-      93.43100274654381
+      84.64140977908008,
+      93.53402913133262
      ],
      "inside_hook_mm": [
-      90.53315645876165,
-      99.43100274654381
+      90.64140977908008,
+      99.53402913133262
      ],
      "min_leg_step": [
       "RL",
@@ -882,23 +883,23 @@
      ],
      "max_leg_step": [
       "FR",
-      32
+      30
      ]
     }
    }
   },
   "Right": {
    "samples": 97,
-   "max_FK_delta": 1.770295376957165e-07,
+   "max_FK_delta": 1.747760407511123e-07,
    "spring_keyframe_ranges": {
     "Roll": {
      "pin_span_mm": [
-      56.79524600928765,
-      58.62662831339582
+      56.79210549641584,
+      58.62777764111816
      ],
      "inside_hook_mm": [
-      62.79524600928765,
-      64.62662831339583
+      62.79210549641584,
+      64.62777764111816
      ],
      "min_leg_step": [
       "FL",
@@ -911,12 +912,12 @@
     },
     "Knee": {
      "pin_span_mm": [
-      84.53315645876165,
-      93.43100274654381
+      84.64140977908008,
+      93.53402913133262
      ],
      "inside_hook_mm": [
-      90.53315645876165,
-      99.43100274654381
+      90.64140977908008,
+      99.53402913133262
      ],
      "min_leg_step": [
       "RR",
@@ -924,23 +925,23 @@
      ],
      "max_leg_step": [
       "FL",
-      32
+      30
      ]
     }
    }
   },
   "TurnLeft": {
    "samples": 97,
-   "max_FK_delta": 1.7698039656011133e-07,
+   "max_FK_delta": 1.6766480470664646e-07,
    "spring_keyframe_ranges": {
     "Roll": {
      "pin_span_mm": [
-      56.71774527042826,
-      58.26895206992653
+      56.681602626758185,
+      58.30477493156156
      ],
      "inside_hook_mm": [
-      62.71774527042826,
-      64.26895206992653
+      62.681602626758185,
+      64.30477493156155
      ],
      "min_leg_step": [
       "FR",
@@ -953,12 +954,12 @@
     },
     "Knee": {
      "pin_span_mm": [
-      84.25661027082239,
-      94.39950165331717
+      84.2545938218891,
+      94.51687612526115
      ],
      "inside_hook_mm": [
-      90.25661027082239,
-      100.39950165331717
+      90.2545938218891,
+      100.51687612526115
      ],
      "min_leg_step": [
       "RR",
@@ -966,23 +967,23 @@
      ],
      "max_leg_step": [
       "FR",
-      33
+      30
      ]
     }
    }
   },
   "TurnRight": {
    "samples": 97,
-   "max_FK_delta": 1.7698039656011133e-07,
+   "max_FK_delta": 1.6766480470664646e-07,
    "spring_keyframe_ranges": {
     "Roll": {
      "pin_span_mm": [
-      56.71774527042826,
-      58.26895206992653
+      56.681602626758185,
+      58.30477493156156
      ],
      "inside_hook_mm": [
-      62.71774527042826,
-      64.26895206992653
+      62.681602626758185,
+      64.30477493156155
      ],
      "min_leg_step": [
       "FL",
@@ -995,12 +996,12 @@
     },
     "Knee": {
      "pin_span_mm": [
-      84.25661027082239,
-      94.39950165331717
+      84.2545938218891,
+      94.51687612526115
      ],
      "inside_hook_mm": [
-      90.25661027082239,
-      100.39950165331717
+      90.2545938218891,
+      100.51687612526115
      ],
      "min_leg_step": [
       "RL",
@@ -1008,7 +1009,49 @@
      ],
      "max_leg_step": [
       "FL",
-      33
+      30
+     ]
+    }
+   }
+  },
+  "LevelWalk": {
+   "samples": 97,
+   "max_FK_delta": 1.6841456762506368e-07,
+   "spring_keyframe_ranges": {
+    "Roll": {
+     "pin_span_mm": [
+      58.12828654668419,
+      59.68928082201309
+     ],
+     "inside_hook_mm": [
+      64.1282865466842,
+      65.68928082201309
+     ],
+     "min_leg_step": [
+      "RL",
+      66
+     ],
+     "max_leg_step": [
+      "FR",
+      30
+     ]
+    },
+    "Knee": {
+     "pin_span_mm": [
+      87.11587246417625,
+      92.92509686622411
+     ],
+     "inside_hook_mm": [
+      93.11587246417625,
+      98.92509686622411
+     ],
+     "min_leg_step": [
+      "FR",
+      35
+     ],
+     "max_leg_step": [
+      "RL",
+      66
      ]
     }
    }
@@ -1018,9 +1061,9 @@
  "spring_motion": "Native springs are neutral installation references. Spring deformation is modeled in HTML and mesh checks.",
  "sha256": {
   "leg.sc": "a0a18cc9161fc916fbf04989b980106a3130cf0d0a74c1ff83f2e0655f23d53a",
-  "frame.sc": "3d1cbacef65fba679d473ccae81355a6988544239b5b450f77fafb8cdfc81682",
-  "poses.json": "c08ac985929ad5fcc77f31468acce02e18df7c5092317917cd69b41b24934422",
-  "PA4-L-MG125-J.sc": "3e7b4f256b4dc911f7bdd420f0dca067695c6306a6cc4a5ebb2df072f3e2a545",
-  "PA4-L-MG125-J.step": "151ad53b42aa74cde51c26d0c1f4bde58c492dc745619b37ac7d034bb6bd0afd"
+  "frame.sc": "7374ad30efeb792004ce77abe10c7c6617c046ec44e9ee16d7a26dcfd0e0a2c1",
+  "poses.json": "7743ce597e3c84faa7eb9155934cae1901826698f82c41b6f100d36900c69d7a",
+  "PA4-L-MG125-J.sc": "bf81b451c5f7e9c95a4a68a357ba5eb3f427d9a66b55f26fd786b598d2ab1b40",
+  "PA4-L-MG125-J.step": "6be04ab1898ce6f091374ec6bc497172769dbf8a6e1c4625da2a86b0d2169f84"
  }
 }

@@ -22,8 +22,8 @@ def check():
  meshes=dict(shapes());ns=list(meshes);G=list(set(g.values()))
  f0=[(n,len(m.decompose())) for n,m in meshes.items() if len(m.decompose())!=1]
  print('meshes',len(ns),'split',f0,flush=True)
- # Audit the fixed SolidCraft studies. level_clearance.py covers every extra Level Walk pose.
- poses=read('evidence/native/poses.json')
+ # Retain H as a fixed regression suite. level_clearance.py covers all five rebalanced tracks.
+ poses=read('../old/PA4-L-MG125-H/evidence/poses.json')
  q=[[0,0,0]]+[[r,h,k] for r in (-6,6) for h,k in [(-7,-24),(-7,20),(32,-3),(32,39.2)]]
  if '--quick' in sys.argv:q=q[:1]
  if '--full' in sys.argv:

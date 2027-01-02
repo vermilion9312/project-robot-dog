@@ -628,178 +628,88 @@
   }
  },
  "board_screws": {
-  "B_PCBPower1": {
-   "seat_z": 22.6,
-   "travel_probe_diameter": 5.9,
-   "interference": []
-  },
-  "B_PCBPower2": {
-   "seat_z": 22.6,
-   "travel_probe_diameter": 5.9,
-   "interference": []
-  },
-  "B_PCBPower3": {
-   "seat_z": 22.6,
-   "travel_probe_diameter": 5.9,
-   "interference": []
-  },
-  "B_PCBPower4": {
-   "seat_z": 22.6,
-   "travel_probe_diameter": 5.9,
-   "interference": []
-  },
-  "B_PCBHead1": {
-   "seat_z": 5.6,
-   "travel_probe_diameter": 5.9,
-   "interference": []
-  },
-  "B_PCBHead2": {
-   "seat_z": 5.6,
-   "travel_probe_diameter": 5.9,
-   "interference": []
-  },
-  "B_PCBHead3": {
-   "seat_z": 5.6,
-   "travel_probe_diameter": 5.9,
-   "interference": []
-  },
-  "B_PCBHead4": {
-   "seat_z": 5.6,
-   "travel_probe_diameter": 5.9,
-   "interference": []
-  },
   "B_PCBMain1": {
    "seat_z": 5.6,
-   "travel_probe_diameter": 5.9,
+   "travel_probe_diameter": 7.0,
    "interference": []
   },
   "B_PCBMain2": {
    "seat_z": 5.6,
-   "travel_probe_diameter": 5.9,
+   "travel_probe_diameter": 7.0,
    "interference": []
   },
   "B_PCBMain3": {
    "seat_z": 5.6,
-   "travel_probe_diameter": 5.9,
+   "travel_probe_diameter": 7.0,
    "interference": []
   },
   "B_PCBMain4": {
    "seat_z": 5.6,
-   "travel_probe_diameter": 5.9,
+   "travel_probe_diameter": 7.0,
+   "interference": []
+  },
+  "B_PCBHead1": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 7.0,
+   "interference": []
+  },
+  "B_PCBHead2": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 7.0,
+   "interference": []
+  },
+  "B_PCBHead3": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 7.0,
+   "interference": []
+  },
+  "B_PCBHead4": {
+   "seat_z": 5.6,
+   "travel_probe_diameter": 7.0,
    "interference": []
   }
  },
  "board_entry": {
-  "Power": {
+  "Unified": {
    "component_ids": [
-    "PCB_Power",
+    "PCB_Bus",
+    "PCB_CPU",
+    "PCB_FFC1",
+    "PCB_FFC3",
     "PCB_Fin1",
     "PCB_Fin2",
-    "PCB_Fin3",
-    "PCB_Fin4",
-    "PCB_Fin5",
-    "PCB_Fin6",
     "PCB_Fin21",
     "PCB_Fin22",
     "PCB_Fin23",
     "PCB_Fin24",
     "PCB_Fin25",
     "PCB_Fin26",
-    "PCB_Bus"
-   ],
-   "travel_mm": 75,
-   "interference": []
-  },
-  "Head": {
-   "component_ids": [
-    "PCB_Head",
-    "PCB_Vision",
-    "PCB_FFC1",
-    "PCB_FFC3"
-   ],
-   "travel_mm": 75,
-   "interference": []
-  },
-  "Main": {
-   "component_ids": [
-    "PCB_Main",
-    "PCB_CPU",
+    "PCB_Fin3",
+    "PCB_Fin4",
+    "PCB_Fin5",
+    "PCB_Fin6",
+    "PCB_Loom",
     "PCB_PWM",
     "PCB_Port1",
     "PCB_Port2",
-    "PCB_Port3",
-    "PCB_Port4",
-    "PCB_Port5",
-    "PCB_Port6",
     "PCB_Port21",
     "PCB_Port22",
     "PCB_Port23",
     "PCB_Port24",
     "PCB_Port25",
     "PCB_Port26",
-    "PCB_Loom"
+    "PCB_Port3",
+    "PCB_Port4",
+    "PCB_Port5",
+    "PCB_Port6",
+    "PCB_Unified",
+    "PCB_Vision"
    ],
    "travel_mm": 75,
    "interference": []
   }
  },
  "tap_gauges": {
-  "PCBPower1": {
-   "kind": "tap",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "gauge_blocked_mm3": 0.0,
-   "min_wall_checked_mm": 0.79,
-   "missing_annulus_mm3": 0.0,
-   "exit_gauge_overlap_mm3": 0.3032384497656241,
-   "shank_volume_blocked_mm3": 0.0,
-   "approach_diameter_mm": 4.0
-  },
-  "PCBPower2": {
-   "kind": "tap",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "gauge_blocked_mm3": 0.0,
-   "min_wall_checked_mm": 0.79,
-   "missing_annulus_mm3": 0.0,
-   "exit_gauge_overlap_mm3": 0.30323844976562464,
-   "shank_volume_blocked_mm3": 0.0,
-   "approach_diameter_mm": 4.0
-  },
-  "PCBPower3": {
-   "kind": "tap",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "gauge_blocked_mm3": 0.0,
-   "min_wall_checked_mm": 0.79,
-   "missing_annulus_mm3": 0.0,
-   "exit_gauge_overlap_mm3": 0.30323844976562336,
-   "shank_volume_blocked_mm3": 0.0,
-   "approach_diameter_mm": 4.0
-  },
-  "PCBPower4": {
-   "kind": "tap",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "gauge_blocked_mm3": 0.0,
-   "min_wall_checked_mm": 0.79,
-   "missing_annulus_mm3": 0.0,
-   "exit_gauge_overlap_mm3": 0.3032384497656235,
-   "shank_volume_blocked_mm3": 0.0,
-   "approach_diameter_mm": 4.0
-  },
   "PCBMain1": {
    "kind": "tap",
    "axis": [
@@ -1541,6 +1451,6 @@
    "approach_diameter_mm": 4.0
   }
  },
- "snapshot": "d61f33286820bed59aeb8eac1d74349640211785d6f68d01138140134638e1be",
- "taps_sha256": "454d9195217289b7df314bfc49c67925328e7c188a77fa9664fe95c3ab9ac6e8"
+ "snapshot": "260d7b820ca4e359dd8a5c705c8f3293cc983fc1880acdb55a43a3361f1d9637",
+ "taps_sha256": "974cbd7f1afaf90830590a7ee0bbf4518baceffd63bfd737869e26e5994464bd"
 }

@@ -3,22 +3,22 @@
   "Hz": 192,
   "edgeCases": 9840,
   "contactSets": 777,
-  "kg": 2.4978982455918066,
-  "minCenterSupportMm": 4.976061107895797,
-  "minEdgeSupportMm": 0.8403006073898893,
-  "criticalTimeSec": 2.5416666666666665,
-  "maxPlantedSlipMm": 2.3866530489884904e-09,
-  "maxPlantedZErrorMm": 1.7522552298032679e-09,
+  "kg": 2.496475708492578,
+  "minCenterSupportMm": 4.801844444936911,
+  "minEdgeSupportMm": 0.7643670157024701,
+  "criticalTimeSec": 3.4583333333333335,
+  "maxPlantedSlipMm": 2.55089392472347e-09,
+  "maxPlantedZErrorMm": 1.8245032151753549e-09,
   "maxServoDegS": [
     3.830576256000029,
-    284.4691888895998,
-    281.0383225344001
+    283.3071814655992,
+    289.11334440959945
   ],
-  "maxIdealSpeedLoadRatio": 0.9346245458658035,
+  "maxIdealSpeedLoadRatio": 0.9524848866169837,
   "minMarginsNm": [
-    0.06418758109166822,
-    0.04104536782887669,
-    0.0179031545660851
+    0.0691345817409969,
+    0.05597141019974011,
+    0.03240253377531027
   ],
   "reactionPercent": [
     100,
@@ -26,9 +26,9 @@
     110
   ],
   "source": {
-    "routines.json": "56cc5ac344a5cd3b799ca92a19479cec18b0dfa2e58242637d01d2fc1f5d73e7",
+    "routines.json": "43fb28834aae848befe4267c6994153c7598e208380c25d5b5edefae3ff220b4",
     "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-    "loads.json": "1dd3cc6aa2b464d5d473e5984b826bb4e3ae53584942a35c310233d5bfab93af"
+    "loads.json": "1ad170e277c0076f173e2b1289533f47681b4d966b3e8a02887ba4ad7df13982"
   },
   "scope": "Analytic path and both contact limits at all eight switches. Quasi-static screening, no inertial or floor-disturbance model."
 }

@@ -87,7 +87,7 @@ def advice(name,v,long,back,short):
     if back:return '볼트 반대쪽에서 작업하면 손잡이를 돌리기 쉽습니다. 부품을 장착하기 전에 양쪽 모서리의 버를 제거하세요.'
     if name.startswith('REar'):return '모터를 끼우기 전에 볼트 진입면에서 탭을 냅니다. 뒤쪽은 손잡이가 닿습니다.'
     if v['penetration']>v['cut_mm']+.001:return f"볼트 끝이 출구로 {v['penetration']-v['cut_mm']:.2f} 나옵니다. 조립 후 인접 부품이 자유롭게 움직이는지 확인하세요."
-    if name.startswith('PCB'):return '바닥에 붙은 기판 받침에 탭을 먼저 냅니다. 칩을 털어낸 다음 기판을 얹으세요.'
+    if name.startswith('PCB'):return '통합 기판을 얹기 전에 바닥 받침에 탭을 내고 가공 부스러기를 제거합니다. 기판의 Ø3.56 구멍은 그대로 둡니다.'
     if not v['through']:return '막힌 바닥을 보존합니다. 가공 중간에 칩을 빼고 탭 선단의 정지 위치를 확인하세요.'
     return '받는 부품을 분리한 뒤 출구에 공구가 나올 공간을 비워 두세요.'
 def fix(x):return round(float(x),4)+0.
@@ -178,11 +178,15 @@ def guide():
                     note=advice(key,a,long,back,short),chart=chart,mx=int(mirror[0]),my=int(mirror[1]),u=fix(uv[0]),v=fix(uv[1]),
                     right=sign(basis(direction)[0]),up=sign(-basis(direction)[1]))
                 data.append(r)
-    assert not refs and len(data)==234 and len({a['bolt']for a in data})==234
+    assert not refs and len(data)==230 and len({a['bolt']for a in data})==230
     assert all(v['metric']=='M3' and v['pitch']==.5 for v in data)
-    assert Counter(v['process'] for v in data)=={'인서트':40,'직접 손탭':194}
+    assert Counter(v['process'] for v in data)=={'인서트':40,'직접 손탭':190}
+    board={v['key']:v for v in data if v['key'].startswith('PCB')}
+    assert set(board)=={'PCB'+group+str(i) for group in ('Main','Head') for i in range(1,5)}
+    assert Counter(v['part'] for v in board.values())=={'F01_Front':6,'F02_Rear':2}
+    assert all(v['process']=='직접 손탭' and v['length']==8 and v['grip']==1.6 and v['engage']==6.4 for v in board.values())
     assert len({v['insertID']for v in data if v['insertID']})==40
-    assert sum(v['mode']=='막힘'for v in data)==42 and sum(v['holder']==55 for v in data)==6
+    assert sum(v['mode']=='막힘'for v in data)==38 and sum(v['holder']==55 for v in data)==6
     assert sum('Disc' in v['key'] and not v['insertID']for v in data)==32
     data.sort(key=lambda a:(list(SITES).index(a['site']),list(TITLE).index(a['part'])))
     return data,maps
@@ -217,12 +221,12 @@ details,.sheet,aside{background:var(--paper);border:1px solid var(--line);border
 @media print{header,.controls,aside,details,footer{display:none}.content{display:block}.sheet{border:none}.group,.tap{break-inside:avoid}.group{break-after:avoid}.tap{height:34px;min-height:0;padding-block:3px}}
 </style></head>
 <body><header><nav><b>PA4-L &nbsp;/&nbsp; MG125 <i>J</i></b><div><a href="Robot.html#assembly">조립도</a><a href="leg-pilot.sc">다리 기초홀 CAD</a><a href="frame-pilot.sc">몸통 기초홀 CAD</a><a href="Taps.csv" download>전체 CSV ↓</a></div></nav></header>
-<main><section class="byline"><div><h1>M3 손탭과 인서트 위치</h1><p>다리 46곳 × 4개 + 몸통 50곳 · 전신 234곳 · 피치 0.5 · 단위 mm</p></div>
-<div class="links"><button data-process="직접 손탭"><strong>직접 손탭 &nbsp; 194곳</strong>기초홀 Ø2.50 보기</button>
+<main><section class="byline"><div><h1>M3 손탭과 인서트 위치</h1><p>다리 46곳 × 4개 + 몸통 46곳 · 전신 230곳 · 피치 0.5 · 단위 mm</p></div>
+<div class="links"><button data-process="직접 손탭"><strong>직접 손탭 &nbsp; 190곳</strong>기초홀 Ø2.50 보기</button>
 <button data-process="인서트"><strong>인서트 &nbsp; 40곳</strong>Ø4 × 깊이 6 자리 보기</button></div></section>
-<details><summary><span>가공 전 확인</span> &nbsp; 짧은 끝탭은 막힌 구멍 42곳과 RTie 4곳에 씁니다. 인서트 자리 40곳에는 탭을 내지 마세요.</summary>
+<details><summary><span>가공 전 확인</span> &nbsp; 짧은 끝탭은 막힌 구멍 38곳과 RTie 4곳에 씁니다. 인서트 자리 40곳에는 탭을 내지 마세요.</summary>
 <div class="tips">
-<div><b>① 받는 부품만 가공</b><p>조립 전 다리마다 42곳과 몸통 26곳에 직접 탭을 냅니다. H·K 섹터 기어 32곳도 여기에 포함합니다. 볼트 통과부, 베어링 자리, 금속 혼의 RPin·HPin·KPin 48곳과 서보 순정 나사산은 그대로 두세요. 기판은 칩을 제거한 뒤 장착하세요.</p></div>
+<div><b>① 받는 부품만 가공</b><p>조립 전 다리마다 42곳과 몸통 22곳에 직접 탭을 냅니다. H·K 섹터 기어 32곳도 여기에 포함합니다. 통합 기판 받침은 F01 여섯 곳과 F02 두 곳만 가공합니다. 기판과 볼트 통과부, 베어링 자리, 금속 혼의 RPin·HPin·KPin 48곳과 서보 순정 나사산은 그대로 두세요.</p></div>
 <div><b>② 정지 깊이는 탭 끝 기준</b><p>탭의 진입면에서 끝까지 거리를 표시하세요. 굵은 자루가 구멍에 닿기 전에 이 깊이까지 들어가는지 확인하세요. 관통은 선단 4피치, 막힘과 RTie는 1.25피치로 계산했습니다. 실제 첫 완전산까지의 길이와 바닥 깊이를 재고 칩을 뺄 여유가 없으면 중단하세요. Flank는 여유가 0.215뿐입니다.</p></div>
 <div><b>③ 황동 인서트는 입구와 평평하게</b><p>다리 도크 16곳과 몸통 24곳에는 외경 4.2, 길이 5인 M3 인서트를 씁니다. Ø4 구간의 깊이는 6이고 이후 Ø3.4는 볼트 끝 여유부입니다. 실제 부품의 권장 홀과 설치 조건을 확인하고 같은 재료의 시험편에서 먼저 확인하세요. 체결 토크와 반복 하중은 검증 전입니다.</p></div>
 </div></details>
@@ -290,7 +294,7 @@ function refresh(){
     const ins=Boolean(r.insertID);
     markup+='<button class="tap cols'+(ins?' insert':'')+'" aria-pressed="false" id="t'+i+'" data-row="'+i+'"><span><b>'+r.key+'</b><small>'+r.metric+' · Ø'+r.drill.toFixed(2)+'</small></span><span>'+r.axis+'<small>'+(r.holder===55?'긴 홀더':r.mode)+'</small></span><span>'+dim(r.depth)+'</span><span>'+(ins?'—':dim(r.lead))+'</span><span><em>'+dim(ins?r.socket:r.target)+'</em></span><span>'+dim(r.engage)+'</span></button>';
   });
-  $('result').textContent=indices.length+'곳 / 전신 234곳';
+  $('result').textContent=indices.length+'곳 / 전신 '+rows.length+'곳';
   $('list').innerHTML=markup||'<p class="noresult">검색 결과가 없습니다. 위치와 공정을 확인하세요.</p>';
   document.querySelectorAll('[data-site]').forEach(e=>e.setAttribute('aria-pressed',String(e.dataset.site===site)));
   selectRow(indices.includes(chosen)?chosen:indices[0],false);

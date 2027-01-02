@@ -1,5 +1,5 @@
 const pages=['whole','assembly','drive','spring','boards','explode','motion','section','compare'];
-const labels={assembly:['PA4-L · MG125-J','조립 순서'],spring:['FR  /  R','벌림 보조 장치'],drive:['FR  /  MG996R','오른쪽 앞다리 감속기'],whole:['PA4-L · MG125-J   /   MG996R','전신 조립체'],boards:['SERVICE','배터리 및 기판'],explode:['EXPLODED VIEW','모듈 분해도'],motion:['MOTION','동작 시험'],section:['SECTION','관절 단면'],compare:['B05-PA4-L  /  CAD','실제 조립 모델']};
+const labels={assembly:['PA4-L · MG125-J','조립 순서'],spring:['FR  /  R','벌림 보조 장치'],drive:['FR  /  MG996R','오른쪽 앞다리 감속기'],whole:['PA4-L · MG125-J   /   MG996R','전신 조립체'],boards:['SERVICE','배터리와 통합 기판'],explode:['EXPLODED VIEW','모듈 분해도'],motion:['MOTION','동작 시험'],section:['SECTION','관절 단면'],compare:['B05-PA4-L  /  CAD','실제 조립 모델']};
 const types={elastic:'인장 스프링',spring:'인장 스프링',guide:'가이드 체결품',oem:'혼 중앙 나사',battery:'배터리',strap:'고정띠',print:'출력물',pcb:'기판·실장품',servo:'서보',horn:'혼',wire:'배선',spacer:'스페이서',bearing:'베어링',bolt:'볼트',insert:'황동 인서트',washer:'와셔',other:'기타'};
 const state={};
 const defaultState={page:'whole',tapping:false,underbody:'',bare:false,lid:'closed',zone:'',mask:'',caps:true,guard:true,gap:0,detail:false,guides:true,
@@ -10,6 +10,9 @@ const classOf=p=>types[p.category]||p.category;
 const servoCount=parts.filter(p=>/_Servo$/.test(p.id)).length;
 const isFastener=p=>p.category==='bolt'||p.category==='oem'||/_OEM$/.test(p.id);
 const totalBolts=parts.filter(p=>p.category==='bolt').length;
+const pcbSize=DATA.layout.pcb.size.join(' × ')+' mm';
+const boardDrawing=URL.createObjectURL(new Blob([DATA.layout.pcb.svg],{type:'image/svg+xml;charset=utf-8'}));
+const boardSolids=new Set(DATA.assemblySteps.slice(25,27).flatMap(step=>step.parts));
 const kitName='MG996R × '+servoCount+'  ·  예상 총중량 '+DATA.loadData.kg.toFixed(3)+' kg';
 const totalText=kitName+'  /  M3 볼트 '+totalBolts+'개  /  혼 중앙 나사 '+servoCount+'개  /  인서트 '+DATA.fastening.inserts+'개  /  솔리드 '+bodies.length+'개';
 const sizeText=dimensions.map(mm=>mm.toFixed(1)).join(' × ')+' mm';
@@ -35,7 +38,8 @@ function hasMask(p){
  }
  if(state.mask==='bolt')return isFastener(p);
  if(state.mask==='wire')return /^(PCB_(Port|Loom|Bus)|BAT_(XT60|XH))/.test(p.id)||p.category==='wire';
- if(state.mask==='pcb')return isBoard(p);
+ if(state.mask==='pcb')return boardSolids.has(p.id);
+ if(state.mask==='outline')return p.id==='PCB_Unified';
  if(state.mask==='link'&&state.page==='motion')return /_G_[RHK]/.test(p.id)||/(Crank|Coupler|Rocker|Link|Input)$/.test(p.group);
  if(state.mask==='link')return /^(FR|FL|RR|RL)_((P07|P08|P16)_|[ABUL]_(Outer|Inner|Sleeve|Thin)|B_[ABUL]Axle)/.test(p.id);
  return p.category===state.mask
@@ -98,10 +102,11 @@ function update(){
       appearance(b,on,false,false,isPicked);
       if(on){if(!isPicked)belly.tint(b);visible++;solid++}continue
     }
-    const isolated=state.page==='whole'&&['servo','reducer','link'].includes(state.mask);
+    const isolated=state.page==='whole'&&['servo','reducer','link'].includes(state.mask)||
+      state.page==='boards'&&['pcb','outline'].includes(state.mask);
     const show=state.solo?isPicked:(!isolated||hasMask(p))&&(!state.zone||state.zone===b.pos)&&
       !(state.lid==='hidden'&&isLid(p))&&(state.caps||!caps(p))&&(state.guard||!apron(p))&&
-      (!state.filtered||matches.has(p.id))&&(state.mask!=='pcb'||isBoard(p));
+      (!state.filtered||matches.has(p.id));
     const muted=!state.solo&&!!state.mask&&!hasMask(p)&&!isPicked;
     const emph=['bolt','wire'].includes(state.mask)&&hasMask(p);
     appearance(b,show,muted,emph,isPicked);
@@ -109,7 +114,7 @@ function update(){
     if(show&&!muted)solid++
   }
   Q('title').textContent=state.solo?'단독 보기':state.filtered?'검색 결과':state.zone?regionNames[state.zone]:
-    ({servo:'서보와 혼',reducer:'허벅지·크랭크 감속기',wire:'배선 접속부',bolt:'볼트와 고정 나사',pcb:'기판과 실장품',link:state.page==='motion'?'감속기와 링크':'보강 링크와 로커'})[state.mask]||labels[state.page][1];
+    ({servo:'서보와 혼',reducer:'허벅지·크랭크 감속기',wire:'배선 접속부',bolt:'볼트와 고정 나사',pcb:'통합 PCB · 실장 예시',outline:'통합 PCB · 외곽과 홀',link:state.page==='motion'?'감속기와 링크':'보강 링크와 로커'})[state.mask]||labels[state.page][1];
   if(state.page==='drive'){
     driveReadout();press(Q('showSupport'),state.support);
     for(const btn of Q('tools').querySelectorAll('[data-axis]'))press(btn,state.axis===btn.dataset.axis);
@@ -122,7 +127,9 @@ function update(){
     state.page==='whole'&&state.mask==='link'?'P07 받침 Ø11  ·  P08 단면 8 × 6  ·  P16 폭 14.6 mm':
     state.mask==='servo'?'MG996R × '+(state.zone?3:servoCount)+'  ·  H·K 세로 배치  ·  피니언 높이 Z '+pinions.H[2].toFixed(2)+' mm  ·  케이스 간격 '+hkGap.toFixed(2)+' mm':
     state.mask==='reducer'?'H·K 감속기  ·  측면은 피니언 중앙 단면  ·  축간 거리 H 내접 '+hkPitch.H.toFixed(2)+' / K 외접 '+hkPitch.K.toFixed(2)+' mm':
-    state.page==='boards'?(['pack','out'].includes(state.lid)?'3S 배터리 가정  ·  79 × 33 × 26 mm':'기판 지지대 12개는 하부와 일체형  ·  기판 위에서 M3 × 8 체결'):
+    state.page==='boards'?(['pack','out'].includes(state.lid)?'3S 배터리 가정  ·  79 × 33 × 26 mm':
+      state.mask==='outline'?'Ø3.56 체결홀 8개  ·  Ø13 기둥 통과홀 2개  ·  양쪽 홈 6 × 18 mm':
+      '통합 PCB '+pcbSize+'  ·  M3 × 8 볼트 8개'):
     state.page==='motion'?'모터축 추정 · 충격·발열 제외':
     state.page==='compare'?'시안과 CAD는 서로 다른 투영 방식입니다.':
     state.page==='explode'?'분해 간격은 부품 위치 확인용입니다.':'표시 '+solid+'개　/　전체 '+parts.length+'개';
@@ -130,6 +137,8 @@ function update(){
   if(state.underbody&&!state.solo&&!state.filtered)belly.heading();
   if(state.tapping)tapping.heading();
   if(state.page==='assembly'&&!state.solo)assembly.caption();
+  if(state.page==='boards')Q('count').dataset.boardSolids=String(solid);
+  else delete Q('count').dataset.boardSolids;
   Q('choice').hidden=!state.id;
   Q('tip').hidden=true;
   if(state.id){
@@ -138,7 +147,7 @@ function update(){
     Q('one').textContent=state.solo?'복귀':'단독';press(Q('one'),state.solo)
   }
   for(const btn of Q('tools').querySelectorAll('[data-mask]'))press(btn,btn.dataset.mask===state.mask);
-  for(const btn of Q('tools').querySelectorAll('[data-lid]'))press(btn,btn.dataset.lid===state.lid);
+  for(const btn of Q('tools').querySelectorAll('[data-lid]'))press(btn,!state.mask&&btn.dataset.lid===state.lid);
   for(const key of ['guides','detail','labels','trace'])if(Q(key))press(Q(key),state[key]);
   if(Q('caps'))press(Q('caps'),!state.caps);
   if(state.page==='spring')springUI.readout();
@@ -239,13 +248,15 @@ function controls(){
  const zone='<select id="zones" aria-label="다리 선택">'+[['','네 다리 전체'],...regionKeys.map(k=>[k,regionNames[k]])].map(q=>opt(...q)).join('')+'</select>';
  const lid=(kind,title)=>button('lid-'+kind,title,'data-lid="'+kind+'"');
  const mask=(kind,title)=>button('mask-'+kind,title,'data-mask="'+kind+'"');
- const views=cluster(lid('closed','닫기')+lid('pack','배터리 덮개 열기')+lid('out','배터리 분리')+lid('lifted','상판 분해')+lid('hidden','기판 배치'));
+ const views=cluster(lid('hidden','기판 배치')+mask('pcb','실장 예시')+mask('outline','외곽과 홀')+button('labels','주석'));
+ const docs=cluster('<a class="pcbDoc" href="'+boardDrawing+'"  target="_blank" rel="noopener">치수도 ↗</a>'+
+   '<a class="pcbDoc" href="data:application/dxf;base64,'+DATA.layout.pcb.dxf+'" download="PCB-168x90.dxf">DXF ↓</a>');
  const tools=Q('tools');
  tools.innerHTML=({
   spring:springUI.markup(),
   whole:zone+button('openSpring','축 보조')+button('massInfo','중량·토크')+button('jointFocus','감속기 보기','class="red"')+cluster(button('tapOpen','탭·인서트')+button('underbodyView','하부 보강')+mask('servo','서보 배치')+mask('reducer','기어 배치')+mask('link','보강 링크')+mask('bolt','체결 볼트')+mask('wire','배선 접속부')+button('caps','관절 캡 숨기기')+button('guard','어깨 외장 숨기기')),
   drive:button('toWhole','← 전신')+cluster(['all','R','H','K'].map((a,i)=>button('drive'+a,['세 축','R 벌림','H 허벅지','K 무릎'][i],'data-axis="'+a+'"')).join(''))+button('openSpring','축 보조')+button('showSupport','모터·지지부')+button('driveCut','단면 보기')+'<span class="driveKey"><i></i>피니언<i></i>섹터</span><input type="range" id="gearStep" aria-label="감속기 각도" min="-25" max="100" value="0"><output id="gearReadout"></output>',
-  boards:button('toHead','헤드 장착')+views+cluster(mask('pcb','기판만 보기')+button('labels','기판 이름'))+note('해치 볼트 4개 · 배터리 고정띠와 커넥터 분리'),
+  boards:views+docs+cluster(lid('closed','닫기')+lid('pack','덮개 열기')+lid('out','배터리 분리')+lid('lifted','상판 분해')+button('toHead','헤드 장착')),
   compare:cluster(lid('closed','조립 상태')+lid('pack','배터리 덮개 열기'))+note('오른쪽 CAD를 드래그해 원하는 각도로 확인하세요.'),
   explode:cluster(button('assembled','조립')+'<input type="range" min="0" max="100" value="'+state.gap+'" id="spacing" aria-label="분해 간격">'+button('exploded','분해')+'<output id="gapval"></output>')+
     cluster(button('detail','세부 분해')+button('guides','안내선')),
@@ -276,7 +287,7 @@ function controls(){
      state.zone=state.zone||'FR';direction(state.zone[1]==='R'?'right':'left')
    }
    if(state.page==='boards'){
-     state.lid='hidden';direction(state.mask==='pcb'?'top':'board')
+     state.lid='hidden';direction(state.mask?'top':'board')
    }
    choose('');fit()
  };
@@ -321,7 +332,7 @@ function activate(){
  Q('drawing').hidden=tab!=='compare';
  for(const item of Q('tabs').querySelectorAll('button'))press(item,item.dataset.tab===(['spring','drive'].includes(tab)?'whole':tab));
  if(tab==='explode')state.gap=68;
- if(tab==='boards')state.lid='pack';
+ if(tab==='boards')state.lid='hidden';
  if(tab!=='motion')restoreMotion();
  Q('cut-view').hidden=tab!=='section';
  if(tab==='section'){jointSection.open();return}
@@ -334,7 +345,7 @@ function activate(){
    state.zone='FR';state.mask=page.slice(0,-1);update();
    direction(page==='links'?'leg':'right');fit();return
  }
- direction(inspectionKeys.includes(page)?page:'hero');if(tab==='boards')view.pitch=.64;if(tab==='drive')driveOrientation();if(tab==='spring')springUI.orient();if(tab==='motion')motionView();if(page==='face'){direction('face');faceController.select('happy')}fit();
+ direction(inspectionKeys.includes(page)?page:'hero');if(tab==='boards')direction('board');if(tab==='drive')driveOrientation();if(tab==='spring')springUI.orient();if(tab==='motion')motionView();if(page==='face'){direction('face');faceController.select('happy')}fit();
  if(autoplay){Q('play').click();return}
  if(['margins','edge','critical'].includes(page)){
    loadUI.chooseContact('concentrated',true);

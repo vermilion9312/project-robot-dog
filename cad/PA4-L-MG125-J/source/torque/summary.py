@@ -11,7 +11,7 @@ NAMES=dict(gaitCrawl='Crawl',walk='Walk',levelWalk='Level Walk · 수평 직진'
     trim='기립 전환',single='한 다리 들기',roll='벌림축 시험',hip='허벅지축 시험',
     knee='크랭크축 시험',manual='직접 조절 중립')
 LABELS=dict(servo='MG996R',pla='PLA 출력물',tpu='TPU 발 패드',metal='체결품·혼·부싱·와셔',nut='일반 너트',
-            spring='벌림축 스프링',tension='두 축을 잇는 스프링',bearing='베어링',electric='배터리·기판·센서·배선',misc='기판 스페이서·마감·기타')
+            spring='벌림축 스프링',tension='두 축을 잇는 스프링',bearing='베어링',electric='배터리·기판·센서·배선',misc='마감·기타')
 def pos(x,d=1):return ', '.join(f'{(0. if abs(v)<.5*10**(-d) else v):.{d}f}' for v in x)
 def axes(x,d=3):return ' / '.join(f'{v:.{d}f}' for v in x)
 def f(x):return '—' if x is None else f'{x:.3f}'
@@ -101,7 +101,7 @@ def write(d,details,root=ROOT):
     section("""
 ## MG125-M과의 비교
 
-앞뒤 다리 장착축 간격을 248 mm에서 224 mm로 줄였다. 좌우 벌림축 사이는 180 mm에서 164 mm로 줄었다. J안의 허벅지 감속기는 20T 피니언과 72T 환산 내접 섹터를 유지한다. H와 K의 피니언 높이는 모두 25.59 mm다. H 중심거리는 31.000 mm, K 중심거리는 36.125 mm다. H안과 비교해 발 위치와 보행 궤적은 같다.
+앞뒤 다리 장착축 간격을 248 mm에서 224 mm로 줄였다. 좌우 벌림축 사이는 180 mm에서 164 mm로 줄었다. J안의 허벅지 감속기는 20T 피니언과 72T 환산 내접 섹터를 유지한다. H와 K의 피니언 높이는 모두 25.59 mm다. H 중심거리는 31.000 mm, K 중심거리는 36.125 mm다. 일반 전진은 H안의 보행 궤적을 유지한다. 통합 기판에 맞춰 수평 직진과 좌우 옆걸음·회전의 발 위치를 조정했다.
 """)
     table(['항목','MG125-M','MG125-J'],[
         ['H–K 피니언 축간 거리 mm','85.04',f"{math.dist(CENT[2],CENT[1]):.2f}"],
@@ -164,7 +164,7 @@ Crawl은 한 발의 스윙이 0.50초, Walk는 0.75초다. 같은 순서로 발�
         [NAMES[n],f(a['peak']),f(e['peak']),f(e['extreme']),gap(e['extreme']),gap(e['extreme105']),gap(e['extreme110']),f"{baseline[n]['extremeGap']:+.3f}" if n in baseline else "—",f"{e['minSupport']:.2f}"]
         for n,a in g.items() for e in [a['edge']]])
     section(f"""
-지면 자세 {sum(x['count'] for x in g.values()):,}개와 모서리 조합 {sum(x['edge']['count'] for x in g.values()):,}건을 검사했다. 평형이 성립하지 않은 경우는 각각 {sum(x['invalid'] for x in g.values()):,}개와 {sum(x['edge']['invalid'] for x in g.values()):,}건이다. 모서리 조건의 무게중심 투영에서 지지 다각형 경계까지 최소 거리는 {NAMES[narrow]}의 {g[narrow]['edge']['minSupport']:.2f} mm다. 
+지면 자세 {sum(x['count'] for x in g.values()):,}개와 모서리 조합 {sum(x['edge']['count'] for x in g.values()):,}건을 검사했다. 평형이 성립하지 않은 경우는 각각 {sum(x['invalid'] for x in g.values()):,}개와 {sum(x['edge']['invalid'] for x in g.values()):,}건이다. 모서리 조건의 무게중심 투영에서 지지 다각형 경계까지 최소 거리는 {NAMES[narrow]}의 {g[narrow]['edge']['minSupport']:.2f} mm다.
 
 ## 몸통을 지지해야 하는 네 보행
 
@@ -193,7 +193,7 @@ Crawl은 한 발의 스윙이 0.50초, Walk는 0.75초다. 같은 순서로 발�
     center=sum(p['g']*np.asarray(p['center_mm']) for p in nose)/head_mass()
     section(f'''### 헤드 장착 중량
 
-[조립 24단계](Robot.html#assembly/24)에서 완성한 헤드는 **{head_mass():.2f} g**이다. 몸통 좌표계에서 헤드 무게중심은 ({pos(center)}) mm다. 아래 값은 몸통 합계에 이미 포함했다. 바닥 체결품과 27단계의 전방 인터페이스 보드는 별도 몸통 항목으로 계산했다.''')
+[조립 24단계](Robot.html#assembly/24)에서 완성한 헤드는 **{head_mass():.2f} g**이다. 몸통 좌표계에서 헤드 무게중심은 ({pos(center)}) mm다. 아래 값은 몸통 합계에 이미 포함했다. 바닥 체결품과 26단계 통합 기판은 몸통에 포함했다.''')
     table(['구성','질량 g'],[
         [title,f'{head_mass(*prefix):.2f}'] for title,prefix in [
             ('F07 범퍼와 F18 립, F09 필름, 인서트 2개',('F07_','F18_','F09_','I_EndF')),
@@ -202,7 +202,11 @@ Crawl은 한 발의 스윙이 0.50초, Walk는 0.75초다. 같은 순서로 발�
             ('ESP32-S3 카메라 모듈과 광학부',('PCB_Cam','PCB_Barrel','PCB_Rim','PCB_Lens','PCB_Pupil')),
             ('OLED 모듈 2개',('PCB_OLED','PCB_Pixels')),
             ('VL53L1X 모듈 3개',('PCB_ToF','PCB_Range'))]])
-    section('### 몸통 전장품과 배선의 중량 가정')
+    section('''### 몸통 전장품과 배선의 중량 가정
+
+[통합 기판](PCB-168x90.svg)은 가공 후 면적 14,559.76 mm², 두께 1.6 mm, 가정 밀도 1.85 g/cm³로 계산해 43.10 g이다. 이전 세 기판의 실장 상태 예산 129 g에서 각각의 기재 추정량을 빼고, 제어부 12.16 g은 CPU·PWM에 6 대 4, 인터페이스 12.20 g은 Vision과 FFC 두 곳에 8 대 1 대 1, 전원부 62.71 g은 전방 방열부와 Bus에 8 대 2로 배분했다. 배선 포함 커넥터 70 g은 기존 Loom 위치로 대표한다. 실장 소자의 실제 중량과 배선 경로는 미확정이다.
+
+전방으로 옮겨진 전원부에 맞춰 수평 직진과 좌우 옆걸음·회전에서 발의 착지 기준을 전방으로 7.1 mm 옮겼다. 회전은 해당 발의 기준 방향을 따른다. 몸통 경로와 접지 시점, 속도는 유지했다.''')
     table(['부품','질량 g','중심 X, Y, Z mm'],[['추가 배선과 커넥터' if x['id']=='PCB_Loom' else x['name'],f"{x['g']:.1f}",pos(x['center_mm'])] for x in details['parts'] if x['group']=='Chassis' and x['category']=='electric' and x['g']])
     section(f"""
 ## 토크 기준

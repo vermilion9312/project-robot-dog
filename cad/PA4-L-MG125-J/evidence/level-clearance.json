@@ -7,17 +7,17 @@
  "sha256": {
   "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
   "leg-meta.json": "780e1acf5df849b2d61c4dd80be7c67fdfbe2e781645761bdd22d13a90189148",
-  "poses.json": "ab4450c93b0e96f163ac646a86764b103d87df4fadeb776d0e9e7eb43949ebb6"
+  "poses.json": "7743ce597e3c84faa7eb9155934cae1901826698f82c41b6f100d36900c69d7a"
  },
  "counts": {
   "body_pairs": 13642,
   "unique_relative_placements": 4396488,
-  "box_separated": 4326946,
-  "candidate_pairs": 259,
-  "boolean_checks": 2310,
-  "gap_checks": 372,
-  "gap_separated": 5511,
-  "cylinder_separated": 61721
+  "box_separated": 4327182,
+  "candidate_pairs": 257,
+  "boolean_checks": 2285,
+  "gap_checks": 402,
+  "gap_separated": 5426,
+  "cylinder_separated": 61595
  },
  "group_pairs": {
   "Base / Coupler": {
@@ -28,11 +28,11 @@
   "Base / Crank": {
    "body_pairs": 665,
    "unique_relative_placements": 255360,
-   "box_separated": 255141,
+   "box_separated": 255111,
    "candidate_pairs": 2,
    "boolean_checks": 4,
    "gap_checks": 4,
-   "gap_separated": 215
+   "gap_separated": 245
   },
   "Base / HInput": {
    "body_pairs": 315,
@@ -122,7 +122,7 @@
    "box_separated": 8832,
    "candidate_pairs": 10,
    "boolean_checks": 27,
-   "gap_checks": 27,
+   "gap_checks": 26,
    "gap_separated": 357,
    "cylinder_separated": 3456
   },
@@ -134,11 +134,11 @@
   "Coupler / Thigh": {
    "body_pairs": 69,
    "unique_relative_placements": 26496,
-   "box_separated": 26131,
+   "box_separated": 26112,
    "candidate_pairs": 1,
-   "boolean_checks": 8,
-   "gap_checks": 8,
-   "gap_separated": 357
+   "boolean_checks": 7,
+   "gap_checks": 7,
+   "gap_separated": 377
   },
   "Crank / HInput": {
    "body_pairs": 171,
@@ -148,22 +148,22 @@
   "Crank / Hip": {
    "body_pairs": 874,
    "unique_relative_placements": 335616,
-   "box_separated": 320794,
+   "box_separated": 320850,
    "candidate_pairs": 39,
-   "boolean_checks": 75,
-   "gap_checks": 74,
-   "gap_separated": 1307,
+   "boolean_checks": 69,
+   "gap_checks": 68,
+   "gap_separated": 1257,
    "cylinder_separated": 13440
   },
   "Crank / KInput": {
    "body_pairs": 171,
    "unique_relative_placements": 65664,
-   "box_separated": 64337,
+   "box_separated": 64210,
    "candidate_pairs": 5,
-   "boolean_checks": 785,
-   "gap_checks": 20,
-   "gap_separated": 356,
-   "cylinder_separated": 186
+   "boolean_checks": 752,
+   "gap_checks": 41,
+   "gap_separated": 400,
+   "cylinder_separated": 302
   },
   "Crank / Link": {
    "body_pairs": 57,
@@ -188,12 +188,12 @@
   "Crank / Thigh": {
    "body_pairs": 437,
    "unique_relative_placements": 167808,
-   "box_separated": 167661,
+   "box_separated": 167747,
    "candidate_pairs": 2,
-   "boolean_checks": 3,
-   "gap_checks": 2,
-   "gap_separated": 91,
-   "cylinder_separated": 53
+   "boolean_checks": 1,
+   "gap_checks": 1,
+   "gap_separated": 36,
+   "cylinder_separated": 24
   },
   "HInput / Hip": {
    "body_pairs": 414,
@@ -201,9 +201,9 @@
    "box_separated": 151680,
    "candidate_pairs": 19,
    "cylinder_separated": 6912,
-   "boolean_checks": 378,
+   "boolean_checks": 377,
    "gap_checks": 2,
-   "gap_separated": 6
+   "gap_separated": 7
   },
   "HInput / KInput": {
    "body_pairs": 81,
@@ -235,9 +235,9 @@
    "unique_relative_placements": 79488,
    "box_separated": 76800,
    "candidate_pairs": 7,
-   "boolean_checks": 422,
+   "boolean_checks": 423,
    "gap_checks": 38,
-   "gap_separated": 730,
+   "gap_separated": 729,
    "cylinder_separated": 1536
   },
   "Hip / KInput": {
@@ -246,9 +246,9 @@
    "box_separated": 151680,
    "candidate_pairs": 19,
    "cylinder_separated": 6912,
-   "boolean_checks": 376,
+   "boolean_checks": 374,
    "gap_checks": 2,
-   "gap_separated": 8
+   "gap_separated": 10
   },
   "Hip / Link": {
    "body_pairs": 138,
@@ -281,12 +281,12 @@
   "Hip / Thigh": {
    "body_pairs": 1058,
    "unique_relative_placements": 406272,
-   "box_separated": 395187,
-   "candidate_pairs": 32,
-   "boolean_checks": 125,
-   "gap_checks": 125,
-   "gap_separated": 805,
-   "cylinder_separated": 10155
+   "box_separated": 395316,
+   "candidate_pairs": 30,
+   "boolean_checks": 132,
+   "gap_checks": 132,
+   "gap_separated": 741,
+   "cylinder_separated": 10083
   },
   "KInput / Link": {
    "body_pairs": 27,
@@ -311,9 +311,9 @@
   "KInput / Thigh": {
    "body_pairs": 207,
    "unique_relative_placements": 79488,
-   "box_separated": 77095,
+   "box_separated": 77210,
    "candidate_pairs": 7,
-   "cylinder_separated": 2393
+   "cylinder_separated": 2278
   },
   "Link / RInput": {
    "body_pairs": 27,
@@ -362,12 +362,12 @@
   "Rocker / Thigh": {
    "body_pairs": 253,
    "unique_relative_placements": 97152,
-   "box_separated": 94274,
+   "box_separated": 94300,
    "candidate_pairs": 8,
-   "boolean_checks": 47,
-   "gap_checks": 46,
-   "gap_separated": 721,
-   "cylinder_separated": 2110
+   "boolean_checks": 59,
+   "gap_checks": 57,
+   "gap_separated": 709,
+   "cylinder_separated": 2084
   },
   "Shin / Thigh": {
    "body_pairs": 276,
@@ -381,7 +381,7 @@
  "max_mesh_overlap_mm3": 0.0,
  "threshold_mm3": 0.001,
  "box_touch_threshold_mm": 1e-06,
- "seconds": 88.127,
+ "seconds": 118.839,
  "scope": "Intra-leg SolidCraft meshes at the listed poses. Same rigid group pairs omitted. Flexible springs, inter-module checks, interpolation, tolerance and physical deflection outside this test.",
  "method": "Common placement and reflection cancel. Relative transforms shared to 10 decimals. Opposing local boxes, empty intersections with circumscribed axial prisms, and empty intersection plus a displacement bound in either relative frame certify separation. Remaining poses use mesh Boolean volume."
 }

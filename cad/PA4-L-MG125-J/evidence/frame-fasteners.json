@@ -421,86 +421,6 @@
    "engagement": 5.0
   },
   {
-   "id": "B_PCBPower1",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "top": [
-    -171.5,
-    -15,
-    24.25
-   ],
-   "length": 8,
-   "head_height": 1.65,
-   "head_type": "ISO 7380-1",
-   "receiver": "F02_Rear",
-   "grip": 1.6,
-   "penetration": 6.4,
-   "engagement": 6.4
-  },
-  {
-   "id": "B_PCBPower2",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "top": [
-    -171.5,
-    15,
-    24.25
-   ],
-   "length": 8,
-   "head_height": 1.65,
-   "head_type": "ISO 7380-1",
-   "receiver": "F02_Rear",
-   "grip": 1.6,
-   "penetration": 6.4,
-   "engagement": 6.4
-  },
-  {
-   "id": "B_PCBPower3",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "top": [
-    -110.5,
-    -17.5,
-    24.25
-   ],
-   "length": 8,
-   "head_height": 1.65,
-   "head_type": "ISO 7380-1",
-   "receiver": "F02_Rear",
-   "grip": 1.6,
-   "penetration": 6.4,
-   "engagement": 6.4
-  },
-  {
-   "id": "B_PCBPower4",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "top": [
-    -110.5,
-    17.5,
-    24.25
-   ],
-   "length": 8,
-   "head_height": 1.65,
-   "head_type": "ISO 7380-1",
-   "receiver": "F02_Rear",
-   "grip": 1.6,
-   "penetration": 6.4,
-   "engagement": 6.4
-  },
-  {
    "id": "B_DockF1",
    "axis": [
     0,
@@ -1041,6 +961,86 @@
    "engagement": 6.4
   },
   {
+   "id": "B_PCBMain1",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -25.0,
+    -40.5,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBMain2",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    -25.0,
+    40.5,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F02_Rear",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBMain3",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    35.0,
+    -14,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
+   "id": "B_PCBMain4",
+   "axis": [
+    0,
+    0,
+    -1
+   ],
+   "top": [
+    35.0,
+    14,
+    7.25
+   ],
+   "length": 8,
+   "head_height": 1.65,
+   "head_type": "ISO 7380-1",
+   "receiver": "F01_Front",
+   "grip": 1.6,
+   "penetration": 6.4,
+   "engagement": 6.4
+  },
+  {
    "id": "B_PCBHead1",
    "axis": [
     0,
@@ -1110,86 +1110,6 @@
    "top": [
     115.5,
     15.5,
-    7.25
-   ],
-   "length": 8,
-   "head_height": 1.65,
-   "head_type": "ISO 7380-1",
-   "receiver": "F01_Front",
-   "grip": 1.6,
-   "penetration": 6.4,
-   "engagement": 6.4
-  },
-  {
-   "id": "B_PCBMain1",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "top": [
-    -25,
-    -40.5,
-    7.25
-   ],
-   "length": 8,
-   "head_height": 1.65,
-   "head_type": "ISO 7380-1",
-   "receiver": "F02_Rear",
-   "grip": 1.6,
-   "penetration": 6.4,
-   "engagement": 6.4
-  },
-  {
-   "id": "B_PCBMain2",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "top": [
-    -25,
-    40.5,
-    7.25
-   ],
-   "length": 8,
-   "head_height": 1.65,
-   "head_type": "ISO 7380-1",
-   "receiver": "F02_Rear",
-   "grip": 1.6,
-   "penetration": 6.4,
-   "engagement": 6.4
-  },
-  {
-   "id": "B_PCBMain3",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "top": [
-    35,
-    -14,
-    7.25
-   ],
-   "length": 8,
-   "head_height": 1.65,
-   "head_type": "ISO 7380-1",
-   "receiver": "F01_Front",
-   "grip": 1.6,
-   "penetration": 6.4,
-   "engagement": 6.4
-  },
-  {
-   "id": "B_PCBMain4",
-   "axis": [
-    0,
-    0,
-    -1
-   ],
-   "top": [
-    35,
-    14,
     7.25
    ],
    "length": 8,
@@ -1363,10 +1283,6 @@
  ],
  "nuts": [],
  "tapped": {
-  "PCBPower1": "F02_Rear",
-  "PCBPower2": "F02_Rear",
-  "PCBPower3": "F02_Rear",
-  "PCBPower4": "F02_Rear",
   "PCBMain1": "F02_Rear",
   "PCBMain2": "F02_Rear",
   "CrownR1": "F02_Rear",

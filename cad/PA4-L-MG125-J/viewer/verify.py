@@ -310,7 +310,7 @@ def main():
                     page.locator('#floorClose').click()
                     page.locator('#massInfo').click()
                     mass=page.locator('#loadSheet').text_content()
-                    for text in ('H 기준 g','J 추정 g','40개(11.60 g)','194','234','M3×8 190개','M3×14 44개','M3×16 28개','M3×20 20개'):
+                    for text in ('H 기준 g','J 추정 g','40개(11.60 g)','190','230','M3×8 186개','M3×14 44개','M3×16 28개','M3×20 20개'):
                         assert text in mass,text
                     assert page.evaluate("()=>{const d=document.getElementById('loadSheet');return d.scrollWidth<=d.clientWidth}")
                     page.locator('#dismissAnalysis').click()

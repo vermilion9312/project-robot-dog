@@ -849,262 +849,6 @@
    -1
   ]
  },
- "PCB_Power": {
-  "id": "PCB_Power",
-  "group": "Base",
-  "name": "전원 분배 및 6V 변환 · 가정 외형",
-  "color": "#126156",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   64
-  ],
-  "step": 4,
-  "g": 75
- },
- "B_PCBPower1": {
-  "id": "B_PCBPower1",
-  "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
-  "color": "#cfd9df",
-  "category": "bolt",
-  "explode": [
-   0,
-   0,
-   77
-  ],
-  "step": 4,
-  "length": 8,
-  "g": 0.646
- },
- "B_PCBPower2": {
-  "id": "B_PCBPower2",
-  "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
-  "color": "#cfd9df",
-  "category": "bolt",
-  "explode": [
-   0,
-   0,
-   77
-  ],
-  "step": 4,
-  "length": 8,
-  "g": 0.646
- },
- "B_PCBPower3": {
-  "id": "B_PCBPower3",
-  "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
-  "color": "#cfd9df",
-  "category": "bolt",
-  "explode": [
-   0,
-   0,
-   77
-  ],
-  "step": 4,
-  "length": 8,
-  "g": 0.646
- },
- "B_PCBPower4": {
-  "id": "B_PCBPower4",
-  "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
-  "color": "#cfd9df",
-  "category": "bolt",
-  "explode": [
-   0,
-   0,
-   77
-  ],
-  "step": 4,
-  "length": 8,
-  "g": 0.646
- },
- "PCB_Fin1": {
-  "id": "PCB_Fin1",
-  "group": "Base",
-  "name": "Fin1 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Fin2": {
-  "id": "PCB_Fin2",
-  "group": "Base",
-  "name": "Fin2 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Fin3": {
-  "id": "PCB_Fin3",
-  "group": "Base",
-  "name": "Fin3 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Fin4": {
-  "id": "PCB_Fin4",
-  "group": "Base",
-  "name": "Fin4 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Fin5": {
-  "id": "PCB_Fin5",
-  "group": "Base",
-  "name": "Fin5 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Fin6": {
-  "id": "PCB_Fin6",
-  "group": "Base",
-  "name": "Fin6 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Fin21": {
-  "id": "PCB_Fin21",
-  "group": "Base",
-  "name": "Fin21 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Fin22": {
-  "id": "PCB_Fin22",
-  "group": "Base",
-  "name": "Fin22 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Fin23": {
-  "id": "PCB_Fin23",
-  "group": "Base",
-  "name": "Fin23 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Fin24": {
-  "id": "PCB_Fin24",
-  "group": "Base",
-  "name": "Fin24 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Fin25": {
-  "id": "PCB_Fin25",
-  "group": "Base",
-  "name": "Fin25 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Fin26": {
-  "id": "PCB_Fin26",
-  "group": "Base",
-  "name": "Fin26 · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Bus": {
-  "id": "PCB_Bus",
-  "group": "Base",
-  "name": "Bus · 부품 공간",
-  "color": "#bb563f",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
  "F01_Front": {
   "id": "F01_Front",
   "group": "Base",
@@ -2463,122 +2207,6 @@
   "length": 8,
   "g": 0.646
  },
- "PCB_Head": {
-  "id": "PCB_Head",
-  "group": "Base",
-  "name": "헤드 인터페이스 · 가정 외형",
-  "color": "#126156",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   64
-  ],
-  "step": 4,
-  "g": 22
- },
- "B_PCBHead1": {
-  "id": "B_PCBHead1",
-  "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
-  "color": "#cfd9df",
-  "category": "bolt",
-  "explode": [
-   0,
-   0,
-   77
-  ],
-  "step": 4,
-  "length": 8,
-  "g": 0.646
- },
- "B_PCBHead2": {
-  "id": "B_PCBHead2",
-  "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
-  "color": "#cfd9df",
-  "category": "bolt",
-  "explode": [
-   0,
-   0,
-   77
-  ],
-  "step": 4,
-  "length": 8,
-  "g": 0.646
- },
- "B_PCBHead3": {
-  "id": "B_PCBHead3",
-  "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
-  "color": "#cfd9df",
-  "category": "bolt",
-  "explode": [
-   0,
-   0,
-   77
-  ],
-  "step": 4,
-  "length": 8,
-  "g": 0.646
- },
- "B_PCBHead4": {
-  "id": "B_PCBHead4",
-  "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
-  "color": "#cfd9df",
-  "category": "bolt",
-  "explode": [
-   0,
-   0,
-   77
-  ],
-  "step": 4,
-  "length": 8,
-  "g": 0.646
- },
- "PCB_Vision": {
-  "id": "PCB_Vision",
-  "group": "Base",
-  "name": "Vision · 부품 공간",
-  "color": "#829498",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_FFC1": {
-  "id": "PCB_FFC1",
-  "group": "Base",
-  "name": "FFC1 · 부품 공간",
-  "color": "#cecfca",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_FFC3": {
-  "id": "PCB_FFC3",
-  "group": "Base",
-  "name": "FFC3 · 부품 공간",
-  "color": "#cecfca",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
  "F19_Keel": {
   "id": "F19_Keel",
   "group": "Base",
@@ -2590,7 +2218,7 @@
    0,
    22
   ],
-  "step": 4,
+  "step": 1,
   "print_class": "structure",
   "axis": [
    "Z",
@@ -2608,7 +2236,7 @@
    0,
    -36
   ],
-  "step": 4,
+  "step": 1,
   "g": 0.29,
   "receiver": "F19_Keel",
   "thread": "M3",
@@ -2626,7 +2254,7 @@
    0,
    -36
   ],
-  "step": 4,
+  "step": 1,
   "g": 0.29,
   "receiver": "F19_Keel",
   "thread": "M3",
@@ -2644,7 +2272,7 @@
    0,
    -36
   ],
-  "step": 4,
+  "step": 1,
   "g": 0.29,
   "receiver": "F19_Keel",
   "thread": "M3",
@@ -2662,7 +2290,7 @@
    0,
    -36
   ],
-  "step": 4,
+  "step": 1,
   "g": 0.29,
   "receiver": "F19_Keel",
   "thread": "M3",
@@ -2680,7 +2308,7 @@
    0,
    -36
   ],
-  "step": 4,
+  "step": 1,
   "g": 0.29,
   "receiver": "F19_Keel",
   "thread": "M3",
@@ -2698,7 +2326,7 @@
    0,
    -36
   ],
-  "step": 4,
+  "step": 1,
   "g": 0.29,
   "receiver": "F19_Keel",
   "thread": "M3",
@@ -2716,7 +2344,7 @@
    0,
    -36
   ],
-  "step": 4,
+  "step": 1,
   "g": 0.29,
   "receiver": "F19_Keel",
   "thread": "M3",
@@ -2734,17 +2362,17 @@
    0,
    -36
   ],
-  "step": 4,
+  "step": 1,
   "g": 0.29,
   "receiver": "F19_Keel",
   "thread": "M3",
   "length": 5,
   "diameter": 4.2
  },
- "PCB_Main": {
-  "id": "PCB_Main",
+ "PCB_Unified": {
+  "id": "PCB_Unified",
   "group": "Base",
-  "name": "주 제어 및 PWM 보드 · 가정 외형",
+  "name": "통합 PCB · 168×90×1.6",
   "color": "#126156",
   "category": "pcb",
   "explode": [
@@ -2753,12 +2381,12 @@
    64
   ],
   "step": 4,
-  "g": 32
+  "g": 43.09689922239465
  },
  "B_PCBMain1": {
   "id": "B_PCBMain1",
   "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
+  "name": "M3×8 둥근머리 · 통합 기판 받침",
   "color": "#cfd9df",
   "category": "bolt",
   "explode": [
@@ -2773,7 +2401,7 @@
  "B_PCBMain2": {
   "id": "B_PCBMain2",
   "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
+  "name": "M3×8 둥근머리 · 통합 기판 받침",
   "color": "#cfd9df",
   "category": "bolt",
   "explode": [
@@ -2788,7 +2416,7 @@
  "B_PCBMain3": {
   "id": "B_PCBMain3",
   "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
+  "name": "M3×8 둥근머리 · 통합 기판 받침",
   "color": "#cfd9df",
   "category": "bolt",
   "explode": [
@@ -2803,7 +2431,67 @@
  "B_PCBMain4": {
   "id": "B_PCBMain4",
   "group": "Base",
-  "name": "M3×8 둥근머리 · 기판 일체형 기둥",
+  "name": "M3×8 둥근머리 · 통합 기판 받침",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 4,
+  "length": 8,
+  "g": 0.646
+ },
+ "B_PCBHead1": {
+  "id": "B_PCBHead1",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 통합 기판 받침",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 4,
+  "length": 8,
+  "g": 0.646
+ },
+ "B_PCBHead2": {
+  "id": "B_PCBHead2",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 통합 기판 받침",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 4,
+  "length": 8,
+  "g": 0.646
+ },
+ "B_PCBHead3": {
+  "id": "B_PCBHead3",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 통합 기판 받침",
+  "color": "#cfd9df",
+  "category": "bolt",
+  "explode": [
+   0,
+   0,
+   77
+  ],
+  "step": 4,
+  "length": 8,
+  "g": 0.646
+ },
+ "B_PCBHead4": {
+  "id": "B_PCBHead4",
+  "group": "Base",
+  "name": "M3×8 둥근머리 · 통합 기판 받침",
   "color": "#cfd9df",
   "category": "bolt",
   "explode": [
@@ -2818,7 +2506,7 @@
  "PCB_CPU": {
   "id": "PCB_CPU",
   "group": "Base",
-  "name": "CPU · 부품 공간",
+  "name": "CPU · 실장 예시",
   "color": "#829498",
   "category": "pcb",
   "explode": [
@@ -2827,12 +2515,12 @@
    70
   ],
   "step": 4,
-  "g": 0
+  "g": 7.296432735675474
  },
  "PCB_PWM": {
   "id": "PCB_PWM",
   "group": "Base",
-  "name": "PWM · 부품 공간",
+  "name": "PWM · 실장 예시",
   "color": "#181e25",
   "category": "pcb",
   "explode": [
@@ -2841,180 +2529,12 @@
    70
   ],
   "step": 4,
-  "g": 0
- },
- "PCB_Port1": {
-  "id": "PCB_Port1",
-  "group": "Base",
-  "name": "Port1 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Port2": {
-  "id": "PCB_Port2",
-  "group": "Base",
-  "name": "Port2 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Port3": {
-  "id": "PCB_Port3",
-  "group": "Base",
-  "name": "Port3 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Port4": {
-  "id": "PCB_Port4",
-  "group": "Base",
-  "name": "Port4 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Port5": {
-  "id": "PCB_Port5",
-  "group": "Base",
-  "name": "Port5 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Port6": {
-  "id": "PCB_Port6",
-  "group": "Base",
-  "name": "Port6 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Port21": {
-  "id": "PCB_Port21",
-  "group": "Base",
-  "name": "Port21 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Port22": {
-  "id": "PCB_Port22",
-  "group": "Base",
-  "name": "Port22 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Port23": {
-  "id": "PCB_Port23",
-  "group": "Base",
-  "name": "Port23 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Port24": {
-  "id": "PCB_Port24",
-  "group": "Base",
-  "name": "Port24 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Port25": {
-  "id": "PCB_Port25",
-  "group": "Base",
-  "name": "Port25 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
- },
- "PCB_Port26": {
-  "id": "PCB_Port26",
-  "group": "Base",
-  "name": "Port26 · 부품 공간",
-  "color": "#212328",
-  "category": "pcb",
-  "explode": [
-   0,
-   0,
-   70
-  ],
-  "step": 4,
-  "g": 0
+  "g": 4.864288490450317
  },
  "PCB_Loom": {
   "id": "PCB_Loom",
   "group": "Base",
-  "name": "Loom · 부품 공간",
+  "name": "Loom · 실장 예시",
   "color": "#b53929",
   "category": "pcb",
   "explode": [
@@ -3024,6 +2544,398 @@
   ],
   "step": 4,
   "g": 70
+ },
+ "PCB_Vision": {
+  "id": "PCB_Vision",
+  "group": "Base",
+  "name": "Vision · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 9.756096980900635
+ },
+ "PCB_FFC1": {
+  "id": "PCB_FFC1",
+  "group": "Base",
+  "name": "FFC1 · 실장 예시",
+  "color": "#cecfca",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 1.2195121226125794
+ },
+ "PCB_Port1": {
+  "id": "PCB_Port1",
+  "group": "Base",
+  "name": "Port1 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin1": {
+  "id": "PCB_Fin1",
+  "group": "Base",
+  "name": "Fin1 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_Port2": {
+  "id": "PCB_Port2",
+  "group": "Base",
+  "name": "Port2 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin2": {
+  "id": "PCB_Fin2",
+  "group": "Base",
+  "name": "Fin2 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_Port3": {
+  "id": "PCB_Port3",
+  "group": "Base",
+  "name": "Port3 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin3": {
+  "id": "PCB_Fin3",
+  "group": "Base",
+  "name": "Fin3 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_Port4": {
+  "id": "PCB_Port4",
+  "group": "Base",
+  "name": "Port4 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin4": {
+  "id": "PCB_Fin4",
+  "group": "Base",
+  "name": "Fin4 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_Port5": {
+  "id": "PCB_Port5",
+  "group": "Base",
+  "name": "Port5 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin5": {
+  "id": "PCB_Fin5",
+  "group": "Base",
+  "name": "Fin5 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_Port6": {
+  "id": "PCB_Port6",
+  "group": "Base",
+  "name": "Port6 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin6": {
+  "id": "PCB_Fin6",
+  "group": "Base",
+  "name": "Fin6 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_FFC3": {
+  "id": "PCB_FFC3",
+  "group": "Base",
+  "name": "FFC3 · 실장 예시",
+  "color": "#cecfca",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 1.2195121226125794
+ },
+ "PCB_Port21": {
+  "id": "PCB_Port21",
+  "group": "Base",
+  "name": "Port21 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin21": {
+  "id": "PCB_Fin21",
+  "group": "Base",
+  "name": "Fin21 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_Port22": {
+  "id": "PCB_Port22",
+  "group": "Base",
+  "name": "Port22 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin22": {
+  "id": "PCB_Fin22",
+  "group": "Base",
+  "name": "Fin22 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_Port23": {
+  "id": "PCB_Port23",
+  "group": "Base",
+  "name": "Port23 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin23": {
+  "id": "PCB_Fin23",
+  "group": "Base",
+  "name": "Fin23 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_Port24": {
+  "id": "PCB_Port24",
+  "group": "Base",
+  "name": "Port24 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin24": {
+  "id": "PCB_Fin24",
+  "group": "Base",
+  "name": "Fin24 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_Port25": {
+  "id": "PCB_Port25",
+  "group": "Base",
+  "name": "Port25 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin25": {
+  "id": "PCB_Fin25",
+  "group": "Base",
+  "name": "Fin25 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_Port26": {
+  "id": "PCB_Port26",
+  "group": "Base",
+  "name": "Port26 · 실장 예시",
+  "color": "#212328",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 0
+ },
+ "PCB_Fin26": {
+  "id": "PCB_Fin26",
+  "group": "Base",
+  "name": "Fin26 · 실장 예시",
+  "color": "#829498",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 4.180581415075053
+ },
+ "PCB_Bus": {
+  "id": "PCB_Bus",
+  "group": "Base",
+  "name": "Bus · 실장 예시",
+  "color": "#bb563f",
+  "category": "pcb",
+  "explode": [
+   0,
+   0,
+   70
+  ],
+  "step": 4,
+  "g": 12.541744245225159
  },
  "F13_Spine": {
   "id": "F13_Spine",

@@ -80,6 +80,16 @@ footer button,footer select{font-size:13px}
 #reset{background:none;color:#ccd0d4}
 #reset:hover{color:white}
 body[data-tab=compare] #guide{display:none}
+.pcbDoc{font-size:13px;font-weight:600;padding:7px 10px;white-space:nowrap;text-decoration:none;
+  color:#b7e9e1;background:#193537;border:1px solid #336164;border-radius:7px}
+.pcbDoc:hover{color:white;background:#225050}
+body[data-tab=boards] #tools{gap:8px 14px;min-width:0}
+body[data-tab=boards] #count{word-break:keep-all}
+@media(max-width:870px){
+ body[data-tab=boards] #tools{gap:5px 10px}
+ body[data-tab=boards] .cluster button, .pcbDoc{font-size:12px;padding:7px}
+ body[data-tab=boards] #count{font-size:11px}
+}
 @media(max-width:1110px){
  header{padding:0 15px;gap:12px}
  .brand strong{display:none}

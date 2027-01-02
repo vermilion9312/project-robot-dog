@@ -46,7 +46,7 @@ def paths():
     poses=read(POSES)
     names={'turnleft':'TurnLeft','turnright':'TurnRight','pushup':'PushUp',
            'crawl':'LowCrawl','gaitCrawl':'Crawl','gaitTrot':'Trot','gaitPace':'Pace',
-           'trot':'TrotTest','pace':'PaceTest'}
+           'levelWalk':'LevelWalk','trot':'TrotTest','pace':'PaceTest'}
     modes={names.get(mode,mode.title()):seq for mode,seq in poses.items()}
     assert len(modes)==len(poses)
     gaits=['Crawl','Walk','Trot','Pace','Bound','Gallop','LowCrawl']

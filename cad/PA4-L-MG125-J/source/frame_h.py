@@ -1,4 +1,4 @@
-"""MG125-J frame with 24 flush M3 brass inserts and 26 direct taps.
+"""MG125-J frame with 24 flush M3 brass inserts and 22 direct taps.
 Run python -B source/frame_h.py with build, audit, access, rear and pcb.
 Run mass once frame-pilot-inspect.json includes the new head carriers.
 Build modes accept optional section numbers. The rear check needs the J leg.json.
@@ -49,7 +49,7 @@ def merge():
             assert keys==set(read(folder/f'{i}-design.json')['appearances']['bodies'])
             manifest.append(dict(section=i,source_digest=digest(snap),count=len(keys)))
         dest.write('],"edits":[],"failures":[]}')
-    assert names==set(read(OUT/'frame-meta.json')) and len(names)==215
+    assert names==set(read(OUT/'frame-meta.json')) and len(names)==209
     assert HEAD_CARRIERS|HEAD_SCREWS<=names
     dump(OUT/'frame-snapshot-history.json',dict(sources=manifest,snapshot=digest(path)))
 
@@ -105,6 +105,20 @@ def head_entry(nose,obstruction):
                 static=sorted(fixed),sweep_planes_x_mm=planes,interference=[],
                 scope='Detached bow. Slab projections swept through the complete translation. No cable or tool flex model.')
 
+def board_sweep(mesh):
+    # Project the complete triangulation, including the outermost vertices on
+    # rounded edges. The convex hull would fill the post holes and side slots.
+    a,b=mesh.bounding_box()[2::3]
+    m=mesh.real()
+    profile=m.project()
+    # Projection may slightly overbound the triangulated cylinder walls.
+    swept=profile.extrude(75+b-a).translate((0,0,a))
+    assert swept.status().name=='NoError' and swept.volume()>0
+    for dz in (0.,75.):
+        excess=m.translate((0,0,dz))-swept
+        assert excess.status().name=='NoError' and excess.volume()<.001
+    return swept
+
 def access():
     """Probe closed bays and actual screw paths before closing hoods and F13."""
     from crosscheck import CachedMesh, load
@@ -147,7 +161,7 @@ def access():
     inserts={a['insert_id'] for a in rows if a['kind']=='insert'}
     assert len(inserts)==24 and inserts=={n for n in parts if n.startswith('I_')}
     assert len({b['insert_id'] for b in hardware['bolts'] if 'insert_id' in b})==40
-    assert len(rows)==50 and {'B_'+a['key'] for a in rows if a['s']==[1,0,0]}==HEAD_SCREWS
+    assert len(rows)==46 and {'B_'+a['key'] for a in rows if a['s']==[1,0,0]}==HEAD_SCREWS
     gauges={}
     for a in rows:
         key,n=a['key'],a['part']
@@ -261,10 +275,10 @@ def access():
             underside[k]=dict(seat_z=zseat,head_recess_mm=round(z-LOW,4),travel_probe_diameter=7.2,overlap_mm3=v)
         elif k.startswith('B_PCB'):
             zseat=z-b['head_height']
-            probe=Manifold.cylinder(92-zseat,2.95,2.95,80).translate((x,y,zseat+.01))
+            probe=Manifold.cylinder(92-zseat,3.5,3.5,80).translate((x,y,zseat+.01))
             hits=obstruction(probe,{k})
             assert not hits,(k,hits)
-            board_screws[k]=dict(seat_z=zseat,travel_probe_diameter=5.9,interference=hits)
+            board_screws[k]=dict(seat_z=zseat,travel_probe_diameter=7.,interference=hits)
         else:
             # The curved bridge is lowest at the outboard edge of the recess.
             if k.startswith('B_Crown'):
@@ -283,21 +297,19 @@ def access():
                             travel_probe_diameter=2*r,overlap_mm3=v)
     assert head_screws.keys()==HEAD_SCREWS and len(nose)==39
     assert sorted(r['carrier'] for r in head_screws.values())==sorted(list(HEAD_CARRIERS)*2)
-    assert len(board_screws)==12 and len(underside)==32 and len(topside)==16
-    for group,start in [('Power',('PCB_Fin','PCB_Bus')),('Head',('PCB_Vision','PCB_FFC')),('Main',('PCB_CPU','PCB_PWM','PCB_Port','PCB_Loom'))]:
-        names=[n for n in static if n=='PCB_'+group or n.startswith(start)]
-        avoid=set(names)|{'B_PCB'+group+str(i)for i in range(1,5)}
-        for n in names:
-            points=np.asarray(static[n].to_mesh64().vert_properties)[:,:3]
-            up=Manifold.hull_points(np.vstack((points+[0,0,.01],points+[0,0,75.])))
-            hits=obstruction(up,avoid)
-            assert not hits,(n,hits)
-        board_entry[group]=dict(component_ids=names,travel_mm=75,interference=[])
+    assert len(board_screws)==8 and len(underside)==32 and len(topside)==16
+    names=sorted(n for n in static if n.startswith('PCB_') and n not in nose)
+    assert 'PCB_Unified' in names and len(names)==32
+    avoid=set(names)|set(board_screws)
+    for n in names:
+        hits=obstruction(board_sweep(static[n]),avoid)
+        assert not hits,(n,hits)
+    board_entry['Unified']=dict(component_ids=names,travel_mm=75,interference=[])
     entry=head_entry(nose,obstruction)
     out=dict(skin=sealed,optics_on_detached_bow=sorted(nose),head_screws=head_screws,head_entry=entry,
              bottom_hardware=underside,top_hardware=topside,board_screws=board_screws,board_entry=board_entry,tap_gauges=gauges,snapshot=digest(OUT/'frame.json'),taps_sha256=digest(OUT/'frame-tap.json'))
     dump(OUT/'frame-access.json',out)
-    print('Rechecked',sum(s['bays'] for s in sealed.values()),'closed bays,',len(gauges),'stock envelopes,',len(underside),'underside and',len(board_screws),'top PCB screws,',len(head_screws),'internal head screws, six optical modules, three retaining plates and three body board insertion paths')
+    print('Rechecked',sum(s['bays'] for s in sealed.values()),'closed bays,',len(gauges),'stock envelopes,',len(underside),'underside and',len(board_screws),'top PCB screws,',len(head_screws),'internal head screws, six optical modules, three retaining plates and one integrated PCB insertion path')
 
 def mass():
     import numpy as np
@@ -312,9 +324,12 @@ def mass():
     taps=read(OUT/'frame-tap.json')
     sockets=[r for r in taps if r['kind']=='insert']
     added=new.keys()-old.keys()
-    assert old.keys()<=new.keys()
+    removed={'PCB_Main','PCB_Power','PCB_Head'}|{'B_PCBPower'+str(i) for i in range(1,5)}
+    assert old.keys()-new.keys()==removed
+    from pcb_outline import AREA,THICKNESS
+    assert abs(new['PCB_Unified']['volume_mm3']-AREA*THICKNESS)<.001
     added_optics={'PCB_Cam'+tag for tag in ['Shield','USB','Join','Board','FPC','SD','Flex','Seat']}
-    assert added=={r['insert_id'] for r in sockets}|HEAD_CARRIERS|HEAD_SCREWS|added_optics
+    assert added=={r['insert_id'] for r in sockets}|HEAD_CARRIERS|HEAD_SCREWS|added_optics|{'PCB_Unified'}
     assert all(after[n]['category']=='pcb' for n in added_optics)
     assert all(after[n]['category']=='print' for n in HEAD_CARRIERS)
     assert all(after[n]['category']=='bolt' and after[n]['length']==8 for n in HEAD_SCREWS)
@@ -330,6 +345,8 @@ def mass():
         assert after[i]['group']=='Base' and after[i]['receiver']==n
         loss=np.pi*((2.12**2-1.52**2)*5.025+(2.0**2-1.52**2)*.975+(1.70**2-1.52**2)*(r['depth']-6))
         expect[n]=expect.get(n,0.)-loss
+    # The unused rear pads are now left at their pilot Ø2.50 diameter.
+    expect['F02_Rear']+=4*np.pi*(1.52**2-1.25**2)*9.
     assert len(expect)==7
     # For the redesigned bow, start with its own pre-tap solid. Only the
     # six horizontal taps and the two insert envelopes remove extra stock.
@@ -349,7 +366,9 @@ def mass():
         parts[n]=dict(H_mm3=0,J_mm3=new[n]['volume_mm3'],predicted_mm3=v,added_mm3=v,
                       added_g=rho*v,added_center_mm=new[n]['center_of_mass'])
     hard={n:after[n]['g'] for n in sorted(added-HEAD_CARRIERS)}
+    hard.update({n:-before[n]['g'] for n in sorted(removed)})
     for n,b in old.items():
+        if n in removed:continue
         a=new[n];delta=a['volume_mm3']-b['volume_mm3']
         if before[n]['category']=='print':
             assert abs(delta-expect.get(n,0))<.001,(n,delta,expect.get(n,0))
@@ -358,7 +377,7 @@ def mass():
             parts[n]=dict(H_mm3=b['volume_mm3'],J_mm3=a['volume_mm3'],predicted_mm3=expect[n],
                           added_mm3=delta,added_g=rho*delta,added_center_mm=((x-y)/delta).tolist())
         else:
-            if not n.startswith(OPTICS):
+            if not n.startswith(OPTICS+('PCB_',)):
                 shaft_change=after[n]['length']-before[n]['length'] if n.startswith('B_') else 0
                 assert abs(delta-np.pi*1.49**2*shaft_change)<.001,(n,delta,shaft_change)
             m=after[n]['g']-before[n]['g']
@@ -389,9 +408,9 @@ def rear():
     dock=next(CachedMesh(b,'leg') for b in bodies(OUT/'leg.json') if b['name']=='P01_Dock')
     rear=next(CachedMesh(b,'frame') for b in bodies(OUT/'frame.json') if b['name']=='F02_Rear')
     out={}
-    for i,key in enumerate(('RR','RL'),1):
-        t=next(q for q in read(OUT/'frame-tap.json') if q['key']=='PCBPower'+str(i))
-        x,y,z=t['p']
+    from hull import pads
+    for (x,y),key in zip(pads(-1)[:2],('RR','RL')):
+        z=21.
         clip=Manifold.cylinder(z+22.21,3.20,3.20,64).translate((x,y,-21.999))
         spacer=rear.real()^clip
         off,sign=STATIONS[key]
@@ -415,14 +434,13 @@ def pcb_legs():
     named={k for v in records['board_entry'].values() for k in v['component_ids']}
     for b in bodies(OUT/'frame.json'):
         if b['name'] not in named:continue
-        v=np.asarray(b['positions'],float).reshape((-1,3))
-        probes[b['name']]=Manifold.hull_points(np.vstack((v+[0,0,.01],v+[0,0,75.])))
+        probes[b['name']]=board_sweep(CachedMesh(b,'frame'))
     for b in read(OUT/'frame-fasteners.json')['bolts']:
         if not b['id'].startswith("B_PCB"):continue
         x,y,z=b['top']
         z=z-b['head_height']+.01
-        probes[b['id']]=Manifold.cylinder(92-z,2.95,2.95,80).translate((x,y,z))
-    assert named.issubset(probes) and len(probes)==len(named)+12
+        probes[b['id']]=Manifold.cylinder(92-z,3.5,3.5,80).translate((x,y,z))
+    assert named.issubset(probes) and len(probes)==len(named)+8
     names=list(probes)
     boxes=np.array([probes[n].bounding_box() for n in names])
     checks=0
@@ -450,7 +468,7 @@ def pcb_legs():
                 group=k+'_'+('hardware'if names[j].startswith('B_')else 'board')
                 if minimums.get(group,{}).get('gap_mm',float('inf'))>gap:
                     minimums[group]=dict(leg=b['name'],probe=names[j],gap_mm=gap)
-    out=dict(scope="J four legs in neutral. 75 mm upward motion of PCB and chips plus screw insertion enveloped within Ø5.90 cylinder through z=92. Upper body removed.",pairs=checks,checks=len(probes),hits=hits,minimums=minimums,sha256={name:digest(OUT/name)for name in ('frame.json','leg.json','frame-access.json')})
+    out=dict(scope="J four legs in neutral. 75 mm upward motion of PCB and chips plus screw insertion enveloped within Ø7.00 cylinder through z=92. Upper body removed.",pairs=checks,checks=len(probes),hits=hits,minimums=minimums,sha256={name:digest(OUT/name)for name in ('frame.json','leg.json','frame-access.json')})
     dump(OUT/'frame-pcb-gap.json',out)
     print(out,flush=True)
     assert not hits,hits

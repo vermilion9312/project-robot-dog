@@ -1,18 +1,18 @@
 {
-  "bolt_count": 282,
+  "bolt_count": 278,
   "M3": {
-    "8": 190,
+    "8": 186,
     "16": 28,
     "14": 44,
     "20": 20
   },
   "inserts": 40,
-  "hand_taps": 194,
+  "hand_taps": 190,
   "metal_horn_taps": 48,
   "separate_OEM_center_screws": 12,
   "gear_disc_screws": 32,
   "assembly_groups": 31,
-  "assembly_bodies": 971,
+  "assembly_bodies": 965,
   "inserts_g": 11.6,
   "locations": {
     "B_DockF2": {
@@ -1488,7 +1488,7 @@
       "engagement_mm": 9.0
     },
     "B_PCBHead1": {
-      "step": 27,
+      "step": 26,
       "process": "직접 손탭",
       "length": 8,
       "part": "F01_Front",
@@ -1496,7 +1496,7 @@
       "engagement_mm": 6.4
     },
     "B_PCBHead2": {
-      "step": 27,
+      "step": 26,
       "process": "직접 손탭",
       "length": 8,
       "part": "F01_Front",
@@ -1504,7 +1504,7 @@
       "engagement_mm": 6.4
     },
     "B_PCBHead3": {
-      "step": 27,
+      "step": 26,
       "process": "직접 손탭",
       "length": 8,
       "part": "F01_Front",
@@ -1512,7 +1512,7 @@
       "engagement_mm": 6.4
     },
     "B_PCBHead4": {
-      "step": 27,
+      "step": 26,
       "process": "직접 손탭",
       "length": 8,
       "part": "F01_Front",
@@ -1520,7 +1520,7 @@
       "engagement_mm": 6.4
     },
     "B_PCBMain3": {
-      "step": 27,
+      "step": 26,
       "process": "직접 손탭",
       "length": 8,
       "part": "F01_Front",
@@ -1528,7 +1528,7 @@
       "engagement_mm": 6.4
     },
     "B_PCBMain4": {
-      "step": 27,
+      "step": 26,
       "process": "직접 손탭",
       "length": 8,
       "part": "F01_Front",
@@ -1567,40 +1567,8 @@
       "insert": "I_CrownF4",
       "engagement_mm": 5.0
     },
-    "B_PCBPower1": {
-      "step": 26,
-      "process": "직접 손탭",
-      "length": 8,
-      "part": "F02_Rear",
-      "insert": "",
-      "engagement_mm": 6.4
-    },
-    "B_PCBPower2": {
-      "step": 26,
-      "process": "직접 손탭",
-      "length": 8,
-      "part": "F02_Rear",
-      "insert": "",
-      "engagement_mm": 6.4
-    },
-    "B_PCBPower3": {
-      "step": 26,
-      "process": "직접 손탭",
-      "length": 8,
-      "part": "F02_Rear",
-      "insert": "",
-      "engagement_mm": 6.4
-    },
-    "B_PCBPower4": {
-      "step": 26,
-      "process": "직접 손탭",
-      "length": 8,
-      "part": "F02_Rear",
-      "insert": "",
-      "engagement_mm": 6.4
-    },
     "B_PCBMain1": {
-      "step": 27,
+      "step": 26,
       "process": "직접 손탭",
       "length": 8,
       "part": "F02_Rear",
@@ -1608,7 +1576,7 @@
       "engagement_mm": 6.4
     },
     "B_PCBMain2": {
-      "step": 27,
+      "step": 26,
       "process": "직접 손탭",
       "length": 8,
       "part": "F02_Rear",

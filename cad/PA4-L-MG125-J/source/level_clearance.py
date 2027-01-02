@@ -1,4 +1,4 @@
-"""Check rigid intra-leg pairs at every levelWalk knot in the neutral leg frame."""
+"""Check rigid intra-leg pairs on each rebalanced motion in the neutral leg frame."""
 import json, math, time
 from collections import Counter
 from itertools import product, combinations
@@ -51,11 +51,11 @@ def cylinder_cover(fixed,moving,T,axis):
     volume(result)
     return result.is_empty()
 
-def run():
+def run(mode="levelWalk"):
     start=time.monotonic()
     sources=[E/'leg.json',E/'leg-meta.json',POSES]
     hashes={p.name:digest(p) for p in sources}
-    rows=read(POSES)['levelWalk']
+    rows=read(POSES)[mode]
     assert len(rows)==97 and all(set(q)==set(STATIONS) for q in rows)
     states={}
     for i,row in enumerate(rows):
@@ -135,14 +135,18 @@ def run():
             print(round(time.monotonic()-start,1),ga,gb,'pairs',counts['candidate_pairs'],
                   'Boolean',counts['boolean_checks'],'gap',counts['gap_separated'],'prism',counts['cylinder_separated'],flush=True)
     assert hashes=={p.name:digest(p) for p in sources}
-    result=dict(motion='levelWalk',frames=len(rows),station_placements=len(rows)*len(STATIONS),
+    result=dict(motion=mode,frames=len(rows),station_placements=len(rows)*len(STATIONS),
         distinct_angle_triples=len(qs),rigid_leg_bodies=len(shapes),sha256=hashes,counts=dict(totals),
         group_pairs=report,intersections=hits,max_mesh_overlap_mm3=worst,threshold_mm3=VOLUME_LIMIT_MM3,
         box_touch_threshold_mm=TOUCH_MM,seconds=round(time.monotonic()-start,3),
         scope='Intra-leg SolidCraft meshes at the listed poses. Same rigid group pairs omitted. Flexible springs, inter-module checks, interpolation, tolerance and physical deflection outside this test.',
         method='Common placement and reflection cancel. Relative transforms shared to 10 decimals. Opposing local boxes, empty intersections with circumscribed axial prisms, and empty intersection plus a displacement bound in either relative frame certify separation. Remaining poses use mesh Boolean volume.')
-    (E/'level-clearance.json').write_text(json.dumps(result,indent=1),encoding='utf8')
+    (E/('level-clearance.json' if mode=='levelWalk' else mode+'-clearance.json')).write_text(json.dumps(result,indent=1),encoding='utf8')
     print(result['seconds'],totals,'hits',len(hits),flush=True)
     assert not hits,hits
 
-if __name__=='__main__':run()
+if __name__=='__main__':
+    import sys
+    for name in (sys.argv[1:] or list(read(E/'gait-report.json')['footAdvance_mm'])):
+        assert name in read(E/'gait-report.json')['footAdvance_mm']
+        run(name)

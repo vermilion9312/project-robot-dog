@@ -12,6 +12,12 @@ PIVOT_Y=82.
 CONTACT_Y=PIVOT_Y+TOE_Y
 WEIGHT_SHIFT=11.
 TURN_DX=10.
+# The power stage moves from the rear posts to the forward half of the PCB.
+# Keep the body trajectory, footfall timing and stride. Move stance anchors
+# in world coordinates (at each pivot heading for turns), never slide a foot.
+PCB_ADVANCE=7.1
+PCB_TRIM=('left','right','turnleft','turnright','levelWalk')
+def stance_bias(name):return PCB_ADVANCE if name in PCB_TRIM else 0.
 EASE=1.25
 LEAN=1.
 keys=['FR','FL','RR','RL']
@@ -83,7 +89,7 @@ def locomotion(name,t,theta=5.,narrow=9.,dx=TURN_DX,dy=WEIGHT_SHIFT):
     assert name in ('turnleft','turnright')
     turn=theta if name=='turnleft' else -theta
     duty=.1875
-    def anchor(k,when):return yaw(turn*when)@(xy(k,10)+[0,narrow*stations[k][1][1],0])
+    def anchor(k,when):return yaw(turn*when)@(xy(k,10+stance_bias(name))+[0,narrow*stations[k][1][1],0])
     s={}
     order=['RL','FL','RR','FR'] if name=='turnleft' else ['RR','FR','RL','FL']
     for i,k in enumerate(order):
@@ -108,7 +114,7 @@ def compact(name,seq):
         for k in keys:
             # Translate each foot's entire ground path, not the instantaneous
             # body frame. Stance anchors must remain fixed through pitch/roll.
-            delta=[(STATION_X-124.)*(1 if k[0]=='F' else -1),
+            delta=[(STATION_X-124.)*(1 if k[0]=='F' else -1)+stance_bias(name),
                    (149.1-CONTACT_Y)*stations[k][1][1],0.]
             stance[k]=np.array(f['feet'][k])+shift+delta
         g=frame(stance,shift,f['pitch_deg'],f['roll_deg'],f.get('yaw_deg',0))
@@ -138,7 +144,7 @@ def level_sample(i):
     stance={}
     for k in keys:
         u=min(1.,max(0.,(i-LEVEL_TICKS[k])/10.))
-        x=LEVEL_START_X[k]+52.*level_progress(u)
+        x=LEVEL_START_X[k]+stance_bias('levelWalk')+52.*level_progress(u)
         # The small fixed offset centres the stance on the lateral mass bias.
         y=-(141. if k[0]=='F' else 132.)*stations[k][1][1]-.65
         stance[k]=np.array([x,y,floor+12.*sin(pi*u)**2])
@@ -198,7 +204,7 @@ def check(name,seq,ref):
                 assert abs(world[1]-(-.65-stations[k][1][1]*(141 if k[0]=='F' else 132)))<1.e-5
                 assert (k in g['contacts'])==(world[2]-floor<1.e-5)
             elif not name.startswith('turn'):
-                shift=[(STATION_X-124.)*(1 if k[0]=='F' else -1),(149.1-CONTACT_Y)*stations[k][1][1],0.]
+                shift=[(STATION_X-124.)*(1 if k[0]=='F' else -1)+stance_bias(name),(149.1-CONTACT_Y)*stations[k][1][1],0.]
                 assert np.linalg.norm(foot+g['shift']-f['feet'][k]-f['shift']-shift)<1.e-5
             pt_error=max(pt_error,float(np.linalg.norm(delta)))
             height=max(height,float(abs(delta[2])))
@@ -300,10 +306,12 @@ def build(write=True):
     moves['levelWalk']=dict(seconds=4.,cycles=1,frames=level)
     if not write:return seq
     save('qFR.json',{k:[f['q']['FR'] for f in v] for k,v in seq.items()})
-    save('poses.json',{k:[f['q'] for f in v] for k,v in seq.items()})
+    poses={k:[f['q'] for f in v] for k,v in seq.items()}
+    save('poses.json',poses)
+    save('native/poses.json',poses)
     save('torque-paths.json',paths)
     save('routines.json',moves)
-    save('gait-report.json',dict(turnWeightTransfer=dict(peakRearMm=5.,lateralIncrementMm=2.,rollIncrementDeg=.65),
+    save('gait-report.json',dict(footAdvance_mm={k:stance_bias(k) for k in PCB_TRIM},turnWeightTransfer=dict(peakRearMm=5.,lateralIncrementMm=2.,rollIncrementDeg=.65),
         reference='PA4-L-MG125-M',stationX_mm=STATION_X,contact_y_mm=-CONTACT_Y,rollPivot_y_mm=-PIVOT_Y,
         gaitIds=['gaitCrawl','walk','levelWalk',*DYNAMIC],dynamicIds=list(DYNAMIC),
         samples=sum(map(len,seq.values())),motions=reports,

@@ -1,6 +1,6 @@
 {
- "pairs": 443,
- "count": 215,
+ "pairs": 432,
+ "count": 209,
  "hits": [],
  "issues": [],
  "split": [],
@@ -9,8 +9,8 @@
   224.0,
   86.3
  ],
- "features": 1415,
- "sketches": 290,
+ "features": 1386,
+ "sketches": 284,
  "battery_removal": {
   "lift_mm": 50.0,
   "excluded": [
@@ -23,11 +23,11 @@
   "blocking_volumes_mm3": {}
  },
  "inserts": 24,
- "direct_taps": 26,
+ "direct_taps": 22,
  "sha256": {
-  "frame.sc": "3d1cbacef65fba679d473ccae81355a6988544239b5b450f77fafb8cdfc81682",
-  "evidence/frame-inspect.json": "2b5ed1b03f5c33f6a841c34249645a40fbf1772e42c22ab9792949e7b597c6c3",
-  "evidence/frame.json": "d61f33286820bed59aeb8eac1d74349640211785d6f68d01138140134638e1be",
-  "evidence/frame-meta.json": "bd28888c2d58f64a6d0968a9034eb75c1b372aaff76f1f3ed10725f9f8aebf4b"
+  "frame.sc": "7374ad30efeb792004ce77abe10c7c6617c046ec44e9ee16d7a26dcfd0e0a2c1",
+  "evidence/frame-inspect.json": "029c688402ace6dcb173dffdbc39a9769757efc3b46d3dadee1d738644a02686",
+  "evidence/frame.json": "260d7b820ca4e359dd8a5c705c8f3293cc983fc1880acdb55a43a3361f1d9637",
+  "evidence/frame-meta.json": "97027432e22c22c850ab161d06df2dfbfb34f14b1e0a318597c89eae77da2caa"
  }
 }

@@ -1,5 +1,5 @@
 {
-  "meshHash": "d0b1a303d849aeb72c6c288a80dcf260ceea088a235c9706d3edcdfebb67841e",
+  "meshHash": "2f624e3fdfb950d32065a6395f34800d644093c4556e982b508bfef7ee49a755",
   "overview": {
     "width": 1070,
     "height": 738,
@@ -21,7 +21,7 @@
       -0.0336247289833993,
       1
     ],
-    "imageHash": "554eab180e0d0bbe3454178f99fe560dc8aad31f3420d0a958adc69547e67456"
+    "imageHash": "e09ead487486344a43c7bdda8ecbcd7b6e665f84d0fcd4266e2978bdfe3670bc"
   },
   "detail": {
     "width": 840,
@@ -44,6 +44,6 @@
       0.09603730607402672,
       0.9999999999999999
     ],
-    "imageHash": "ace9e1f6362c42f2407beccc38ad77dc3493556e43c1ac9de645ec879b3c0224"
+    "imageHash": "f324b4427bb9dcfa4086fa76eed4e7fd71971193dbe80591b51e034f3238c1a6"
   }
 }

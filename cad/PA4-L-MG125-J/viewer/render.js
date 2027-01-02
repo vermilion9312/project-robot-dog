@@ -274,7 +274,7 @@ function displayGeometry(tab){
   if(surface.dataset.mesh===(small?'hybrid':'full'))return;
   let triangles=0;
   for(const b of bodies){
-    const exterior=/^F1[1-8]_|_P(05|06|09|11|12|13|17|19|20|21)_/.test(b.info.id);
+    const exterior=/^PCB_Unified$|^F1[1-8]_|_P(05|06|09|11|12|13|17|19|20|21)_/.test(b.info.id);
     b.object.geometry=small&&!exterior?geometry(b.info.mesh,true):b.original;
     triangles+=b.object.geometry.index.count/3;
     b.projected=null;
@@ -436,6 +436,8 @@ function frameView(ids=null,options={}){
 function direction(key){
   const pair=inspections[key]?.angle||cameraAngles[key]||cameraAngles.hero;
   view.heading=pair[0];view.pitch=pair[1];Q('angle').value=key
+  // In the PCB plan the DXF +X axis points to the right, +Y upwards.
+  if(key==='top'&&state.page==='boards')view.heading=0;
   if(key==='hero'&&state.page==='compare'){view.pitch=.216;view.heading=Math.PI-.324}
 }
 function resizeSurface(){
@@ -680,20 +682,61 @@ function overlay(){
   }
   if(state.page==='explode'&&state.gap>7&&state.guides)for(const b of bodies){
     if(!b.object.visible||b.muted)continue;
-    if(state.id?state.id!==b.info.id:!(['PCB_Main','PCB_Power','PCB_Head'].includes(b.info.id)||/P02_/.test(b.info.id)||lidPanel(b.info)))continue;
+    if(state.id?state.id!==b.info.id:!(b.info.id==='PCB_Unified'||/P02_/.test(b.info.id)||lidPanel(b.info)))continue;
     guide(b.mid,v3().setFromMatrixPosition(b.object.matrix))
   }
-  if(state.page==='boards'&&state.labels&&!state.id&&['hidden','lifted'].includes(state.lid)&&w>490&&view.pitch>.32){
-    const labels=[['PCB_Head','헤드 인터페이스'],['PCB_Main','제어 · PWM'],['PCB_Power','전원 · 6 V']];
+  if(state.page!=='boards'||!state.labels||state.id||!['hidden','lifted'].includes(state.lid)||view.pitch<.32)return;
+  if(state.mask==='outline'){
+    // Only show DXF coordinates in the matching top view. Bore positions
+    // are projected from the installed screw axes, not a screen-space grid.
+    if(view.pitch<1.5706||Math.cos(view.heading)<.999999||state.filtered)return;
+    const board=byID.get('PCB_Unified'),[length,width,t]=DATA.layout.pcb.size;
+    const at=(x,y)=>xy(v3(x-length/2,y,t/2).applyMatrix4(board.object.matrix));
+    const [left,top]=at(0,width/2),[right,bottom]=at(length,-width/2);
+    const px=(right-left)/length,small=px<3.6;
+    ctx.save();ctx.textAlign='center';ctx.textBaseline='middle';
+    ctx.font='bold '+(small?10:13)+'px "Malgun Gothic",sans-serif';
+    if(top>97&&right-left>250){
+      ctx.fillStyle='#144f52';ctx.textAlign='left';ctx.fillText('후단 중앙  (0, 0)',left,top-22);
+      ctx.textAlign='right';ctx.fillText('전방 +X  →',right,top-22);
+      ctx.textAlign='center';
+    }
+    const {posts,holes,holeD,postD}=DATA.layout.pcb;
+    for(const [x,y] of posts){
+      ctx.strokeStyle='#a1e4e0';ctx.lineWidth=1.6;
+      ctx.beginPath();ctx.arc(...at(x,y),postD/2*px+2,0,Math.PI*2);ctx.stroke()
+    }
+    for(const [x,y] of holes){
+      const [u,v]=at(x,y),r=holeD/2*px+2;
+      ctx.strokeStyle='#ffdc91';ctx.lineWidth=1.6;
+      ctx.beginPath();ctx.arc(u,v,r,0,Math.PI*2);ctx.stroke();
+      if(y<0||px<1.66)continue;
+      const middle=(top+bottom)/2;
+      ctx.strokeStyle='#f6ece398';ctx.lineWidth=1;ctx.setLineDash([3,3]);
+      ctx.beginPath();ctx.moveTo(u,v+r);ctx.lineTo(u,at(x,-y)[1]-r);ctx.stroke();ctx.setLineDash([]);
+      const label=x+', ±'+y,half=ctx.measureText(label).width/2+4;
+      const cx=limit(u,left+half+2,right-half-2),dy=small?8:11;
+      ctx.fillStyle='#14353b';ctx.beginPath();ctx.roundRect(cx-half,middle-dy,2*half,2*dy,4);ctx.fill();
+      ctx.fillStyle='#fff';ctx.fillText(label,cx,middle);
+    }
+    if(bottom<h-66&&right-left>250){
+      ctx.fillStyle='#144f52';ctx.fillText('체결홀 중심 (X, Y)  ·  mm     /     기둥 ('+posts[0][0]+', ±'+Math.abs(posts[0][1])+')',(left+right)/2,bottom+22)
+    }
+    ctx.restore()
+  }else if(w>490){
+    const labels=state.mask==='pcb'?[['PCB_CPU','제어 · PWM'],['PCB_Vision','헤드 연결'],['PCB_Bus','전원 분배']]:
+      [['PCB_Unified','통합 PCB  ·  168 × 90 mm']];
     ctx.font='600 13px "Malgun Gothic",sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
     const order=labels.map(([key,text])=>{
       const b=byID.get(key);if(!b||!b.object.visible)return null;
       const p=v3().setFromMatrixPosition(b.object.matrix);
-      if(key==='PCB_Main')p.y-=24;
+      if(key==='PCB_Unified')p.x-=30;
       const [x,y]=xy(p);return {x,y,text}
     }).filter(x=>x&&x.x>0&&x.x<w&&x.y>0&&x.y<h).sort((a,b)=>a.x-b.x);
+    let next=115;
     order.forEach(({x,y,text},i)=>{
-      const tx=limit(x,75+145*i,w-75-145*(order.length-1-i)),ty=state.lid==='lifted'?h-80:Math.min(h*.14,82);
+      const tx=limit(x,next,w-115-125*(order.length-1-i)),ty=state.lid==='lifted'?h-80:Math.min(h*.20,94);
+      next=tx+125;
       const half=ctx.measureText(text).width/2+15;
       ctx.lineWidth=1.6;ctx.strokeStyle='#fdf8ec';ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(tx,ty);ctx.stroke();
       ctx.lineWidth=.8;ctx.strokeStyle='#0a2423';ctx.stroke();

@@ -1,131 +1,11 @@
 [
  {
-  "key": "PCBPower1",
-  "part": "F02_Rear",
-  "p": [
-   -171.5,
-   -15,
-   21
-  ],
-  "s": [
-   0,
-   0,
-   -1
-  ],
-  "metric": "M3",
-  "depth": 9.0,
-  "through": false,
-  "kind": "tap",
-  "socket_depth": null,
-  "grip": 1.6,
-  "length": 8,
-  "penetration": 6.4,
-  "bottom_margin": 2.6,
-  "pitch": 0.5,
-  "pilot_diameter": 2.5,
-  "drill": 2.5,
-  "engagement": 6.4,
-  "cut_mm": 9.0,
-  "insert_id": null,
-  "tip_relief_diameter": null
- },
- {
-  "key": "PCBPower2",
-  "part": "F02_Rear",
-  "p": [
-   -171.5,
-   15,
-   21
-  ],
-  "s": [
-   0,
-   0,
-   -1
-  ],
-  "metric": "M3",
-  "depth": 9.0,
-  "through": false,
-  "kind": "tap",
-  "socket_depth": null,
-  "grip": 1.6,
-  "length": 8,
-  "penetration": 6.4,
-  "bottom_margin": 2.6,
-  "pitch": 0.5,
-  "pilot_diameter": 2.5,
-  "drill": 2.5,
-  "engagement": 6.4,
-  "cut_mm": 9.0,
-  "insert_id": null,
-  "tip_relief_diameter": null
- },
- {
-  "key": "PCBPower3",
-  "part": "F02_Rear",
-  "p": [
-   -110.5,
-   -17.5,
-   21
-  ],
-  "s": [
-   0,
-   0,
-   -1
-  ],
-  "metric": "M3",
-  "depth": 9.0,
-  "through": false,
-  "kind": "tap",
-  "socket_depth": null,
-  "grip": 1.6,
-  "length": 8,
-  "penetration": 6.4,
-  "bottom_margin": 2.6,
-  "pitch": 0.5,
-  "pilot_diameter": 2.5,
-  "drill": 2.5,
-  "engagement": 6.4,
-  "cut_mm": 9.0,
-  "insert_id": null,
-  "tip_relief_diameter": null
- },
- {
-  "key": "PCBPower4",
-  "part": "F02_Rear",
-  "p": [
-   -110.5,
-   17.5,
-   21
-  ],
-  "s": [
-   0,
-   0,
-   -1
-  ],
-  "metric": "M3",
-  "depth": 9.0,
-  "through": false,
-  "kind": "tap",
-  "socket_depth": null,
-  "grip": 1.6,
-  "length": 8,
-  "penetration": 6.4,
-  "bottom_margin": 2.6,
-  "pitch": 0.5,
-  "pilot_diameter": 2.5,
-  "drill": 2.5,
-  "engagement": 6.4,
-  "cut_mm": 9.0,
-  "insert_id": null,
-  "tip_relief_diameter": null
- },
- {
   "key": "PCBMain1",
   "part": "F02_Rear",
   "p": [
-   -25,
+   -25.0,
    -40.5,
-   4
+   4.0
   ],
   "s": [
    0,
@@ -153,9 +33,9 @@
   "key": "PCBMain2",
   "part": "F02_Rear",
   "p": [
-   -25,
+   -25.0,
    40.5,
-   4
+   4.0
   ],
   "s": [
    0,
@@ -485,7 +365,7 @@
   "p": [
    64.5,
    -15.5,
-   4
+   4.0
   ],
   "s": [
    0,
@@ -515,7 +395,7 @@
   "p": [
    64.5,
    15.5,
-   4
+   4.0
   ],
   "s": [
    0,
@@ -545,7 +425,7 @@
   "p": [
    115.5,
    -15.5,
-   4
+   4.0
   ],
   "s": [
    0,
@@ -575,7 +455,7 @@
   "p": [
    115.5,
    15.5,
-   4
+   4.0
   ],
   "s": [
    0,
@@ -603,9 +483,9 @@
   "key": "PCBMain3",
   "part": "F01_Front",
   "p": [
-   35,
+   35.0,
    -14,
-   4
+   4.0
   ],
   "s": [
    0,
@@ -633,9 +513,9 @@
   "key": "PCBMain4",
   "part": "F01_Front",
   "p": [
-   35,
+   35.0,
    14,
-   4
+   4.0
   ],
   "s": [
    0,

@@ -111,14 +111,14 @@ def verify_assembly(page,prefix=''):
             assert val['part']==('FR_' if unit=='leg' else '')+row['part']
             assert val['fit'] and val['metric']==row['metric']=='M3' and float(val['pilot'])==row['pilot_diameter'],val
             assert val['kind']==row['kind'] and int(val['length'])==row['length'],val
-            assert '손탭 194' in val['text'] and '인서트 40' in val['text'] and 'M2' not in val['text']
+            assert '손탭 190' in val['text'] and '인서트 40' in val['text'] and 'M2' not in val['text']
             if row['kind']=='insert':
                 assert float(val['socket'])==6 and 'Ø4.00 × 6 mm' in val['text'],val
             else:assert val['socket']=='' and 'Ø2.50 mm' in val['text'],val
             counts[val['kind']]+=4 if unit=='leg' else 1
             for key in ['engagement','penetration']:assert abs(float(val[key])-row[key])<.00001
             assert abs(float(val['depth'])-row['depth'])<.00001
-    assert counts=={'insert':40,'tap':194}
+    assert counts=={'insert':40,'tap':190}
     # The front deck has both operations on one face. Confirm the Crown
     # screw link and show both marker shapes in the same captured view.
     page.locator('#tapPart').select_option('F01_Front')
@@ -132,6 +132,19 @@ def verify_assembly(page,prefix=''):
     # The board service shortcut leads to a detached assembly. It must not
     # move unrelated parts, carry over explosion, or change the machining link.
     page.locator('#tabs [data-tab=boards]').click()
+    assert page.locator('#lid-hidden').get_attribute('aria-pressed')=='true'
+    assert '168 × 90 × 1.6 mm' in page.locator('#count').text_content()
+    import base64
+    link=page.locator('a.pcbDoc[download="PCB-168x90.dxf"]')
+    assert base64.b64decode(link.get_attribute('href').split(',',1)[1])==(V.parent/'PCB-168x90.dxf').read_bytes()
+    svg=page.locator('a.pcbDoc[target="_blank"]').evaluate('async a=>await (await fetch(a.href)).text()')
+    assert svg==(V.parent/'PCB-168x90.svg').read_text('utf8')
+    page.locator('#mask-pcb').click()
+    assert int(page.locator('#count').get_attribute('data-board-solids'))==sum(len(s['parts']) for s in plan[25:27])
+    page.locator('#mask-outline').click()
+    assert page.locator('#count').get_attribute('data-board-solids')=='1'
+    assert 'Ø3.56' in page.locator('#count').text_content()
+    shot('PCBOutline')
     page.locator('#toHead').click()
     page.wait_for_selector('#assemblyPanel[data-head=inside]')
     assert page.url.endswith('#assembly/24')

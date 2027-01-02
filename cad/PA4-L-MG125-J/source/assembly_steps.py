@@ -42,7 +42,7 @@ steps.append(dict(title='나머지 세 다리',text='왼쪽 앞다리, 오른쪽
 def body(title,text,parts,*args,**kw):
     if len(args)<4:kw.setdefault('camera','hero')
     add(title,text,parts,*args,group='',**kw)
-body('전후 바닥 연결','F07 뒤쪽 여섯 곳을 포함해 몸통 26곳에 손탭을 내고 인서트 24개를 각 부품에 먼저 설치합니다. F19에 8개, F01·F02에 각 4개, F03·F04·F07·F08에 각 2개입니다. F01과 F02의 분할선을 맞추고 F19를 댑니다. 아래에서 와셔를 넣은 나사 여덟 개를 대각선 순서로 조입니다.','F01_Front F02_Rear F19_Keel I_Splice.* I_Crown.* [BW]_Splice.*','M3×8 8개 · 평와셔 8개','F19_Keel','바닥 두께 1.2 mm인 부분을 누르지 말고 리브를 받칩니다. 기판 받침 열두 곳은 바닥과 일체형입니다.','base')
+body('전후 바닥 연결','F07 뒤쪽 여섯 곳을 포함해 몸통 22곳에 손탭을 내고 인서트 24개를 각 부품에 먼저 설치합니다. F19에 8개, F01·F02에 각 4개, F03·F04·F07·F08에 각 2개입니다. F01과 F02의 분할선을 맞추고 F19를 댑니다. 아래에서 와셔를 넣은 나사 여덟 개를 대각선 순서로 조입니다.','F01_Front F02_Rear F19_Keel I_Splice.* I_Crown.* [BW]_Splice.*','M3×8 8개 · 평와셔 8개','F19_Keel','바닥 두께 1.2 mm인 부분을 누르지 말고 리브를 받칩니다. 기판 받침은 F01 여섯 곳과 F02 두 곳에만 탭을 냅니다.','base')
 body('네 다리 고정','네 모듈의 P01을 바닥 안착면에 맞추고 한 다리에 네 곳씩 아래에서 체결합니다. 배선은 몸통 안으로 먼저 빼고 굴곡 여유를 줍니다.','[BW]_Dock.*','M3×8 16개 · 평와셔 16개',note='P01에 설치한 인서트 16곳에 체결합니다. 볼트가 알맞게 물리고 바닥에 걸리지 않는지 확인합니다.',camera='base',focus='F01_Front F02_Rear')
 body('양쪽 외장 장착','F03과 F04를 양쪽에 대고 모터 케이블을 안쪽으로 정리합니다. 아래에서 고정한 다음 F05·F06의 위치를 맞춥니다.','F0[3-6]_.* I_Wing.* [BW]_Wing.*','M3×8 4개 · 평와셔 4개','F03_Right',camera='base')
 body('헤드 기판과 고정판',
@@ -52,8 +52,13 @@ body('헤드 기판과 고정판',
      'M3×8 6개 · XIAO ESP32S3 Sense 1개 · I²C OLED 2개 · VL53L1X 3개',
      'Optic1','고정판이 F07 나사 받침에 닿으면 멈춥니다. 유리와 하단 플렉스 케이블, 렌즈와 전선이 눌리지 않는지 확인합니다.','back')
 body('앞뒤 범퍼 체결','전면 케이블을 안쪽으로 보낸 뒤 앞 범퍼와 F08·F10 후면 모듈을 바닥에 맞춥니다. 아래에서 각 두 곳을 체결합니다.','F08_Stern F10_Service I_EndR.* [WB]_End.*','M3×8 4개 · 평와셔 4개','F07_Bow',camera='base',focus='F07_Bow F01_Front F02_Rear')
-body('전원 보드 고정','F02의 일체형 받침 네 곳에 70×60 mm 전원 보드를 맞춥니다. 방열판과 후면 배선이 닿지 않게 위에서 조입니다.','PCB_Power PCB_Fin.* PCB_Bus B_PCBPower.*','M3×8 4개','F02_Rear','기판 두께 1.6 mm 기준입니다. 금속 스페이서와 구형 긴 나사를 추가하지 않습니다.','board')
-body('제어 보드와 헤드 인터페이스','중앙 75×90 mm 제어 보드와 전방 60×56 mm 인터페이스 보드를 네 곳씩 고정합니다. 전면 F07에 설치한 카메라, 화면 및 거리 센서의 케이블과 좌우 모터 신호선·전원선을 회전부에서 떨어뜨려 정리합니다.','PCB_(Main|CPU|PWM|Port.*|Loom|Head|Vision|FFC.*) B_PCB(Main|Head).*','M3×8 8개','F01_Front','PCB_Head는 별도 인터페이스 기판을 위한 예약 공간입니다. 실제 기판의 구멍 위치, 커넥터와 배선을 실측해야 합니다.','board')
+body('통합 기판 고정','배터리와 F13을 장착하기 전에 168×90×1.6 mm 통합 기판을 위에서 내립니다. 양옆 홈을 어깨 지지대에, Ø13 구멍 두 개를 상판 기둥에 맞춥니다. F01 여섯 곳과 F02 두 곳에 기판이 평평하게 닿으면 대각선 순서로 조입니다.',
+     'PCB_Unified B_PCB(Main|Head)[1-4]','M3×8 8개','PCBMain1',
+     '기판의 Ø3.56 구멍은 볼트 통과용입니다. Ø13 구멍과 기존 후방 전원 보드 자리에는 나사를 넣지 않습니다.','board')
+body('실장 높이와 배선 확인','기판 실장은 장착 전에 마칩니다. 표시된 부품은 공간 확인용입니다. 전면 카메라·화면·거리 센서와 모터의 배선을 연결하고 회전부에서 떨어뜨립니다.',
+     'PCB_(CPU|PWM|Port.*|Loom|Vision|FFC.*|Fin.*|Bus)',
+     note='배터리 아래는 기판 윗면에서 6.5 mm 이하를 권장합니다. 높은 부품은 앞쪽 73 mm 구역에 두고 플러그와 전선이 덮개에 눌리지 않는지 확인합니다.',
+     camera='board',focus='PCB_Unified')
 body('중앙 프레임 고정','정비할 수 있도록 커넥터와 배선을 정리합니다. F13을 좌우 측면 상부에 올려 각 두 곳씩 고정합니다.','F13_Spine B_Spine.*','M3×8 4개','F04_Left',camera='top')
 body('상부 외장 닫기','F11·F12를 전후로 올리고 F14·F15에 평와셔를 넣습니다. 나사 머리가 오목한 자리 안에 있는지 확인합니다.','F11_Hood F12_Trunk F14_TrussF F15_TrussR [WB]_Crown.*','M3×14 8개 · 평와셔 8개','F01_Front',camera='top')
 body('배터리 가조립','전원을 분리한 상태로 79×33×26 mm 팩을 놓고 15 mm 스트랩을 고정합니다. 커넥터가 덮개나 팩을 누르지 않게 합니다.','BAT_.*','3S 팩 1개 · 스트랩 1개',note='3S 팩을 서보에 직접 연결하지 않습니다. 서보용 별도 전원과 보호 회로, 전선 정격을 먼저 검증합니다.',camera='top',focus='F13_Spine')
@@ -61,6 +66,7 @@ body('해치와 최종 점검','F16과 F17을 맞춰 F13에 고정합니다. 몸
 allparts=[n for s in steps for n in s['parts']]
 expected=set(frame)|{k+'_'+n for k in ['FR','FL','RR','RL'] for n in leg}
 assert len(steps)==31 and steps[23].get('tap')=='Optic1'
+assert set(steps[25]['parts'])=={'PCB_Unified'}|{'B_PCB'+g+str(i) for g in ('Main','Head') for i in range(1,5)}
 assert len(expected)==len(allparts) and set(allparts)==expected,(len(allparts),expected-set(allparts))
 (p/'assembly-steps.json').write_text(json.dumps(steps,ensure_ascii=False,indent=2),encoding='utf8')
 print(len(steps),len(allparts))

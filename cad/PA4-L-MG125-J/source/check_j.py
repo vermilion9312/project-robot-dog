@@ -17,7 +17,7 @@ HEAD_SCREWS={f'B_Optic{i}' for i in range(1,7)}
 def hardware():
  stages=r('assembly-steps')
  seq={n:i for i,s in enumerate(stages,1)for n in s['parts']}
- assert len(stages)==31 and len(seq)==sum(len(s['parts'])for s in stages)==971
+ assert len(stages)==31 and len(seq)==sum(len(s['parts'])for s in stages)==965
  all_parts={}
  bolts={}
  for prefix in ['FR_','FL_','RR_','RL_','']:
@@ -29,6 +29,9 @@ def hardware():
    assert b['head_type']=='ISO 7380-1' and b['head_height']==1.65
    bolts[prefix+b['id']]=b
  assert all_parts.keys()==seq.keys()
+ assert seq['PCB_Unified']==26 and len([n for n in seq if n.startswith('B_PCB')])==8
+ assert not ({'PCB_Head','PCB_Main','PCB_Power'} & seq.keys())
+ assert not any(n.startswith('B_PCBPower') for n in seq)
  assert all(seq[k]==24 for k in HEAD_CARRIERS|HEAD_SCREWS)
  assert {k for k in bolts if k.startswith('B_Optic')}==HEAD_SCREWS
  assert all(bolts[k]['length']==8 and bolts[k]['receiver']=='F07_Bow'
@@ -36,7 +39,7 @@ def hardware():
  inserts={k:v for k,v in all_parts.items() if v['category']=='insert'}
  assert len(inserts)==40 and all(v['g']==.29 and v['diameter']==4.2 and v['length']==5 and v['thread']=='M3'for v in inserts.values())
  counts=Counter(b['length'] for b in bolts.values())
- assert counts=={8:190,14:44,16:28,20:20}
+ assert counts=={8:186,14:44,16:28,20:20}
  for i,s in enumerate(stages,1):
   actual=Counter(bolts[n]['length']for n in s['parts']if n in bolts)
   if i==20:
@@ -48,9 +51,9 @@ def hardware():
  table=csvdata(D/'BOM.csv')
  assert {int(x[2].split('×')[-1]):int(x[5]) for x in table if x[1]=='둥근머리 볼트'}==counts
  taps=csvdata(D/'Taps.csv')[1:]
- assert len(taps)==len({a[5]for a in taps})==234
+ assert len(taps)==len({a[5]for a in taps})==230
  assert {a[34]for a in taps if a[34]}==inserts.keys()
- assert Counter(a[33]for a in taps)=={'직접 손탭':194,'인서트':40}
+ assert Counter(a[33]for a in taps)=={'직접 손탭':190,'인서트':40}
  assert {a[5]for a in taps if a[2]=='F07_Bow' and a[33]=='직접 손탭'}==HEAD_SCREWS
  assert all(a[18]==a[19]=='+X' for a in taps if a[5] in HEAD_SCREWS)
  horn=set(bolts)-{a[5]for a in taps}
@@ -66,10 +69,10 @@ def hardware():
   else:assert float(a[8])==2.50
  discs=[a for a in taps if 'Disc' in a[4]]
  assert len(discs)==32 and all(a[33]=='직접 손탭'and (int(a[9]),float(a[12]))==((20,7.5) if a[4].startswith('H') else (14,8)) for a in discs)
- report=dict(bolt_count=len(bolts),M3=counts,inserts=40,hand_taps=194,metal_horn_taps=len(horn),separate_OEM_center_screws=12,gear_disc_screws=32,assembly_groups=len(stages),assembly_bodies=len(seq),inserts_g=11.6,
+ report=dict(bolt_count=len(bolts),M3=counts,inserts=40,hand_taps=190,metal_horn_taps=len(horn),separate_OEM_center_screws=12,gear_disc_screws=32,assembly_groups=len(stages),assembly_bodies=len(seq),inserts_g=11.6,
   locations={a[5]:dict(step=seq[a[5]],process=a[33],length=int(a[9]),part=a[2],insert=a[34],engagement_mm=float(a[12]))for a in taps})
  save('fastener-audit',report)
- print('M3',counts,'234 sites, 48 horn threads, 12 OEM')
+ print('M3',counts,'230 sites, 48 horn threads, 12 OEM')
 
 def check_frame_mass(data):
     meta=r('frame-meta')
@@ -102,7 +105,7 @@ def check_frame_mass(data):
 def checks():
     nframe=len(r('frame-meta'))
     nleg=len(r('leg-meta'))
-    assert nleg==189 and nframe==215
+    assert nleg==189 and nframe==209
     ntotal=nframe+4*nleg
     assert ntotal==r('fastener-audit')['assembly_bodies']
     native=r('native/full-build')
@@ -116,8 +119,16 @@ def checks():
     assert clear['motion']=='levelWalk' and clear['station_placements']==388 and clear['frames']==97
     assert not clear['intersections'] and clear['max_mesh_overlap_mm3']<clear['threshold_mm3']
     assert all(sha(E/n)==v for n,v in clear['sha256'].items())
+    for k in ('left','right','turnleft','turnright'):
+        probe=r(k+'-clearance')
+        assert probe['motion']==k and probe['station_placements']==388
+        assert not probe['intersections'] and probe['max_mesh_overlap_mm3']<probe['threshold_mm3']
+        assert probe['sha256']==clear['sha256']
     assert not r('frame-pcb-gap')['hits']
     access=r('frame-access')
+    assert set(access['board_entry'])=={'Unified'} and len(access['board_screws'])==8
+    assert set(access['board_entry']['Unified']['component_ids'])=={'PCB_Unified',*r('assembly-steps')[26]['parts']}
+    assert all(v['travel_probe_diameter']==7 and not v['interference'] for v in access['board_screws'].values())
     assert set(access['optics_on_detached_bow'])==set(r('assembly-steps')[23]['parts'])
     optics=r('head-clearance')
     assert not optics['failed'] and len(optics['probes'])==27 and len(optics['ear_pin_radial_gaps_mm'])==6
@@ -138,7 +149,7 @@ def checks():
             if doc=='native/full-build' and n=='poses.json':p=E/'native'/n
             assert sha(p)==h,(doc,p)
     frame=r('frame-audit')
-    assert frame['direct_taps']==26 and frame['inserts']==24
+    assert frame['direct_taps']==22 and frame['inserts']==24
     assert frame['count']==nframe and not (frame['issues'] or frame['split'] or frame['hits'])
     assert all(t['min_gap_mm']>0 and not t['missed_flank_probes'] and not t['penetration_mm2'] for t in r('tooth').values())
     sites=r('disc-check-j/report')['sites']
@@ -148,13 +159,23 @@ def checks():
         native_parts=r(k+'-pilot-inspect')
         assert all(v['closed'] and v['volume_mm3']>0 for v in native_parts['bodies'])
         assert {x['name']for x in native_parts['bodies']}=={n for n,v in m.items()if v['category']=='print'}
-    assert r('native/poses')==r('poses',H)
-    assert sha(E/'torque-paths.json')==sha(H/'torque-paths.json')
-    for n in ['poses','qFR','routines']:
-        v=r(n)
-        assert 'levelWalk' in v
-        del v['levelWalk']
-        assert v==r(n,H),n
+    assert r('native/poses')==r('poses')
+    assert native['motion_samples']['LevelWalk']==97 and len(native['motion_samples'])==22
+    from pcb_outline import verify
+    verify(True)
+    trim=r('gait-report')['footAdvance_mm']
+    assert trim==dict.fromkeys(['left','right','turnleft','turnright','levelWalk'],7.1)
+    for n in ['poses','qFR','routines','torque-paths']:
+        v=r(n); base=r(n,H)
+        if n!='torque-paths':del v['levelWalk']
+        assert v.keys()==base.keys()
+        assert {k for k in v if v[k]!=base[k]}==set(v).intersection(trim),n
+        if n in ('routines','torque-paths'):
+            for k in set(v).intersection(trim):
+                before,after=base[k],v[k]
+                if n=='routines':before,after=before['frames'],after['frames']
+                for a,b in zip(before,after,strict=True):
+                    for key in ['shift','rotation','contacts']:assert a[key]==b[key],(k,key)
     a=r('audit-all')
     prior=r('audit-all',H)
     def pairs(q):return {tuple(sorted(k.split(' / '))):v[0]for k,v in q['intersections'].items()}
@@ -196,7 +217,7 @@ def checks():
             assert max(abs(x-3.5) for x in body['trackingX'])<1.e-5
             assert min(original['body']['roll']) < -5 and max(original['body']['roll']) > 5
         assert qa['assembly']==qa['mobileAssembly'] and qa['assembly']['steps']==31
-        assert qa['assembly']['inserts']==40 and qa['assembly']['totalTaps']==194
+        assert qa['assembly']['inserts']==40 and qa['assembly']['totalTaps']==190
         for tag in ['playback','mobilePlayback']:
             state=qa[tag]
             assert state['started'] and state['repeat'] and not state['traces'] and state['mode']=='walk' and state['advancedMm']>0
@@ -211,7 +232,7 @@ def checks():
       frame_pairs=frame['pairs'],spring_intervals=sweep['leg_intervals'],leg_poses=len(a['poses']),leg_pairs=a['pairs'],
       unchanged_contact_pairs=len(pairs(a)),max_contact_volume_mm3=max(pairs(a).values()),
       new_overlap_pairs=0,min_ground_margin_Nm={k:v for k,v in now.items()if k.startswith('minExtreme')},
-      unchanged_paths=list(r('native/poses')),added_paths=['levelWalk'],levelWalk=dict(minTransitionSupportMm=dense['minEdgeSupportMm'],legPlacements=clear['station_placements'],support_mm=lvl['edge']['minSupport'],extremeMarginNm=w['target']-lvl['edge']['extreme'],extreme110MarginNm=w['target']-lvl['edge']['extreme110']),files={n:sha(D/n)for n in ['Robot.html','HEAD.md','Head-Mount.svg','Head-Fit.svg','evidence/head-clearance.json','BOM.csv','Taps.csv','Taps.html','TORQUE.md','ASSEMBLY.md','leg-pilot.sc','frame-pilot.sc','PA4-L-MG125-J.sc','PA4-L-MG125-J.step']})
+      native_joint_paths=list(r('native/poses')),foot_advance_mm=trim,added_paths=['levelWalk'],levelWalk=dict(minTransitionSupportMm=dense['minEdgeSupportMm'],legPlacements=clear['station_placements'],support_mm=lvl['edge']['minSupport'],extremeMarginNm=w['target']-lvl['edge']['extreme'],extreme110MarginNm=w['target']-lvl['edge']['extreme110']),files={n:sha(D/n)for n in ['Robot.html','PCB-168x90.dxf','PCB-168x90.svg','HEAD.md','Head-Mount.svg','Head-Fit.svg','evidence/head-clearance.json','BOM.csv','Taps.csv','Taps.html','TORQUE.md','ASSEMBLY.md','leg-pilot.sc','frame-pilot.sc','PA4-L-MG125-J.sc','PA4-L-MG125-J.step']})
     save('checked-j',results)
     print('J CAD, assembly, torque and motion checks passed',w['kg'],increase)
 if __name__=='__main__':

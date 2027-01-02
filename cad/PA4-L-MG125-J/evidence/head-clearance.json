@@ -2,7 +2,7 @@
  "scope": "Neutral, modeled board envelopes only. Gauge shapes test local wire corridors, not cables, bend radii or a routed harness. Air apertures do not predict reflections or image quality.",
  "sha256": {
   "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-  "frame.json": "d61f33286820bed59aeb8eac1d74349640211785d6f68d01138140134638e1be"
+  "frame.json": "260d7b820ca4e359dd8a5c705c8f3293cc983fc1880acdb55a43a3361f1d9637"
  },
  "flex_to_plate_mm": {
   "R": 0.72,

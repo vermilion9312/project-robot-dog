@@ -4,7 +4,7 @@
  "skip_touch_mm": 1e-06,
  "rigid_volume_threshold_mm3": 0.001,
  "sha256": {
-  "poses.json": "ab4450c93b0e96f163ac646a86764b103d87df4fadeb776d0e9e7eb43949ebb6",
+  "poses.json": "7743ce597e3c84faa7eb9155934cae1901826698f82c41b6f100d36900c69d7a",
   "leg-meta.json": "780e1acf5df849b2d61c4dd80be7c67fdfbe2e781645761bdd22d13a90189148",
   "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
   "leg-fasteners.json": "c3f9302a69cd68a7d6ff735455d57033dd4058a718fded9d4350e0236dbee337",
@@ -141,7 +141,7 @@
   "Roll": {
    "od_mm": 10.000000000000057,
    "coil_end_inset_mm": 6.999999999999982,
-   "span_lower_bound_mm": 56.7028147307805,
+   "span_lower_bound_mm": 56.66634944883346,
    "span_upper_bound_mm": 60.433604166290614
   },
   "Knee": {
@@ -162,7 +162,7 @@
   "axisymmetric_fit_checks": 100,
   "candidates": 62,
   "rigid_pairs": 27,
-  "gap_queries": 1482,
+  "gap_queries": 1480,
   "booleans": 0,
   "bisected": 0
  },

@@ -4,59 +4,59 @@
     "gaitCrawl": {
       "mode": "gaitCrawl",
       "contact": "concentrated",
-      "peak": "0.2694144982822013",
-      "criticalFrame": "45",
+      "peak": "0.26757150422520437",
+      "criticalFrame": "6",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "55.130853256382075",
-      "signs": "inner,inner,inner,outer",
-      "hkLength": "90.72266735431768",
-      "springLength": "58.272595590957536",
-      "hkExtension": "16.72266735431768",
-      "springExtension": "14.272595590957536",
-      "frame": "45",
-      "torque": "0.2694144982822013",
-      "margin": "16.749596391007604",
+      "signs": "outer,outer,inner,outer",
+      "hkLength": "89.99456768463187",
+      "springLength": "58.40562126666254",
+      "hkExtension": "15.994567684631875",
+      "springExtension": "14.405621266662536",
+      "frame": "6",
+      "torque": "0.26757150422520437",
+      "margin": "17.319090609292985",
       "pathError": 2.0216039798577494e-09
     },
     "walk": {
       "mode": "walk",
       "contact": "concentrated",
-      "peak": "0.25659381726609",
-      "criticalFrame": "47",
+      "peak": "0.2554357727098181",
+      "criticalFrame": "3",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "52.60655763507116",
-      "signs": "inner,inner,inner,outer",
-      "hkLength": "90.20110285497512",
-      "springLength": "57.51379910895939",
-      "hkExtension": "16.20110285497512",
-      "springExtension": "13.51379910895939",
-      "frame": "47",
-      "torque": "0.25659381726609",
-      "margin": "20.711249813294597",
+      "signs": "inner,outer,inner,inner",
+      "hkLength": "88.40880688380129",
+      "springLength": "57.66491279585294",
+      "hkExtension": "14.40880688380129",
+      "springExtension": "13.664912795852942",
+      "frame": "3",
+      "torque": "0.2554357727098181",
+      "margin": "21.06909127068286",
       "pathError": 2.0433228823955712e-09
     },
     "levelWalk": {
       "mode": "levelWalk",
       "contact": "concentrated",
-      "peak": "0.25918233668700685",
-      "criticalFrame": "47",
+      "peak": "0.25424417054996934",
+      "criticalFrame": "65",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "59.655061119433405",
-      "signs": "inner,outer,outer,inner",
-      "hkLength": "87.9144598260931",
+      "signs": "inner,inner,inner,off",
+      "hkLength": "88.01640819931647",
       "springLength": "59.62565566050778",
-      "hkExtension": "13.914459826093093",
+      "hkExtension": "14.016408199316473",
       "springExtension": "15.625655660507789",
-      "frame": "47",
-      "torque": "0.25918233668700685",
-      "margin": "19.91138459477424",
-      "pathError": 1.9710998740831413e-09
+      "frame": "65",
+      "torque": "0.25424417054996934",
+      "margin": "21.437302192445674",
+      "pathError": 2.0152955060987287e-09
     },
     "gaitTrot": {
       "mode": "gaitTrot",
@@ -65,7 +65,7 @@
       "criticalFrame": "23",
       "fixture": "false",
       "invalid": "78",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "52.13441115932041",
       "signs": "",
       "hkLength": "93.02953799276706",
@@ -84,7 +84,7 @@
       "criticalFrame": "24",
       "fixture": "false",
       "invalid": "78",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "52.784862243451215",
       "signs": "",
       "hkLength": "94.90033799624916",
@@ -103,7 +103,7 @@
       "criticalFrame": "18",
       "fixture": "false",
       "invalid": "97",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "52.12013344592473",
       "signs": "",
       "hkLength": "96.34789183286978",
@@ -118,11 +118,11 @@
     "gallop": {
       "mode": "gallop",
       "contact": "screen",
-      "peak": "0.6454842146330536",
+      "peak": "0.6449868735791638",
       "criticalFrame": "90",
       "fixture": "false",
       "invalid": "97",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "52.138586866707534",
       "signs": "",
       "hkLength": "92.84652320983488",
@@ -130,8 +130,8 @@
       "hkExtension": "18.846523209834885",
       "springExtension": "13.62476032221511",
       "frame": "90",
-      "torque": "0.6454842146330536",
-      "margin": "-99.45779360080293",
+      "torque": "0.6449868735791638",
+      "margin": "-99.30411277170266",
       "pathError": 2.0057227669247e-09
     },
     "wave": {
@@ -141,7 +141,7 @@
       "criticalFrame": "41",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "52.29473808563107",
       "signs": "off,inner,inner,inner",
       "hkLength": "97.64375789164929",
@@ -156,20 +156,20 @@
     "bow": {
       "mode": "bow",
       "contact": "concentrated",
-      "peak": "0.27470754982906265",
-      "criticalFrame": "32",
+      "peak": "0.2729968165224327",
+      "criticalFrame": "58",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "56.485763795622226",
       "signs": "inner,inner,inner,outer",
-      "hkLength": "100.77032764360305",
+      "hkLength": "99.69217662545265",
       "springLength": "58.85575587824865",
-      "hkExtension": "26.770327643603054",
+      "hkExtension": "25.692176625452646",
       "springExtension": "14.855755878248658",
-      "frame": "32",
-      "torque": "0.27470754982906265",
-      "margin": "15.114017458140216",
+      "frame": "58",
+      "torque": "0.2729968165224327",
+      "margin": "15.642642454762",
       "pathError": 1.300767545968314e-09
     },
     "scrape": {
@@ -179,7 +179,7 @@
       "criticalFrame": "60",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "52.319987062638276",
       "signs": "off,inner,inner,inner",
       "hkLength": "94.53895025848807",
@@ -194,11 +194,11 @@
     "look": {
       "mode": "look",
       "contact": "concentrated",
-      "peak": "0.25022593910980373",
+      "peak": "0.2513275629808265",
       "criticalFrame": "69",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "61.08272672924039",
       "signs": "outer,outer,inner,outer",
       "hkLength": "86.78071180107877",
@@ -206,8 +206,8 @@
       "hkExtension": "12.780711801078766",
       "springExtension": "13.52627484682953",
       "frame": "69",
-      "torque": "0.25022593910980373",
-      "margin": "22.678955449122807",
+      "torque": "0.2513275629808265",
+      "margin": "22.338548260672685",
       "pathError": 2.1043684922655314e-09
     },
     "pushup": {
@@ -217,7 +217,7 @@
       "criticalFrame": "15",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "56.485763795622226",
       "signs": "inner,inner,inner,inner",
       "hkLength": "98.48083335820098",
@@ -232,39 +232,39 @@
     "sway": {
       "mode": "sway",
       "contact": "concentrated",
-      "peak": "0.26198546565738684",
-      "criticalFrame": "60",
+      "peak": "0.2529877708836692",
+      "criticalFrame": "13",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "62.39713004893134",
-      "signs": "inner,inner,inner,outer",
-      "hkLength": "88.11294432649923",
-      "springLength": "60.41044398243469",
-      "hkExtension": "14.112944326499232",
-      "springExtension": "16.410443982434685",
-      "frame": "60",
-      "torque": "0.26198546565738684",
-      "margin": "19.045203971088",
+      "signs": "inner,outer,inner,outer",
+      "hkLength": "88.34566297193906",
+      "springLength": "59.86219824315503",
+      "hkExtension": "14.345662971939063",
+      "springExtension": "15.862198243155035",
+      "frame": "13",
+      "torque": "0.2529877708836692",
+      "margin": "21.82553586205365",
       "pathError": 1.8458407804208574e-09
     },
     "orbit": {
       "mode": "orbit",
       "contact": "concentrated",
-      "peak": "0.24365536797975976",
-      "criticalFrame": "46",
+      "peak": "0.25598067847855244",
+      "criticalFrame": "29",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "61.77017875311726",
-      "signs": "outer,outer,inner,outer",
-      "hkLength": "89.51705481491607",
-      "springLength": "58.78898029542962",
-      "hkExtension": "15.517054814916065",
-      "springExtension": "14.78898029542961",
-      "frame": "46",
-      "torque": "0.24365536797975976",
-      "margin": "24.709294209677513",
+      "signs": "inner,outer,inner,outer",
+      "hkLength": "90.52451777550058",
+      "springLength": "58.715672186985095",
+      "hkExtension": "16.524517775500584",
+      "springExtension": "14.715672186985103",
+      "frame": "29",
+      "torque": "0.25598067847855244",
+      "margin": "20.90071271100904",
       "pathError": 1.9784135324452214e-09
     },
     "dance": {
@@ -274,9 +274,9 @@
       "criticalFrame": "52",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "59.72281128511837",
-      "signs": "inner,inner,inner,inner",
+      "signs": "inner,inner,outer,outer",
       "hkLength": "91.61703841170677",
       "springLength": "59.62755859651281",
       "hkExtension": "17.617038411706773",
@@ -293,7 +293,7 @@
       "criticalFrame": "47",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "58.686607423808226",
       "signs": "inner,inner,inner,inner",
       "hkLength": "96.04200574842937",
@@ -308,115 +308,115 @@
     "back": {
       "mode": "back",
       "contact": "concentrated",
-      "peak": "0.25659381726609",
-      "criticalFrame": "1",
+      "peak": "0.2554357727098181",
+      "criticalFrame": "45",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "52.60655763507116",
-      "signs": "inner,inner,outer,inner",
-      "hkLength": "92.47163013246015",
-      "springLength": "57.21542149385591",
-      "hkExtension": "18.47163013246015",
-      "springExtension": "13.215421493855906",
-      "frame": "1",
-      "torque": "0.25659381726609",
-      "margin": "20.711249813294597",
+      "signs": "outer,inner,inner,inner",
+      "hkLength": "94.99701878825067",
+      "springLength": "56.90230881663984",
+      "hkExtension": "20.99701878825067",
+      "springExtension": "12.902308816639838",
+      "frame": "45",
+      "torque": "0.2554357727098181",
+      "margin": "21.06909127068286",
       "pathError": 2.043331175334679e-09
     },
     "left": {
       "mode": "left",
       "contact": "concentrated",
-      "peak": "0.2690348465197766",
-      "criticalFrame": "51",
+      "peak": "0.2513764375452951",
+      "criticalFrame": "69",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
-      "strokePercent": "55.614559304402235",
-      "signs": "outer,inner,outer,outer",
-      "hkLength": "86.83965374002312",
-      "springLength": "58.10976399176523",
-      "hkExtension": "12.839653740023124",
-      "springExtension": "14.10976399176522",
-      "frame": "51",
-      "torque": "0.2690348465197766",
-      "margin": "16.86691065083492",
-      "pathError": 1.944500266551882e-09
+      "totalKg": "2.496475708492578",
+      "strokePercent": "55.61892937075834",
+      "signs": "inner,inner,inner,inner",
+      "hkLength": "85.91863958975044",
+      "springLength": "58.46998886787506",
+      "hkExtension": "11.918639589750441",
+      "springExtension": "14.46998886787506",
+      "frame": "69",
+      "torque": "0.2513764375452951",
+      "margin": "22.32344578012999",
+      "pathError": 2.190688327409442e-09
     },
     "right": {
       "mode": "right",
       "contact": "concentrated",
-      "peak": "0.2690371474286959",
-      "criticalFrame": "51",
+      "peak": "0.2540002779391762",
+      "criticalFrame": "27",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
-      "strokePercent": "55.614559304402235",
-      "signs": "inner,outer,outer,inner",
-      "hkLength": "91.24486800667168",
-      "springLength": "58.268344142964395",
-      "hkExtension": "17.24486800667168",
-      "springExtension": "14.268344142964395",
-      "frame": "51",
-      "torque": "0.2690371474286959",
-      "margin": "16.86619965867444",
-      "pathError": 1.944500266551882e-09
+      "totalKg": "2.496475708492578",
+      "strokePercent": "55.61892937075834",
+      "signs": "inner,outer,outer,outer",
+      "hkLength": "87.36520395254337",
+      "springLength": "57.05966788253978",
+      "hkExtension": "13.365203952543368",
+      "springExtension": "13.059667882539777",
+      "frame": "27",
+      "torque": "0.2540002779391762",
+      "margin": "21.512666207430918",
+      "pathError": 2.190688327409442e-09
     },
     "turnleft": {
       "mode": "turnleft",
       "contact": "concentrated",
-      "peak": "0.2582272067495552",
+      "peak": "0.255038919902593",
       "criticalFrame": "93",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
-      "strokePercent": "54.254572257040024",
+      "totalKg": "2.496475708492578",
+      "strokePercent": "54.390780927498895",
       "signs": "inner,inner,inner,outer",
-      "hkLength": "87.79108211265907",
-      "springLength": "57.06196437512647",
-      "hkExtension": "13.791082112659069",
-      "springExtension": "13.061964375126472",
+      "hkLength": "87.79270518754892",
+      "springLength": "57.0269527216857",
+      "hkExtension": "13.792705187548918",
+      "springExtension": "13.026952721685703",
       "frame": "93",
-      "torque": "0.2582272067495552",
-      "margin": "20.206524438022743",
-      "pathError": 2.0972277716995497e-09
+      "torque": "0.255038919902593",
+      "margin": "21.19172073786264",
+      "pathError": 1.9384552170615167e-09
     },
     "turnright": {
       "mode": "turnright",
       "contact": "concentrated",
-      "peak": "0.2582272067495552",
+      "peak": "0.255038919902593",
       "criticalFrame": "93",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
-      "strokePercent": "54.254572257040024",
+      "totalKg": "2.496475708492578",
+      "strokePercent": "54.390780927498895",
       "signs": "inner,inner,outer,inner",
-      "hkLength": "93.35825132665552",
-      "springLength": "57.161195580153816",
-      "hkExtension": "19.35825132665552",
-      "springExtension": "13.161195580153816",
+      "hkLength": "93.55602189253318",
+      "springLength": "57.14851391156259",
+      "hkExtension": "19.55602189253318",
+      "springExtension": "13.148513911562588",
       "frame": "93",
-      "torque": "0.2582272067495552",
-      "margin": "20.206524438022743",
-      "pathError": 2.0972277716995497e-09
+      "torque": "0.255038919902593",
+      "margin": "21.19172073786264",
+      "pathError": 1.9384552170615167e-09
     },
     "sit": {
       "mode": "sit",
       "contact": "concentrated",
-      "peak": "0.24446825872339747",
+      "peak": "0.2444682587233975",
       "criticalFrame": "0",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "56.485763795622226",
-      "signs": "inner,inner,inner,inner",
+      "signs": "inner,inner,inner,outer",
       "hkLength": "86.84612829596952",
       "springLength": "58.85575587824865",
       "hkExtension": "12.846128295969521",
       "springExtension": "14.855755878248658",
       "frame": "0",
-      "torque": "0.24446825872339747",
-      "margin": "24.458106976142048",
+      "torque": "0.2444682587233975",
+      "margin": "24.458106976142034",
       "pathError": 1.1748710310893619e-09
     },
     "trot": {
@@ -426,7 +426,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "60.782352484390145",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -445,7 +445,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "60.782352484390145",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -464,7 +464,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "60.782352484390145",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -483,7 +483,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "60.782352484390145",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -502,7 +502,7 @@
       "criticalFrame": "32",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "60.78220317986823",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -521,7 +521,7 @@
       "criticalFrame": "32",
       "fixture": "false",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "56.485763795622226",
       "signs": "inner,inner,inner,inner",
       "hkLength": "98.48221049294813",
@@ -540,7 +540,7 @@
       "criticalFrame": "21",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "56.485764257209205",
       "signs": "",
       "hkLength": "89.87611952768131",
@@ -559,7 +559,7 @@
       "criticalFrame": "32",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "60.78220317986823",
       "signs": "",
       "hkLength": "99.21677359254123",
@@ -578,7 +578,7 @@
       "criticalFrame": "0",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "63.621490117069094",
       "signs": "",
       "hkLength": "86.84612829596952",
@@ -597,7 +597,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "56.485763795622226",
       "signs": "",
       "hkLength": "92.4363831999812",
@@ -616,7 +616,7 @@
       "criticalFrame": "16",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "strokePercent": "56.485763795622226",
       "signs": "",
       "hkLength": "92.3992307896336",
@@ -635,7 +635,7 @@
       "criticalFrame": "0",
       "fixture": "true",
       "invalid": "0",
-      "totalKg": "2.4978982455918066",
+      "totalKg": "2.496475708492578",
       "signs": "",
       "hkLength": "86.84612829596952",
       "springLength": "58.85575587824865",
@@ -714,18 +714,18 @@
     "repeat": true,
     "traces": false,
     "started": true,
-    "advancedMm": 862.875
+    "advancedMm": 489.125
   },
-  "solids": 971,
-  "sha256": "db54de366a3235103a3015643b57ca92af54ba9a5c2173ef5be821d853f89599",
+  "solids": 965,
+  "sha256": "93b740ecfb1aebd8cc0718cfe11435e9a99ad4288037f12c813d03e83a488e96",
   "sources": {
-    "frame.json": "d61f33286820bed59aeb8eac1d74349640211785d6f68d01138140134638e1be",
+    "frame.json": "260d7b820ca4e359dd8a5c705c8f3293cc983fc1880acdb55a43a3361f1d9637",
     "leg.json": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-    "loads.json": "1dd3cc6aa2b464d5d473e5984b826bb4e3ae53584942a35c310233d5bfab93af"
+    "loads.json": "1ad170e277c0076f173e2b1289533f47681b4d966b3e8a02887ba4ad7df13982"
   },
-  "manualMaxAbsNm": 5.111097656218533e-11,
+  "manualMaxAbsNm": 4.878095150040451e-11,
   "springCrosscheck": {
-    "delta": 5.111097656218533e-11,
+    "delta": 4.878095150040451e-11,
     "who": [
       "squat",
       26
@@ -739,6 +739,61 @@
   },
   "headlessSoftwareMode": false,
   "layout": {
+    "pcb": {
+      "size": [
+        168.0,
+        90.0,
+        1.6
+      ],
+      "holes": [
+        [
+          9.0,
+          -40.5
+        ],
+        [
+          9.0,
+          40.5
+        ],
+        [
+          69.0,
+          -14.0
+        ],
+        [
+          69.0,
+          14.0
+        ],
+        [
+          98.5,
+          -15.5
+        ],
+        [
+          98.5,
+          15.5
+        ],
+        [
+          149.5,
+          -15.5
+        ],
+        [
+          149.5,
+          15.5
+        ]
+      ],
+      "posts": [
+        [
+          85.5,
+          -10
+        ],
+        [
+          85.5,
+          10
+        ]
+      ],
+      "holeD": 3.56,
+      "postD": 13.0,
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-labelledby=\"title desc\" viewBox=\"0 0 1500 1060\" lang=\"ko\">\n<title id=\"title\">PA4-L MG125-J 통합 PCB 외곽과 체결 위치</title>\n<desc id=\"desc\">기판 후단 중심이 원점이고 전방이 양의 X축입니다. 기판 치수는 168 × 90 mm이며 M3 체결홀 8개와 기둥 통과홀 2개, 양쪽 가장자리에 홈이 있습니다.</desc>\n<style>\ntext {font-family:\"Malgun Gothic\",\"Apple SD Gothic Neo\",\"Noto Sans KR\",sans-serif;\n      font-size:21px; font-weight:600; fill:#1c3345; font-variant-numeric:tabular-nums}\n.title {font-size:38px;font-weight:700}\n.lead {font-size:26px;font-weight:700}\n.note {font-size:18px;font-weight:500;fill:#405768}\n.dim {font:600 21px Arial,sans-serif;fill:#405768;paint-order:stroke;stroke:#fbfbf8;stroke-width:9px}\n.teal {fill:#07645f}\n.red {fill:#ad3828}\n.code {font:700 19px Arial,sans-serif;letter-spacing:1px}\n.guide {stroke:#8d9da4;stroke-width:1.4;fill:none}\n.measure {stroke:#455e70;stroke-width:1.5;fill:none;marker-start:url(#arrow);marker-end:url(#arrow)}\n</style>\n<defs>\n  <marker id=\"arrow\" markerWidth=\"8\" markerHeight=\"8\" refX=\"8\" refY=\"4\" orient=\"auto-start-reverse\">\n    <path d=\"M0 1L8 4L0 7Z\" fill=\"#455e70\"/>\n  </marker>\n</defs>\n<rect width=\"1500\" height=\"1060\" fill=\"#fbfbf8\"/>\n<path d=\"M50 41H97\" stroke=\"#ad3828\" stroke-width=\"5\"/>\n<text x=\"114\" y=\"48\" class=\"red code\">PA4-L   /   MG125-J</text>\n<text x=\"50\" y=\"99\" class=\"title\">통합 PCB 외곽과 체결 위치</text>\n<text x=\"1450\" y=\"55\" class=\"lead\" text-anchor=\"end\">168 × 90 mm　·　두께 1.6 mm</text>\n<text x=\"1450\" y=\"95\" class=\"note\" text-anchor=\"end\">위에서 본 모습　/　도면 단위 mm　/　DXF 축척 1:1</text>\n<path d=\"M50 123H1450M50 841H1450\" class=\"guide\"/>\n<g transform=\"translate(100 511) scale(6 -6)\">\n<clipPath id=\"board\"><path d=\"M0,-45L89,-45L89,-28A1 1 0 0 0 90,-27L94,-27A1 1 0 0 0 95,-28L95,-45L168,-45L168,45L95,45L95,28A1 1 0 0 0 94,27L90,27A1 1 0 0 0 89,28L89,45L0,45Z\"/></clipPath>\n<g clip-path=\"url(#board)\">\n  <rect x=\"0\" y=\"-45\" width=\"89\" height=\"90\" fill=\"#def2ec\"/>\n  <rect x=\"89\" y=\"-27\" width=\"6\" height=\"54\" fill=\"#e5e9ea\"/>\n  <rect x=\"95\" y=\"-45\" width=\"73\" height=\"90\" fill=\"#e3ecf6\"/>\n  <path d=\"M89 -27V27M95 -27V27M0 0H168\" stroke=\"#7d98a5\" stroke-width=\".24\" stroke-dasharray=\"2 1 .4 1\"/>\n</g>\n<path d=\"M0,-45L89,-45L89,-28A1 1 0 0 0 90,-27L94,-27A1 1 0 0 0 95,-28L95,-45L168,-45L168,45L95,45L95,28A1 1 0 0 0 94,27L90,27A1 1 0 0 0 89,28L89,45L0,45Z\" stroke=\"#233e4f\" stroke-width=\".48\" fill=\"none\"/>\n<g transform=\"translate(9 -40.5)\" fill=\"none\" stroke=\"#07645f\">\n<circle r=\"4\" stroke-width=\".2\" stroke-dasharray=\".85 .55\"/>\n<circle r=\"1.78\" fill=\"#fff\" stroke-width=\".38\"/>\n<path d=\"M-1.1 0H1.1M0 -1.1V1.1\" stroke-width=\".19\"/></g>\n<g transform=\"translate(9 40.5)\" fill=\"none\" stroke=\"#07645f\">\n<circle r=\"4\" stroke-width=\".2\" stroke-dasharray=\".85 .55\"/>\n<circle r=\"1.78\" fill=\"#fff\" stroke-width=\".38\"/>\n<path d=\"M-1.1 0H1.1M0 -1.1V1.1\" stroke-width=\".19\"/></g>\n<g transform=\"translate(69 -14)\" fill=\"none\" stroke=\"#07645f\">\n<circle r=\"4\" stroke-width=\".2\" stroke-dasharray=\".85 .55\"/>\n<circle r=\"1.78\" fill=\"#fff\" stroke-width=\".38\"/>\n<path d=\"M-1.1 0H1.1M0 -1.1V1.1\" stroke-width=\".19\"/></g>\n<g transform=\"translate(69 14)\" fill=\"none\" stroke=\"#07645f\">\n<circle r=\"4\" stroke-width=\".2\" stroke-dasharray=\".85 .55\"/>\n<circle r=\"1.78\" fill=\"#fff\" stroke-width=\".38\"/>\n<path d=\"M-1.1 0H1.1M0 -1.1V1.1\" stroke-width=\".19\"/></g>\n<g transform=\"translate(98.5 -15.5)\" fill=\"none\" stroke=\"#07645f\">\n<circle r=\"4\" stroke-width=\".2\" stroke-dasharray=\".85 .55\"/>\n<circle r=\"1.78\" fill=\"#fff\" stroke-width=\".38\"/>\n<path d=\"M-1.1 0H1.1M0 -1.1V1.1\" stroke-width=\".19\"/></g>\n<g transform=\"translate(98.5 15.5)\" fill=\"none\" stroke=\"#07645f\">\n<circle r=\"4\" stroke-width=\".2\" stroke-dasharray=\".85 .55\"/>\n<circle r=\"1.78\" fill=\"#fff\" stroke-width=\".38\"/>\n<path d=\"M-1.1 0H1.1M0 -1.1V1.1\" stroke-width=\".19\"/></g>\n<g transform=\"translate(149.5 -15.5)\" fill=\"none\" stroke=\"#07645f\">\n<circle r=\"4\" stroke-width=\".2\" stroke-dasharray=\".85 .55\"/>\n<circle r=\"1.78\" fill=\"#fff\" stroke-width=\".38\"/>\n<path d=\"M-1.1 0H1.1M0 -1.1V1.1\" stroke-width=\".19\"/></g>\n<g transform=\"translate(149.5 15.5)\" fill=\"none\" stroke=\"#07645f\">\n<circle r=\"4\" stroke-width=\".2\" stroke-dasharray=\".85 .55\"/>\n<circle r=\"1.78\" fill=\"#fff\" stroke-width=\".38\"/>\n<path d=\"M-1.1 0H1.1M0 -1.1V1.1\" stroke-width=\".19\"/></g>\n<g transform=\"translate(85.5 -10)\" fill=\"none\" stroke=\"#ad3828\">\n<circle r=\"6.5\" fill=\"#fff\" stroke-width=\".38\"/>\n<path d=\"M-1.1 0H1.1M0 -1.1V1.1\" stroke-width=\".19\"/></g>\n<g transform=\"translate(85.5 10)\" fill=\"none\" stroke=\"#ad3828\">\n<circle r=\"6.5\" fill=\"#fff\" stroke-width=\".38\"/>\n<path d=\"M-1.1 0H1.1M0 -1.1V1.1\" stroke-width=\".19\"/></g>\n</g>\n<text x=\"190\" y=\"761\" class=\"code teal\" text-anchor=\"start\">A</text>\n<text x=\"190\" y=\"275\" class=\"code teal\" text-anchor=\"start\">A</text>\n<text x=\"478\" y=\"602\" class=\"code teal\" text-anchor=\"end\">B</text>\n<text x=\"478\" y=\"434\" class=\"code teal\" text-anchor=\"end\">B</text>\n<text x=\"727\" y=\"611\" class=\"code teal\" text-anchor=\"start\">C</text>\n<text x=\"727\" y=\"425\" class=\"code teal\" text-anchor=\"start\">C</text>\n<text x=\"961\" y=\"611\" class=\"code teal\" text-anchor=\"end\">D</text>\n<text x=\"961\" y=\"425\" class=\"code teal\" text-anchor=\"end\">D</text>\n<text x=\"613\" y=\"557\" class=\"code red\" text-anchor=\"middle\">P</text>\n<text x=\"613\" y=\"437\" class=\"code red\" text-anchor=\"middle\">P</text>\n<path class=\"guide\" d=\"M100 233V149M1108 233V149M634 233V194M670 233V194M92 241H31M92 781H31\"/>\n<path class=\"measure\" d=\"M100 163H1108\"/>\n<path class=\"measure\" d=\"M100 208H634\"/>\n<path class=\"measure\" d=\"M634 208H670\"/>\n<path class=\"measure\" d=\"M670 208H1108\"/>\n<path class=\"measure\" d=\"M44 241V781\"/>\n<text x=\"604\" y=\"170\" class=\"dim\" text-anchor=\"middle\">168</text>\n<text x=\"367\" y=\"215\" class=\"dim\" text-anchor=\"middle\">89</text>\n<text x=\"652\" y=\"202\" class=\"dim\" text-anchor=\"middle\">6</text>\n<text x=\"889\" y=\"215\" class=\"dim\" text-anchor=\"middle\">73</text>\n<text transform=\"translate(51 511) rotate(-90)\" class=\"dim\" text-anchor=\"middle\">90</text>\n<path class=\"guide\" d=\"M680 241H727M678 349H727\"/>\n<path class=\"measure\" d=\"M717 241V349\"/>\n<text x=\"717\" y=\"302\" class=\"dim\" text-anchor=\"middle\">18</text>\n<path d=\"M639 347L582 304H550\" stroke=\"#ad3828\" stroke-width=\"1.6\" fill=\"none\"/>\n<text x=\"539\" y=\"311\" class=\"red\" text-anchor=\"end\">4 × R1</text>\n<g fill=\"#ad3828\">\n  <path d=\"M100 426L95 441H105ZM185 511L170 506V516Z\"/>\n  <path d=\"M100 432V511H180\" fill=\"none\" stroke=\"#ad3828\" stroke-width=\"2.6\"/>\n  <circle cx=\"100\" cy=\"511\" r=\"5\"/>\n</g>\n<text x=\"115\" y=\"444\" class=\"red\">+Y</text>\n<text x=\"155\" y=\"495\" class=\"red\">+X</text>\n<text x=\"115\" y=\"544\" class=\"red\">(0, 0)</text>\n<text x=\"343\" y=\"368\" class=\"teal\" text-anchor=\"middle\">배터리 아래</text>\n<text x=\"343\" y=\"421\" class=\"lead teal\" text-anchor=\"middle\">6.5 mm 이하</text>\n<text x=\"343\" y=\"455\" class=\"note\" text-anchor=\"middle\">저상 부품</text>\n<text x=\"850\" y=\"368\" class=\"\" text-anchor=\"middle\">전방 후드 아래</text>\n<text x=\"850\" y=\"421\" class=\"lead \" text-anchor=\"middle\">35~38 mm</text>\n<text x=\"850\" y=\"455\" class=\"note\" text-anchor=\"middle\">방열판과 커넥터</text>\n<text x=\"100\" y=\"819\" class=\"note\" text-anchor=\"start\">후단 중앙이 원점</text>\n<text x=\"652\" y=\"819\" class=\"\" text-anchor=\"middle\">양쪽 홈 6 × 18</text>\n<text x=\"1108\" y=\"819\" class=\"\" text-anchor=\"end\">로봇 전방  →</text>\n<text x=\"1160\" y=\"181\" class=\"lead\" text-anchor=\"start\">홀 중심 좌표</text>\n<text x=\"1179\" y=\"231\" class=\"note\" text-anchor=\"middle\">위치</text>\n<text x=\"1299\" y=\"231\" class=\"note\" text-anchor=\"middle\">X</text>\n<text x=\"1410\" y=\"231\" class=\"note\" text-anchor=\"middle\">Y</text>\n<path d=\"M1155 247H1450M1155 479H1450M1155 537H1450\" class=\"guide\"/>\n<text x=\"1179\" y=\"284\" class=\"code teal\" text-anchor=\"middle\">A</text>\n<text x=\"1299\" y=\"284\" class=\"\" text-anchor=\"middle\">9</text>\n<text x=\"1410\" y=\"284\" class=\"\" text-anchor=\"middle\">±40.5</text>\n<text x=\"1179\" y=\"342\" class=\"code teal\" text-anchor=\"middle\">B</text>\n<text x=\"1299\" y=\"342\" class=\"\" text-anchor=\"middle\">69</text>\n<text x=\"1410\" y=\"342\" class=\"\" text-anchor=\"middle\">±14</text>\n<text x=\"1179\" y=\"400\" class=\"code teal\" text-anchor=\"middle\">C</text>\n<text x=\"1299\" y=\"400\" class=\"\" text-anchor=\"middle\">98.5</text>\n<text x=\"1410\" y=\"400\" class=\"\" text-anchor=\"middle\">±15.5</text>\n<text x=\"1179\" y=\"458\" class=\"code teal\" text-anchor=\"middle\">D</text>\n<text x=\"1299\" y=\"458\" class=\"\" text-anchor=\"middle\">149.5</text>\n<text x=\"1410\" y=\"458\" class=\"\" text-anchor=\"middle\">±15.5</text>\n<text x=\"1179\" y=\"516\" class=\"code red\" text-anchor=\"middle\">P</text>\n<text x=\"1299\" y=\"516\" class=\"\" text-anchor=\"middle\">85.5</text>\n<text x=\"1410\" y=\"516\" class=\"\" text-anchor=\"middle\">±10</text>\n<text x=\"1155\" y=\"578\" class=\"teal\" text-anchor=\"start\">A~D　Ø3.56 × 8</text>\n<text x=\"1155\" y=\"610\" class=\"note\" text-anchor=\"start\">M3 볼트 통과홀</text>\n<text x=\"1155\" y=\"662\" class=\"red\" text-anchor=\"start\">P　Ø13 × 2</text>\n<text x=\"1155\" y=\"694\" class=\"note\" text-anchor=\"start\">상판 기둥 통과홀</text>\n<text x=\"1155\" y=\"752\" class=\"note\" text-anchor=\"start\">±는 좌우 한 쌍입니다.</text>\n<text x=\"1155\" y=\"784\" class=\"note\" text-anchor=\"start\">10곳 모두 비도금 홀입니다.</text>\n<text x=\"50\" y=\"899\" class=\"lead\" text-anchor=\"start\">실장 높이</text>\n<text x=\"50\" y=\"947\" class=\"note\" text-anchor=\"start\">표시한 권장 높이는 기판 윗면 기준입니다.</text>\n<text x=\"50\" y=\"979\" class=\"note\" text-anchor=\"start\">뒷면 부품은 높이 3 mm 이내로 배치하고</text>\n<text x=\"50\" y=\"1011\" class=\"note\" text-anchor=\"start\">양쪽 홈 사이는 배선 위주로 사용합니다.</text>\n<text x=\"535\" y=\"899\" class=\"lead\" text-anchor=\"start\">체결 여유</text>\n<text x=\"535\" y=\"947\" class=\"note\" text-anchor=\"start\">체결홀마다 윗면은 Ø8(녹색 점선),</text>\n<text x=\"535\" y=\"979\" class=\"note\" text-anchor=\"start\">뒷면은 Ø9 안에 부품을 두지 않습니다.</text>\n<text x=\"535\" y=\"1011\" class=\"note\" text-anchor=\"start\">커넥터를 꽂은 상태에서 간격을 확인합니다.</text>\n<text x=\"1030\" y=\"899\" class=\"lead\" text-anchor=\"start\">DXF 가져오기</text>\n<text x=\"1030\" y=\"947\" class=\"note\" text-anchor=\"start\">BOARD_OUTLINE은 기판 외곽입니다.</text>\n<text x=\"1030\" y=\"979\" class=\"note\" text-anchor=\"start\">M3_NPTH와 POST_NPTH 원의 중심과</text>\n<text x=\"1030\" y=\"1011\" class=\"note\" text-anchor=\"start\">지름에 맞춰 비도금 홀을 지정합니다.</text>\n</svg>\n",
+      "dxf": "ICAwDQpTRUNUSU9ODQogIDINCkhFQURFUg0KICA5DQokQUNBRFZFUg0KICAxDQpBQzEwMTUNCiAgOQ0KJEFDQURNQUlOVFZFUg0KIDcwDQo2DQogIDkNCiREV0dDT0RFUEFHRQ0KICAzDQpBTlNJXzEyNTINCiAgOQ0KJElOU0JBU0UNCiAxMA0KMC4wDQogMjANCjAuMA0KIDMwDQowLjANCiAgOQ0KJEVYVE1JTg0KIDEwDQowLjANCiAyMA0KLTQ1LjANCiAzMA0KMC4wDQogIDkNCiRFWFRNQVgNCiAxMA0KMTY4LjANCiAyMA0KNDUuMA0KIDMwDQowLjANCiAgOQ0KJExJTU1JTg0KIDEwDQowLjANCiAyMA0KLTQ1LjANCiAgOQ0KJExJTU1BWA0KIDEwDQoxNjguMA0KIDIwDQo0NS4wDQogIDkNCiRPUlRIT01PREUNCiA3MA0KMA0KICA5DQokUkVHRU5NT0RFDQogNzANCjENCiAgOQ0KJEZJTExNT0RFDQogNzANCjENCiAgOQ0KJFFURVhUTU9ERQ0KIDcwDQowDQogIDkNCiRNSVJSVEVYVA0KIDcwDQoxDQogIDkNCiRMVFNDQUxFDQogNDANCjEuMA0KICA5DQokQVRUTU9ERQ0KIDcwDQoxDQogIDkNCiRURVhUU0laRQ0KIDQwDQoyLjUNCiAgOQ0KJFRSQUNFV0lEDQogNDANCjEuMA0KICA5DQokVEVYVFNUWUxFDQogIDcNClN0YW5kYXJkDQogIDkNCiRDTEFZRVINCiAgOA0KMA0KICA5DQokQ0VMVFlQRQ0KICA2DQpCeUxheWVyDQogIDkNCiRDRUNPTE9SDQogNjINCjI1Ng0KICA5DQokQ0VMVFNDQUxFDQogNDANCjEuMA0KICA5DQokRElTUFNJTEgNCiA3MA0KMA0KICA5DQokRElNU0NBTEUNCiA0MA0KMS4wDQogIDkNCiRESU1BU1oNCiA0MA0KMi41DQogIDkNCiRESU1FWE8NCiA0MA0KMC42MjUNCiAgOQ0KJERJTURMSQ0KIDQwDQozLjc1DQogIDkNCiRESU1STkQNCiA0MA0KMC4wDQogIDkNCiRESU1ETEUNCiA0MA0KMC4wDQogIDkNCiRESU1FWEUNCiA0MA0KMS4yNQ0KICA5DQokRElNVFANCiA0MA0KMC4wDQogIDkNCiRESU1UTQ0KIDQwDQowLjANCiAgOQ0KJERJTVRYVA0KIDQwDQoyLjUNCiAgOQ0KJERJTUNFTg0KIDQwDQoyLjUNCiAgOQ0KJERJTVRTWg0KIDQwDQowLjANCiAgOQ0KJERJTVRPTA0KIDcwDQowDQogIDkNCiRESU1MSU0NCiA3MA0KMA0KICA5DQokRElNVElIDQogNzANCjANCiAgOQ0KJERJTVRPSA0KIDcwDQowDQogIDkNCiRESU1TRTENCiA3MA0KMA0KICA5DQokRElNU0UyDQogNzANCjANCiAgOQ0KJERJTVRBRA0KIDcwDQoxDQogIDkNCiRESU1aSU4NCiA3MA0KOA0KICA5DQokRElNQkxLDQogIDENCg0KICA5DQokRElNQVNPDQogNzANCjENCiAgOQ0KJERJTVNITw0KIDcwDQoxDQogIDkNCiRESU1QT1NUDQogIDENCg0KICA5DQokRElNQVBPU1QNCiAgMQ0KDQogIDkNCiRESU1BTFQNCiA3MA0KMA0KICA5DQokRElNQUxURA0KIDcwDQozDQogIDkNCiRESU1BTFRGDQogNDANCjAuMDM5MzcwMDc4NzQNCiAgOQ0KJERJTUxGQUMNCiA0MA0KMS4wDQogIDkNCiRESU1UT0ZMDQogNzANCjENCiAgOQ0KJERJTVRWUA0KIDQwDQowLjANCiAgOQ0KJERJTVRJWA0KIDcwDQowDQogIDkNCiRESU1TT1hEDQogNzANCjANCiAgOQ0KJERJTVNBSA0KIDcwDQowDQogIDkNCiRESU1CTEsxDQogIDENCg0KICA5DQokRElNQkxLMg0KICAxDQoNCiAgOQ0KJERJTVNUWUxFDQogIDINCklTTy0yNQ0KICA5DQokRElNQ0xSRA0KIDcwDQowDQogIDkNCiRESU1DTFJFDQogNzANCjANCiAgOQ0KJERJTUNMUlQNCiA3MA0KMA0KICA5DQokRElNVEZBQw0KIDQwDQoxLjANCiAgOQ0KJERJTUdBUA0KIDQwDQowLjYyNQ0KICA5DQokRElNSlVTVA0KIDcwDQowDQogIDkNCiRESU1TRDENCiA3MA0KMA0KICA5DQokRElNU0QyDQogNzANCjANCiAgOQ0KJERJTVRPTEoNCiA3MA0KMA0KICA5DQokRElNVFpJTg0KIDcwDQo4DQogIDkNCiRESU1BTFRaDQogNzANCjANCiAgOQ0KJERJTUFMVFRaDQogNzANCjANCiAgOQ0KJERJTVVQVA0KIDcwDQowDQogIDkNCiRESU1ERUMNCiA3MA0KMg0KICA5DQokRElNVERFQw0KIDcwDQoyDQogIDkNCiRESU1BTFRVDQogNzANCjINCiAgOQ0KJERJTUFMVFREDQogNzANCjMNCiAgOQ0KJERJTVRYU1RZDQogIDcNClN0YW5kYXJkDQogIDkNCiRESU1BVU5JVA0KIDcwDQowDQogIDkNCiRESU1BREVDDQogNzANCjANCiAgOQ0KJERJTUFMVFJORA0KIDQwDQowLjANCiAgOQ0KJERJTUFaSU4NCiA3MA0KMA0KICA5DQokRElNRFNFUA0KIDcwDQo0NA0KICA5DQokRElNQVRGSVQNCiA3MA0KMw0KICA5DQokRElNRlJBQw0KIDcwDQowDQogIDkNCiRESU1MRFJCTEsNCiAgMQ0KDQogIDkNCiRESU1MVU5JVA0KIDcwDQoyDQogIDkNCiRESU1MV0QNCiA3MA0KLTINCiAgOQ0KJERJTUxXRQ0KIDcwDQotMg0KICA5DQokRElNVE1PVkUNCiA3MA0KMA0KICA5DQokTFVOSVRTDQogNzANCjINCiAgOQ0KJExVUFJFQw0KIDcwDQo0DQogIDkNCiRTS0VUQ0hJTkMNCiA0MA0KMS4wDQogIDkNCiRGSUxMRVRSQUQNCiA0MA0KMTAuMA0KICA5DQokQVVOSVRTDQogNzANCjANCiAgOQ0KJEFVUFJFQw0KIDcwDQoyDQogIDkNCiRNRU5VDQogIDENCi4NCiAgOQ0KJEVMRVZBVElPTg0KIDQwDQowLjANCiAgOQ0KJFBFTEVWQVRJT04NCiA0MA0KMC4wDQogIDkNCiRUSElDS05FU1MNCiA0MA0KMC4wDQogIDkNCiRMSU1DSEVDSw0KIDcwDQowDQogIDkNCiRDSEFNRkVSQQ0KIDQwDQowLjANCiAgOQ0KJENIQU1GRVJCDQogNDANCjAuMA0KICA5DQokQ0hBTUZFUkMNCiA0MA0KMC4wDQogIDkNCiRDSEFNRkVSRA0KIDQwDQowLjANCiAgOQ0KJFNLUE9MWQ0KIDcwDQowDQogIDkNCiRURENSRUFURQ0KIDQwDQoyNDUxNTQ1LjANCiAgOQ0KJFREVUNSRUFURQ0KIDQwDQoyNDUxNTQ1LjANCiAgOQ0KJFREVVBEQVRFDQogNDANCjI0NTE1NDUuMA0KICA5DQokVERVVVBEQVRFDQogNDANCjI0NTE1NDUuMA0KICA5DQokVERJTkRXRw0KIDQwDQowLjANCiAgOQ0KJFREVVNSVElNRVINCiA0MA0KMC4wDQogIDkNCiRVU1JUSU1FUg0KIDcwDQoxDQogIDkNCiRBTkdCQVNFDQogNTANCjAuMA0KICA5DQokQU5HRElSDQogNzANCjANCiAgOQ0KJFBETU9ERQ0KIDcwDQowDQogIDkNCiRQRFNJWkUNCiA0MA0KMC4wDQogIDkNCiRQTElORVdJRA0KIDQwDQowLjANCiAgOQ0KJFNQTEZSQU1FDQogNzANCjANCiAgOQ0KJFNQTElORVRZUEUNCiA3MA0KNg0KICA5DQokU1BMSU5FU0VHUw0KIDcwDQo4DQogIDkNCiRIQU5EU0VFRA0KICA1DQo0MQ0KICA5DQokU1VSRlRBQjENCiA3MA0KNg0KICA5DQokU1VSRlRBQjINCiA3MA0KNg0KICA5DQokU1VSRlRZUEUNCiA3MA0KNg0KICA5DQokU1VSRlUNCiA3MA0KNg0KICA5DQokU1VSRlYNCiA3MA0KNg0KICA5DQokVUNTQkFTRQ0KICAyDQoNCiAgOQ0KJFVDU05BTUUNCiAgMg0KDQogIDkNCiRVQ1NPUkcNCiAxMA0KMC4wDQogMjANCjAuMA0KIDMwDQowLjANCiAgOQ0KJFVDU1hESVINCiAxMA0KMS4wDQogMjANCjAuMA0KIDMwDQowLjANCiAgOQ0KJFVDU1lESVINCiAxMA0KMC4wDQogMjANCjEuMA0KIDMwDQowLjANCiAgOQ0KJFVDU09SVEhPUkVGDQogIDINCg0KICA5DQokVUNTT1JUSE9WSUVXDQogNzANCjANCiAgOQ0KJFVDU09SR1RPUA0KIDEwDQowLjANCiAyMA0KMC4wDQogMzANCjAuMA0KICA5DQokVUNTT1JHQk9UVE9NDQogMTANCjAuMA0KIDIwDQowLjANCiAzMA0KMC4wDQogIDkNCiRVQ1NPUkdMRUZUDQogMTANCjAuMA0KIDIwDQowLjANCiAzMA0KMC4wDQogIDkNCiRVQ1NPUkdSSUdIVA0KIDEwDQowLjANCiAyMA0KMC4wDQogMzANCjAuMA0KICA5DQokVUNTT1JHRlJPTlQNCiAxMA0KMC4wDQogMjANCjAuMA0KIDMwDQowLjANCiAgOQ0KJFVDU09SR0JBQ0sNCiAxMA0KMC4wDQogMjANCjAuMA0KIDMwDQowLjANCiAgOQ0KJFBVQ1NCQVNFDQogIDINCg0KICA5DQokUFVDU05BTUUNCiAgMg0KDQogIDkNCiRQVUNTT1JHDQogMTANCjAuMA0KIDIwDQowLjANCiAzMA0KMC4wDQogIDkNCiRQVUNTWERJUg0KIDEwDQoxLjANCiAyMA0KMC4wDQogMzANCjAuMA0KICA5DQokUFVDU1lESVINCiAxMA0KMC4wDQogMjANCjEuMA0KIDMwDQowLjANCiAgOQ0KJFBVQ1NPUlRIT1JFRg0KICAyDQoNCiAgOQ0KJFBVQ1NPUlRIT1ZJRVcNCiA3MA0KMA0KICA5DQokUFVDU09SR1RPUA0KIDEwDQowLjANCiAyMA0KMC4wDQogMzANCjAuMA0KICA5DQokUFVDU09SR0JPVFRPTQ0KIDEwDQowLjANCiAyMA0KMC4wDQogMzANCjAuMA0KICA5DQokUFVDU09SR0xFRlQNCiAxMA0KMC4wDQogMjANCjAuMA0KIDMwDQowLjANCiAgOQ0KJFBVQ1NPUkdSSUdIVA0KIDEwDQowLjANCiAyMA0KMC4wDQogMzANCjAuMA0KICA5DQokUFVDU09SR0ZST05UDQogMTANCjAuMA0KIDIwDQowLjANCiAzMA0KMC4wDQogIDkNCiRQVUNTT1JHQkFDSw0KIDEwDQowLjANCiAyMA0KMC4wDQogMzANCjAuMA0KICA5DQokVVNFUkkxDQogNzANCjANCiAgOQ0KJFVTRVJJMg0KIDcwDQowDQogIDkNCiRVU0VSSTMNCiA3MA0KMA0KICA5DQokVVNFUkk0DQogNzANCjANCiAgOQ0KJFVTRVJJNQ0KIDcwDQowDQogIDkNCiRVU0VSUjENCiA0MA0KMC4wDQogIDkNCiRVU0VSUjINCiA0MA0KMC4wDQogIDkNCiRVU0VSUjMNCiA0MA0KMC4wDQogIDkNCiRVU0VSUjQNCiA0MA0KMC4wDQogIDkNCiRVU0VSUjUNCiA0MA0KMC4wDQogIDkNCiRXT1JMRFZJRVcNCiA3MA0KMQ0KICA5DQokU0hBREVER0UNCiA3MA0KMw0KICA5DQokU0hBREVESUYNCiA3MA0KNzANCiAgOQ0KJFRJTEVNT0RFDQogNzANCjENCiAgOQ0KJE1BWEFDVFZQDQogNzANCjY0DQogIDkNCiRQSU5TQkFTRQ0KIDEwDQowLjANCiAyMA0KMC4wDQogMzANCjAuMA0KICA5DQokUExJTUNIRUNLDQogNzANCjANCiAgOQ0KJFBFWFRNSU4NCiAxMA0KMWUrMjANCiAyMA0KMWUrMjANCiAzMA0KMWUrMjANCiAgOQ0KJFBFWFRNQVgNCiAxMA0KLTFlKzIwDQogMjANCi0xZSsyMA0KIDMwDQotMWUrMjANCiAgOQ0KJFBMSU1NSU4NCiAxMA0KMC4wDQogMjANCjAuMA0KICA5DQokUExJTU1BWA0KIDEwDQo0MjAuMA0KIDIwDQoyOTcuMA0KICA5DQokVU5JVE1PREUNCiA3MA0KMA0KICA5DQokVklTUkVUQUlODQogNzANCjENCiAgOQ0KJFBMSU5FR0VODQogNzANCjANCiAgOQ0KJFBTTFRTQ0FMRQ0KIDcwDQoxDQogIDkNCiRUUkVFREVQVEgNCiA3MA0KMzAyMA0KICA5DQokQ01MU1RZTEUNCiAgMg0KU3RhbmRhcmQNCiAgOQ0KJENNTEpVU1QNCiA3MA0KMA0KICA5DQokQ01MU0NBTEUNCiA0MA0KMjAuMA0KICA5DQokUFJPWFlHUkFQSElDUw0KIDcwDQoxDQogIDkNCiRNRUFTVVJFTUVOVA0KIDcwDQoxDQogIDkNCiRDRUxXRUlHSFQNCjM3MA0KLTENCiAgOQ0KJEVORENBUFMNCjI4MA0KMA0KICA5DQokSk9JTlNUWUxFDQoyODANCjANCiAgOQ0KJExXRElTUExBWQ0KMjkwDQowDQogIDkNCiRJTlNVTklUUw0KIDcwDQo0DQogIDkNCiRIWVBFUkxJTktCQVNFDQogIDENCg0KICA5DQokU1RZTEVTSEVFVA0KICAxDQoNCiAgOQ0KJFhFRElUDQoyOTANCjENCiAgOQ0KJENFUFNOVFlQRQ0KMzgwDQowDQogIDkNCiRQU1RZTEVNT0RFDQoyOTANCjENCiAgOQ0KJEZJTkdFUlBSSU5UR1VJRA0KICAyDQp7MDAwMDAwMDAtMDAwMC0wMDAwLTAwMDAtMDAwMDAwMDAwMDAwfQ0KICA5DQokVkVSU0lPTkdVSUQNCiAgMg0KezAwMDAwMDAwLTAwMDAtMDAwMC0wMDAwLTAwMDAwMDAwMDAwMH0NCiAgOQ0KJEVYVE5BTUVTDQoyOTANCjENCiAgOQ0KJFBTVlBTQ0FMRQ0KIDQwDQowLjANCiAgOQ0KJE9MRVNUQVJUVVANCjI5MA0KMA0KICAwDQpFTkRTRUMNCiAgMA0KU0VDVElPTg0KICAyDQpDTEFTU0VTDQogIDANCkNMQVNTDQogIDENCkFDREJESUNUSU9OQVJZV0RGTFQNCiAgMg0KQWNEYkRpY3Rpb25hcnlXaXRoRGVmYXVsdA0KICAzDQpPYmplY3REQlggQ2xhc3Nlcw0KIDkwDQowDQoyODANCjANCjI4MQ0KMA0KICAwDQpDTEFTUw0KICAxDQpTVU4NCiAgMg0KQWNEYlN1bg0KICAzDQpTQ0VORU9FDQogOTANCjExNTMNCjI4MA0KMA0KMjgxDQowDQogIDANCkNMQVNTDQogIDENClZJU1VBTFNUWUxFDQogIDINCkFjRGJWaXN1YWxTdHlsZQ0KICAzDQpPYmplY3REQlggQ2xhc3Nlcw0KIDkwDQo0MDk1DQoyODANCjANCjI4MQ0KMA0KICAwDQpDTEFTUw0KICAxDQpNQVRFUklBTA0KICAyDQpBY0RiTWF0ZXJpYWwNCiAgMw0KT2JqZWN0REJYIENsYXNzZXMNCiA5MA0KMTE1Mw0KMjgwDQowDQoyODENCjANCiAgMA0KQ0xBU1MNCiAgMQ0KU0NBTEUNCiAgMg0KQWNEYlNjYWxlDQogIDMNCk9iamVjdERCWCBDbGFzc2VzDQogOTANCjExNTMNCjI4MA0KMA0KMjgxDQowDQogIDANCkNMQVNTDQogIDENClRBQkxFU1RZTEUNCiAgMg0KQWNEYlRhYmxlU3R5bGUNCiAgMw0KT2JqZWN0REJYIENsYXNzZXMNCiA5MA0KNDA5NQ0KMjgwDQowDQoyODENCjANCiAgMA0KQ0xBU1MNCiAgMQ0KTUxFQURFUlNUWUxFDQogIDINCkFjRGJNTGVhZGVyU3R5bGUNCiAgMw0KQUNEQl9NTEVBREVSU1RZTEVfQ0xBU1MNCiA5MA0KNDA5NQ0KMjgwDQowDQoyODENCjANCiAgMA0KQ0xBU1MNCiAgMQ0KRElDVElPTkFSWVZBUg0KICAyDQpBY0RiRGljdGlvbmFyeVZhcg0KICAzDQpPYmplY3REQlggQ2xhc3Nlcw0KIDkwDQowDQoyODANCjANCjI4MQ0KMA0KICAwDQpDTEFTUw0KICAxDQpDRUxMU1RZTEVNQVANCiAgMg0KQWNEYkNlbGxTdHlsZU1hcA0KICAzDQpPYmplY3REQlggQ2xhc3Nlcw0KIDkwDQoxMTUyDQoyODANCjANCjI4MQ0KMA0KICAwDQpDTEFTUw0KICAxDQpNRU5UQUxSQVlSRU5ERVJTRVRUSU5HUw0KICAyDQpBY0RiTWVudGFsUmF5UmVuZGVyU2V0dGluZ3MNCiAgMw0KU0NFTkVPRQ0KIDkwDQoxMDI0DQoyODANCjANCjI4MQ0KMA0KICAwDQpDTEFTUw0KICAxDQpBQ0RCREVUQUlMVklFV1NUWUxFDQogIDINCkFjRGJEZXRhaWxWaWV3U3R5bGUNCiAgMw0KT2JqZWN0REJYIENsYXNzZXMNCiA5MA0KMTAyNQ0KMjgwDQowDQoyODENCjANCiAgMA0KQ0xBU1MNCiAgMQ0KQUNEQlNFQ1RJT05WSUVXU1RZTEUNCiAgMg0KQWNEYlNlY3Rpb25WaWV3U3R5bGUNCiAgMw0KT2JqZWN0REJYIENsYXNzZXMNCiA5MA0KMTAyNQ0KMjgwDQowDQoyODENCjANCiAgMA0KQ0xBU1MNCiAgMQ0KUkFTVEVSVkFSSUFCTEVTDQogIDINCkFjRGJSYXN0ZXJWYXJpYWJsZXMNCiAgMw0KSVNNDQogOTANCjANCjI4MA0KMA0KMjgxDQowDQogIDANCkNMQVNTDQogIDENCkFDREJQTEFDRUhPTERFUg0KICAyDQpBY0RiUGxhY2VIb2xkZXINCiAgMw0KT2JqZWN0REJYIENsYXNzZXMNCiA5MA0KMA0KMjgwDQowDQoyODENCjANCiAgMA0KQ0xBU1MNCiAgMQ0KTEFZT1VUDQogIDINCkFjRGJMYXlvdXQNCiAgMw0KT2JqZWN0REJYIENsYXNzZXMNCiA5MA0KMA0KMjgwDQowDQoyODENCjANCiAgMA0KRU5EU0VDDQogIDANClNFQ1RJT04NCiAgMg0KVEFCTEVTDQogIDANClRBQkxFDQogIDINClZQT1JUDQogIDUNCjgNCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCiA3MA0KMQ0KICAwDQpWUE9SVA0KICA1DQoyRg0KMzMwDQo4DQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiVmlld3BvcnRUYWJsZVJlY29yZA0KICAyDQoqQWN0aXZlDQogNzANCjANCiAxMA0KMC4wDQogMjANCjAuMA0KIDExDQoxLjANCiAyMQ0KMS4wDQogMTINCjg0LjANCiAyMg0KMC4wDQogMTMNCjAuMA0KIDIzDQowLjANCiAxNA0KMC41DQogMjQNCjAuNQ0KIDE1DQowLjUNCiAyNQ0KMC41DQogMTYNCjAuMA0KIDI2DQowLjANCiAzNg0KMS4wDQogMTcNCjAuMA0KIDI3DQowLjANCiAzNw0KMC4wDQogNDANCjExMi4wDQogNDENCjEuMzQNCiA0Mg0KNTAuMA0KIDQzDQowLjANCiA0NA0KMC4wDQogNTANCjAuMA0KIDUxDQowLjANCiA3MQ0KMA0KIDcyDQoxMDAwDQogNzMNCjENCiA3NA0KMw0KIDc1DQowDQogNzYNCjANCiA3Nw0KMA0KIDc4DQowDQoyODENCjANCiA2NQ0KMQ0KMTEwDQowLjANCjEyMA0KMC4wDQoxMzANCjAuMA0KMTExDQoxLjANCjEyMQ0KMC4wDQoxMzENCjAuMA0KMTEyDQowLjANCjEyMg0KMS4wDQoxMzINCjAuMA0KIDc5DQowDQoxNDYNCjAuMA0KICAwDQpFTkRUQUINCiAgMA0KVEFCTEUNCiAgMg0KTFRZUEUNCiAgNQ0KMg0KMzMwDQowDQoxMDANCkFjRGJTeW1ib2xUYWJsZQ0KIDcwDQozDQogIDANCkxUWVBFDQogIDUNCjI0DQozMzANCjINCjEwMA0KQWNEYlN5bWJvbFRhYmxlUmVjb3JkDQoxMDANCkFjRGJMaW5ldHlwZVRhYmxlUmVjb3JkDQogIDINCkJ5QmxvY2sNCiA3MA0KMA0KICAzDQoNCiA3Mg0KNjUNCiA3Mw0KMA0KIDQwDQowLjANCiAgMA0KTFRZUEUNCiAgNQ0KMjUNCjMzMA0KMg0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYkxpbmV0eXBlVGFibGVSZWNvcmQNCiAgMg0KQnlMYXllcg0KIDcwDQowDQogIDMNCg0KIDcyDQo2NQ0KIDczDQowDQogNDANCjAuMA0KICAwDQpMVFlQRQ0KICA1DQoyNg0KMzMwDQoyDQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiTGluZXR5cGVUYWJsZVJlY29yZA0KICAyDQpDb250aW51b3VzDQogNzANCjANCiAgMw0KDQogNzINCjY1DQogNzMNCjANCiA0MA0KMC4wDQogIDANCkVORFRBQg0KICAwDQpUQUJMRQ0KICAyDQpMQVlFUg0KICA1DQoxDQozMzANCjANCjEwMA0KQWNEYlN5bWJvbFRhYmxlDQogNzANCjUNCiAgMA0KTEFZRVINCiAgNQ0KMjcNCjMzMA0KMQ0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYkxheWVyVGFibGVSZWNvcmQNCiAgMg0KMA0KIDcwDQowDQogNjINCjcNCiAgNg0KQ29udGludW91cw0KMzcwDQotMw0KMzkwDQoxMw0KICAwDQpMQVlFUg0KICA1DQoyOA0KMzMwDQoxDQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiTGF5ZXJUYWJsZVJlY29yZA0KICAyDQpEZWZwb2ludHMNCiA3MA0KMA0KIDYyDQo3DQogIDYNCkNvbnRpbnVvdXMNCjI5MA0KMA0KMzcwDQotMw0KMzkwDQoxMw0KICAwDQpMQVlFUg0KICA1DQozMA0KMzMwDQoxDQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiTGF5ZXJUYWJsZVJlY29yZA0KICAyDQpCT0FSRF9PVVRMSU5FDQogNzANCjANCiA2Mg0KNw0KICA2DQpDb250aW51b3VzDQozNzANCi0zDQozOTANCjEzDQogIDANCkxBWUVSDQogIDUNCjMyDQozMzANCjENCjEwMA0KQWNEYlN5bWJvbFRhYmxlUmVjb3JkDQoxMDANCkFjRGJMYXllclRhYmxlUmVjb3JkDQogIDINCk0zX05QVEgNCiA3MA0KMA0KIDYyDQozDQogIDYNCkNvbnRpbnVvdXMNCjM3MA0KLTMNCjM5MA0KMTMNCiAgMA0KTEFZRVINCiAgNQ0KM0INCjMzMA0KMQ0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYkxheWVyVGFibGVSZWNvcmQNCiAgMg0KUE9TVF9OUFRIDQogNzANCjANCiA2Mg0KMQ0KICA2DQpDb250aW51b3VzDQozNzANCi0zDQozOTANCjEzDQogIDANCkVORFRBQg0KICAwDQpUQUJMRQ0KICAyDQpTVFlMRQ0KICA1DQo1DQozMzANCjANCjEwMA0KQWNEYlN5bWJvbFRhYmxlDQogNzANCjENCiAgMA0KU1RZTEUNCiAgNQ0KMjkNCjMzMA0KNQ0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYlRleHRTdHlsZVRhYmxlUmVjb3JkDQogIDINClN0YW5kYXJkDQogNzANCjANCiA0MA0KMC4wDQogNDENCjEuMA0KIDUwDQowLjANCiA3MQ0KMA0KIDQyDQoyLjUNCiAgMw0KdHh0DQogIDQNCg0KICAwDQpFTkRUQUINCiAgMA0KVEFCTEUNCiAgMg0KVklFVw0KICA1DQo3DQozMzANCjANCjEwMA0KQWNEYlN5bWJvbFRhYmxlDQogNzANCjANCiAgMA0KRU5EVEFCDQogIDANClRBQkxFDQogIDINClVDUw0KICA1DQo2DQozMzANCjANCjEwMA0KQWNEYlN5bWJvbFRhYmxlDQogNzANCjANCiAgMA0KRU5EVEFCDQogIDANClRBQkxFDQogIDINCkFQUElEDQogIDUNCjMNCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCiA3MA0KMw0KICAwDQpBUFBJRA0KICA1DQoyQQ0KMzMwDQozDQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiUmVnQXBwVGFibGVSZWNvcmQNCiAgMg0KQUNBRA0KIDcwDQowDQogIDANCkFQUElEDQogIDUNCjNFDQozMzANCjMNCjEwMA0KQWNEYlN5bWJvbFRhYmxlUmVjb3JkDQoxMDANCkFjRGJSZWdBcHBUYWJsZVJlY29yZA0KICAyDQpIQVRDSEJBQ0tHUk9VTkRDT0xPUg0KIDcwDQowDQogIDANCkFQUElEDQogIDUNCjNGDQozMzANCjMNCjEwMA0KQWNEYlN5bWJvbFRhYmxlUmVjb3JkDQoxMDANCkFjRGJSZWdBcHBUYWJsZVJlY29yZA0KICAyDQpFWkRYRg0KIDcwDQowDQogIDANCkVORFRBQg0KICAwDQpUQUJMRQ0KICAyDQpESU1TVFlMRQ0KICA1DQo0DQozMzANCjANCjEwMA0KQWNEYlN5bWJvbFRhYmxlDQogNzANCjENCjEwMA0KQWNEYkRpbVN0eWxlVGFibGUNCiAgMA0KRElNU1RZTEUNCjEwNQ0KMkINCjMzMA0KNA0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYkRpbVN0eWxlVGFibGVSZWNvcmQNCiAgMg0KU3RhbmRhcmQNCiA3MA0KMA0KICAzDQoNCiAgNA0KDQogNDANCjEuMA0KIDQxDQoyLjUNCiA0Mg0KMC42MjUNCiA0Mw0KMy43NQ0KIDQ0DQoxLjI1DQogNDUNCjAuMA0KIDQ2DQowLjANCiA0Nw0KMC4wDQogNDgNCjAuMA0KMTQwDQoyLjUNCjE0MQ0KMi41DQoxNDINCjAuMA0KMTQzDQowLjAzOTM3MDA3ODc0DQoxNDQNCjEuMA0KMTQ1DQowLjANCjE0Ng0KMS4wDQoxNDcNCjAuNjI1DQoxNDgNCjAuMA0KIDcxDQowDQogNzINCjANCiA3Mw0KMA0KIDc0DQowDQogNzUNCjANCiA3Ng0KMA0KIDc3DQoxDQogNzgNCjgNCiA3OQ0KMw0KMTcwDQowDQoxNzENCjMNCjE3Mg0KMQ0KMTczDQowDQoxNzQNCjANCjE3NQ0KMA0KMTc2DQowDQoxNzcNCjANCjE3OA0KMA0KMTc5DQoyDQoyNzENCjINCjI3Mg0KMg0KMjczDQoyDQoyNzQNCjMNCjI3NQ0KMA0KMjc2DQowDQoyNzcNCjINCjI3OA0KNDQNCjI3OQ0KMA0KMjgwDQowDQoyODENCjANCjI4Mg0KMA0KMjgzDQowDQoyODQNCjgNCjI4NQ0KMA0KMjg2DQowDQoyODgNCjANCjI4OQ0KMw0KMzcxDQotMg0KMzcyDQotMg0KICAwDQpFTkRUQUINCiAgMA0KVEFCTEUNCiAgMg0KQkxPQ0tfUkVDT1JEDQogIDUNCjkNCjMzMA0KMA0KMTAwDQpBY0RiU3ltYm9sVGFibGUNCiA3MA0KMg0KICAwDQpCTE9DS19SRUNPUkQNCiAgNQ0KMTcNCjMzMA0KOQ0KMTAwDQpBY0RiU3ltYm9sVGFibGVSZWNvcmQNCjEwMA0KQWNEYkJsb2NrVGFibGVSZWNvcmQNCiAgMg0KKk1vZGVsX1NwYWNlDQozNDANCjFBDQogIDANCkJMT0NLX1JFQ09SRA0KICA1DQoxQg0KMzMwDQo5DQoxMDANCkFjRGJTeW1ib2xUYWJsZVJlY29yZA0KMTAwDQpBY0RiQmxvY2tUYWJsZVJlY29yZA0KICAyDQoqUGFwZXJfU3BhY2UNCjM0MA0KMUUNCiAgMA0KRU5EVEFCDQogIDANCkVORFNFQw0KICAwDQpTRUNUSU9ODQogIDINCkJMT0NLUw0KICAwDQpCTE9DSw0KICA1DQoxOA0KMzMwDQoxNw0KMTAwDQpBY0RiRW50aXR5DQogIDgNCjANCjEwMA0KQWNEYkJsb2NrQmVnaW4NCiAgMg0KKk1vZGVsX1NwYWNlDQogNzANCjANCiAxMA0KMC4wDQogMjANCjAuMA0KIDMwDQowLjANCiAgMw0KKk1vZGVsX1NwYWNlDQogIDENCg0KICAwDQpFTkRCTEsNCiAgNQ0KMTkNCjMzMA0KMTcNCjEwMA0KQWNEYkVudGl0eQ0KICA4DQowDQoxMDANCkFjRGJCbG9ja0VuZA0KICAwDQpCTE9DSw0KICA1DQoxQw0KMzMwDQoxQg0KMTAwDQpBY0RiRW50aXR5DQogIDgNCjANCjEwMA0KQWNEYkJsb2NrQmVnaW4NCiAgMg0KKlBhcGVyX1NwYWNlDQogNzANCjANCiAxMA0KMC4wDQogMjANCjAuMA0KIDMwDQowLjANCiAgMw0KKlBhcGVyX1NwYWNlDQogIDENCg0KICAwDQpFTkRCTEsNCiAgNQ0KMUQNCjMzMA0KMUINCjEwMA0KQWNEYkVudGl0eQ0KICA4DQowDQoxMDANCkFjRGJCbG9ja0VuZA0KICAwDQpFTkRTRUMNCiAgMA0KU0VDVElPTg0KICAyDQpFTlRJVElFUw0KICAwDQpMV1BPTFlMSU5FDQogIDUNCjMxDQozMzANCjE3DQoxMDANCkFjRGJFbnRpdHkNCiAgOA0KQk9BUkRfT1VUTElORQ0KMTAwDQpBY0RiUG9seWxpbmUNCiA5MA0KMTYNCiA3MA0KMQ0KIDEwDQowLjANCiAyMA0KLTQ1LjANCiAxMA0KODkuMA0KIDIwDQotNDUuMA0KIDEwDQo4OS4wDQogMjANCi0yOC4wDQogNDINCi0wLjQxNDIxMzU2MjM3MzA5NTAzDQogMTANCjkwLjANCiAyMA0KLTI3LjANCiAxMA0KOTQuMA0KIDIwDQotMjcuMA0KIDQyDQotMC40MTQyMTM1NjIzNzMwOTUwMw0KIDEwDQo5NS4wDQogMjANCi0yOC4wDQogMTANCjk1LjANCiAyMA0KLTQ1LjANCiAxMA0KMTY4LjANCiAyMA0KLTQ1LjANCiAxMA0KMTY4LjANCiAyMA0KNDUuMA0KIDEwDQo5NS4wDQogMjANCjQ1LjANCiAxMA0KOTUuMA0KIDIwDQoyOC4wDQogNDINCi0wLjQxNDIxMzU2MjM3MzA5NTAzDQogMTANCjk0LjANCiAyMA0KMjcuMA0KIDEwDQo5MC4wDQogMjANCjI3LjANCiA0Mg0KLTAuNDE0MjEzNTYyMzczMDk1MDMNCiAxMA0KODkuMA0KIDIwDQoyOC4wDQogMTANCjg5LjANCiAyMA0KNDUuMA0KIDEwDQowLjANCiAyMA0KNDUuMA0KICAwDQpDSVJDTEUNCiAgNQ0KMzMNCjMzMA0KMTcNCjEwMA0KQWNEYkVudGl0eQ0KICA4DQpNM19OUFRIDQoxMDANCkFjRGJDaXJjbGUNCiAxMA0KOS4wDQogMjANCi00MC41DQogMzANCjAuMA0KIDQwDQoxLjc4DQogIDANCkNJUkNMRQ0KICA1DQozNA0KMzMwDQoxNw0KMTAwDQpBY0RiRW50aXR5DQogIDgNCk0zX05QVEgNCjEwMA0KQWNEYkNpcmNsZQ0KIDEwDQo5LjANCiAyMA0KNDAuNQ0KIDMwDQowLjANCiA0MA0KMS43OA0KICAwDQpDSVJDTEUNCiAgNQ0KMzUNCjMzMA0KMTcNCjEwMA0KQWNEYkVudGl0eQ0KICA4DQpNM19OUFRIDQoxMDANCkFjRGJDaXJjbGUNCiAxMA0KNjkuMA0KIDIwDQotMTQuMA0KIDMwDQowLjANCiA0MA0KMS43OA0KICAwDQpDSVJDTEUNCiAgNQ0KMzYNCjMzMA0KMTcNCjEwMA0KQWNEYkVudGl0eQ0KICA4DQpNM19OUFRIDQoxMDANCkFjRGJDaXJjbGUNCiAxMA0KNjkuMA0KIDIwDQoxNC4wDQogMzANCjAuMA0KIDQwDQoxLjc4DQogIDANCkNJUkNMRQ0KICA1DQozNw0KMzMwDQoxNw0KMTAwDQpBY0RiRW50aXR5DQogIDgNCk0zX05QVEgNCjEwMA0KQWNEYkNpcmNsZQ0KIDEwDQo5OC41DQogMjANCi0xNS41DQogMzANCjAuMA0KIDQwDQoxLjc4DQogIDANCkNJUkNMRQ0KICA1DQozOA0KMzMwDQoxNw0KMTAwDQpBY0RiRW50aXR5DQogIDgNCk0zX05QVEgNCjEwMA0KQWNEYkNpcmNsZQ0KIDEwDQo5OC41DQogMjANCjE1LjUNCiAzMA0KMC4wDQogNDANCjEuNzgNCiAgMA0KQ0lSQ0xFDQogIDUNCjM5DQozMzANCjE3DQoxMDANCkFjRGJFbnRpdHkNCiAgOA0KTTNfTlBUSA0KMTAwDQpBY0RiQ2lyY2xlDQogMTANCjE0OS41DQogMjANCi0xNS41DQogMzANCjAuMA0KIDQwDQoxLjc4DQogIDANCkNJUkNMRQ0KICA1DQozQQ0KMzMwDQoxNw0KMTAwDQpBY0RiRW50aXR5DQogIDgNCk0zX05QVEgNCjEwMA0KQWNEYkNpcmNsZQ0KIDEwDQoxNDkuNQ0KIDIwDQoxNS41DQogMzANCjAuMA0KIDQwDQoxLjc4DQogIDANCkNJUkNMRQ0KICA1DQozQw0KMzMwDQoxNw0KMTAwDQpBY0RiRW50aXR5DQogIDgNClBPU1RfTlBUSA0KMTAwDQpBY0RiQ2lyY2xlDQogMTANCjg1LjUNCiAyMA0KLTEwLjANCiAzMA0KMC4wDQogNDANCjYuNQ0KICAwDQpDSVJDTEUNCiAgNQ0KM0QNCjMzMA0KMTcNCjEwMA0KQWNEYkVudGl0eQ0KICA4DQpQT1NUX05QVEgNCjEwMA0KQWNEYkNpcmNsZQ0KIDEwDQo4NS41DQogMjANCjEwLjANCiAzMA0KMC4wDQogNDANCjYuNQ0KICAwDQpFTkRTRUMNCiAgMA0KU0VDVElPTg0KICAyDQpPQkpFQ1RTDQogIDANCkRJQ1RJT05BUlkNCiAgNQ0KQQ0KMzMwDQowDQoxMDANCkFjRGJEaWN0aW9uYXJ5DQoyODENCjENCiAgMw0KQUNBRF9DT0xPUg0KMzUwDQpCDQogIDMNCkFDQURfR1JPVVANCjM1MA0KQw0KICAzDQpBQ0FEX0xBWU9VVA0KMzUwDQpEDQogIDMNCkFDQURfTUFURVJJQUwNCjM1MA0KRQ0KICAzDQpBQ0FEX01MRUFERVJTVFlMRQ0KMzUwDQpGDQogIDMNCkFDQURfTUxJTkVTVFlMRQ0KMzUwDQoxMA0KICAzDQpBQ0FEX1BMT1RTRVRUSU5HUw0KMzUwDQoxMQ0KICAzDQpBQ0FEX1BMT1RTVFlMRU5BTUUNCjM1MA0KMTINCiAgMw0KQUNBRF9TQ0FMRUxJU1QNCjM1MA0KMTQNCiAgMw0KQUNBRF9UQUJMRVNUWUxFDQozNTANCjE1DQogIDMNCkFDQURfVklTVUFMU1RZTEUNCjM1MA0KMTYNCiAgMw0KRVpEWEZfTUVUQQ0KMzUwDQoyRA0KICAwDQpESUNUSU9OQVJZDQogIDUNCkINCjMzMA0KQQ0KMTAwDQpBY0RiRGljdGlvbmFyeQ0KMjgxDQoxDQogIDANCkRJQ1RJT05BUlkNCiAgNQ0KQw0KMzMwDQpBDQoxMDANCkFjRGJEaWN0aW9uYXJ5DQoyODENCjENCiAgMA0KRElDVElPTkFSWQ0KICA1DQpEDQozMzANCkENCjEwMA0KQWNEYkRpY3Rpb25hcnkNCjI4MQ0KMQ0KICAzDQpNb2RlbA0KMzUwDQoxQQ0KICAzDQpMYXlvdXQxDQozNTANCjFFDQogIDANCkRJQ1RJT05BUlkNCiAgNQ0KRQ0KMzMwDQpBDQoxMDANCkFjRGJEaWN0aW9uYXJ5DQoyODENCjENCiAgMw0KQnlCbG9jaw0KMzUwDQoxRg0KICAzDQpCeUxheWVyDQozNTANCjIwDQogIDMNCkdsb2JhbA0KMzUwDQoyMQ0KICAwDQpESUNUSU9OQVJZDQogIDUNCkYNCjMzMA0KQQ0KMTAwDQpBY0RiRGljdGlvbmFyeQ0KMjgxDQoxDQogIDMNClN0YW5kYXJkDQozNTANCjJDDQogIDANCkRJQ1RJT05BUlkNCiAgNQ0KMTANCjMzMA0KQQ0KMTAwDQpBY0RiRGljdGlvbmFyeQ0KMjgxDQoxDQogIDMNClN0YW5kYXJkDQozNTANCjIyDQogIDANCkRJQ1RJT05BUlkNCiAgNQ0KMTENCjMzMA0KQQ0KMTAwDQpBY0RiRGljdGlvbmFyeQ0KMjgxDQoxDQogIDANCkFDREJESUNUSU9OQVJZV0RGTFQNCiAgNQ0KMTINCjMzMA0KQQ0KMTAwDQpBY0RiRGljdGlvbmFyeQ0KMjgxDQoxDQogIDMNCk5vcm1hbA0KMzUwDQoxMw0KMTAwDQpBY0RiRGljdGlvbmFyeVdpdGhEZWZhdWx0DQozNDANCjEzDQogIDANCkFDREJQTEFDRUhPTERFUg0KICA1DQoxMw0KMzMwDQoxMg0KICAwDQpESUNUSU9OQVJZDQogIDUNCjE0DQozMzANCkENCjEwMA0KQWNEYkRpY3Rpb25hcnkNCjI4MQ0KMQ0KICAwDQpESUNUSU9OQVJZDQogIDUNCjE1DQozMzANCkENCjEwMA0KQWNEYkRpY3Rpb25hcnkNCjI4MQ0KMQ0KICAwDQpESUNUSU9OQVJZDQogIDUNCjE2DQozMzANCkENCjEwMA0KQWNEYkRpY3Rpb25hcnkNCjI4MQ0KMQ0KICAwDQpMQVlPVVQNCiAgNQ0KMUENCjMzMA0KRA0KMTAwDQpBY0RiUGxvdFNldHRpbmdzDQogIDENCg0KICA0DQpBMw0KICA2DQoNCiA0MA0KNy41DQogNDENCjIwLjANCiA0Mg0KNy41DQogNDMNCjIwLjANCiA0NA0KNDIwLjANCiA0NQ0KMjk3LjANCiA0Ng0KMC4wDQogNDcNCjAuMA0KIDQ4DQowLjANCiA0OQ0KMC4wDQoxNDANCjAuMA0KMTQxDQowLjANCjE0Mg0KMS4wDQoxNDMNCjEuMA0KIDcwDQoxMDI0DQogNzINCjENCiA3Mw0KMA0KIDc0DQo1DQogIDcNCg0KIDc1DQoxNg0KIDc2DQowDQogNzcNCjINCiA3OA0KMzAwDQoxNDcNCjEuMA0KMTQ4DQowLjANCjE0OQ0KMC4wDQoxMDANCkFjRGJMYXlvdXQNCiAgMQ0KTW9kZWwNCiA3MA0KMQ0KIDcxDQowDQogMTANCjAuMA0KIDIwDQotNDUuMA0KIDExDQoxNjguMA0KIDIxDQo0NS4wDQogMTINCjAuMA0KIDIyDQowLjANCiAzMg0KMC4wDQogMTQNCjAuMA0KIDI0DQotNDUuMA0KIDM0DQowLjANCiAxNQ0KMTY4LjANCiAyNQ0KNDUuMA0KIDM1DQowLjANCjE0Ng0KMC4wDQogMTMNCjAuMA0KIDIzDQowLjANCiAzMw0KMC4wDQogMTYNCjEuMA0KIDI2DQowLjANCiAzNg0KMC4wDQogMTcNCjAuMA0KIDI3DQoxLjANCiAzNw0KMC4wDQogNzYNCjENCjMzMA0KMTcNCiAgMA0KTEFZT1VUDQogIDUNCjFFDQozMzANCkQNCjEwMA0KQWNEYlBsb3RTZXR0aW5ncw0KICAxDQoNCiAgNA0KQTMNCiAgNg0KDQogNDANCjcuNQ0KIDQxDQoyMC4wDQogNDINCjcuNQ0KIDQzDQoyMC4wDQogNDQNCjQyMC4wDQogNDUNCjI5Ny4wDQogNDYNCjAuMA0KIDQ3DQowLjANCiA0OA0KMC4wDQogNDkNCjAuMA0KMTQwDQowLjANCjE0MQ0KMC4wDQoxNDINCjEuMA0KMTQzDQoxLjANCiA3MA0KMA0KIDcyDQoxDQogNzMNCjANCiA3NA0KNQ0KICA3DQoNCiA3NQ0KMTYNCiA3Ng0KMA0KIDc3DQoyDQogNzgNCjMwMA0KMTQ3DQoxLjANCjE0OA0KMC4wDQoxNDkNCjAuMA0KMTAwDQpBY0RiTGF5b3V0DQogIDENCkxheW91dDENCiA3MA0KMQ0KIDcxDQoxDQogMTANCjAuMA0KIDIwDQowLjANCiAxMQ0KNDIwLjANCiAyMQ0KMjk3LjANCiAxMg0KMC4wDQogMjINCjAuMA0KIDMyDQowLjANCiAxNA0KMWUrMjANCiAyNA0KMWUrMjANCiAzNA0KMWUrMjANCiAxNQ0KLTFlKzIwDQogMjUNCi0xZSsyMA0KIDM1DQotMWUrMjANCjE0Ng0KMC4wDQogMTMNCjAuMA0KIDIzDQowLjANCiAzMw0KMC4wDQogMTYNCjEuMA0KIDI2DQowLjANCiAzNg0KMC4wDQogMTcNCjAuMA0KIDI3DQoxLjANCiAzNw0KMC4wDQogNzYNCjENCjMzMA0KMUINCiAgMA0KTUFURVJJQUwNCiAgNQ0KMUYNCjEwMg0Ke0FDQURfUkVBQ1RPUlMNCjMzMA0KRQ0KMTAyDQp9DQozMzANCkUNCjEwMA0KQWNEYk1hdGVyaWFsDQogIDENCkJ5QmxvY2sNCiAgMg0KDQogNzANCjANCiA0MA0KMS4wDQogNzENCjENCiA0MQ0KMS4wDQogOTENCi0xMDIzNDEwMTc3DQogNDINCjEuMA0KIDcyDQoxDQogIDMNCg0KIDczDQoxDQogNzQNCjENCiA3NQ0KMQ0KIDQ0DQowLjUNCiA3Mw0KMA0KIDQ1DQoxLjANCiA0Ng0KMS4wDQogNzcNCjENCiAgNA0KDQogNzgNCjENCiA3OQ0KMQ0KMTcwDQoxDQogNDgNCjEuMA0KMTcxDQoxDQogIDYNCg0KMTcyDQoxDQoxNzMNCjENCjE3NA0KMQ0KMTQwDQoxLjANCjE0MQ0KMS4wDQoxNzUNCjENCiAgNw0KDQoxNzYNCjENCjE3Nw0KMQ0KMTc4DQoxDQoxNDMNCjEuMA0KMTc5DQoxDQogIDgNCg0KMjcwDQoxDQoyNzENCjENCjI3Mg0KMQ0KMTQ1DQoxLjANCjE0Ng0KMS4wDQoyNzMNCjENCiAgOQ0KDQoyNzQNCjENCjI3NQ0KMQ0KMjc2DQoxDQogNDINCjEuMA0KIDcyDQoxDQogIDMNCg0KIDczDQoxDQogNzQNCjENCiA3NQ0KMQ0KIDk0DQo2Mw0KICAwDQpNQVRFUklBTA0KICA1DQoyMA0KMTAyDQp7QUNBRF9SRUFDVE9SUw0KMzMwDQpFDQoxMDINCn0NCjMzMA0KRQ0KMTAwDQpBY0RiTWF0ZXJpYWwNCiAgMQ0KQnlMYXllcg0KICAyDQoNCiA3MA0KMA0KIDQwDQoxLjANCiA3MQ0KMQ0KIDQxDQoxLjANCiA5MQ0KLTEwMjM0MTAxNzcNCiA0Mg0KMS4wDQogNzINCjENCiAgMw0KDQogNzMNCjENCiA3NA0KMQ0KIDc1DQoxDQogNDQNCjAuNQ0KIDczDQowDQogNDUNCjEuMA0KIDQ2DQoxLjANCiA3Nw0KMQ0KICA0DQoNCiA3OA0KMQ0KIDc5DQoxDQoxNzANCjENCiA0OA0KMS4wDQoxNzENCjENCiAgNg0KDQoxNzINCjENCjE3Mw0KMQ0KMTc0DQoxDQoxNDANCjEuMA0KMTQxDQoxLjANCjE3NQ0KMQ0KICA3DQoNCjE3Ng0KMQ0KMTc3DQoxDQoxNzgNCjENCjE0Mw0KMS4wDQoxNzkNCjENCiAgOA0KDQoyNzANCjENCjI3MQ0KMQ0KMjcyDQoxDQoxNDUNCjEuMA0KMTQ2DQoxLjANCjI3Mw0KMQ0KICA5DQoNCjI3NA0KMQ0KMjc1DQoxDQoyNzYNCjENCiA0Mg0KMS4wDQogNzINCjENCiAgMw0KDQogNzMNCjENCiA3NA0KMQ0KIDc1DQoxDQogOTQNCjYzDQogIDANCk1BVEVSSUFMDQogIDUNCjIxDQoxMDINCntBQ0FEX1JFQUNUT1JTDQozMzANCkUNCjEwMg0KfQ0KMzMwDQpFDQoxMDANCkFjRGJNYXRlcmlhbA0KICAxDQpHbG9iYWwNCiAgMg0KDQogNzANCjANCiA0MA0KMS4wDQogNzENCjENCiA0MQ0KMS4wDQogOTENCi0xMDIzNDEwMTc3DQogNDINCjEuMA0KIDcyDQoxDQogIDMNCg0KIDczDQoxDQogNzQNCjENCiA3NQ0KMQ0KIDQ0DQowLjUNCiA3Mw0KMA0KIDQ1DQoxLjANCiA0Ng0KMS4wDQogNzcNCjENCiAgNA0KDQogNzgNCjENCiA3OQ0KMQ0KMTcwDQoxDQogNDgNCjEuMA0KMTcxDQoxDQogIDYNCg0KMTcyDQoxDQoxNzMNCjENCjE3NA0KMQ0KMTQwDQoxLjANCjE0MQ0KMS4wDQoxNzUNCjENCiAgNw0KDQoxNzYNCjENCjE3Nw0KMQ0KMTc4DQoxDQoxNDMNCjEuMA0KMTc5DQoxDQogIDgNCg0KMjcwDQoxDQoyNzENCjENCjI3Mg0KMQ0KMTQ1DQoxLjANCjE0Ng0KMS4wDQoyNzMNCjENCiAgOQ0KDQoyNzQNCjENCjI3NQ0KMQ0KMjc2DQoxDQogNDINCjEuMA0KIDcyDQoxDQogIDMNCg0KIDczDQoxDQogNzQNCjENCiA3NQ0KMQ0KIDk0DQo2Mw0KICAwDQpNTElORVNUWUxFDQogIDUNCjIyDQoxMDINCntBQ0FEX1JFQUNUT1JTDQozMzANCjEwDQoxMDINCn0NCjMzMA0KMTANCjEwMA0KQWNEYk1saW5lU3R5bGUNCiAgMg0KU3RhbmRhcmQNCiA3MA0KMA0KICAzDQoNCiA2Mg0KMjU2DQogNTENCjkwLjANCiA1Mg0KOTAuMA0KIDcxDQoyDQogNDkNCjAuNQ0KIDYyDQoyNTYNCiAgNg0KQllMQVlFUg0KIDQ5DQotMC41DQogNjINCjI1Ng0KICA2DQpCWUxBWUVSDQogIDANCk1MRUFERVJTVFlMRQ0KICA1DQoyQw0KMTAyDQp7QUNBRF9SRUFDVE9SUw0KMzMwDQpGDQoxMDINCn0NCjMzMA0KRg0KMTAwDQpBY0RiTUxlYWRlclN0eWxlDQoxNzkNCjINCjE3MA0KMg0KMTcxDQoxDQoxNzINCjANCiA5MA0KMg0KIDQwDQowLjANCiA0MQ0KMC4wDQoxNzMNCjENCiA5MQ0KLTEwNTY5NjQ2MDgNCiA5Mg0KLTINCjI5MA0KMQ0KIDQyDQoyLjANCjI5MQ0KMQ0KIDQzDQo4LjANCiAgMw0KU3RhbmRhcmQNCiA0NA0KNC4wDQozMDANCg0KMzQyDQoyOQ0KMTc0DQoxDQoxNzUNCjENCjE3Ng0KMA0KMTc4DQoxDQogOTMNCi0xMDU2OTY0NjA4DQogNDUNCjQuMA0KMjkyDQowDQoyOTcNCjANCiA0Ng0KNC4wDQogOTQNCi0xMDU2OTY0NjA4DQogNDcNCjEuMA0KIDQ5DQoxLjANCjE0MA0KMS4wDQoyOTQNCjENCjE0MQ0KMC4wDQoxNzcNCjANCjE0Mg0KMS4wDQoyOTUNCjANCjI5Ng0KMA0KMTQzDQozLjc1DQoyNzENCjANCjI3Mg0KOQ0KMjczDQo5DQogIDANCkRJQ1RJT05BUlkNCiAgNQ0KMkQNCjMzMA0KQQ0KMTAwDQpBY0RiRGljdGlvbmFyeQ0KMjgwDQoxDQoyODENCjENCiAgMw0KQ1JFQVRFRF9CWV9FWkRYRg0KMzUwDQoyRQ0KICAzDQpXUklUVEVOX0JZX0VaRFhGDQozNTANCjQwDQogIDANCkRJQ1RJT05BUllWQVINCiAgNQ0KMkUNCjMzMA0KMkQNCjEwMA0KRGljdGlvbmFyeVZhcmlhYmxlcw0KMjgwDQowDQogIDENCjAuMCBAIDIwMDAtMDEtMDFUMDA6MDA6MDAuMDAwMDAwKzAwOjAwDQogIDANCkRJQ1RJT05BUllWQVINCiAgNQ0KNDANCjMzMA0KMkQNCjEwMA0KRGljdGlvbmFyeVZhcmlhYmxlcw0KMjgwDQowDQogIDENCjAuMCBAIDIwMDAtMDEtMDFUMDA6MDA6MDAuMDAwMDAwKzAwOjAwDQogIDANCkVORFNFQw0KICAwDQpFT0YNCg=="
+    },
     "underbody": {
       "faceZ": -28.0,
       "recess": 0.85,
@@ -982,7 +1037,7 @@
       "z": 20.0
     }
   },
-  "assemblyKg": 2.4978982455918066,
+  "assemblyKg": 2.496475708492578,
   "gaitControls": {
     "gaitCrawl": {
       "period": "52 mm / 4.0 s",
@@ -1116,63 +1171,43 @@
     }
   },
   "edgeAxis": {
-    "roll": 0.15614096011333042,
+    "roll": 0.15569190701626937,
     "hip": 0.24159804187414083,
     "knee": 0.2502836506514564,
-    "max-roll": 0.15622004962076633,
-    "max-hip": 0.254889324938245,
-    "max-knee": 0.25659381726609
+    "max-roll": 0.15577074891864404,
+    "max-hip": 0.2475059159228594,
+    "max-knee": 0.2554357727098181
   },
   "reactionMarginsNm": {
-    "right": [
-      0.0546,
-      0.0303,
-      0.0061
+    "look": [
+      0.0723,
+      0.0484,
+      0.0245
     ],
     "left": [
-      0.0546,
-      0.0303,
-      0.0061
+      0.0722,
+      0.0515,
+      0.0278
     ],
-    "crawl": [
-      0.0464,
-      0.0387,
-      0.0139
+    "right": [
+      0.0696,
+      0.0516,
+      0.0278
     ],
     "levelWalk": [
-      0.0644,
-      0.0414,
-      0.0184
-    ],
-    "gaitCrawl": [
-      0.0542,
-      0.043,
-      0.019
-    ],
-    "turnright": [
-      0.0654,
-      0.045,
-      0.0212
-    ],
-    "turnleft": [
-      0.0654,
-      0.0454,
-      0.0216
-    ],
-    "look": [
-      0.0734,
-      0.0495,
-      0.0257
+      0.0694,
+      0.0561,
+      0.0325
     ],
     "walk": [
-      0.067,
-      0.0535,
-      0.0308
+      0.0682,
+      0.0574,
+      0.034
     ],
     "back": [
-      0.067,
-      0.0535,
-      0.0308
+      0.0682,
+      0.0574,
+      0.034
     ],
     "squat": [
       0.0341,
@@ -1184,40 +1219,60 @@
       0.0363,
       0.0363
     ],
-    "orbit": [
-      0.08,
-      0.0583,
-      0.0366
-    ],
     "scrape": [
       0.0383,
       0.0383,
       0.0383
     ],
+    "crawl": [
+      0.0464,
+      0.0464,
+      0.0394
+    ],
+    "turnright": [
+      0.0686,
+      0.0657,
+      0.0424
+    ],
+    "turnleft": [
+      0.0686,
+      0.066,
+      0.0427
+    ],
+    "gaitCrawl": [
+      0.056,
+      0.056,
+      0.044
+    ],
     "dance": [
       0.0555,
       0.0555,
-      0.0402
-    ],
-    "sway": [
-      0.0616,
-      0.0616,
-      0.0416
+      0.0445
     ],
     "sit": [
       0.0792,
-      0.0687,
-      0.0469
+      0.0694,
+      0.0477
+    ],
+    "orbit": [
+      0.0676,
+      0.0677,
+      0.0483
     ],
     "bow": [
-      0.0489,
-      0.0489,
-      0.0489
+      0.0506,
+      0.0506,
+      0.0506
+    ],
+    "sway": [
+      0.0706,
+      0.0707,
+      0.0588
     ],
     "pushup": [
       0.0616,
       0.0616,
-      0.0593
+      0.06
     ]
   },
   "manual": [
@@ -1279,7 +1334,7 @@
   "underbody": {
     "underbody": {
       "caption": "평면 바닥 1.2 mm  ·  볼트 32개 모두 0.85 mm 안쪽  ·  H 대비 전신 출력물 +4.96 g",
-      "parts": 359,
+      "parts": 353,
       "heads": 32,
       "section": {
         "cuts": "5",
@@ -1314,7 +1369,7 @@
   },
   "assembly": {
     "steps": 31,
-    "parts": 971,
+    "parts": 965,
     "headSolids": 39,
     "headModes": [
       "inside",
@@ -1322,11 +1377,11 @@
       "front"
     ],
     "receivers": {
-      "frame": 50,
+      "frame": 46,
       "leg": 46
     },
-    "totalReceivers": 234,
-    "totalTaps": 194,
+    "totalReceivers": 230,
+    "totalTaps": 190,
     "inserts": 40
   },
   "mobilePlayback": {
@@ -1334,14 +1389,14 @@
     "repeat": true,
     "traces": false,
     "started": true,
-    "advancedMm": 430.08333333333337
+    "advancedMm": 286
   },
   "mobile": {
     "layout": "whole",
-    "solids": "971",
-    "frameSha256": "d61f33286820bed59aeb8eac1d74349640211785d6f68d01138140134638e1be",
+    "solids": "965",
+    "frameSha256": "260d7b820ca4e359dd8a5c705c8f3293cc983fc1880acdb55a43a3361f1d9637",
     "legSha256": "e1ccfbca52e158ad1d40b66567f91737a70894537cdb6e7c44c026dba4512767",
-    "loadsSha256": "1dd3cc6aa2b464d5d473e5984b826bb4e3ae53584942a35c310233d5bfab93af",
+    "loadsSha256": "1ad170e277c0076f173e2b1289533f47681b4d966b3e8a02887ba4ad7df13982",
     "fkError": "4.999799185778642e-12",
     "tab": "motion",
     "motion": "walk",
@@ -1482,7 +1537,7 @@
   "mobileUnderbody": {
     "underbody": {
       "caption": "평면 바닥 1.2 mm  ·  볼트 32개 모두 0.85 mm 안쪽  ·  H 대비 전신 출력물 +4.96 g",
-      "parts": 359,
+      "parts": 353,
       "heads": 32,
       "section": {
         "cuts": "5",
@@ -1503,7 +1558,7 @@
   },
   "mobileAssembly": {
     "steps": 31,
-    "parts": 971,
+    "parts": 965,
     "headSolids": 39,
     "headModes": [
       "inside",
@@ -1511,11 +1566,11 @@
       "front"
     ],
     "receivers": {
-      "frame": 50,
+      "frame": 46,
       "leg": 46
     },
-    "totalReceivers": 234,
-    "totalTaps": 194,
+    "totalReceivers": 230,
+    "totalTaps": 190,
     "inserts": 40
   }
 }
