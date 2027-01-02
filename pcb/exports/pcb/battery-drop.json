@@ -6,7 +6,7 @@
     "Shapely >=2"
   ],
   "inputs_sha256": {
-    "exports/pcb/geometry.json": "d8330081cbf23d3bf35870b37dc08fcd31d19e05dda07b199957afd971626497",
+    "exports/pcb/geometry.json": "593ba627bc88ffe93b25eaaa189e40fb9ee3ea58dd5cdfa0a47086423e07a781",
     "pack_connector.py": "347c8ea064264b21ef45ed79b423104b496fead8f8f4ad68b1eab5744b03edba",
     "battery_routes.py": "c5827c1aa84305a4b0cea24caf4162f6ca1b28b65b24ac71eed5807b05ec8e4e",
     "battery_drop.py": "c51b57eced640e2e20b9a92b78351e23e77e07b6a173fc0752a2b56537b70d88"

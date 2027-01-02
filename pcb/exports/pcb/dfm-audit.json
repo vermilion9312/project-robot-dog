@@ -1,7 +1,7 @@
 {
-  "revision": "0.9.4",
-  "board_sha256": "d1b36d24f0bcbb0db9c23297fb3f4e53fd6987bfa8d250ba917895218f390f9c",
-  "gerber_sha256": "2bd30d826083347c08690a068a7eaea35a34780f5f9f3aff61073f9dec072c86",
+  "revision": "0.9.5",
+  "board_sha256": "1fd1d8b9a112f50c979d1bd300fd3a3c136f24c5ed0f2a0493e1775cf63eec88",
+  "gerber_sha256": "a10361bd5430bc04c7c60ad59bd287fa0afc675c9cf7fda0c1b50931379e02e2",
   "scope": "Local Gerber and drill checks. Excludes manufacturer approval and physical testing.",
   "units": "mm",
   "mask_color": "blue or green",
@@ -608,7 +608,7 @@
       "paste_valid_centers": 610,
       "mask_valid_centers": 706,
       "silk_apertures_mm": {
-        "0.18": 7851,
+        "0.18": 7864,
         "0.19": 1584,
         "0.2": 354,
         "0.22": 19,
@@ -687,9 +687,9 @@
       },
       "Q20_4": {
         "windows": 1,
-        "cu": 0.5275,
-        "paste": 0.32,
-        "mask": 0.0
+        "cu": 0.5697,
+        "paste": 0.3397,
+        "mask": 0.05
       },
       "Q20_5": {
         "windows": 1,
@@ -723,38 +723,38 @@
       },
       "U26_1": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U26_2": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U26_3": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U26_4": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U26_5": {
         "windows": 1,
         "cu": 0.14785,
         "paste": 0.14776,
-        "mask": 0.04
+        "mask": 0.026
       },
       "U26_6": {
         "windows": 2,
         "cu": 0.425,
-        "paste": 0.375,
+        "paste": 0.37053,
         "mask": 0.04
       },
       "U26_7": {
@@ -772,49 +772,49 @@
       "U26_9": {
         "windows": 2,
         "cu": 0.84,
-        "paste": 0.76,
+        "paste": 0.75553,
         "mask": 0.04
       },
       "U26_10": {
         "windows": 1,
         "cu": 0.14785,
         "paste": 0.14776,
-        "mask": 0.04
+        "mask": 0.026
       },
       "U27_1": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U27_2": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U27_3": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U27_4": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U27_5": {
         "windows": 1,
         "cu": 0.14785,
         "paste": 0.14776,
-        "mask": 0.04
+        "mask": 0.026
       },
       "U27_6": {
         "windows": 2,
         "cu": 0.425,
-        "paste": 0.375,
+        "paste": 0.37053,
         "mask": 0.04
       },
       "U27_7": {
@@ -832,49 +832,49 @@
       "U27_9": {
         "windows": 2,
         "cu": 0.84,
-        "paste": 0.76,
+        "paste": 0.75553,
         "mask": 0.04
       },
       "U27_10": {
         "windows": 1,
         "cu": 0.14785,
         "paste": 0.14776,
-        "mask": 0.04
+        "mask": 0.026
       },
       "U28_1": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U28_2": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U28_3": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U28_4": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U28_5": {
         "windows": 1,
         "cu": 0.14785,
         "paste": 0.14776,
-        "mask": 0.04
+        "mask": 0.026
       },
       "U28_6": {
         "windows": 2,
         "cu": 0.425,
-        "paste": 0.375,
+        "paste": 0.37053,
         "mask": 0.04
       },
       "U28_7": {
@@ -892,49 +892,49 @@
       "U28_9": {
         "windows": 2,
         "cu": 0.84,
-        "paste": 0.76,
+        "paste": 0.75553,
         "mask": 0.04
       },
       "U28_10": {
         "windows": 1,
         "cu": 0.14785,
         "paste": 0.14776,
-        "mask": 0.04
+        "mask": 0.026
       },
       "U29_1": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U29_2": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U29_3": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U29_4": {
         "windows": 1,
-        "cu": 0.14785,
-        "paste": 0.14776,
-        "mask": 0.04
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
       },
       "U29_5": {
         "windows": 1,
         "cu": 0.14785,
         "paste": 0.14776,
-        "mask": 0.04
+        "mask": 0.026
       },
       "U29_6": {
         "windows": 2,
         "cu": 0.425,
-        "paste": 0.375,
+        "paste": 0.37053,
         "mask": 0.04
       },
       "U29_7": {
@@ -952,22 +952,22 @@
       "U29_9": {
         "windows": 2,
         "cu": 0.84,
-        "paste": 0.76,
+        "paste": 0.75553,
         "mask": 0.04
       },
       "U29_10": {
         "windows": 1,
         "cu": 0.14785,
         "paste": 0.14776,
-        "mask": 0.04
+        "mask": 0.026
       }
     }
   },
-  "online_zip_sha256": "9c5f5d5ccbfe57ed7b869a2a10e305fad03a4be1437519cd61c8f0a8d388a18a",
-  "online_report_sha256": "0f62af43d51d434bb6399fea17b64103ba0c32eef379760f90dab69090164d2e",
+  "online_zip_sha256": "bfa5be7538e6a5b581079211836873799b11638ac16a6a2a4f18445930cae2aa",
+  "online_report_sha256": "52058b5b1a98aaea4c4786464eb6fb4cb2070441eb41e64e6d0f43486d0d6639",
   "online_pcb_dfm": {
     "profile": "JLCDFM default",
-    "at": "2027-01-02 21:39:01",
+    "at": "2027-01-02 22:08:17",
     "danger": 0,
     "warning": 0,
     "rows": 35,
@@ -976,8 +976,8 @@
   },
   "online_smt_dfm": {
     "profile": "JLCDFM default",
-    "at": "2027-01-02 21:39:01",
-    "danger": 96,
+    "at": "2027-01-02 22:08:17",
+    "danger": 63,
     "warning": 0,
     "rows": 18,
     "placements": 223,

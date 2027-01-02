@@ -1,5 +1,5 @@
 {
-  "pcb_sha256": "d1b36d24f0bcbb0db9c23297fb3f4e53fd6987bfa8d250ba917895218f390f9c",
+  "pcb_sha256": "1fd1d8b9a112f50c979d1bd300fd3a3c136f24c5ed0f2a0493e1775cf63eec88",
   "coordinates": "mm, Y increases from head to rear",
   "scope": "Sum of copper widths across each cut through the stored inner pour, subtracting drill voids. Excludes pad copper extending beyond the pour. Parallel spans do not imply uniform current. No via entry, local constriction, heating or electrical rating inferred.",
   "y_step_mm": 0.05,

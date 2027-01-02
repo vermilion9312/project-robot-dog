@@ -1,10 +1,10 @@
-# RobotDog Main v0.9.4 · MG125-J 통합 기판
+# RobotDog Main v0.9.5 · MG125-J 통합 기판
 
 **3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. 실물로 12개 모터를 동시에 구동하는 부하·발열 시험은 남아 있다.
 
-**[JLCDFM 온라인 PCB 재검사](JLCDFM.md)에서 위험 0건, 경고 0건을 확인했다.** [공식 보고서 PDF](exports/pcb/JLCDFM-v0.9.4.pdf)와 [검사에 사용한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.4_4L_1oz.zip)을 함께 보관한다. 발주 전에는 커넥터 완성홀 공차와 전원 IC 솔더마스크 정렬을 확인한다.
+**[JLCDFM 온라인 PCB 재검사](JLCDFM.md)에서 위험 0건, 경고 0건을 확인했다.** [공식 보고서 PDF](exports/pcb/JLCDFM-v0.9.5.pdf)와 [검사에 사용한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.5_4L_1oz.zip)을 함께 보관한다. 발주 전에는 커넥터 완성홀 공차와 전원 IC 솔더마스크 정렬을 확인한다.
 
-**[공식 SMT DFM 재검사](SMT-DFM.md) 결과는 표시 위험 96건, 경고 0건이며 실장 발주를 보류한다.** 부품 223개를 검사했다. 실크 가림, Q20의 리드와 홀 간격 및 패드 미인식, D1의 리드 여유 문제는 해소했다. 남은 관통홀 공차와 전원부 납땜 조건은 제조사 확인이 필요하다. [부품별 내역](exports/smt-dfm/findings.csv) · [접점별 면적 비교](exports/smt-dfm/contact-check.csv)
+**[공식 SMT DFM 재검사](SMT-DFM.md)에서 표시 위험은 96건에서 63건으로 줄었고 경고는 0건이다.** 223개 부품 중 U26~U29와 Q20의 패드와 스텐실을 수정했다. 전원부 지적 43건 중 33건이 해소됐다. 남은 10건은 분할 인쇄하는 접점과 관련된다. 조립사가 마스크 정렬과 최종 인쇄 도면을 확인할 때까지 실장 발주를 보류한다. [부품별 내역](exports/smt-dfm/findings.csv) · [접점별 면적 비교](exports/smt-dfm/contact-check.csv)
 
 [로컬 제조성 재검사](DFM.md) · [제조사 전달 사양](exports/pcb/fabrication-notes.txt) · [패드별 실크 간격](exports/pcb/dfm-silk.csv) · [글자 크기](exports/pcb/dfm-text.csv)
 
@@ -95,11 +95,11 @@ python -B pcb/plane_sections.py
 
 ### 설계 변경 재현
 
-[보관한 v0.9.3](old/v0.9.3-before-smt/RobotDog_Main_EasyEDA_Pro.zip)에 [입력 보호 소자와 비아](smt_update.py), [LED·센서·전원 IC](smt_lands.py), [센서 하부 배선](smt_sensor.py), [실크](smt_silk.py) 변경을 적용했다. 아래 명령은 pcb/automation 아래 새 폴더에 작업본을 만들고 동박면을 재계산한다. trial094는 사용하지 않은 폴더 이름으로 바꾼다.
+[보관한 v0.9.4](old/v0.9.4-before-power-smt/RobotDog_Main_EasyEDA_Pro.zip)에 [Q20과 U26~U29의 패드·마스크·페이스트 변경](power_smt.py)을 적용했다. 아래 명령은 pcb/automation 아래 새 폴더에 작업본을 만들고 동박면을 재계산한다. trial095는 사용하지 않은 폴더 이름으로 바꾼다.
 
 ```powershell
-python -B pcb/smt_update.py trial094
-python -B pcb/check_editor.py --rebuild trial094
+python -B pcb/power_smt.py trial095
+python -B pcb/check_editor.py --rebuild trial095
 ```
 
-[전원 배선](battery_routes.py) · [서보 배전](servo_routes.py) · [로직 전원](logic_routes.py) · [초기 신호 경로](signal-paths.json) · [이전 버전 제작 절차](old/v0.9.3-before-smt/README.md) · [버전 이력](old/README.md)
+[전원 배선](battery_routes.py) · [서보 배전](servo_routes.py) · [로직 전원](logic_routes.py) · [초기 신호 경로](signal-paths.json) · [이전 버전 제작 절차](old/v0.9.4-before-power-smt/README.md) · [버전 이력](old/README.md)

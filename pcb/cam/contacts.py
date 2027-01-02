@@ -45,9 +45,12 @@ RPA = {
 def overlay():
     copper = sh.from_wkb((D / 'GTL.wkb').read_bytes())
     exposed = copper.intersection(sh.union_all(list(objs('GTS'))))
-    paste = sh.union_all(list(objs('GTP')))
+    apertures = list(objs('GTP'))
+    paste_tree = sh.STRtree(apertures)
     drills = sh.union_all([sh.Point(x, y).buffer(d / 2) for x, y, d in pth])
-    cpl = root / 'exports/smt-dfm/JLCDFM_CPL_v0.9.4.csv'
+    cpl = D / 'JLCDFM_CPL_v0.9.5.csv'
+    if not cpl.is_file():
+        cpl = root / 'exports/smt-dfm' / cpl.name
     seen = set()
     with cpl.open(encoding='utf-8-sig') as handle:
         for rec in csv.DictReader(handle):
@@ -63,12 +66,24 @@ def overlay():
                 g = translate(rotate(model, float(rec['Rotation']), origin=(0, 0)), dx, dy)
                 actual = pins[ref + '_' + pin.split('-')[0]]
                 assert g.distance(sh.Point(actual[2] * MM, actual[3] * MM)) < .4, (ref, pin)
+                # Compare the nine combinations of ±50 um or zero relative
+                # translation. This is a sensitivity check, not a yield model.
+                ids = paste_tree.query(g, predicate='dwithin', distance=.075)
+                windows = [apertures[i] for i in ids]
+                paste = sh.union_all(windows)
+                ratios = [p.area / (p.length * .10) for p in windows]
+                overlaps = [
+                    paste.intersection(translate(g, x, y)).area / g.area
+                    for x in (-.05, 0, .05) for y in (-.05, 0, .05)
+                ]
                 yield dict(
                     ref=ref, model_contact=pin,
                     x_mm=round(g.centroid.x, 4), y_mm=round(g.centroid.y, 4),
                     lead_area_mm2=round(g.area, 4),
                     exposed_copper_pct=round(100 * exposed.intersection(g).area / g.area, 2),
                     total_stencil_pct=round(100 * paste.intersection(g).area / g.area, 2),
+                    min_stencil_pct_9_offsets=round(100 * min(overlaps), 2),
+                    min_aperture_area_ratio_100um=round(min(ratios), 4),
                     nearest_drill_mm=round(g.distance(drills), 4),
                 )
 
