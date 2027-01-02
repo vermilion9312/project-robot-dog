@@ -2,13 +2,13 @@
 
 **3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. 실물로 12개 모터를 동시에 구동하는 부하·발열 시험은 남아 있다.
 
-**[5장 제작·2장 전체 실장 견적 234.25달러](exports/pcba-quote.md)** · [거버 ZIP](exports/pcb/RobotDog_Main_v0.9.7_4L_1oz.zip) · [설계 BOM](exports/smt-dfm/RobotDog_BOM_v0.9.7.csv) · [검토용 좌표](exports/smt-dfm/JLCDFM_CPL_v0.9.7.csv)
+**[5장 제작·2장 전체 실장 견적 234.25달러](exports/pcba-quote.md)** · [거버 ZIP](exports/pcb/RobotDog_Main_v0.9.7_4L_1oz.zip) · [설계 BOM](exports/smt-dfm/RobotDog_BOM_v0.9.7.csv) · [설계용 검사 좌표](exports/smt-dfm/JLCDFM_CPL_v0.9.7.csv)
 
 전원부는 [다리당 8 A 강압기 4개와 보호 회로](POWER.md)를 유지했다. J11은 키와 고정핀이 있는 STDC14다. 녹색 기판 5장을 만들고 2장에 221개씩 모두 실장하는 조건으로 견적을 냈다.
 
 **U5를 사용하려면 기존 MPU용 드라이버를 교체해야 한다.** [ST LSM6DSVETR](https://www.st.com/resource/en/datasheet/lsm6dsv.pdf#page=44)용 드라이버로 바꾼다. 12번 CS는 3.3 V, 1번 SA0은 GND다. I²C 7비트 주소는 `0x6A`다. `WHO_AM_I` 레지스터 `0x0F`의 응답을 확인한 뒤 가속도계와 자이로의 출력 속도와 범위를 설정한다. [공급사 사양](https://www.lcsc.com/product-detail/C41785564.html)은 최대 ±16 g와 ±4,000 °/s다. ETR 전용 제조사 원문을 확인하지 못해 LSM6DSV 제품군의 연결 예와 ETR 라이브러리를 대조했다. 발주 전 세부 사양과 레지스터 호환성을 공급사에 확인한다. 4번 INT1은 PB14에 연결된다. U5를 180° 회전 배치했으므로 실물에서 기체 축에 대한 각 축의 방향과 영점, 인터럽트를 확인한다. C16과 C19는 VDDIO와 VDD의 100 nF 바이패스다. 이전 IMU 전용 C17·C18은 제거했다.
 
-[JLCDFM 온라인 PCB](JLCDFM.md)와 [SMT 검사](SMT-DFM.md)는 이번 버전으로 다시 진행해야 한다. 발주 전에 조립사와 홀 공차, 전원부 마스크 정렬 및 스텐실, 부품 방향을 확인한다.
+[공식 PCB 검사](JLCDFM.md)에서 **위험 6건과 경고 5건**, [공식 SMT 재검사](SMT-DFM.md)에서 **위험 62건과 경고 0건**이 표시됐다. [견적 BOM](exports/quote/JLCPCB_quote_BOM_v0.9.7.csv)은 U25가 0°인 [견적용 검사 좌표](exports/smt-dfm/JLCDFM_quote_CPL_v0.9.7.csv)로 확인했다. 기존 270°를 쓰면 U25 핀이 어긋난다. 발주 전에 내층 동박, 홀 공차, 마스크 정렬, 전원부 스텐실과 부품 방향을 확인한다. [공식 보고서](exports/pcb/JLCDFM-v0.9.7.pdf)
 
 [로컬 제조성 재검사](DFM.md) · [제조사 전달 사양](exports/pcb/fabrication-notes.txt) · [패드별 실크 간격](exports/pcb/dfm-silk.csv) · [글자 크기](exports/pcb/dfm-text.csv)
 

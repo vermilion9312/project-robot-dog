@@ -1,0 +1,385 @@
+{
+  "source": "JLCDFM online PCB and SMT DFM",
+  "inspection_only": true,
+  "files_sha256": {
+    "JLCDFM-v0.9.7.pdf": "0f27b04807319795034d7708f31280008a69fc5d79309a695a90cf81464001ae",
+    "RobotDog_Main_v0.9.7_4L_1oz.zip": "cc3ef713d34f2fe39f9eb9ca2155b4b2ec3ff7ba9b231c58e27da22d6fd14615",
+    "JLCPCB_quote_BOM_v0.9.7.csv": "df3a50ca02b6a7b0fcfadfd0cfa7b0902bac42859deb3d67994925def5204966",
+    "JLCDFM_CPL_v0.9.7.csv": "15dd4e522e819d66bf95a555011f7d0adbb011fe829484418e4cbe7a22f185db",
+    "findings.csv": "ad3a6cd1000f8719f7079bd4ccc07932103402386363444065af24a3bcfd7ab7"
+  },
+  "bom_input": {
+    "bom_rows": 60,
+    "unique_part_numbers": 59,
+    "placements": 221
+  },
+  "pcb_displayed": {
+    "danger": 6,
+    "warning": 5,
+    "good": 1172
+  },
+  "pcb_checks": [
+    {
+      "row": 1,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 2,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 3,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 4,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 5,
+      "danger": 0,
+      "warning": 0,
+      "good": 100
+    },
+    {
+      "row": 6,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 7,
+      "danger": 0,
+      "warning": 0,
+      "good": 10
+    },
+    {
+      "row": 8,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 9,
+      "danger": 0,
+      "warning": 0,
+      "good": 100
+    },
+    {
+      "row": 10,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 11,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 12,
+      "danger": 0,
+      "warning": 0,
+      "good": 169
+    },
+    {
+      "row": 13,
+      "danger": 1,
+      "warning": 1,
+      "good": 197
+    },
+    {
+      "row": 14,
+      "danger": 4,
+      "warning": 0,
+      "good": 66
+    },
+    {
+      "row": 15,
+      "danger": 0,
+      "warning": 0,
+      "good": 100
+    },
+    {
+      "row": 16,
+      "danger": 0,
+      "warning": 0,
+      "good": 200
+    },
+    {
+      "row": 17,
+      "danger": 0,
+      "warning": 0,
+      "good": 13
+    },
+    {
+      "row": 18,
+      "danger": 0,
+      "warning": 0,
+      "good": 14
+    },
+    {
+      "row": 19,
+      "danger": 0,
+      "warning": 0,
+      "good": 50
+    },
+    {
+      "row": 20,
+      "danger": 1,
+      "warning": 1,
+      "good": 48
+    },
+    {
+      "row": 21,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 22,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 23,
+      "danger": 0,
+      "warning": 0,
+      "good": 8
+    },
+    {
+      "row": 24,
+      "danger": 0,
+      "warning": 3,
+      "good": 47
+    },
+    {
+      "row": 25,
+      "danger": 0,
+      "warning": 0,
+      "good": 50
+    },
+    {
+      "row": 26,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 27,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 28,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 29,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 30,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 31,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 32,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 33,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 34,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 35,
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    }
+  ],
+  "displayed": {
+    "danger": 73,
+    "warning": 0,
+    "good": 81
+  },
+  "checks": [
+    {
+      "row": 1,
+      "name": "Component lead too large for hole",
+      "danger": 50,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 2,
+      "name": "Component collision warning",
+      "danger": 0,
+      "warning": 0,
+      "good": 3
+    },
+    {
+      "row": 3,
+      "name": "Component spacing",
+      "danger": 0,
+      "warning": 0,
+      "good": 50
+    },
+    {
+      "row": 4,
+      "name": "Component to board edge distance",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 5,
+      "name": "Lead to hole distance",
+      "danger": 1,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 6,
+      "name": "Silkscreen covered by component",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 7,
+      "name": "Coponent pad spacing",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 8,
+      "name": "Component clipped by board outline",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 9,
+      "name": "Pin inner edge",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 10,
+      "name": "Pin left edge",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 11,
+      "name": "Pin without pad",
+      "danger": 2,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 12,
+      "name": "Pin outer edge",
+      "danger": 4,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 13,
+      "name": "Pin right edge",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 14,
+      "name": "Component lead too small for hole",
+      "danger": 2,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 15,
+      "name": "Component through-hole alignment",
+      "danger": 0,
+      "warning": 0,
+      "good": 28
+    },
+    {
+      "row": 16,
+      "name": "Overlapping component through-hole",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 17,
+      "name": "Missing hole for component pin",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 18,
+      "name": "Lead area overlapping pad",
+      "danger": 14,
+      "warning": 0,
+      "good": 0
+    }
+  ],
+  "report_generated_at": "2027-01-02 23:45:02",
+  "u25": {
+    "mpn": "TPS54302DDCR",
+    "order_code": "C311983",
+    "cpl_rotation_deg": 270
+  },
+  "through_hole_limit": {
+    "row": 1,
+    "total_results": 82,
+    "displayed": 50,
+    "not_displayed": 32,
+    "remaining_severities": null
+  },
+  "matched_bom_rows": 60,
+  "board_mm": [
+    90,
+    168
+  ],
+  "layers": 4
+}

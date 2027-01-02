@@ -1,6 +1,6 @@
 # RobotDog Main v0.9.7 로컬 제조성 재검사
 
-[온라인 검사](JLCDFM.md)는 v0.9.7에서 다시 진행해야 한다. 아래 수치는 저장한 EasyEDA Pro 프로젝트의 거버와 드릴을 별도로 측정한 결과다. FR-4 1.6 mm, 내·외층 모두 1 oz인 4층 기판과 청색 또는 녹색 솔더마스크를 기준으로 삼았다.
+[공식 PCB 검사](JLCDFM.md)에서 위험 6건과 경고 5건이 표시됐다. 아래 수치는 저장한 EasyEDA Pro 프로젝트의 거버와 드릴을 별도로 측정한 결과다. FR-4 1.6 mm, 내·외층 모두 1 oz인 4층 기판과 청색 또는 녹색 솔더마스크를 기준으로 삼았다.
 
 [검사한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.7_4L_1oz.zip) · [원본 ZIP](RobotDog_Main_EasyEDA_Pro.zip) · [측정 결과](exports/pcb/dfm-audit.json) · [제조사 전달용 사양](exports/pcb/fabrication-notes.txt) · [이전 검사](old/v0.9.6-before-economic/DFM.md)
 
@@ -37,13 +37,13 @@
 | 비아끼리 / 부품 도금홀끼리 홀 간격 | 0.506 / 1.440 | 0.200 / 0.450 |
 | 부품 도금홀 링 | 0.350 | 권장 0.200 |
 | 마스크 개구와 다른 네트 동박 | 0.159 | 0.090 |
-| 상면 / 하면 마스크 개구 사이 폭 | 0.162 / 0.638 | 청색·녹색 0.100 |
+| 상면 / 하면 마스크 개구 사이 폭 | 0.164 / 0.638 | 청색·녹색 0.100 |
 
 ## 제조사 확인 사항
 
 - 도금홀 679개는 비아 595개, Molex 80개, JP1 2개, J20 2개다. 비도금 드릴 10개는 J11 정렬홀 2개와 H1~H8 고정홀 8개다. H9와 H10은 GKO의 Ø13 mm 내부 가공선이다. J11 정렬홀과 SWDIO 비아의 드릴 간격은 0.532 mm다.
 - [TI RPA0010A 주 4](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=32)의 편측 0.07 mm 이상은 제조사별로 달라지는 예시다. 1~4번 패드 폭 0.28 mm와 피치 0.50 mm에 그대로 적용하면 마스크가 0.08 mm 남아 [JLCPCB 공개 기준](https://jlcpcb.com/capabilities/pcb-capabilities) 0.10 mm보다 좁다. 이번 도면은 편측 0.025 mm를 적용해 직선부에 0.17 mm를 남겼다. 이 때문에 마스크 위치 오차에 더 민감하다. LDI 정렬과 각 패드의 전면 노출을 확인한 뒤 [최종 스텐실 도면과 초도품을 검사](SMT-DFM.md)한다.
 - [Molex 5267](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/526/5267/022035045_sd.pdf#page=2)은 피치 2.50 mm, 홀 Ø0.85 mm다. [XT60PB-M](https://www.china-amass.net/uploads/62.XT60PB-M-SPEC-2025V0.pdf)은 피치 7.20 mm, 홀 Ø4.60 mm다. 설계값은 도면 범위에 있다. [일반 도금홀 공차](https://jlcpcb.com/help/article/difference-and-tolerance-explanation-between-via-and-pad-holes)로는 필요한 완성홀 범위를 보장할 수 없어 각각 Ø0.80~0.90 mm, Ø4.60~4.70 mm를 별도 발주 조건으로 명시했다.
-- [공식 SMT DFM](SMT-DFM.md) 재검사가 남아 있다. 실물 체결, 실제 리플로 품질과 [12개 모터 부하·발열 시험](CURRENT.md)은 별도로 확인해야 한다. [전원 검증 절차](POWER.md)를 따른다.
+- [공식 SMT DFM](SMT-DFM.md)에서 견적용 U25 방향을 보정한 뒤에도 커넥터 52건과 전원부 10건이 표시됐다. 실물 체결, 실제 리플로 품질과 [12개 모터 부하·발열 시험](CURRENT.md)은 별도로 확인해야 한다. [전원 검증 절차](POWER.md)를 따른다.
 
 검사한 PCB 원본 SHA-256은 `7f69fa92da2100690f2873c9adfc302859b22e45503e2c42a4d95bf01d46f803`이다.

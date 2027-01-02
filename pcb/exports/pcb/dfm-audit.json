@@ -962,6 +962,27 @@
     }
   },
   "quote_zip_sha256": "cc3ef713d34f2fe39f9eb9ca2155b4b2ec3ff7ba9b231c58e27da22d6fd14615",
-  "online_pcb_dfm": "Pending for v0.9.7",
-  "online_smt_dfm": "Pending for v0.9.7"
+  "online_pcb_dfm": {
+    "report": "JLCDFM-v0.9.7.pdf",
+    "checks": 35,
+    "displayed": {
+      "danger": 6,
+      "warning": 5,
+      "good": 1172
+    },
+    "review_required": true
+  },
+  "online_smt_dfm": {
+    "report": "JLCDFM-v0.9.7.pdf",
+    "checks": 18,
+    "bom": "JLCPCB_quote_BOM_v0.9.7.csv",
+    "cpl": "JLCDFM_quote_CPL_v0.9.7.csv",
+    "displayed": {
+      "danger": 62,
+      "warning": 0,
+      "good": 81
+    },
+    "details": "../smt-dfm/inspection.json",
+    "review_required": true
+  }
 }

@@ -3,7 +3,7 @@ Fabrication review notes
 
 Use FR-4, 1.60 mm finished board, four copper layers, 1 oz copper on
 both outer and both inner layers. Use blue or green solder mask with
-white silkscreen. Minimum solder mask web in the design is approximately 0.162 mm.
+white silkscreen. Minimum solder mask web in the design is approximately 0.164 mm.
 Tent all 595 vias on both sides. Preserve the mask webs on U26-U29.
 Confirm LDI mask registration and full land exposure on U26-U29 before
 production. Nominal per-side expansion is 0.025 mm at pins 1-4, 0.026 mm
@@ -56,7 +56,15 @@ For J11 option -P remove the pickup pad after assembly.
 
 L1-L5 use FEXU0660S, maximum body height 6.0 mm. Check assembled
 height against the 6.5 mm limit. Confirm exact manufacturer part numbers.
-Hold assembly pending updated PCB and SMT DFM and engineering review.
+Hold assembly pending engineering review of the PCB and SMT findings.
+Review the four G1 via-to-plane flags against the final copper image.
+Verify mask coverage at the vias near L5 pad 2 and C19 pad 1.
+Check C16 legend clearance to the nearby via.
+
+For U25 TPS54302DDCR, confirm pin 1 (GND) at the lower left in top
+view with the head connectors up. The JLCDFM model for quoted C311983
+requires 0 degrees. The original C316459 model uses 270 degrees.
+Do not reuse the C316459 placement file with C311983.
 The JLCDFM CPL is for model alignment during inspection only. Confirm
 machine origins and polarity before assembly, including J20 pin 1 (+).
 Please confirm any changes before drilling or cutting a stencil.

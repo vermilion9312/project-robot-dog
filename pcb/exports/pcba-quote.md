@@ -49,9 +49,9 @@
 | **조립 합계** | **182.68** |
 | **제작 및 조립 합계** | **234.25** |
 
-[최신 거버](pcb/RobotDog_Main_v0.9.7_4L_1oz.zip) · [견적 BOM](quote/JLCPCB_quote_BOM_v0.9.7.csv) · [설계 BOM](smt-dfm/RobotDog_BOM_v0.9.7.csv) · [견적용 좌표](smt-dfm/JLCDFM_CPL_v0.9.7.csv) · [제조사 확인 사항](pcb/fabrication-notes.txt)
+[최신 거버](pcb/RobotDog_Main_v0.9.7_4L_1oz.zip) · [견적 BOM](quote/JLCPCB_quote_BOM_v0.9.7.csv) · [설계 BOM](smt-dfm/RobotDog_BOM_v0.9.7.csv) · [견적 산출 당시 좌표](smt-dfm/JLCDFM_CPL_v0.9.7.csv) · [견적 BOM 재검사용 좌표](smt-dfm/JLCDFM_quote_CPL_v0.9.7.csv) · [제조사 확인 사항](pcb/fabrication-notes.txt)
 
-[견적에 사용한 거버](../old/v0.9.7-standard-trial/exports/pcb/RobotDog_Main_v0.9.7_4L_1oz.zip)는 두 센서 시안의 공통 배선이다. 최종 센서 품번 반영 후 다시 내보내 [제조성 검사](../DFM.md)를 실시했다. 외곽, 드릴, 마스크, 스텐실 및 실크는 같다. 동박 재출력 시 상면 면적 차이는 0.000001 mm² 미만이고 나머지 3층은 같다. 발주 전 [공식 PCB·SMT 재검사와 방향 확인](../SMT-DFM.md)이 필요하다. 도면 확인, 스텐실 별도 요구, 엑스레이 검사나 공차 요청에 따라 견적이 달라질 수 있다.
+[견적에 사용한 거버](../old/v0.9.7-standard-trial/exports/pcb/RobotDog_Main_v0.9.7_4L_1oz.zip)는 두 센서 시안의 공통 배선이다. 최종 센서 품번 반영 후 다시 내보내 [제조성 검사](../DFM.md)를 실시했다. 외곽, 드릴, 마스크, 스텐실 및 실크는 같다. 동박 재출력 시 상면 면적 차이는 0.000001 mm² 미만이고 나머지 3층은 같다. [공식 재검사](../SMT-DFM.md)에서 견적용 U25(C311983)의 방향 오류 11건을 확인했다. 검사 사본에서 U25만 270°에서 0°로 변경하자 11건이 모두 사라졌다. 견적 산출 당시 좌표를 실장에 사용하지 않는다. 제조사와 1번 핀 및 나머지 지적 사항을 확인한다. 도면 확인, 스텐실 별도 요구, 엑스레이 검사나 공차 요청에 따라 견적이 달라질 수 있다.
 
 ## 두 장분 부품비
 

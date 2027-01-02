@@ -2,6 +2,8 @@
 
 [현재 v0.9.7](../README.md)은 MG125-J용 168 × 90 mm 통합 기판이다. 이전 제조 파일을 이 설계에 사용하지 않는다.
 
+- [v0.9.7 견적 BOM 1차 검사](v0.9.7-quote-270/JLCDFM-v0.9.7.pdf) · [U25가 270°인 경우의 지적](v0.9.7-quote-270/findings.csv) · [검사 전 문서](v0.9.7-before-online-dfm/JLCDFM.md) · [방향 보정 후 검사](../SMT-DFM.md)
+
 - [v0.9.7 Standard 비교용 시안](v0.9.7-standard-trial/README.md) · U5가 LSM6DS3TR-C인 시안이다.
 
 - [v0.9.6 원가 절감 전 설계](v0.9.6-before-economic/RobotDog_Main_EasyEDA_Pro.zip) · [5장 전체 실장 견적](v0.9.6-before-economic/exports/pcba-quote.md) · [설계 기록](v0.9.6-before-economic/README.md)
