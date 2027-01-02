@@ -1,4 +1,4 @@
-"""Summarize a v0.9.5 CAM work folder without touching the released design.
+"""Summarize a v0.9.6 CAM work folder without touching the released design.
 
 Run after the Gerber-specific copper, nets, mask, paste, silk and dfm_plot
 checks in the same work folder.  Pass the folder path or its basename.

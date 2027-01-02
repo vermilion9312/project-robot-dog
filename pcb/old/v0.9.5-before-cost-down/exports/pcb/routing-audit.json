@@ -1,0 +1,220 @@
+{
+  "revision": "0.9.5",
+  "board_sha256": "1fd1d8b9a112f50c979d1bd300fd3a3c136f24c5ed0f2a0493e1775cf63eec88",
+  "stage": "Routed, bench verification pending",
+  "fabrication_ready": false,
+  "outline_mm": [
+    168,
+    90
+  ],
+  "thickness_mm": 1.6,
+  "copper_layers": [
+    1,
+    15,
+    16,
+    2
+  ],
+  "dxf_sha256": "e89f080c34d7cb01a0978a5d98ecdb5f9ffb941aee0a3771f27ac433538bdd88",
+  "schematic_pages": 9,
+  "placement_items": 223,
+  "nets": 145,
+  "pads": 707,
+  "NC": 50,
+  "connector_groups": 21,
+  "labeled_connector_pins": 98,
+  "tracks": 1434,
+  "vias": 600,
+  "fills": 50,
+  "pours": 6,
+  "copper_um": [
+    35,
+    35,
+    35,
+    35
+  ],
+  "erc": 0,
+  "drc": {
+    "No Connection": 0,
+    "other": 0
+  },
+  "ratlines": 0,
+  "boot_jumper": {
+    "reference": "JP1",
+    "pitch_mm": 2.54,
+    "default": "OPEN: RUN",
+    "short": "SHORT: BOOT"
+  },
+  "models_3d": {
+    "fitted": 223,
+    "dnp": [],
+    "linked": 223,
+    "unique_models": 27,
+    "missing": [],
+    "step_fitted": 223,
+    "step_dnp": []
+  },
+  "servo_ports": [
+    {
+      "ref": "J1",
+      "leg": "FL",
+      "axis": "HAA",
+      "channel": 0
+    },
+    {
+      "ref": "J31",
+      "leg": "FL",
+      "axis": "HFE",
+      "channel": 1
+    },
+    {
+      "ref": "J32",
+      "leg": "FL",
+      "axis": "KFE",
+      "channel": 2
+    },
+    {
+      "ref": "J2",
+      "leg": "FR",
+      "axis": "HAA",
+      "channel": 3
+    },
+    {
+      "ref": "J33",
+      "leg": "FR",
+      "axis": "HFE",
+      "channel": 4
+    },
+    {
+      "ref": "J34",
+      "leg": "FR",
+      "axis": "KFE",
+      "channel": 5
+    },
+    {
+      "ref": "J3",
+      "leg": "RL",
+      "axis": "HAA",
+      "channel": 6
+    },
+    {
+      "ref": "J35",
+      "leg": "RL",
+      "axis": "HFE",
+      "channel": 7
+    },
+    {
+      "ref": "J36",
+      "leg": "RL",
+      "axis": "KFE",
+      "channel": 8
+    },
+    {
+      "ref": "J4",
+      "leg": "RR",
+      "axis": "HAA",
+      "channel": 9
+    },
+    {
+      "ref": "J37",
+      "leg": "RR",
+      "axis": "HFE",
+      "channel": 10
+    },
+    {
+      "ref": "J38",
+      "leg": "RR",
+      "axis": "KFE",
+      "channel": 11
+    }
+  ],
+  "pack_input": "J20 XT60PB-M",
+  "hidden_designators": [
+    "U25",
+    "U26",
+    "U27",
+    "U28",
+    "U29",
+    "C6",
+    "R2",
+    "R8",
+    "C10",
+    "C11",
+    "C14",
+    "C18",
+    "C20",
+    "C21",
+    "C32",
+    "R13",
+    "R15",
+    "R17",
+    "R21",
+    "R22",
+    "R25",
+    "R31",
+    "R32",
+    "R34",
+    "R35",
+    "R36",
+    "R37",
+    "R39",
+    "R40",
+    "C100",
+    "C101",
+    "C102",
+    "C103",
+    "C104",
+    "C106",
+    "C107",
+    "C108",
+    "C111",
+    "C113",
+    "C121",
+    "C122",
+    "C123",
+    "C125",
+    "C126",
+    "C131",
+    "C133",
+    "C134",
+    "C138",
+    "C139",
+    "C141",
+    "C142",
+    "C147",
+    "C149",
+    "C150",
+    "R102",
+    "R109",
+    "R111",
+    "R112",
+    "R114",
+    "R115",
+    "R116",
+    "R117",
+    "R120",
+    "R123",
+    "R125",
+    "R126",
+    "R129",
+    "R141",
+    "R142",
+    "R143",
+    "R144",
+    "R145",
+    "R146",
+    "R149",
+    "R151",
+    "R152",
+    "R153",
+    "R154",
+    "R155",
+    "R156",
+    "R157",
+    "R158",
+    "R159",
+    "R161",
+    "R162",
+    "R163"
+  ],
+  "frame_contacts": []
+}

@@ -1,10 +1,12 @@
-# RobotDog Main v0.9.5 · MG125-J 통합 기판
+# RobotDog Main v0.9.6 · MG125-J 통합 기판
 
 **3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. 실물로 12개 모터를 동시에 구동하는 부하·발열 시험은 남아 있다.
 
-**[JLCDFM 온라인 PCB 재검사](JLCDFM.md)에서 위험 0건, 경고 0건을 확인했다.** [공식 보고서 PDF](exports/pcb/JLCDFM-v0.9.5.pdf)와 [검사에 사용한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.5_4L_1oz.zip)을 함께 보관한다. 발주 전에는 커넥터 완성홀 공차와 전원 IC 솔더마스크 정렬을 확인한다.
+**[5장 실장 견적](exports/pcba-quote.md)** · [거버 ZIP](exports/pcb/RobotDog_Main_v0.9.6_4L_1oz.zip) · [설계 BOM](exports/smt-dfm/RobotDog_BOM_v0.9.6.csv) · [검토용 좌표](exports/smt-dfm/JLCDFM_CPL_v0.9.6.csv)
 
-**[공식 SMT DFM 재검사](SMT-DFM.md)에서 표시 위험은 96건에서 63건으로 줄었고 경고는 0건이다.** 223개 부품 중 U26~U29와 Q20의 패드와 스텐실을 수정했다. 전원부 지적 43건 중 33건이 해소됐다. 남은 10건은 분할 인쇄하는 접점과 관련된다. 조립사가 마스크 정렬과 최종 인쇄 도면을 확인할 때까지 실장 발주를 보류한다. [부품별 내역](exports/smt-dfm/findings.csv) · [접점별 면적 비교](exports/smt-dfm/contact-check.csv)
+L1~L5는 [CJIANG FEXU0660S](POWER.md)로 변경했다. U5는 [MPU-6000](https://cdn.sparkfun.com/assets/a/4/6/8/e/MPU_6050.pdf#page=21)이다. 8번 /CS를 3.3 V, 9번 AD0를 GND로 고정했다. 3.3 V I²C 주소 0x68과 [WHO_AM_I](https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Register-Map.pdf#page=45) 값 0x68, 가속도계 ±16 g, 자이로 ±2,000 °/s 최대 범위와 16비트 출력을 유지한다. C18은 3.3 V에 병렬인 10 nF다. 두 센서 모두 [단종 공지 대상](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5488/PCN-000614.pdf)이다. 시제품에서 6축 방향, 영점과 인터럽트를 확인한다.
+
+[JLCDFM 온라인 PCB](JLCDFM.md)와 [SMT 검사](SMT-DFM.md)는 이번 버전으로 다시 진행해야 한다. 발주 전에 조립사와 홀 공차, 전원부 마스크 정렬 및 스텐실, 부품 방향을 확인한다.
 
 [로컬 제조성 재검사](DFM.md) · [제조사 전달 사양](exports/pcb/fabrication-notes.txt) · [패드별 실크 간격](exports/pcb/dfm-silk.csv) · [글자 크기](exports/pcb/dfm-text.csv)
 
@@ -28,6 +30,8 @@
 전원을 끄고 캡을 바꾼 다음 다시 켠다. 정상 운전으로 돌아가려면 캡을 빼고 다시 켠다. J11의 SWD로 프로그램할 때는 캡을 꽂을 필요가 없다. ROM 부트로더로 통신할 때에는 헤드 모듈을 분리하고 J9의 USART1을 사용한다. [STM32F103 부팅 설정](https://www.st.com/resource/en/reference_manual/rm0008-.pdf#page=60) · [ST 부트로더 통신 핀](https://www.st.com/resource/en/application_note/an2606-.pdf#page=120)
 
 ## EasyEDA Pro 3D 실장 확인
+
+L1~L5는 공급 라이브러리에서 연결한 FEXU0640S 공용 외형을 쓴다. 높이 간섭은 화면 형상 대신 실제 FEXU0660S의 최대 6.0 mm를 적용했다.
 
 [실장 미리보기](exports/pcb/assembly-3d.png) · [기판과 부품이 포함된 STEP 압축 파일](exports/pcb/RobotDog_Main_STEP.zip) · [3D 모델 연결 정보](models-3d.json)
 
@@ -95,11 +99,11 @@ python -B pcb/plane_sections.py
 
 ### 설계 변경 재현
 
-[보관한 v0.9.4](old/v0.9.4-before-power-smt/RobotDog_Main_EasyEDA_Pro.zip)에 [Q20과 U26~U29의 패드·마스크·페이스트 변경](power_smt.py)을 적용했다. 아래 명령은 pcb/automation 아래 새 폴더에 작업본을 만들고 동박면을 재계산한다. trial095는 사용하지 않은 폴더 이름으로 바꾼다.
+[보관한 v0.9.5](old/v0.9.5-before-cost-down/RobotDog_Main_EasyEDA_Pro.zip)에 [인덕터와 IMU 교체](cost_update.py)를 적용했다. 아래 명령은 pcb/automation 아래 새 폴더에 작업본을 만들고 동박면을 재계산한다. trial096은 사용하지 않은 폴더 이름으로 바꾼다.
 
 ```powershell
-python -B pcb/power_smt.py trial095
-python -B pcb/check_editor.py --rebuild trial095
+python -B pcb/cost_update.py trial096
+python -B pcb/check_editor.py --rebuild trial096
 ```
 
-[전원 배선](battery_routes.py) · [서보 배전](servo_routes.py) · [로직 전원](logic_routes.py) · [초기 신호 경로](signal-paths.json) · [이전 버전 제작 절차](old/v0.9.4-before-power-smt/README.md) · [버전 이력](old/README.md)
+[전원 배선](battery_routes.py) · [서보 배전](servo_routes.py) · [로직 전원](logic_routes.py) · [초기 신호 경로](signal-paths.json) · [이전 버전 제작 절차](old/v0.9.5-before-cost-down/README.md) · [버전 이력](old/README.md)

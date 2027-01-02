@@ -1,0 +1,146 @@
+{
+  "C0603": {
+    "source": "C15849",
+    "uuid": "624118aa3cc7497086c383c2d72e0852",
+    "title": "C0603_L1.6-W0.8-H0.8",
+    "transform": "62.992,31.496,0,0,0,0,0,0,0"
+  },
+  "R0603": {
+    "source": "C25804",
+    "uuid": "112863783b5b41f1b5254f87eedc7932",
+    "title": "R0603",
+    "transform": "31.8897,63.7794,0,90,0,0,0,0,0"
+  },
+  "CONN-TH_22035045": {
+    "source": "C185198",
+    "uuid": "dc11ac78db7749168856262ba664b86d",
+    "title": "CONN-TH_22035045",
+    "transform": "488.188,192.913,0,0,0,0,0,-25.591,-137.795"
+  },
+  "CONN-TH_6P-P2.50_22035065": {
+    "source": "C185191",
+    "uuid": "f834868dbef44e31805ff9d22e4f612d",
+    "title": "CONN-TH_6P-P2.50_22035065",
+    "transform": "685.038,192.913,0,0,0,0,-0.002,-25.591,-137.795"
+  },
+  "TPS56837RPAR": {
+    "source": "C22428366",
+    "uuid": "a89f1c9dac4f4f1d849f77edfbbd9516",
+    "title": "VQFN-10_L3.0-W3.0-P0.50-TPS56838RPAR",
+    "transform": "118.18874,118.18874,0,270,0,0,0,0,0"
+  },
+  "1N5819HW-7-F": {
+    "source": "C82544",
+    "uuid": "31ae3d5c025440ebafdeabfabec0ebeb",
+    "title": "SOD-123_L2.7-W1.6-H1.4-LS3.7",
+    "transform": "146.026,62.992,0,180,0,0,0,0,0"
+  },
+  "SMAJ15A-13-F": {
+    "source": "C110520",
+    "uuid": "f51095f10bda4868a97202a5ed588541",
+    "title": "SMA_L4.4-W2.6-LS5.0-RD",
+    "transform": "204.724,98.425,0,0,0,0,0,0,0"
+  },
+  "BZT52C12-7-F": {
+    "source": "C124196",
+    "uuid": "31ae3d5c025440ebafdeabfabec0ebeb",
+    "title": "SOD-123_L2.7-W1.6-H1.4-LS3.7",
+    "transform": "146.026,62.992,0,180,0,0,0,0,0"
+  },
+  "0451010.MRL": {
+    "source": "C44479",
+    "uuid": "057acbb521724102932efcdaf0739401",
+    "title": "FUSE-SMD_L6.1-W2.7-H2.7",
+    "transform": "240.157,106.299,0,0,0,0,0,0,0"
+  },
+  "GRM32ER71H106KA12L": {
+    "source": "C77102",
+    "uuid": "9bc01558702f4bd6b0b47bb74017b6c5",
+    "title": "C1210_L3.2-W2.5-H2.5",
+    "transform": "125.984,98.425,0,0,0,0,0,0,0"
+  },
+  "GRM32ER71E226KE15L": {
+    "source": "C21397",
+    "uuid": "9bc01558702f4bd6b0b47bb74017b6c5",
+    "title": "C1210_L3.2-W2.5-H2.5",
+    "transform": "125.984,98.425,0,0,0,0,0,0,0"
+  },
+  "RTT25R010FTE": {
+    "source": "C105142",
+    "uuid": "c704f12ea0da45b6b9e7d0ddac98e7f7",
+    "title": "R2512_L6.3-W3.2-H0.6",
+    "transform": "248.031,125.984,0,0,0,0,0,0,0"
+  },
+  "BSC010N04LS6ATMA1": {
+    "source": "C7220836",
+    "uuid": "7ff53215556a4bb6bdfe4e0f5cd9fe9d",
+    "title": "TDSON-8_L6.0-W5.0-P1.27-LS6.2-BL_1",
+    "transform": "196.85,237.007,0,0,0,0,0,0,0"
+  },
+  "TCA9548APWR": {
+    "source": "C130026",
+    "uuid": "3ad29e76e90e413f9b5e5f57db7c305b",
+    "title": "TSSOP-24_L7.8-W4.4-H1.0-LS6.4-P0.65",
+    "transform": "252.188,307.086,0,0,0,0,0,0,0"
+  },
+  "AP2112K-3.3TRG1": {
+    "source": "C51118",
+    "uuid": "6177bbcd6fc94df4b4ba2f22405723a0",
+    "title": "SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL",
+    "transform": "114.173,110.236,0,0,0,0,0,0,0"
+  },
+  "LM74700QDBVRQ1": {
+    "source": "C5119029",
+    "uuid": "1370be37a17e44418ae52e2b4cc1f5e5",
+    "title": "SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95",
+    "transform": "110.73671,114.173,0,90,0,0,0,0,0"
+  },
+  "TPS3700DDCR": {
+    "source": "C33002",
+    "uuid": "1370be37a17e44418ae52e2b4cc1f5e5",
+    "title": "SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95",
+    "transform": "110.236,113.364,0,90,0,0,0,0,0"
+  },
+  "INA180A1IDBVR": {
+    "source": "C122228",
+    "uuid": "3168b22659ce4998ae232d44bb704e0a",
+    "title": "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95",
+    "transform": "114.173,109.636,0,90,0,0,0,0,0"
+  },
+  "TLV9001IDBVR": {
+    "source": "C398363",
+    "uuid": "3168b22659ce4998ae232d44bb704e0a",
+    "title": "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95",
+    "transform": "114.173,109.636,0,90,0,0,0,0,0"
+  },
+  "TPS54302DDCR": {
+    "source": "C316459",
+    "uuid": "b82f856f33de448a91344795012188a2",
+    "title": "TSOT-23-6_L2.9-W1.6-H1.1-LS2.8-P0.95",
+    "transform": "110.45568,114.173,0,90,0,0,0,0,0"
+  },
+  "XAL7030-332MEC": {
+    "source": "C5448588",
+    "uuid": "1c02b0b346cf4688be48f2266837f5fa",
+    "title": "IND-SMD_L7.5-W7.5_XAL7030",
+    "transform": "295.275,295.669,0,0,0,0,0,0,0"
+  },
+  "XAL7030-103MEC": {
+    "source": "C19191652",
+    "uuid": "1c02b0b346cf4688be48f2266837f5fa",
+    "title": "IND-SMD_L7.5-W7.5_XAL7030",
+    "transform": "295.275,295.669,0,0,0,0,0,0,0"
+  },
+  "XT60PB-M": {
+    "source": "C9900017179",
+    "uuid": "d73dd68ae7d14946a2f3e86641bfee40",
+    "title": "CONN-TH_XT60PB-M",
+    "transform": "629.92,318.897,0,180,0,0,0,0,-157.48"
+  },
+  "B-2100S02P-A110": {
+    "source": "C124375",
+    "uuid": "70340d9e381f4936b1a8d2d4f934ccc6",
+    "title": "HDR-TH_2P-P2.54-V-M-1",
+    "transform": "200,100,0,0,0,0,0,0,-118.11"
+  }
+}

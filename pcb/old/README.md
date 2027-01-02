@@ -1,6 +1,8 @@
 # 이전 PCB 설계
 
-[현재 v0.9.5](../README.md)은 MG125-J용 168 × 90 mm 통합 기판이다. 이전 제조 파일을 이 설계에 사용하지 않는다.
+[현재 v0.9.6](../README.md)은 MG125-J용 168 × 90 mm 통합 기판이다. 이전 제조 파일을 이 설계에 사용하지 않는다.
+
+- [v0.9.5 인덕터 및 IMU 변경 전 설계](v0.9.5-before-cost-down/RobotDog_Main_EasyEDA_Pro.zip) · [공식 PDF](v0.9.5-before-cost-down/exports/pcb/JLCDFM-v0.9.5.pdf) · [SMT 판정](v0.9.5-before-cost-down/SMT-DFM.md) · [5장 견적](v0.9.5-before-cost-down/exports/pcba-quote.md)
 
 - [v0.9.5 게이트 1차 수정본](v0.9.5-gate-trial/RobotDog_Main_EasyEDA_Pro.zip) · [공식 PDF](v0.9.5-gate-trial/JLCDFM-v0.9.5.pdf) · 표시 위험 63건, Q20 게이트 경고 1건. 최종판과 파일명이 같다. 이 폴더의 파일은 비교 전용이다.
 

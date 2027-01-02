@@ -38,5 +38,18 @@
 ## 제작 전 검토
 
 1. [Tower Pro MG996R](https://towerpro.com.tw/product/mg996r/)의 실속전류 표기 1.4 A를 단순 합산하면 다리당 4.2 A, 전체 16.8 A다. 서보 6.06 V와 로직 5 V·2 A, 효율 90%, 팩 10.2 V를 가정한 입력 전류는 약 12.2 A다. 실제 구매한 서보의 기동·정지·잠김 전류와 하네스 손실을 실측한다. 강압기 하나의 8 A 사양을 네 채널 동시 연속 정격으로 적용하지 않는다.
-2. [RPA0010A 권장 패턴](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=32)의 8번 VIN은 오른쪽에 접점 세 개가 뻗은 공통 패드다. [Q20 TDSON-8 그림 2](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc010n04ls6-datasheet-en.pdf#page=11)에 따라 소스 1~3번과 드레인 5~9번은 각각 동박과 마스크 개구를 공유한다. 회로도에서 중앙 드레인은 9번이다. [XAL7030](https://www.coilcraft.com/getmedia/0d05a05e-d55d-4a0c-911d-46bd73686633/xal7030.pdf#page=2)의 3.3 µH와 10 µH 모델은 권장 랜드 폭이 다르다. [v0.9.5 거버 검사](DFM.md)에서 Q20과 U26~U29의 스텐실 및 마스크를 대조했다. [전원부 5개 실장 검토](SMT-DFM.md)에 따라 마스크 정렬과 최종 인쇄 개구 도면을 조립사와 대조한다.
+2. [RPA0010A 권장 패턴](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=32)의 8번 VIN은 오른쪽에 접점 세 개가 뻗은 공통 패드다. [Q20 TDSON-8 그림 2](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc010n04ls6-datasheet-en.pdf#page=11)에 따라 소스 1~3번과 드레인 5~9번은 각각 동박과 마스크 개구를 공유한다. 회로도에서 중앙 드레인은 9번이다. [v0.9.6 거버 검사](DFM.md)에서 Q20과 U26~U29의 스텐실 및 마스크를 대조했다. [전원부 5개 실장 검토](SMT-DFM.md)에 따라 마스크 정렬과 최종 인쇄 개구 도면을 조립사와 대조한다.
 3. 입력 커패시터와 VIN·PGND 사이의 루프를 작게 잡고, SW 구리 영역을 FB와 션트 검출선에서 멀리 둔다. 각 IC에서 AGND와 PGND 접속점을 관리한다. 배터리 하부 온도, 부하 과도응답, 콘덴서의 DC 바이어스 저하, 저전압 복귀 반복과 출력별 전류 제한은 시제품에서 검증한다.
+
+## v0.9.6 인덕터 정격과 손실
+
+[CJIANG FEXU0660S 규격 5~6, 13, 20쪽](https://datasheet.lcsc.com/datasheet/pdf/4158325a7fe9ac494ae8a43ae07b39d2.pdf?productCode=C49232926#page=13)의 25 °C 기준값이다. 발열 전류는 온도 40 °C 상승, 포화 전류는 인덕턴스 30% 감소 조건의 대표값이다. 설계 부하는 다리당 4.2 A, 제어 전원 2 A다.
+
+| 위치 및 품번 | 인덕턴스 | 발열 / 포화 전류 | 최대 직류 저항 | 계산 피크 | 권선 손실 |
+|---|---:|---:|---:|---:|---:|
+| L1~L4 [FEXU0660S3R3MGS](https://jlcpcb.com/partdetail/C49232926) 각 1개 | 3.3 µH ±20% | 13 / 14 A | 8.4 mΩ | 4.80 A | 0.149 W |
+| L5 [FEXU0660S100MGS](https://jlcpcb.com/partdetail/C56308145) | 10 µH ±20% | 8.5 / 11 A | 21 mΩ | 2.38 A | 0.085 W |
+
+12.6 V 입력과 명목 주파수 800 / 400 kHz에서 ΔI = Vout × (1 − Vout / Vin) / (L × f), Ipeak = Iout + ΔI / 2로 계산했다. 권선 손실은 (Iout² + ΔI² / 12) × 최대 직류 저항이다. [기존 XAL7030](https://www.coilcraft.com/getmedia/0d05a05e-d55d-4a0c-911d-46bd73686633/xal7030.pdf)의 동일 조건 결과는 각 0.381 W와 0.281 W다. L이 20% 작을 때 800 / 290 kHz 기준 피크는 4.95 A와 2.65 A다.
+
+DC 바이어스, 코어 손실, 고온에서의 저항 증가 및 과전류 보호 동작은 이 단순 계산에서 제외했다. 시제품에서는 12개 동시 기동 시 리플과 최고 온도, 전류 제한, 자세 센서 잡음을 검사한다. 부품 높이 상한 6.0 mm와 후면 허용 높이 6.5 mm 사이 여유는 0.5 mm다. 실장 높이와 프레임 조립 편차를 실물로 확인한다.

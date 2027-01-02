@@ -1,4 +1,4 @@
-RobotDog Main v0.9.5
+RobotDog Main v0.9.6
 Fabrication review notes
 
 Use FR-4, 1.60 mm finished board, four copper layers, 1 oz copper on
@@ -23,7 +23,7 @@ Contact us before changing any drill size or tolerance.
 
 2 JP1 holes, 2.54 mm pitch, 1.10 mm plated holes.
 
-Use RobotDog_Main_v0.9.5_4L_1oz.zip. The plated drill file contains 684
+Use RobotDog_Main_v0.9.6_4L_1oz.zip. The plated drill file contains 684
 unique holes, including all 600 vias. The non-plated drill file contains
 10 holes, J11 locating holes (2 x 1.02 mm) and H1-H8 (8 x 3.56 mm).
 Route H9-H10 as two unplated 13.00 mm internal cutouts per the GKO layer.
@@ -49,11 +49,13 @@ the final stencil and placement file before assembly. Inspect paste
 registration and volume, then X-ray the joints under all five packages
 on the first assembly. Check for opens, bridging and excessive voiding.
 
-U5 is an MPU-6050. Leave its central paddle (25) unsoldered, completely
+U5 is an MPU-6000. Leave its central paddle (25) unsoldered, completely
 covered with solder mask. No paste and no mask opening on this paddle.
 Keep all 24 perimeter pads exposed and pasted.
 
-Hold assembly pending engineering review of the open SMT DFM findings.
+L1-L5 use FEXU0660S, maximum body height 6.0 mm. Check assembled
+height against the 6.5 mm limit. Confirm exact manufacturer part numbers.
+Hold assembly pending updated PCB and SMT DFM and engineering review.
 The JLCDFM CPL is for model alignment during inspection only. Confirm
 machine origins and polarity before assembly, including J20 pin 1 (+).
 Please confirm any changes before drilling or cutting a stencil.

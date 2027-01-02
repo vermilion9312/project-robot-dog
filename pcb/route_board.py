@@ -39,8 +39,13 @@ class Board:
         self.pins={};self.copper=[];self.lines=[];self.vias=[];self.fills=[]
         self.done=set()
         original=json.loads((ORIG/'exports/pcb/geometry.json').read_bytes())['parts']
+        # The v0.8 power libraries predate the FEXU0660S lands and L5 move.
+        coils={c['ref']:c for c in json.loads((ROOT/'exports/pcb/geometry.json').read_bytes())['parts']
+               if c['ref'] in ('L1','L2','L3','L4','L5')}
         for c in original:
             ref=c['ref']
+            if ref in coils:
+                c=coils[ref]
             if ref not in parts or parts[ref]['section'] in ('SERVO','FEEDBACK') or ref=='J20':continue
             for p in c['pads']:
                 x,y=p['x']*MM,-p['y']*MM

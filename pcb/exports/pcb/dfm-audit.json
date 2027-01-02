@@ -1,7 +1,7 @@
 {
-  "revision": "0.9.5",
-  "board_sha256": "1fd1d8b9a112f50c979d1bd300fd3a3c136f24c5ed0f2a0493e1775cf63eec88",
-  "gerber_sha256": "a10361bd5430bc04c7c60ad59bd287fa0afc675c9cf7fda0c1b50931379e02e2",
+  "revision": "0.9.6",
+  "board_sha256": "7f69fa92da2100690f2873c9adfc302859b22e45503e2c42a4d95bf01d46f803",
+  "gerber_sha256": "d22254c4c97f76eba9fe6725bcbec90e046c4479847f93f37991d0f59669c93b",
   "scope": "Local Gerber and drill checks. Excludes manufacturer approval and physical testing.",
   "units": "mm",
   "mask_color": "blue or green",
@@ -608,7 +608,7 @@
       "paste_valid_centers": 610,
       "mask_valid_centers": 706,
       "silk_apertures_mm": {
-        "0.18": 7864,
+        "0.18": 7870,
         "0.19": 1584,
         "0.2": 354,
         "0.22": 19,
@@ -963,24 +963,7 @@
       }
     }
   },
-  "online_zip_sha256": "bfa5be7538e6a5b581079211836873799b11638ac16a6a2a4f18445930cae2aa",
-  "online_report_sha256": "52058b5b1a98aaea4c4786464eb6fb4cb2070441eb41e64e6d0f43486d0d6639",
-  "online_pcb_dfm": {
-    "profile": "JLCDFM default",
-    "at": "2027-01-02 22:08:17",
-    "danger": 0,
-    "warning": 0,
-    "rows": 35,
-    "smt": true,
-    "g2_symmetric_difference_mm2": 0
-  },
-  "online_smt_dfm": {
-    "profile": "JLCDFM default",
-    "at": "2027-01-02 22:08:17",
-    "danger": 63,
-    "warning": 0,
-    "rows": 18,
-    "placements": 223,
-    "reported_limit_per_rule": 50
-  }
+  "quote_zip_sha256": "d8e28996883d07a7bf6bc622c058b150a375dab1cadf5e1566cff1b6a37b6887",
+  "online_pcb_dfm": "Pending for v0.9.6",
+  "online_smt_dfm": "Pending for v0.9.6"
 }

@@ -37,6 +37,8 @@ parts = []
 
 def add(ref, mpn, pkg, value, nets, section):
     parts.append(dict(ref=ref, mpn=mpn, pkg=pkg, value=value, nets=nets, section=section))
+    if ref.startswith('L'):
+        parts[-1]['lcsc'] = {'FEXU0660S3R3MGS': 'C49232926', 'FEXU0660S100MGS': 'C56308145'}[mpn]
 
 
 def resistor(n, code, value, start, end, section):
@@ -115,7 +117,7 @@ cap(108, '100nF', V3, G, s)
 s = 'LOGIC'
 add('U25', 'TPS54302DDCR', 'SOT23-6', 'TPS54302',
     [G, 'V5_SW', VIN, 'V5_FB', EN, 'V5_BOOT'], s)
-add('L5', 'XAL7030-103MEC', 'XAL7030', '10uH', ['V5_SW', L5], s)
+add('L5', 'FEXU0660S100MGS', 'FEXU0660S', '10uH', ['V5_SW', L5], s)
 cap(109, '10uF 50V', VIN, G, s)
 cap(110, '22uF 25V', L5, G, s)
 cap(111, '22uF 25V', L5, G, s)
@@ -131,7 +133,7 @@ for i,s in enumerate(['FL','FR','RL','RR']):
     cable='SERVO_6V_'+s
     add('U'+str(26+i), 'TPS56837RPAR', 'RPA10', 'TPS56837',
         [EN, fb, G, 'PWR_FAULT_N', ss, sw, boot, VIN, G, mode], s)
-    add('L'+str(i+1), 'XAL7030-332MEC', 'XAL7030', '3.3uH', [sw, out], s)
+    add('L'+str(i+1), 'FEXU0660S3R3MGS', 'FEXU0660S', '3.3uH', [sw, out], s)
     add('F'+str(i+1), '0451010.MRL', 'F2410', '10A', [out, cable], s)
     # The fused rail feeds three individual servo connectors on sheet 02.
     r=120+3*i

@@ -76,6 +76,17 @@ def audit(proj,captures):
                 check(q['layer']==12 and mm(q['hole'][1])==4.60 and abs(mm(q['shape'][1])-6.25)<.004
                       and q['net']==('VBAT_RAW' if plus else 'GND') and abs(mm(q['x'])-83.5)<.003
                       and abs(-mm(q['y'])-(149.1 if plus else 141.9))<.003,'XT60 pinout')
+        if r in ('U5','L1','L2','L3','L4','L5'):
+            item=next(c for c in n['components'].values() if c['props']['Designator']==r)
+            check(item['props']['Manufacturer Part']==t['mpn'] and item['props']['Supplier Part' if r=='U5' else 'LCSC Part #']==t['lcsc'],r+' sourcing')
+            if r=='U5':
+                check(item['pinInfoMap']['8']['name']=='/CS' and pads[r,8]=='MAIN_3V3' and pads[r,9]=='GND','I2C straps')
+            else:
+                dx,w,h=(2.125,2.25,6.30)
+                for q in p['pads']:
+                    x=t['x']+(-dx if int(q['num'])==1 else dx)
+                    check(abs(mm(q['x'])-x)<.004 and abs(mm(q['y'])+t['y'])<.004 and
+                          abs(mm(q['shape'][1])-w)<.004 and abs(mm(q['shape'][2])-h)<.004,r+' land dimensions')
         if t['pkg']=='RPA10':
             q=next(q for q in p['pads'] if str(q['num'])=='8')
             check(q['layer']==1 and q['shape'][0]=='POLYGON','VIN fingers')
@@ -121,7 +132,7 @@ def audit(proj,captures):
           and not mechanical['envelope_errors'] and not mechanical['frame_contacts'],'CAD envelope')
     silk=load((captures if (captures/'silk.json').exists() else OUT)/'silk.json')
     revision=next((l['text'].split()[1][1:] for l in silk['labels'] if l['text'].startswith('J V0.9.')), '0.9.1')
-    dfm_revision=revision in ('0.9.2','0.9.3','0.9.4','0.9.5')
+    dfm_revision=revision in ('0.9.2','0.9.3','0.9.4','0.9.5','0.9.6')
     texts=Counter((v.get('text',v.get('value')),mm(v['x']),-mm(v['y']),v['angle']%360,mm(v['fontSize']))
         for k,v in active if (k=='STRING' or k=='ATTR' and v['key']=='Designator' and v['valueVisible'])
         and v['layerId']==3 and not v['mirror'] and v['origin']=='CENTER_MIDDLE')

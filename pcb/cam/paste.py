@@ -20,7 +20,7 @@ coverage = {}
 for k, g in pads.items():
     windows = [i for i in sp.query(g, predicate='intersects') if ps[i].intersection(g).area > 0.00001]
     if k == 'U5_25':
-        # MPU-6050 section 11.4.2 prohibits solder on the exposed paddle.
+        # MPU-6000 section 11.4.2 prohibits solder on the exposed paddle.
         assert not windows and not len(mp.query(g, predicate='intersects'))
         continue
     assert len(windows) > 0 and seen.isdisjoint(windows), (k, windows)

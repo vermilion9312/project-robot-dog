@@ -119,17 +119,17 @@
     "title": "TSOT-23-6_L2.9-W1.6-H1.1-LS2.8-P0.95",
     "transform": "110.45568,114.173,0,90,0,0,0,0,0"
   },
-  "XAL7030-332MEC": {
-    "source": "C5448588",
-    "uuid": "1c02b0b346cf4688be48f2266837f5fa",
-    "title": "IND-SMD_L7.5-W7.5_XAL7030",
-    "transform": "295.275,295.669,0,0,0,0,0,0,0"
+  "FEXU0660S3R3MGS": {
+    "source": "C49232926",
+    "uuid": "e1e32f1404a64c1b8144c6ceb3cabe59",
+    "title": "IND-SMD_L6.2-W6.0_FEXU0640S",
+    "transform": "244.094,236.614,0,0,0,0,0,0,0"
   },
-  "XAL7030-103MEC": {
-    "source": "C19191652",
-    "uuid": "1c02b0b346cf4688be48f2266837f5fa",
-    "title": "IND-SMD_L7.5-W7.5_XAL7030",
-    "transform": "295.275,295.669,0,0,0,0,0,0,0"
+  "FEXU0660S100MGS": {
+    "source": "C56308145",
+    "uuid": "e1e32f1404a64c1b8144c6ceb3cabe59",
+    "title": "IND-SMD_L6.2-W6.0_FEXU0640S",
+    "transform": "244.094,236.614,0,0,0,0,0,0,0"
   },
   "XT60PB-M": {
     "source": "C9900017179",

@@ -1,8 +1,8 @@
-# RobotDog Main v0.9.5 로컬 제조성 재검사
+# RobotDog Main v0.9.6 로컬 제조성 재검사
 
-**[JLCDFM 공식 PCB 재검사](JLCDFM.md)에서 위험 0건, 경고 0건을 확인했다.** 아래 수치는 저장한 EasyEDA Pro 프로젝트의 거버와 드릴을 별도로 측정한 결과다. FR-4 1.6 mm, 내·외층 모두 1 oz인 4층 기판과 청색 또는 녹색 솔더마스크를 기준으로 삼았다.
+[온라인 검사](JLCDFM.md)는 v0.9.6에서 다시 진행해야 한다. 아래 수치는 저장한 EasyEDA Pro 프로젝트의 거버와 드릴을 별도로 측정한 결과다. FR-4 1.6 mm, 내·외층 모두 1 oz인 4층 기판과 청색 또는 녹색 솔더마스크를 기준으로 삼았다.
 
-[검사한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.5_4L_1oz.zip) · [공식 PDF](exports/pcb/JLCDFM-v0.9.5.pdf) · [원본 ZIP](RobotDog_Main_EasyEDA_Pro.zip) · [측정 결과](exports/pcb/dfm-audit.json) · [제조사 전달용 사양](exports/pcb/fabrication-notes.txt) · [이전 검사](old/v0.9.4-before-power-smt/DFM.md)
+[검사한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.6_4L_1oz.zip) · [원본 ZIP](RobotDog_Main_EasyEDA_Pro.zip) · [측정 결과](exports/pcb/dfm-audit.json) · [제조사 전달용 사양](exports/pcb/fabrication-notes.txt) · [이전 검사](old/v0.9.5-before-cost-down/DFM.md)
 
 ## 상면 실크와 조립 방향
 
@@ -14,7 +14,7 @@
 
 ## 전원부와 스텐실
 
-표면실장 패드 623개 중 납땜하는 622개에 페이스트 개구 636개가 대응한다. [MPU-6050 11.4.2절](https://cdn.sparkfun.com/assets/a/4/6/8/e/MPU_6050.pdf#page=43)에 따라 U5의 25번 중앙 접지 구리는 마스크로 덮고 납을 바르지 않는다. 나머지 개구는 해당 접점의 노출 동박 안에 있고, 누락과 중복 배정은 0건이다. 스텐실 개구 간 최소 간격은 0.200 mm다.
+표면실장 패드 623개 중 납땜하는 622개에 페이스트 개구 636개가 대응한다. [MPU-6000 11.4.2절](https://cdn.sparkfun.com/assets/a/4/6/8/e/MPU_6050.pdf#page=43)에 따라 U5의 25번 중앙 접지 구리는 마스크로 덮고 납을 바르지 않는다. 나머지 개구는 해당 접점의 노출 동박 안에 있고, 누락과 중복 배정은 0건이다. 스텐실 개구 간 최소 간격은 0.200 mm다.
 
 - Q20 소스·게이트·드레인에 각각 6개, 1개, 8개 창이 있다. [Infineon 그림 2](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc010n04ls6-datasheet-en.pdf#page=11)의 소스와 드레인 패턴을 유지했다. 중앙 드레인의 창은 1.70 × 1.40 mm 4개다. 게이트 동박 폭은 0.54 mm로 확대하고 마스크를 편측 0.05 mm 열었다. 게이트 창은 0.43 × 0.79 mm로 바꾸고 부품 안쪽으로 0.145 mm 이동했다.
 - U26~U29의 6번은 0.25 × 0.75 mm 두 개, 9번은 0.40 × 0.95 mm 두 개다. [TI의 0.10 mm 스텐실 예시](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=33)에 맞춰 모서리를 R0.05 mm로 둥글게 하고 두 창 사이 0.20 mm를 유지했다. 실제 개구 합계는 각 패드의 87.18%, 89.94%다. 8번 VIN의 세 갈래 형상은 그대로다.
@@ -44,6 +44,6 @@
 - 도금홀 684개는 비아 600개, Molex 80개, JP1 2개, J20 2개다. 비도금 드릴 10개는 J11 정렬홀 2개와 H1~H8 고정홀 8개다. H9와 H10은 GKO의 Ø13 mm 내부 가공선이다. J11 정렬홀과 SWDIO 비아의 드릴 간격은 0.532 mm다.
 - [TI RPA0010A 주 4](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=32)의 편측 0.07 mm 이상은 제조사별로 달라지는 예시다. 1~4번 패드 폭 0.28 mm와 피치 0.50 mm에 그대로 적용하면 마스크가 0.08 mm 남아 [JLCPCB 공개 기준](https://jlcpcb.com/capabilities/pcb-capabilities) 0.10 mm보다 좁다. 이번 도면은 편측 0.025 mm를 적용해 직선부에 0.17 mm를 남겼다. 이 때문에 마스크 위치 오차에 더 민감하다. LDI 정렬과 각 패드의 전면 노출을 확인한 뒤 [최종 스텐실 도면과 초도품을 검사](SMT-DFM.md)한다.
 - [Molex 5267](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/526/5267/022035045_sd.pdf#page=2)은 피치 2.50 mm, 홀 Ø0.85 mm다. [XT60PB-M](https://www.china-amass.net/uploads/62.XT60PB-M-SPEC-2025V0.pdf)은 피치 7.20 mm, 홀 Ø4.60 mm다. 설계값은 도면 범위에 있다. [일반 도금홀 공차](https://jlcpcb.com/help/article/difference-and-tolerance-explanation-between-via-and-pad-holes)로는 필요한 완성홀 범위를 보장할 수 없어 각각 Ø0.80~0.90 mm, Ø4.60~4.70 mm를 별도 발주 조건으로 명시했다.
-- [공식 SMT DFM](SMT-DFM.md)에서 위험 63건과 경고 0건이 표시됐다. 실물 체결, 실제 리플로 품질과 [12개 모터 부하·발열 시험](CURRENT.md)은 별도로 확인해야 한다. [전원 검증 절차](POWER.md)를 따른다.
+- [공식 SMT DFM](SMT-DFM.md) 재검사가 남아 있다. 실물 체결, 실제 리플로 품질과 [12개 모터 부하·발열 시험](CURRENT.md)은 별도로 확인해야 한다. [전원 검증 절차](POWER.md)를 따른다.
 
-검사한 PCB 원본 SHA-256은 `1fd1d8b9a112f50c979d1bd300fd3a3c136f24c5ed0f2a0493e1775cf63eec88`이다.
+검사한 PCB 원본 SHA-256은 `7f69fa92da2100690f2873c9adfc302859b22e45503e2c42a4d95bf01d46f803`이다.

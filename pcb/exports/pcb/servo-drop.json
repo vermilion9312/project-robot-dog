@@ -6,11 +6,13 @@
     "Shapely >=2",
     "ezdxf"
   ],
-  "pad_model_sha256": "8a601a807c948ad7056ad6c34e0365601e2b3ec5ab0a0892259d70ff66a2e0a5",
+  "pad_model_sha256": "bca04b289a98dc23a66733e13616668551669964db09d494174a5688dcb12ab1",
   "inputs_sha256": {
     "servo_routes.py": "1bbcf4865280086822dfa23d42af4cc87288818ffe2cf6d03b0310f8520fcd6c",
     "battery_drop.py": "c51b57eced640e2e20b9a92b78351e23e77e07b6a173fc0752a2b56537b70d88",
-    "servo_drop.py": "71e6fe0e3dd653141533efb2af15a094f28dac588bef0dca5424dad7e904f275"
+    "route_board.py": "8f1045bb0d04e31dd9db72fce9d02a959d7747390754d3cc2621d5725c88ad4d",
+    "exports/pcb/geometry.json": "1cc15fd2a8c928627e4cf758858765c1ce835f0f07503565fbf343cf77629ca9",
+    "servo_drop.py": "e411ed1ab97b6343a36529d404e009bce13558d531b3fba9955d9e0e4991dc06"
   },
   "assumptions": {
     "temperature_C": 20,
@@ -33,40 +35,40 @@
     "FL": {
       "result": {
         "grid_mm": 0.1,
-        "coil_to_fuse_mV": 8.337,
+        "coil_to_fuse_mV": 8.274,
         "fuse_to_servo_mV": {
-          "J1.2": 43.407,
-          "J31.2": 40.698,
+          "J1.2": 43.408,
+          "J31.2": 40.699,
           "J32.2": 35.306
         },
         "positive_copper_mV": {
-          "J1.2": 51.744,
-          "J31.2": 49.035,
-          "J32.2": 43.643
+          "J1.2": 51.681,
+          "J31.2": 48.972,
+          "J32.2": 43.58
         },
-        "worst_positive_copper_mV": 51.744,
-        "positive_copper_mW": 202.192,
-        "peak_feed_via_A": 0.6509,
-        "separate_switch_copper_mV": 5.68
+        "worst_positive_copper_mV": 51.681,
+        "positive_copper_mW": 201.928,
+        "peak_feed_via_A": 0.6508,
+        "separate_switch_copper_mV": 5.521
       },
       "mesh_check": {
         "grid_mm": 0.125,
-        "coil_to_fuse_mV": 8.3,
+        "coil_to_fuse_mV": 8.196,
         "fuse_to_servo_mV": {
           "J1.2": 43.563,
           "J31.2": 40.856,
           "J32.2": 35.466
         },
         "positive_copper_mV": {
-          "J1.2": 51.863,
-          "J31.2": 49.156,
-          "J32.2": 43.766
+          "J1.2": 51.759,
+          "J31.2": 49.053,
+          "J32.2": 43.663
         },
-        "worst_positive_copper_mV": 51.863,
-        "positive_copper_mW": 202.699,
+        "worst_positive_copper_mV": 51.759,
+        "positive_copper_mW": 202.264,
         "peak_feed_via_A": 0.6548,
-        "separate_switch_copper_mV": 6.221,
-        "difference_percent": 0.23
+        "separate_switch_copper_mV": 6.149,
+        "difference_percent": 0.151
       },
       "sections": {
         "switch_land": {
@@ -196,11 +198,11 @@
           "ends_mm": [
             [
               5.5,
-              25.475
+              25.4759
             ],
             [
               5.5,
-              27.025
+              27.0259
             ]
           ]
         },
@@ -226,11 +228,11 @@
           "ends_mm": [
             [
               5.5,
-              56.975
+              56.9744
             ],
             [
               5.5,
-              58.525
+              58.5244
             ]
           ]
         }
@@ -239,40 +241,40 @@
     "FR": {
       "result": {
         "grid_mm": 0.1,
-        "coil_to_fuse_mV": 3.14,
+        "coil_to_fuse_mV": 3.146,
         "fuse_to_servo_mV": {
           "J2.2": 42.455,
           "J33.2": 39.746,
           "J34.2": 34.812
         },
         "positive_copper_mV": {
-          "J2.2": 45.595,
-          "J33.2": 42.886,
-          "J34.2": 37.952
+          "J2.2": 45.601,
+          "J33.2": 42.892,
+          "J34.2": 37.958
         },
-        "worst_positive_copper_mV": 45.595,
-        "positive_copper_mW": 177.006,
+        "worst_positive_copper_mV": 45.601,
+        "positive_copper_mW": 177.03,
         "peak_feed_via_A": 0.6488,
-        "separate_switch_copper_mV": 5.68
+        "separate_switch_copper_mV": 5.521
       },
       "mesh_check": {
         "grid_mm": 0.125,
-        "coil_to_fuse_mV": 3.125,
+        "coil_to_fuse_mV": 3.123,
         "fuse_to_servo_mV": {
           "J2.2": 42.428,
           "J33.2": 39.722,
           "J34.2": 34.787
         },
         "positive_copper_mV": {
-          "J2.2": 45.553,
-          "J33.2": 42.847,
-          "J34.2": 37.912
+          "J2.2": 45.551,
+          "J33.2": 42.845,
+          "J34.2": 37.91
         },
-        "worst_positive_copper_mV": 45.553,
-        "positive_copper_mW": 176.837,
+        "worst_positive_copper_mV": 45.551,
+        "positive_copper_mW": 176.829,
         "peak_feed_via_A": 0.6548,
-        "separate_switch_copper_mV": 6.221,
-        "difference_percent": 0.092
+        "separate_switch_copper_mV": 6.149,
+        "difference_percent": 0.11
       },
       "sections": {
         "switch_land": {
@@ -402,11 +404,11 @@
           "ends_mm": [
             [
               84.5,
-              27.975
+              27.9753
             ],
             [
               84.5,
-              29.525
+              29.5253
             ]
           ]
         },
@@ -417,11 +419,11 @@
           "ends_mm": [
             [
               84.5,
-              43.475
+              43.4743
             ],
             [
               84.5,
-              45.025
+              45.0243
             ]
           ]
         },
@@ -432,11 +434,11 @@
           "ends_mm": [
             [
               84.5,
-              59.475
+              59.4738
             ],
             [
               84.5,
-              61.025
+              61.0238
             ]
           ]
         }
@@ -445,42 +447,42 @@
     "RL": {
       "result": {
         "grid_mm": 0.1,
-        "coil_to_fuse_mV": 7.529,
+        "coil_to_fuse_mV": 7.442,
         "fuse_to_servo_mV": {
-          "J3.2": 19.219,
-          "J35.2": 13.782,
-          "J36.2": 8.116
+          "J3.2": 19.221,
+          "J35.2": 13.784,
+          "J36.2": 8.118
         },
         "positive_copper_mV": {
-          "J3.2": 26.748,
-          "J35.2": 21.311,
-          "J36.2": 15.645
+          "J3.2": 26.663,
+          "J35.2": 21.226,
+          "J36.2": 15.56
         },
-        "worst_positive_copper_mV": 26.748,
-        "positive_copper_mW": 89.185,
+        "worst_positive_copper_mV": 26.663,
+        "positive_copper_mW": 88.828,
         "peak_feed_via_A": 0.7856,
-        "separate_switch_copper_mV": 5.68,
-        "peak_bypass_via_A": 0.4622
+        "separate_switch_copper_mV": 5.521,
+        "peak_bypass_via_A": 0.4623
       },
       "mesh_check": {
         "grid_mm": 0.125,
-        "coil_to_fuse_mV": 7.62,
+        "coil_to_fuse_mV": 7.489,
         "fuse_to_servo_mV": {
-          "J3.2": 19.271,
-          "J35.2": 13.838,
-          "J36.2": 8.219
+          "J3.2": 19.205,
+          "J35.2": 13.772,
+          "J36.2": 8.152
         },
         "positive_copper_mV": {
-          "J3.2": 26.891,
-          "J35.2": 21.458,
-          "J36.2": 15.839
+          "J3.2": 26.694,
+          "J35.2": 21.261,
+          "J36.2": 15.641
         },
-        "worst_positive_copper_mV": 26.891,
-        "positive_copper_mW": 89.863,
-        "peak_feed_via_A": 0.8013,
-        "separate_switch_copper_mV": 6.221,
-        "peak_bypass_via_A": 0.4649,
-        "difference_percent": 0.535
+        "worst_positive_copper_mV": 26.694,
+        "positive_copper_mW": 89.035,
+        "peak_feed_via_A": 0.8018,
+        "separate_switch_copper_mV": 6.149,
+        "peak_bypass_via_A": 0.465,
+        "difference_percent": 0.116
       },
       "sections": {
         "switch_land": {
@@ -625,11 +627,11 @@
           "ends_mm": [
             [
               5.5,
-              85.475
+              85.4758
             ],
             [
               5.5,
-              87.025
+              87.0258
             ]
           ]
         },
@@ -640,11 +642,11 @@
           "ends_mm": [
             [
               5.5,
-              112.975
+              112.9738
             ],
             [
               5.5,
-              114.525
+              114.5238
             ]
           ]
         },
@@ -655,11 +657,11 @@
           "ends_mm": [
             [
               5.5,
-              127.575
+              127.5737
             ],
             [
               5.5,
-              129.125
+              129.1237
             ]
           ]
         }
@@ -668,40 +670,40 @@
     "RR": {
       "result": {
         "grid_mm": 0.1,
-        "coil_to_fuse_mV": 3.14,
+        "coil_to_fuse_mV": 3.146,
         "fuse_to_servo_mV": {
-          "J4.2": 17.867,
-          "J37.2": 12.43,
-          "J38.2": 7.088
+          "J4.2": 17.858,
+          "J37.2": 12.421,
+          "J38.2": 7.079
         },
         "positive_copper_mV": {
-          "J4.2": 21.007,
-          "J37.2": 15.57,
-          "J38.2": 10.228
+          "J4.2": 21.003,
+          "J37.2": 15.566,
+          "J38.2": 10.224
         },
-        "worst_positive_copper_mV": 21.007,
-        "positive_copper_mW": 65.526,
+        "worst_positive_copper_mV": 21.003,
+        "positive_copper_mW": 65.511,
         "peak_feed_via_A": 0.7858,
-        "separate_switch_copper_mV": 5.68
+        "separate_switch_copper_mV": 5.521
       },
       "mesh_check": {
         "grid_mm": 0.125,
-        "coil_to_fuse_mV": 3.125,
+        "coil_to_fuse_mV": 3.123,
         "fuse_to_servo_mV": {
           "J4.2": 17.868,
           "J37.2": 12.435,
           "J38.2": 7.15
         },
         "positive_copper_mV": {
-          "J4.2": 20.993,
-          "J37.2": 15.56,
-          "J38.2": 10.276
+          "J4.2": 20.991,
+          "J37.2": 15.558,
+          "J38.2": 10.273
         },
-        "worst_positive_copper_mV": 20.993,
-        "positive_copper_mW": 65.56,
+        "worst_positive_copper_mV": 20.991,
+        "positive_copper_mW": 65.552,
         "peak_feed_via_A": 0.789,
-        "separate_switch_copper_mV": 6.221,
-        "difference_percent": 0.067
+        "separate_switch_copper_mV": 6.149,
+        "difference_percent": 0.057
       },
       "sections": {
         "switch_land": {
@@ -831,11 +833,11 @@
           "ends_mm": [
             [
               84.5,
-              87.975
+              87.9751
             ],
             [
               84.5,
-              89.525
+              89.5251
             ]
           ]
         },
@@ -846,11 +848,11 @@
           "ends_mm": [
             [
               84.5,
-              115.475
+              115.4757
             ],
             [
               84.5,
-              117.025
+              117.0257
             ]
           ]
         },
@@ -861,11 +863,11 @@
           "ends_mm": [
             [
               84.5,
-              130.075
+              130.0756
             ],
             [
               84.5,
-              131.625
+              131.6256
             ]
           ]
         }

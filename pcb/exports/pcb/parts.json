@@ -972,9 +972,9 @@
   },
   {
     "ref": "U5",
-    "value": "MPU-6050",
+    "value": "MPU-6000",
     "pkg": "QFN-24_L4.0-W4.0-P0.50-BL-EP2.7",
-    "mpn": "MPU-6050",
+    "mpn": "MPU-6000",
     "nets": [
       "GND",
       "",
@@ -1004,7 +1004,7 @@
     ],
     "section": "CONTROL",
     "populate": "FIT",
-    "lcsc": "C24112",
+    "lcsc": "C92401",
     "x": 52,
     "y": 63.9,
     "a": 0,
@@ -2396,20 +2396,21 @@
   },
   {
     "ref": "L5",
-    "mpn": "XAL7030-103MEC",
-    "pkg": "XAL7030",
+    "mpn": "FEXU0660S100MGS",
+    "pkg": "FEXU0660S",
     "value": "10uH",
     "nets": [
       "V5_SW",
       "LOGIC_5V"
     ],
     "section": "LOGIC",
-    "x": 18.45,
+    "lcsc": "C56308145",
+    "x": 18.1,
     "y": 96.15,
     "a": 0,
-    "w": 8,
-    "h": 8,
-    "z": 3.2
+    "w": 6.4,
+    "h": 6.2,
+    "z": 6.0
   },
   {
     "ref": "C109",
@@ -2574,20 +2575,21 @@
   },
   {
     "ref": "L1",
-    "mpn": "XAL7030-332MEC",
-    "pkg": "XAL7030",
+    "mpn": "FEXU0660S3R3MGS",
+    "pkg": "FEXU0660S",
     "value": "3.3uH",
     "nets": [
       "FL_SW",
       "FL_VREG"
     ],
     "section": "FL",
+    "lcsc": "C49232926",
     "x": 28,
     "y": 116.5,
     "a": 0,
-    "w": 8,
-    "h": 8,
-    "z": 3.2
+    "w": 6.4,
+    "h": 6.2,
+    "z": 6.0
   },
   {
     "ref": "F1",
@@ -2820,20 +2822,21 @@
   },
   {
     "ref": "L2",
-    "mpn": "XAL7030-332MEC",
-    "pkg": "XAL7030",
+    "mpn": "FEXU0660S3R3MGS",
+    "pkg": "FEXU0660S",
     "value": "3.3uH",
     "nets": [
       "FR_SW",
       "FR_VREG"
     ],
     "section": "FR",
+    "lcsc": "C49232926",
     "x": 63,
     "y": 116.5,
     "a": 0,
-    "w": 8,
-    "h": 8,
-    "z": 3.2
+    "w": 6.4,
+    "h": 6.2,
+    "z": 6.0
   },
   {
     "ref": "F2",
@@ -3066,20 +3069,21 @@
   },
   {
     "ref": "L3",
-    "mpn": "XAL7030-332MEC",
-    "pkg": "XAL7030",
+    "mpn": "FEXU0660S3R3MGS",
+    "pkg": "FEXU0660S",
     "value": "3.3uH",
     "nets": [
       "RL_SW",
       "RL_VREG"
     ],
     "section": "RL",
+    "lcsc": "C49232926",
     "x": 28,
     "y": 140.0,
     "a": 0,
-    "w": 8,
-    "h": 8,
-    "z": 3.2
+    "w": 6.4,
+    "h": 6.2,
+    "z": 6.0
   },
   {
     "ref": "F3",
@@ -3312,20 +3316,21 @@
   },
   {
     "ref": "L4",
-    "mpn": "XAL7030-332MEC",
-    "pkg": "XAL7030",
+    "mpn": "FEXU0660S3R3MGS",
+    "pkg": "FEXU0660S",
     "value": "3.3uH",
     "nets": [
       "RR_SW",
       "RR_VREG"
     ],
     "section": "RR",
+    "lcsc": "C49232926",
     "x": 63,
     "y": 140.0,
     "a": 0,
-    "w": 8,
-    "h": 8,
-    "z": 3.2
+    "w": 6.4,
+    "h": 6.2,
+    "z": 6.0
   },
   {
     "ref": "F4",

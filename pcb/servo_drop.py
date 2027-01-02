@@ -14,7 +14,7 @@ from shapely import LineString, Point, Polygon, contains_xy, union_all
 
 from battery_drop import FOIL, LENGTH, PLATING, RHO, SHEET, potentials
 import servo_routes
-from route_board import Board
+from route_board import MM, pad_shape
 
 ROOT = Path(__file__).resolve().parent
 REPORT = ROOT / 'exports/pcb/servo-drop.json'
@@ -29,15 +29,19 @@ class Branches:
         self.pads = {}
         self.vias = defaultdict(list)
         self.copper = defaultdict(list)
-        routed = Board()
-        for ref, net, layer, land in routed.copper:
-            if not (net.startswith('SERVO_6V_') or net.endswith(('_VREG', '_SW'))):
-                continue
-            _, x, y, _ = routed.pins[ref]
-            self.pads[ref] = net, land, (x, y)
-            self.copper[net, 1].append(land)
-            if layer == 3:
-                self.copper[net, 2].append(land)
+        # Use the current EasyEDA readback for every land and contact center.
+        for part in json.loads((ROOT / 'exports/pcb/geometry.json').read_bytes())['parts']:
+            for pad in part['pads']:
+                net = pad['net']
+                if not (net.startswith('SERVO_6V_') or net.endswith(('_VREG', '_SW'))):
+                    continue
+                ref = part['ref'] + '.' + pad['num']
+                x, y = pad['x'] * MM, -pad['y'] * MM
+                land = pad_shape(pad, x, y)
+                self.pads[ref] = net, land, (x, y)
+                self.copper[net, 1].append(land)
+                if pad['layer'] == 12:
+                    self.copper[net, 2].append(land)
         pad_data = [(ref, net, pt, land.wkb_hex)
                     for ref, (net, land, pt) in sorted(self.pads.items())]
         self.pad_hash = sha256(json.dumps(pad_data).encode()).hexdigest()
@@ -181,7 +185,8 @@ def estimate(board, i, leg, pitch):
 
 def main():
     board = Branches()
-    inputs = [ROOT/'servo_routes.py', ROOT/'battery_drop.py', Path(__file__).resolve()]
+    inputs = [ROOT/'servo_routes.py', ROOT/'battery_drop.py', ROOT/'route_board.py',
+              ROOT/'exports/pcb/geometry.json', Path(__file__).resolve()]
     report = dict(
         reproduce='python -B pcb/servo_drop.py', dependencies=['Python >=3.9', 'NumPy', 'Shapely >=2', 'ezdxf'],
         pad_model_sha256=board.pad_hash,

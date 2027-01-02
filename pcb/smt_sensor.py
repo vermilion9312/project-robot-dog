@@ -1,4 +1,4 @@
-"""Keep both L4 analog traces clear of the U5 die pad (MPU-6050 §11.4.3)."""
+"""Keep both L4 analog traces clear of the U5 die pad (MPU-6000 §11.4.3)."""
 from pathlib import Path
 
 from integrate import MM, collect, read, rec, tick, uid, update, write
