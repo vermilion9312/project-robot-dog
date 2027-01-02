@@ -1,6 +1,6 @@
 {
-  "revision": "0.9.2",
-  "board_sha256": "1fb125b7994713d478bff735ebf800ea81816a9df57b8dc5b87dce5814750dec",
+  "revision": "0.9.3",
+  "board_sha256": "5ebeea1c743fe58703f1ef63aeeb056f240310299a2b3aca2904dfd568f5c8e3",
   "stage": "Routed, bench verification pending",
   "fabrication_ready": false,
   "outline_mm": [
@@ -22,7 +22,7 @@
   "NC": 50,
   "connector_groups": 21,
   "labeled_connector_pins": 98,
-  "tracks": 1422,
+  "tracks": 1425,
   "vias": 600,
   "fills": 50,
   "pours": 6,

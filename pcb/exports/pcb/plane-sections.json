@@ -1,5 +1,5 @@
 {
-  "pcb_sha256": "1fb125b7994713d478bff735ebf800ea81816a9df57b8dc5b87dce5814750dec",
+  "pcb_sha256": "5ebeea1c743fe58703f1ef63aeeb056f240310299a2b3aca2904dfd568f5c8e3",
   "coordinates": "mm, Y increases from head to rear",
   "scope": "Sum of copper widths across each cut through the stored inner pour, subtracting drill voids. Excludes pad copper extending beyond the pour. Parallel spans do not imply uniform current. No via entry, local constriction, heating or electrical rating inferred.",
   "y_step_mm": 0.05,
@@ -7,33 +7,33 @@
   "planes": {
     "GND": {
       "layer": 15,
-      "area_mm2": 13146.6,
+      "area_mm2": 13138.2,
       "y_range_mm": [
         108.0,
         145.6
       ],
-      "minimum_summed_width_mm": 73.89,
+      "minimum_summed_width_mm": 73.81,
       "at_y_mm": 133.6,
-      "longest_contiguous_span_there_mm": 18.1
+      "longest_contiguous_span_there_mm": 18.09
     },
     "VBAT_PROTECTED": {
       "layer": 16,
-      "area_mm2": 6915.91,
+      "area_mm2": 6932.71,
       "y_range_mm": [
         133.2,
         148.9
       ],
-      "minimum_summed_width_mm": 70.35,
+      "minimum_summed_width_mm": 70.53,
       "at_y_mm": 147.35,
-      "longest_contiguous_span_there_mm": 35.12
+      "longest_contiguous_span_there_mm": 35.15
     },
     "HEAD_3V3": {
       "layer": 16,
-      "area_mm2": 2041.91
+      "area_mm2": 2048.84
     },
     "MAIN_3V3": {
       "layer": 16,
-      "area_mm2": 3930.06
+      "area_mm2": 3940.37
     }
   }
 }

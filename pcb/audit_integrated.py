@@ -91,7 +91,8 @@ def audit(proj,captures):
     counts=Counter(k for k,v in active)
     check(all(abs(l['thickness']*MM-.035)<.0001 for l in layers if l['kind']=='copper'),'1 oz on all layers')
     check(counts['LINE']>0 and counts['VIA']>0 and counts['FILL']>0,'Missing routing')
-    check(all(v['layerId'] in (1,2) for k,v in active if k in ('LINE','FILL')),'Unexpected inner routing')
+    drills=[v for k,v in active if k=='FILL' and v['layerId']==12]
+    check(all(v['layerId'] in (1,2) for k,v in active if k in ('LINE','FILL') and v not in drills),'Unexpected inner routing')
     pours={(v['layerId'],v['netName']) for k,v in active if k=='POUR' and not v['keepIsland']}
     check(pours=={(15,'GND'),(16,'VBAT_PROTECTED'),(16,'MAIN_3V3'),(16,'HEAD_3V3'),(1,'GND'),(2,'GND')}
           and counts['POURED']==counts['POUR']==6,'Missing plane or ground pour')
@@ -103,6 +104,10 @@ def audit(proj,captures):
         for h,p in collect(doc,'PAD') if p['layerId']==1),'SMD hole in native library')
     nh=[(mm(v['centerX']),-mm(v['centerY']),mm(v['hole']['width'])) for k,v in active
         if k=='PAD' and v['layerId']==12 and not v['plated']]
+    for drill in drills:
+        shape,x,y,r=drill['path']
+        check(shape=='CIRCLE' and not drill['netName'] and drill['fillStyle']=='SOLID','NPTH definition')
+        nh.append((mm(x),-mm(y),mm(2*r)))
     check(sorted(nh)==sorted(map(tuple,holes)),'NPTH positions')
     outline=[v['path'] for k,v in active if k=='POLY' and v['layerId']==11]
     target=[vertices[0][0],-vertices[0][1]]
@@ -115,7 +120,8 @@ def audit(proj,captures):
     check(mechanical['dxf_sha256']==source_sha256 and mechanical['parts']==len(parts)
           and not mechanical['envelope_errors'] and not mechanical['frame_contacts'],'CAD envelope')
     silk=load((captures if (captures/'silk.json').exists() else OUT)/'silk.json')
-    dfm_revision=any(l['text']=='J V0.9.2 4L' for l in silk['labels'])
+    revision=next((l['text'].split()[1][1:] for l in silk['labels'] if l['text'].startswith('J V0.9.')), '0.9.1')
+    dfm_revision=revision in ('0.9.2','0.9.3')
     texts=Counter((v.get('text',v.get('value')),mm(v['x']),-mm(v['y']),v['angle']%360,mm(v['fontSize']))
         for k,v in active if (k=='STRING' or k=='ATTR' and v['key']=='Designator' and v['valueVisible'])
         and v['layerId']==3 and not v['mirror'] and v['origin']=='CENTER_MIDDLE')
@@ -148,11 +154,11 @@ def audit(proj,captures):
     check(drc['state']=='passed' and drc['failedItems']==drc['totalCount']==0 and not drc['violations']
           and all(group['count']==0 for group in drc['groups']),'DRC')
     check(len(list((proj/'sch/Main').glob('*.esch2')))==9,'Schematic pages')
-    summary=dict(revision='0.9.2' if dfm_revision else '0.9.1',board_sha256=sha(pcb),stage='Routed, bench verification pending',fabrication_ready=False,
+    summary=dict(revision=revision,board_sha256=sha(pcb),stage='Routed, bench verification pending',fabrication_ready=False,
         outline_mm=[168,90],thickness_mm=1.6,copper_layers=copper,dxf_sha256=source_sha256,
         schematic_pages=9,placement_items=len(parts),nets=len(nets),pads=len(pads),NC=len(pads)-sum(nets.values()),
         connector_groups=len(groups),labeled_connector_pins=len(labels),tracks=counts['LINE'],vias=counts['VIA'],
-        fills=counts['FILL'],pours=counts['POUR'],copper_um=[35,35,35,35],
+        fills=counts['FILL']-len(drills),pours=counts['POUR'],copper_um=[35,35,35,35],
         erc=0,drc={'No Connection':drc['totalCount'],'other':0},ratlines=rats['total'],
         boot_jumper=dict(reference='JP1',pitch_mm=2.54,default='OPEN: RUN',short='SHORT: BOOT'),
         models_3d=models,servo_ports=ports,pack_input='J20 XT60PB-M',hidden_designators=silk['hidden_refs'],frame_contacts=mechanical['frame_contacts'])

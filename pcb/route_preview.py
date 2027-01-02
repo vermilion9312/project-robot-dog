@@ -168,7 +168,7 @@ def render(b, pending):
         pen.line((x, y, end, y), RULE, 3)
 
     label(EDGE, 105, '로봇견 통합 기판   /   외층 배선도', 84, weight=800)
-    label(W - EDGE, 105, 'MG125-J     /     v0.9.2     ·     4층     ·     90 × 168 mm', 55, SUB, 600, 'rm')
+    label(W - EDGE, 105, 'MG125-J     /     v0.9.3     ·     4층     ·     90 × 168 mm', 55, SUB, 600, 'rm')
     label(EDGE, 212, '두 면 모두 부품면에서 본 방향입니다.  L2 접지면, L3 전원면과 외층의 접지 보강면은 생략했습니다.', 44, SUB)
     if pending:
         label(W - EDGE, 212, f'검토 중   ·   미배선 경로 {pending}개', 42, COLORS['SHUNT_HI'], 700, 'rm')

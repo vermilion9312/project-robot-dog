@@ -1,10 +1,13 @@
-RobotDog Main v0.9.2
+RobotDog Main v0.9.3
 Fabrication review notes
 
 Use FR-4, 1.60 mm finished board, four copper layers, 1 oz copper on
 both outer and both inner layers. Use blue or green solder mask with
-white silkscreen. Minimum solder mask web in the design is 0.108 mm.
-Tent all 600 vias on both sides. Do not remove the mask webs on U26-U29.
+white silkscreen. Minimum solder mask web in the design is approximately 0.162 mm.
+Tent all 600 vias on both sides. Preserve the mask webs on U26-U29.
+Confirm LDI mask registration and full land exposure on U26-U29 before
+production. Nominal per-side expansion is 0.040 mm and 0.042 mm on VIN.
+These margins are tighter than the TI RPA0010A drawing example.
 
 Please confirm the finished plated hole limits below before production.
 Contact us before changing any drill size or tolerance.
@@ -19,12 +22,11 @@ Contact us before changing any drill size or tolerance.
 
 2 JP1 holes, 2.54 mm pitch, 1.10 mm plated holes.
 
-There are 684 unique plated holes including the vias. The via-only
-report repeats 600 positions already in the plated drill file.
-There are 12 non-plated holes. Keep J11 locating holes (2 x 1.02 mm),
-H1-H8 (8 x 3.56 mm) and H9-H10 (2 x 13.00 mm) unplated. Route both
-13 mm openings. Remove any residual copper inside mechanical holes.
-Check J11 locating hole to nearest via drill edge clearance of 0.532 mm.
+Use RobotDog_Main_v0.9.3_4L_1oz.zip. The plated drill file contains 684
+unique holes, including all 600 vias. The non-plated drill file contains
+10 holes, J11 locating holes (2 x 1.02 mm) and H1-H8 (8 x 3.56 mm).
+Route H9-H10 as two unplated 13.00 mm internal cutouts per the GKO layer.
+The nearest J11 locating hole to via drill edge clearance is 0.532 mm.
 
 For stencil review use the top paste layer as supplied, with 637 openings
 for 623 surface-mount pads. Review at 0.10 mm stencil thickness. Keep

@@ -1,8 +1,8 @@
-# RobotDog Main v0.9.2 · MG125-J 통합 기판
+# RobotDog Main v0.9.3 · MG125-J 통합 기판
 
-**3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. MG996R 12개 동시 부하를 가정했다. 실물 부하·발열 시험 전의 검토본이며 제작용 Gerber와 조립 파일은 발행하지 않았다.
+**3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. 실물로 12개 모터를 동시에 구동하는 부하·발열 시험은 남아 있다.
 
-**발주 전 검토 필요** · [JLCDFM 온라인 검사](JLCDFM.md)에서 위험 94건과 경고 233건이 표시됐다. [공식 PDF](exports/pcb/JLCDFM-PCB-v0.9.2.pdf)와 [실크·비아 중첩 위치](exports/pcb/jlcdfm-silk-vias.csv)를 확인한다.
+**[JLCDFM 온라인 PCB 재검사](JLCDFM.md)에서 위험 0건, 경고 0건을 확인했다.** [공식 보고서 PDF](exports/pcb/JLCDFM-PCB-v0.9.3.pdf)와 [검사에 사용한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.3_4L_1oz.zip)을 함께 보관한다. 발주 전에는 커넥터 완성홀 공차와 전원 IC 솔더마스크 정렬을 확인한다. SMT DFM은 별도다.
 
 [로컬 제조성 재검사](DFM.md) · [제조사 전달 사양](exports/pcb/fabrication-notes.txt) · [패드별 실크 간격](exports/pcb/dfm-silk.csv) · [글자 크기](exports/pcb/dfm-text.csv)
 
@@ -71,44 +71,33 @@
 
 3S 팩(만충 12.6 V)의 셀 보호, 배터리 가까이의 주 퓨즈와 수동 차단기는 외부 구성으로 가정했다. 충전 회로는 없다. 전압이 회복되면 전원부가 자동 재기동할 수 있다. 회로 계산과 부품 정격만으로 연속 출력 전류를 확정하지 않는다. [전원 검토서](POWER.md)에 입력 조건, 시험 항목과 제조사 도면을 정리했다.
 
-회로도와 PCB의 배치 항목 223개, 넷 145개와 패드 707개를 대조했다. 선분 1,422개, 비아 600개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 21곳과 98핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 수동 부품 23개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
+회로도와 PCB의 배치 항목 223개, 넷 145개와 패드 707개를 대조했다. 선분 1,425개, 비아 600개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 21곳과 98핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 부품 86개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
 
 [기구 검사](exports/pcb/mechanical.json)에서 부품 223개와 점퍼 캡을 포함한 결합 공간 20곳, 아랫면 돌출 20곳이 고정 프레임을 피했다. **CAD에 누워 있는 배터리 플러그는 보관 위치에서 옮겨 J20에 세워 꽂아야 한다.** 손가락 공간과 케이블 굽힘을 확인한다. 거버와 드릴의 [DFM 재검사](DFM.md)를 마쳤다. 청색 또는 녹색 솔더마스크를 사용하고 발주 전 Molex 5267과 XT60PB-M의 완성홀 공차를 제조사에 확인한다.
 
 ## 검사 재현
 
-저장소 루트에서 Python, ezdxf, NumPy, Shapely와 EasyEDA Pro가 설치된 환경을 사용한다. 원본을 직접 열 때는 프로젝트 하위의 sch, pcb, panel 폴더를 함께 유지한다.
+저장소 루트에서 Python, ezdxf, NumPy, Shapely 2, Gerbonara와 EasyEDA Pro를 사용한다. 원본을 직접 열 때는 프로젝트 하위의 sch, pcb, panel 폴더를 함께 유지한다.
 
 ```powershell
 python -B pcb/board_dxf.py --parts pcb/exports/pcb/parts.json
-python -B pcb/check_editor.py --step
+python -B pcb/check_editor.py --step --gerber
 python -B pcb/battery_drop.py
 python -B pcb/servo_drop.py
 python -B pcb/plane_sections.py
 ```
 
-두 번째 명령은 프로젝트와 ZIP의 바이트 일치를 확인하고 별도 사본을 EasyEDA에서 열어 넷·좌표·실크·DRC와 3D 모델 연결을 검사한다. `--step`을 지정하면 자동 생성 모델 없이 STEP을 새로 내보내고 실장 대상 부품 번호를 대조한다. 검증용 사본은 로컬 automation 아래에 둔다. 기판 재생성에는 [부팅 점퍼 적용](boot_jumper.py), [4선 회로 생성기](direct_schematic.py), [헤드 정의](head_block.py), [전원 정의](power_block.py), [배치 좌표](layout.py), [실크 배치](place_integrated.py)를 사용했다.
+두 번째 명령은 프로젝트와 ZIP의 바이트 일치를 확인하고 별도 사본을 EasyEDA에서 열어 넷·좌표·실크·DRC를 검사한다. 자동 대체 모델 없이 STEP을 내보내 실장 부품을 대조한다. 검사용 거버를 저장한 폴더가 `CAM check directory`에 출력된다.
 
-[배터리](battery_routes.py), [모터](servo_routes.py), [5 V 강압기](logic_routes.py), [공통 배선](route_board.py)과 [신호 경로](signal-paths.json)를 함께 보관한다. 신호 경로는 0.1 mm 격자로 기록했다. `python -B pcb/route_board.py trial`은 새 작업 폴더에 현재 배치와 저장한 배선을 복원한다. `--reroute` 옵션은 Windows .NET Framework의 C# 컴파일러로 [경로 탐색기](signals.cs)를 실행한다. 생성한 사본은 EasyEDA에서 구리면을 재계산하고 DRC를 다시 검사해야 한다. 배포 ZIP에는 계산한 구리면이 포함돼 있다.
+그 폴더의 마지막 이름을 `python -B pcb/jlc_cam.py verify-숫자`의 `verify-숫자` 자리에 넣는다. [제조 파일 검사](jlc_cam.py)에서 동박, 연결, 마스크, 실크, 페이스트 및 홀을 측정한 다음 해당 폴더에 검사용 ZIP을 만든다. [내층 2 출력](jlc_plane.py)은 동박 형상이 유지되는지 검사한다. 이후 [JLCDFM](https://jlcdfm.com/)에서 생성한 ZIP을 검사한다. 이 명령들은 제조사 사이트에 자동 업로드하지 않는다.
 
-현재 v0.9.2는 [보관한 v0.9.1](old/v0.9.1-before-dfm/RobotDog_Main_EasyEDA_Pro.zip)에서 출발한다. [DFM 수정](dfm_update.py)으로 실크, 스텐실, J11 인근 배선을 반영한다. 새 작업 폴더에서 동박면을 재계산하고 별도 사본으로 저장본의 거버를 확인한다.
+### 설계 변경 재현
 
-```powershell
-python -B pcb/dfm_update.py trial092
-python -B pcb/check_editor.py --rebuild trial092
-python -B pcb/check_editor.py --gerber
-```
-
-마지막 명령은 배포 ZIP으로 검사용 거버를 만든다. 출력한 폴더 경로를 [실크 확인 도구](dfm_plot.py)에 인수로 넘기면 거버의 실제 글자 높이와 상면 실크 경로를 얻는다. 배치도는 이 경로를 표시한다.
-
-### 이전 버전 재현
-
-이전 v0.9 원본에 JP1을 적용하고 다시 검사하려면 아래 순서로 새 작업 사본을 만든다. 배치 단계는 실크 좌표 파일도 갱신한다. 회로도와 PCB의 점퍼 부품 정보를 동기화한 다음 구리면을 다시 채우고 검사한다.
+[보관한 v0.9.2](old/v0.9.2-before-jlcdfm/RobotDog_Main_EasyEDA_Pro.zip)를 기준으로 [배선](jlc_lines.py), [기구홀과 비아](jlc_update.py), [마스크](jlc_mask.py), [상면 실크](jlc_silk.py)를 수정했다. 변경을 재현하려면 로컬 automation 아래에 새 작업 폴더를 만든 뒤 동박면을 재계산한다. 아래 예에서 trial093은 아직 없는 폴더 이름으로 바꿀 수 있다.
 
 ```powershell
-python -B pcb/boot_jumper.py trial091
-python -B pcb/check_editor.py --sync trial091
-python -B pcb/check_editor.py --rebuild trial091
+python -B pcb/jlc_update.py trial093
+python -B pcb/check_editor.py --rebuild trial093
 ```
 
-[이전 v0.9 원본](old/v0.9-models/RobotDog_Main_EasyEDA_Pro.zip) · [버전 이력](old/README.md)
+[전원 배선](battery_routes.py) · [서보 배전](servo_routes.py) · [로직 전원](logic_routes.py) · [초기 신호 경로](signal-paths.json) · [이전 버전 제작 절차](old/v0.9.2-before-jlcdfm/README.md) · [버전 이력](old/README.md)
