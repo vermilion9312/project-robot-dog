@@ -11,7 +11,7 @@ def run(folder,s,code,name,timeout=90000):
     (folder/(name+'.json')).write_text(json.dumps(v,ensure_ascii=False,indent=2),encoding='utf8')
     return v
 
-def inspect(folder,sync=False,step=False,rebuild=False):
+def inspect(folder,sync=False,step=False,rebuild=False,gerber=False):
     project=folder/'RobotDog_Main/RobotDog_Main.eprj3'
     session=call(['open','--path',project.as_posix(),'--headless','true'])['value']
     if not session['headless'] or Path(session['path']).resolve()!=project.resolve():
@@ -64,6 +64,18 @@ def inspect(folder,sync=False,step=False,rebuild=False):
               models[c.getState_Designator()]=c.getState_Model3D() || null;
             }
             return models;""","models")
+        if gerber:
+            dest=json.dumps((folder/'Gerber.zip').as_posix())
+            result=capture("""const f=await eda.pcb_ManufactureData.getGerberFile(
+                'RobotDog_Main',false,'mm',{integerNumber:4,decimalNumber:6},
+                {metallicDrillingInformation:true,nonMetallicDrillingInformation:true,
+                 drillTable:true,flyingProbeTestingFile:true});
+                if (!f) return false;
+                return await eda.sys_FileSystem.saveFileToFileSystem(DEST,f);""".replace('DEST',dest),
+                'gerber',210000)
+            if not result or not (folder/'Gerber.zip').is_file():
+                raise ValueError('Gerber export failed')
+            print('CAM check directory',folder)
         if step:
             # Verify real model files. Don't let automatic height boxes mask missing links.
             dest=json.dumps((folder/'Board.step').as_posix())
@@ -90,4 +102,4 @@ if __name__=='__main__':
             if sorted(z.namelist())!=sorted(files) or not all(z.read(n)==p.read_bytes() for n,p in files.items()):
                 raise ValueError('Working tree and EasyEDA ZIP differ')
             z.extractall(folder)
-        inspect(folder,step='--step' in sys.argv)
+        inspect(folder,step='--step' in sys.argv,gerber='--gerber' in sys.argv)

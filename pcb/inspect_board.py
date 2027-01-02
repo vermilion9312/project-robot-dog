@@ -147,7 +147,7 @@ def data(source=ROOT / "RobotDog_Main" / "pcb" / "PCB1.epcb2"):
 
 PAGE = r"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RobotDog v0.9.1 · 통합 기판 배치와 배선</title>
+<title>RobotDog v0.9.2 · 통합 기판 배치와 배선</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#edf2f3;color:#172f37;font:14px/1.5 "Segoe UI","Malgun Gothic",sans-serif;word-break:keep-all}
 main{max-width:1800px;margin:auto;padding:16px clamp(12px,2.2vw,40px)}
@@ -179,10 +179,10 @@ select{width:100%;margin:12px 0;font-size:13px}
 #detail,.tag{overflow-wrap:anywhere}#detail strong{font-size:16px}.tag{font-weight:700;margin:9px 0 4px;color:#086756}
 #coords{font:12px/1.75 Consolas,"Malgun Gothic",monospace;color:#526871;margin-top:6px}
 .note{line-height:1.75;margin-top:12px}.silk{fill:#fffdf4;font:bold 1px Consolas,"Courier New",monospace;text-anchor:middle;dominant-baseline:central}
-.silk text[data-ref],.item,.pin{cursor:pointer}.selected .focus{stroke:#ffce52;fill:#ffce5914;stroke-width:.23}
+.silk [data-ref],.item,.pin{cursor:pointer}.selected .focus{stroke:#ffce52;fill:#ffce5914;stroke-width:.23}
 .pin.on>*,.item:hover .focus{stroke:#fff084;stroke-width:.25;fill:#ffc65844}
 .pin.peer>*{stroke:#64edff;stroke-width:.18;fill:#71e6ff40}
-.silk text.hot{fill:#ffde7e;paint-order:stroke;stroke:#043633;stroke-width:.15}
+.silk path.hot{stroke:#ffdf6a}.silk text.hot{fill:#ffde7e;paint-order:stroke;stroke:#043633;stroke-width:.15}
 .layers{padding-block:7px}.layers label{font-weight:600;gap:6px}.layers label:before{content:"";width:14px;height:5px;border-radius:2px;background:#dc8827}
 .layers label[for=showBottom]:before{background:#1489c6}#netPicker{width:auto;flex:1;min-width:140px;max-width:260px;margin:0}
 #routes,#highlight{stroke-linejoin:round;stroke-linecap:round}#routes{cursor:pointer}
@@ -197,7 +197,7 @@ select{width:100%;margin:12px 0;font-size:13px}
 @media(max-width:660px){.layout{display:flex;flex-direction:column}.layout>*{width:100%}main{padding:11px}#groups{grid-template-columns:repeat(3,minmax(0,1fr))}svg{height:68svh}.sub{font-size:11px}nav button{padding:5px}#info{order:3}section{order:1}.guide{order:2}}
 </style></head><body><main>
 <header><div><div class="brand">ROBOTDOG　/　PA4-L MG125-J</div><h1>통합 기판 배치와 배선</h1></div>
-<div class="row"><span class="sub" id="status"></span><span class="state">v0.9.1 · 배선 검토본</span></div></header>
+<div class="row"><span class="sub" id="status"></span><span class="state">v0.9.2 · 배선 검토본</span></div></header>
 <div class="layout">
 <aside class="guide"><h2>영역별 확대</h2><div id="groups"></div>
 <p class="note">위쪽이 머리입니다. 다리마다 앞에서 뒤로 벌림(HAA), 엉덩관절 굽힘(HFE), 무릎 굽힘(KFE) 순서입니다.</p>
@@ -320,8 +320,15 @@ function highlight(name){
  board.classList.toggle('tracing',!!active.length);
  $('highlight').innerHTML=active.map(side=>'<use class="'+side+'" href="#'+side+i+'"/>').join('');
 }
-ss.innerHTML=(silk.lines||[]).map(([x,y,u,v,w])=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="#fffdf4" stroke-width="'+w+'" stroke-linecap="round"/>').join('')+
- silk.labels.map(l=>'<text transform="'+xy(l.x,l.y,-l.a)+'" font-size="'+l.h*1.28+'" '+(parts[l.ref]?'data-ref="'+l.ref+'"':'')+' '+(l.pin!=null?'data-pin="'+esc(l.pin)+'"':'')+'>'+esc(l.text)+'</text>').join('');
+// Draw the same strokes EasyEDA plotted, including package outlines and pin-one marks.
+if (silk.outlines) {
+ const path=(d,w,attrs='',name='')=>'<path d="'+d+'" stroke-width="'+w+'" '+attrs+'>'+(name?'<title>'+esc(name)+'</title>':'')+'</path>';
+ ss.innerHTML='<g fill="none" stroke="#fffdf4" stroke-linecap="round" stroke-linejoin="round">'+
+   silk.outlines.map(([w,d])=>path(d,w)).join('')+
+   silk.labels.map(l=>path(l.path,l.stroke,(parts[l.ref]?'data-ref="'+l.ref+'"':'')+
+      (l.pin!=null?' data-pin="'+l.pin+'"':''),l.text)).join('')+'</g>';
+} else ss.innerHTML=(silk.lines||[]).map(([x,y,u,v,w])=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="#fffdf4" stroke-width="'+w+'" stroke-linecap="round"/>').join('')+
+ silk.labels.map(l=>'<text transform="'+xy(l.x,l.y,-l.a)+'" font-size="'+l.h*.94+'" '+(parts[l.ref]?'data-ref="'+l.ref+'"':'')+' '+(l.pin!=null?'data-pin="'+esc(l.pin)+'"':'')+'>'+esc(l.text)+'</text>').join('');
 
 const groups=[];
 function group(category,name,tag,ids,focus=ids){
@@ -413,7 +420,7 @@ function choose(r,num=null,groupIndex=-1){
  chosen=g?g.ids:[r];focus=g&&g.focus.length?g.focus:[r];
  document.querySelectorAll('#groups button').forEach((b,i)=>b.setAttribute('aria-pressed',i===groupIndex));
  for(const id of refs)$('item-'+id).classList.toggle('selected',chosen.includes(id));
- ss.querySelectorAll('text[data-ref]').forEach(el=>el.classList.toggle('hot',chosen.includes(el.dataset.ref)));
+ ss.querySelectorAll('[data-ref]').forEach(el=>el.classList.toggle('hot',chosen.includes(el.dataset.ref)));
  $('picker').value=r;
  $('detail').innerHTML='<strong>'+esc(g?.name||p.mpn)+'</strong>　'+esc(p.pkg)+(p.dnp?' · 미실장':'');
  if(r==='JP1')$('detail').innerHTML+='<p class="note">2.54 mm · 2핀 헤더<br><b>OPEN</b>　캡을 빼면 펌웨어 실행<br><b>SHORT</b>　캡을 꽂으면 ROM 부트로더 진입<br>변경한 뒤 SW1을 눌러 리셋합니다.</p>';

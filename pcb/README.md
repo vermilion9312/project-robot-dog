@@ -1,6 +1,8 @@
-# RobotDog Main v0.9.1 · MG125-J 통합 기판
+# RobotDog Main v0.9.2 · MG125-J 통합 기판
 
 **3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. MG996R 12개 동시 부하를 가정했다. 실물 부하·발열 시험 전의 검토본이며 제작용 Gerber와 조립 파일은 발행하지 않았다.
+
+[제조성 재검사](DFM.md) · [제조사 전달 사양](exports/pcb/fabrication-notes.txt) · [패드별 실크 간격](exports/pcb/dfm-silk.csv) · [글자 크기](exports/pcb/dfm-text.csv)
 
 [배선도 PNG](exports/pcb/routing.png) · [모터 전류와 전압 강하](CURRENT.md) · [피드백 회로와 측정법](FEEDBACK.md) · [EasyEDA DRC](exports/pcb/native-drc.json)
 
@@ -69,7 +71,7 @@
 
 회로도와 PCB의 배치 항목 223개, 넷 145개와 패드 707개를 대조했다. 선분 1,422개, 비아 600개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 21곳과 98핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 수동 부품 23개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
 
-[기구 검사](exports/pcb/mechanical.json)에서 부품 223개와 점퍼 캡을 포함한 결합 공간 20곳, 아랫면 돌출 20곳이 고정 프레임을 피했다. **CAD에 누워 있는 배터리 플러그는 보관 위치에서 옮겨 J20에 세워 꽂아야 한다.** 손가락 공간과 케이블 굽힘을 확인한다. 발주 전 전력 부품과 커넥터의 권장 랜드·스텐실·완성 홀 공차를 대조하고 제조 파일의 DFM 검사를 진행한다.
+[기구 검사](exports/pcb/mechanical.json)에서 부품 223개와 점퍼 캡을 포함한 결합 공간 20곳, 아랫면 돌출 20곳이 고정 프레임을 피했다. **CAD에 누워 있는 배터리 플러그는 보관 위치에서 옮겨 J20에 세워 꽂아야 한다.** 손가락 공간과 케이블 굽힘을 확인한다. 거버와 드릴의 [DFM 재검사](DFM.md)를 마쳤다. 청색 또는 녹색 솔더마스크를 사용하고 발주 전 Molex 5267과 XT60PB-M의 완성홀 공차를 제조사에 확인한다.
 
 ## 검사 재현
 
@@ -86,6 +88,18 @@ python -B pcb/plane_sections.py
 두 번째 명령은 프로젝트와 ZIP의 바이트 일치를 확인하고 별도 사본을 EasyEDA에서 열어 넷·좌표·실크·DRC와 3D 모델 연결을 검사한다. `--step`을 지정하면 자동 생성 모델 없이 STEP을 새로 내보내고 실장 대상 부품 번호를 대조한다. 검증용 사본은 로컬 automation 아래에 둔다. 기판 재생성에는 [부팅 점퍼 적용](boot_jumper.py), [4선 회로 생성기](direct_schematic.py), [헤드 정의](head_block.py), [전원 정의](power_block.py), [배치 좌표](layout.py), [실크 배치](place_integrated.py)를 사용했다.
 
 [배터리](battery_routes.py), [모터](servo_routes.py), [5 V 강압기](logic_routes.py), [공통 배선](route_board.py)과 [신호 경로](signal-paths.json)를 함께 보관한다. 신호 경로는 0.1 mm 격자로 기록했다. `python -B pcb/route_board.py trial`은 새 작업 폴더에 현재 배치와 저장한 배선을 복원한다. `--reroute` 옵션은 Windows .NET Framework의 C# 컴파일러로 [경로 탐색기](signals.cs)를 실행한다. 생성한 사본은 EasyEDA에서 구리면을 재계산하고 DRC를 다시 검사해야 한다. 배포 ZIP에는 계산한 구리면이 포함돼 있다.
+
+현재 v0.9.2는 [보관한 v0.9.1](old/v0.9.1-before-dfm/RobotDog_Main_EasyEDA_Pro.zip)에서 출발한다. [DFM 수정](dfm_update.py)으로 실크, 스텐실, J11 인근 배선을 반영한다. 새 작업 폴더에서 동박면을 재계산하고 별도 사본으로 저장본의 거버를 확인한다.
+
+```powershell
+python -B pcb/dfm_update.py trial092
+python -B pcb/check_editor.py --rebuild trial092
+python -B pcb/check_editor.py --gerber
+```
+
+마지막 명령은 배포 ZIP으로 검사용 거버를 만든다. 출력한 폴더 경로를 [실크 확인 도구](dfm_plot.py)에 인수로 넘기면 거버의 실제 글자 높이와 상면 실크 경로를 얻는다. 배치도는 이 경로를 표시한다.
+
+### 이전 버전 재현
 
 이전 v0.9 원본에 JP1을 적용하고 다시 검사하려면 아래 순서로 새 작업 사본을 만든다. 배치 단계는 실크 좌표 파일도 갱신한다. 회로도와 PCB의 점퍼 부품 정보를 동기화한 다음 구리면을 다시 채우고 검사한다.
 

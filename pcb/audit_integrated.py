@@ -114,7 +114,8 @@ def audit(proj,captures):
     mechanical=load(OUT/'mechanical.json')
     check(mechanical['dxf_sha256']==source_sha256 and mechanical['parts']==len(parts)
           and not mechanical['envelope_errors'] and not mechanical['frame_contacts'],'CAD envelope')
-    silk=load(OUT/'silk.json')
+    silk=load((captures if (captures/'silk.json').exists() else OUT)/'silk.json')
+    dfm_revision=any(l['text']=='J V0.9.2 4L' for l in silk['labels'])
     texts=Counter((v.get('text',v.get('value')),mm(v['x']),-mm(v['y']),v['angle']%360,mm(v['fontSize']))
         for k,v in active if (k=='STRING' or k=='ATTR' and v['key']=='Designator' and v['valueVisible'])
         and v['layerId']==3 and not v['mirror'] and v['origin']=='CENTER_MIDDLE')
@@ -128,7 +129,11 @@ def audit(proj,captures):
         for pad in p['pads']:
             idx=int(pad['num']);l=labels[p['ref'],idx]
             delta=(l['x']-mm(pad['x']) if parts[p['ref']]['a']%180==0 else l['y']+mm(pad['y']))
-            check(abs(delta)<.004 and l['text'].split()[0]==str(idx),'Pin alignment '+p['ref'])
+            if p['ref'] in ('J12','J13') and dfm_revision:
+                check(l['text']==str(idx)+['GND','3V3','SCL','SDA'][idx-1],'OLED function')
+            else:
+                check(l['text'].split()[0]==str(idx),'Pin number '+p['ref'])
+            check(abs(delta)<.004,'Pin alignment '+p['ref'])
     check([labels['JP1',i]['text'] for i in (1,2)]==['1 BOOT0','2 3V3']
           and {l['text'] for l in silk['labels'] if l['ref']=='JP1'}==
           {'JP1 BOOT0','1 BOOT0','2 3V3','OPEN: RUN','SHORT: BOOT'},'JP1 legends')
@@ -143,7 +148,7 @@ def audit(proj,captures):
     check(drc['state']=='passed' and drc['failedItems']==drc['totalCount']==0 and not drc['violations']
           and all(group['count']==0 for group in drc['groups']),'DRC')
     check(len(list((proj/'sch/Main').glob('*.esch2')))==9,'Schematic pages')
-    summary=dict(revision='0.9.1',board_sha256=sha(pcb),stage='Routed, bench verification pending',fabrication_ready=False,
+    summary=dict(revision='0.9.2' if dfm_revision else '0.9.1',board_sha256=sha(pcb),stage='Routed, bench verification pending',fabrication_ready=False,
         outline_mm=[168,90],thickness_mm=1.6,copper_layers=copper,dxf_sha256=source_sha256,
         schematic_pages=9,placement_items=len(parts),nets=len(nets),pads=len(pads),NC=len(pads)-sum(nets.values()),
         connector_groups=len(groups),labeled_connector_pins=len(labels),tracks=counts['LINE'],vias=counts['VIA'],

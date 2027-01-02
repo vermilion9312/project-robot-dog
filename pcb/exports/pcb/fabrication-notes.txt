@@ -1,0 +1,32 @@
+RobotDog Main v0.9.2
+Fabrication review notes
+
+Use FR-4, 1.60 mm finished board, four copper layers, 1 oz copper on
+both outer and both inner layers. Use blue or green solder mask with
+white silkscreen. Minimum solder mask web in the design is 0.108 mm.
+Tent all 600 vias on both sides. Do not remove the mask webs on U26-U29.
+
+Please confirm the finished plated hole limits below before production.
+Contact us before changing any drill size or tolerance.
+
+80 Molex 5267 contact holes, 2.50 mm pitch
+  Nominal drill file entry 0.85 mm. Finished hole 0.80 to 0.90 mm.
+  Target finished diameter 0.85 mm +/-0.05 mm.
+
+2 XT60PB-M contact holes on J20, 7.20 mm pitch
+  Nominal drill file entry 4.60 mm. Finished hole 4.60 to 4.70 mm.
+  Target finished diameter 4.65 mm +/-0.05 mm.
+
+2 JP1 holes, 2.54 mm pitch, 1.10 mm plated holes.
+
+There are 684 unique plated holes including the vias. The via-only
+report repeats 600 positions already in the plated drill file.
+There are 12 non-plated holes. Keep J11 locating holes (2 x 1.02 mm),
+H1-H8 (8 x 3.56 mm) and H9-H10 (2 x 13.00 mm) unplated. Route both
+13 mm openings. Remove any residual copper inside mechanical holes.
+Check J11 locating hole to nearest via drill edge clearance of 0.532 mm.
+
+For stencil review use the top paste layer as supplied, with 637 openings
+for 623 surface-mount pads. Review at 0.10 mm stencil thickness. Keep
+Q20's four centre windows, the split apertures on pins 6 and 9 of U26-U29
+and the polygonal VIN opening on pin 8. Confirm any changes before cutting.

@@ -38,5 +38,5 @@
 ## 제작 전 검토
 
 1. [Tower Pro MG996R](https://towerpro.com.tw/product/mg996r/)의 실속전류 표기 1.4 A를 단순 합산하면 다리당 4.2 A, 전체 16.8 A다. 서보 6.06 V와 로직 5 V·2 A, 효율 90%, 팩 10.2 V를 가정한 입력 전류는 약 12.2 A다. 실제 구매한 서보의 기동·정지·잠김 전류와 하네스 손실을 실측한다. 강압기 하나의 8 A 사양을 네 채널 동시 연속 정격으로 적용하지 않는다.
-2. [RPA0010A 권장 패턴](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=32)의 8번 VIN은 오른쪽에 접점 세 개가 뻗은 공통 패드다. [Q20 TDSON-8 그림 2](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc010n04ls6-datasheet-en.pdf#page=11)의 접합부를 핀별로 분리하고 노출 드레인을 9번으로 정의했다. [XAL7030](https://www.coilcraft.com/getmedia/0d05a05e-d55d-4a0c-911d-46bd73686633/xal7030.pdf#page=2)의 3.3 µH와 10 µH 모델은 권장 랜드 폭이 다르다. 발주 전에 실제 랜드·솔더마스크·스텐실을 대조한다.
+2. [RPA0010A 권장 패턴](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=32)의 8번 VIN은 오른쪽에 접점 세 개가 뻗은 공통 패드다. [Q20 TDSON-8 그림 2](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc010n04ls6-datasheet-en.pdf#page=11)의 접합부를 핀별로 분리하고 노출 드레인을 9번으로 정의했다. [XAL7030](https://www.coilcraft.com/getmedia/0d05a05e-d55d-4a0c-911d-46bd73686633/xal7030.pdf#page=2)의 3.3 µH와 10 µH 모델은 권장 랜드 폭이 다르다. [v0.9.2 거버 검사](DFM.md)에서 Q20과 U26~U29의 스텐실 및 마스크를 대조했다. 실제 스텐실 가공 전에 조립사 보정 여부를 확인한다.
 3. 입력 커패시터와 VIN·PGND 사이의 루프를 작게 잡고, SW 구리 영역을 FB와 션트 검출선에서 멀리 둔다. 각 IC에서 AGND와 PGND 접속점을 관리한다. 배터리 하부 온도, 부하 과도응답, 콘덴서의 DC 바이어스 저하, 저전압 복귀 반복과 출력별 전류 제한은 시제품에서 검증한다.
