@@ -1,79 +1,53 @@
-# RobotDog Main · v0.6 · 4층 PCB 배치 검토본
+# RobotDog Main v0.7 · MG125-J 통합 기판
 
-**부품 배치와 상면 실크까지 진행했다.** 90 × 75 mm, 두께 1.6 mm의 4층 보드다. 배선, 비아, 구리면은 모두 비워 두었다. 현재 버전으로 발주하지 않는다.
+**4층 기판 한 장에 헤드 인터페이스, 제어, 전원부를 배치했다.** 회로도와 부품 배치, 상면 실크를 검토하는 단계다. 배선·비아·구리면은 비워 두었으며 제작용 Gerber와 조립 파일은 없다.
 
-[단자별 확대와 핀 검색](exports/pcb/placement.html) · [배치도 PNG](exports/pcb/placement.png) · [PCB 검증 결과](exports/pcb/placement-audit.json)
+[단자와 핀을 확대해 보기](exports/pcb/placement.html) · [상면 배치도](exports/pcb/placement.png) · [회로도 PDF 9장](exports/RobotDog_Main.pdf) · [EasyEDA 프로젝트](RobotDog_Main/RobotDog_Main.eprj3) · [전체 원본 ZIP](RobotDog_Main_EasyEDA_Pro.zip)
 
-[EasyEDA 원본](RobotDog_Main/RobotDog_Main.eprj3) · [회로도 PDF](exports/RobotDog_Main.pdf) · [시트와 핀 검색](main-board.html) · [프로젝트 ZIP](RobotDog_Main_EasyEDA_Pro.zip) · [회로도 BOM](exports/main-bom.csv) · [핀 연결표](exports/main-pin-net.csv)
+[부품과 좌표](exports/main-bom.csv) · [핀별 넷과 실크](exports/main-pin-net.csv) · [헤드 하네스](HEAD.md) · [전원 설계](POWER.md) · [기구 검토](MECHANICAL.md) · [검사 결과](exports/pcb/placement-audit.json)
 
-원본을 편집할 때는 `RobotDog_Main` 폴더 안의 프로젝트와 `sch`, `pcb`, `panel` 하위 폴더를 함께 유지한다. ZIP에는 회로도 4장과 미배선 PCB가 들어 있다.
+## 설치 방향과 단자
 
-## 부품면 기준 방향과 실크
+부품면을 보고 머리가 위로 오도록 놓는다. [MG125-J DXF](../cad/PA4-L-MG125-J/PCB-168x90.dxf)에서 외곽 168 × 90 mm, 양쪽 18 mm 홈과 R1 안쪽 모서리 4곳, Ø3.56 체결홀 8개, Ø13 기둥 통과홀 2개를 읽었다. 두께 1.6 mm이며 동박 순서는 Top → Inner1 → Inner2 → Bottom이다.
 
-머리 방향 화살표가 위로 오도록 놓는다. 좌우는 이 상태에서 로봇의 좌우와 같다. 각 커넥터의 실크는 실제 패드 위치에 맞췄다. 양옆의 핀 순서가 서로 반대이므로 각 단자의 핀 번호를 읽는다.
+| 다리 | 실크 | PWM | 피드백 | 모터 전원 |
+|---|---|---|---|---|
+| 왼쪽 앞 | FL | J1 | J5 | J21 |
+| 오른쪽 앞 | FR | J2 | J6 | J22 |
+| 왼쪽 뒤 | RL | J3 | J7 | J23 |
+| 오른쪽 뒤 | RR | J4 | J8 | J24 |
 
-| 위치 | 실크 | PWM | 피드백 |
-|---|---|---|---|
-| 왼쪽 앞 | FL | J1 | J5 |
-| 오른쪽 앞 | FR | J2 | J6 |
-| 왼쪽 뒤 | RL | J3 | J7 |
-| 오른쪽 뒤 | RR | J4 | J8 |
+- PWM은 1 GND, 2 HAA(벌림), 3 HFE(허벅지), 4 KFE(무릎)다. 피드백은 1 MAIN_3V3, 2 GND, 3 HAA, 4 HFE, 5 KFE다. 외부 피드백 신호는 0~3.3 V 범위로 조정돼 있어야 한다.
+- J1~J9와 J12~J16은 Molex 5267 수직형이다. 프로젝트 내장 풋프린트의 2.50 mm 피치, Ø0.85 mm 도금홀과 사각 1번 패드를 유지했다. 4핀은 22-03-5045, 5핀은 22-03-5055, 6핀은 22-03-5065다.
+- J9는 중앙 카메라 모듈의 전원·UART·I²C, J12·J13은 좌우 OLED, J14~J16은 좌·중·우 ToF다. 여섯 모듈 모두 앞 범퍼에 남는다. 같은 I²C 주소를 쓰는 모듈은 U10에서 채널을 한 번에 하나씩 선택한다. **이전 J9 케이블은 교체한다.** 5번 GND와 6번 NC가 각각 SDA와 SCL로 변경됐다. 거리 센서의 5·6번은 NC이며 모듈의 XSHUT 풀업을 확인한다.
+- 전원 보드 연결용 J10은 제거했다. 로직 5 V, 전압·전류 감시와 전원 고장 신호는 같은 기판의 넷이다. J11은 STDC14 디버그와 USART2용이다. 전류 감지는 기존 PA4를 유지한다.
+- 배터리는 J20, 다리별 모터 전원은 J21~J24의 전선 납땜 패드로 연결할 계획이다. 각 쌍에서 1번이 양극, 2번이 GND다. 케이블을 옆으로 꺾어 고정할 공간과 납땜부 허용 전류를 검증해야 한다.
 
-모터 표시는 HAA(벌림), HFE(허벅지), KFE(무릎) 순서다. 위 중앙은 J9 HEAD, 아래 중앙은 J10 POWER, 오른쪽 위는 J11 STDC14다. J9의 TX1·RX1과 J11의 TX2·RX2는 MCU 기준이다. J10의 VBAT·ISNS는 측정 입력, FLT_N은 저활성 고장 신호다. 전원은 1번에 정전압 5 V만 입력한다.
+## 회로와 검증 범위
 
-![상면 배치 및 단자별 핀 이름](exports/pcb/placement.png)
+| 시트 | 회로 |
+|---|---|
+| 01~04 | STM32F103, 12채널 PWM, 12채널 피드백, IMU, 디버그와 전원 감시 입력 |
+| 05 | XIAO ESP32S3 Sense 인터페이스, TCA9548A, 전용 3.3 V 전원 |
+| 06 | 3S 입력 역극성 보호, 저·과전압 감시와 강압기 정지, 션트 전류 및 전압 측정 |
+| 07 | 로직용 TPS54302 5 V 강압기 |
+| 08~09 | 다리별 TPS56837 강압기 4개와 분기 퓨즈. 명목 6.06 V 출력은 서로 독립이다. |
 
-## J11 · STLINK-V3MINIE
+3S 팩(만충 12.6 V)의 셀 보호, 배터리 가까이의 주 퓨즈와 수동 차단기는 외부 구성으로 가정했다. 충전 회로는 없다. 전압이 회복되면 전원부가 자동 재기동할 수 있다. 회로 계산과 부품 정격만으로 연속 출력 전류를 확정하지 않는다. [전원 검토서](POWER.md)에 입력 조건, 시험 항목과 제조사 도면을 정리했다.
 
-[Samtec 권장 풋프린트 1쪽 표 1](https://suddendocs.samtec.com/prints/ftsh-1xx-xx-xxx-dv-xxx-footprint.pdf)에 따라 -A 정렬홀 2개를 Ø1.02 mm, 중심 간 6.35 mm로 맞췄다. 0.74 × 2.79 mm 패드의 외곽 치수는 유지하고, 정렬홀과의 간격을 확보하도록 모서리를 둥글게 처리했다. 회로도에 내장된 풋프린트와 PCB에 동일하게 적용했다.
+회로도·PCB·설계 명세를 대조한 결과는 199개 배치 항목, 133개 넷, 655핀이다. R4는 미실장이고 J20~J24는 전선 납땜부다. 부품표는 설계 검토용이다. 회로도 ERC는 0건이다. PCB DRC에서 미연결 패드 605개가 표시되며 에어와이어는 472개다. 미연결 외 오류는 없었다. 총 20곳의 단자와 92핀은 모두 상면에 표기했다. 밀집 구간의 수동 부품 14개는 참조 번호를 숨겼으며 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
 
-동봉된 STDC14 리본 케이블에 맞춰 [Samtec FTSH-107-01-L-DV-K-A](https://www.samtec.com/products/ftsh-107-01-l-dv-k-a) 수직 실장 헤더를 선택했다. [C5563894](https://www.lcsc.com/product-detail/C5563894.html), 1.27 mm 피치, 2×7핀이다. 핀 번호는 [ST UM2910 표 4](https://www.st.com/resource/en/user_manual/dm00813040-.pdf#page=11)를 따른다. 심볼과 풋프린트에서 1~9번은 01~09로 표시된다.
+[CAD 모형 검사](exports/pcb/mechanical.json)에서 199개 실장 외형과 플러그 14개, 하부 돌출 19곳에 간섭이 없었다. 후방의 J3·J4·J7·J8은 낮은 부품만 허용되는 배터리 아래를 피하고 양쪽 빈 공간을 쓴다. 케이블 굽힘과 탈착, 납땜 공차, 진동, 방열과 전원 과도응답은 아직 실물 검증 전이다. 전원 IC와 전력 소자용 내장 풋프린트는 발주 전 제조사 권장 랜드·스텐실과 재대조한다.
 
-| J11 | 신호 | 연결 |
-|---|---|---|
-| 3 | MAIN_3V3 | 타깃 전압 감지용. 보드에 별도 전원 공급 |
-| 4, 6 | SWDIO, SWCLK | PA13, PA14 |
-| 5, 7 | GND | 공통 접지 |
-| 8 | SWO | PB3, U1 39번 |
-| 12 | NRST | U1 7번, 기존 리셋 회로 |
-| 13 | USART2_RX | PA3, U1 13번. 디버거에서 MCU로 수신 |
-| 14 | USART2_TX | PA2, U1 12번. MCU에서 디버거로 송신 |
-| 1, 2, 9, 10, 11 | NC | 예약 핀, JTAG 입력, 사용하지 않는 디버거 접속 감지 |
+## 검사 재현
 
-J10의 4번 전류 측정 신호는 기존 R26·C21 필터를 거쳐 U1의 PA4(14번)에 연결된다. 펌웨어에서 전류 측정 채널을 ADC1_IN4로 지정하고 PA2·PA3을 USART2 기본 핀으로 사용한다. 헤드 J9의 USART1과 전압 측정 PA1은 유지한다. [STM32F103C8 핀 기능](https://www.st.com/resource/en/datasheet/stm32f103c8.pdf#page=29)
+저장소 루트에서 Python, ezdxf, NumPy, Shapely와 EasyEDA Pro가 설치된 환경을 사용한다. 원본을 직접 열 때는 프로젝트 하위의 sch, pcb, panel 폴더를 함께 유지한다.
 
-## J1~J10 · 기존 하네스
+```powershell
+python -B pcb/board_dxf.py --parts pcb/exports/pcb/parts.json
+python -B pcb/check_editor.py
+```
 
-J1~J10을 [Molex Mini-SPOX 5267 수직 관통형](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/526/5267/022035045_sd.pdf)으로 유지한다. 핀 순서는 기판의 **사각 패드 1번**에서 시작한다. 케이블 쪽은 [5264 하우징](https://www.molex.com/en-us/products/series-chart/5264)에 [5263 압착 단자](https://www.molex.com/en-us/products/part-detail/08-70-1040)를 쓴다. 기존 JST PH 플러그는 교체한다.
+두 번째 명령은 프로젝트와 ZIP의 바이트 일치를 확인하고 별도 사본을 EasyEDA에서 열어 넷·좌표·실크·DRC를 검사한다. 검증용 사본은 로컬 automation 아래에 둔다. 기판 재생성에는 [회로 생성기](integrate.py), [헤드 정의](head_block.py), [전원 정의](power_block.py), [배치 좌표](layout.py), [실크 배치](place_integrated.py)를 사용했다.
 
-| 기판 위치 | 용도 | 헤더 · 주문번호 | LCSC | 수량 | 케이블 하우징 |
-|---|---|---|---|---:|---|
-| J1~J4 | FL · FR · RL · RR의 PWM | 5267-04A · 22-03-5045 | [C185198](https://www.lcsc.com/product-detail/C185198.html) | 4 | 50-37-5043 |
-| J5~J8 | 같은 순서의 피드백 4개 | 5267-05A · 22-03-5055 | [C293436](https://www.lcsc.com/product-detail/C293436.html) | 4 | 50-37-5053 |
-| J9, J10 | 헤드, 전원 보드 | 5267-06A · 22-03-5065 | [C185191](https://www.lcsc.com/product-detail/C185191.html) | 2 | 50-37-5063 |
-
-| 위치 | 1번 | 2번 | 3번 | 4번 | 5번 | 6번 |
-|---|---|---|---|---|---|---|
-| J1~J4 | GND | 벌림 PWM | 허벅지 PWM | 무릎 PWM | — | — |
-| J5~J8 | MAIN_3V3 | GND | 벌림 FB | 허벅지 FB | 무릎 FB | — |
-| J9 | LOGIC_5V | GND | HEAD_UART_TX | HEAD_UART_RX | GND | **비움** |
-| J10 | LOGIC_5V | GND | VBAT_SENSE | CURRENT_SENSE | PWR_FAULT_N | GND |
-
-J9의 6번은 NC다. J1~J10 케이블에는 보드 쪽 하우징 10개와 압착 단자 47개가 필요하다. 핀 수가 같은 J9와 J10에는 서로 바꿔 끼우지 않도록 양끝에 번호를 표시한다. J1~J4에는 서보 구동 전원이 없다. J10에는 정전압 5 V를 연결한다.
-
-## 배선 전 확인 사항
-
-실제 적층 순서는 Top → Inner1 → Inner2 → Bottom이다. 배선 단계에서는 내층을 각각 GND와 MAIN_3V3에 사용할 수 있다. 현재 네 층 모두 배선과 구리면이 없다. R26·C21은 PA4 가까이에 배치했다. 아날로그 입력과 PWM·SWCLK의 평행 구간을 줄이고 리본 탈착 공간을 확인한다.
-
-- **Molex 5267 프로젝트 내장 풋프린트를 유지한다.** 공급사 등록 명칭을 유지하고 Molex 도면에 맞게 핀 피치 2.50 mm, 패드 폭 1.70 mm, 도금홀 지름 0.85 mm로 조정했다. 라이브러리를 교체하면 홀과 피치를 다시 검증한다.
-- **발주 보류**. 메인보드의 Ø3.2 mm 장착홀 4개는 70 × 65 mm 직사각형을 유지했다. 기존에 확인된 MG125-H 받침 위치 불일치가 남아 있다. 체결 방식과 하네스 간섭을 확인하고 제조사 DFM 및 실물 동작 시험을 진행한다.
-
-## 검증과 이력
-
-회로도 68개 부품, 73개 넷, 296개 핀 중 259개가 연결됐다. [회로 검사](exports/connectivity-audit.json), [EasyEDA ERC](exports/native-erc.json), [검증 기록](exports/schematic-visual-audit.json)을 확인한다. U1의 12·13·14·39번 및 J11 이외의 연결은 v0.5와 같아야 한다.
-
-프로젝트를 열어 회로도를 편집할 때는 `build_main.py`의 연결 명세도 맞춘다. EasyEDA Pro에서 회로도 시트를 연 뒤 `export_main.py`, `export_pdf.py`, `audit_main.py`, `build_review.py`, `final_audit.py` 순서로 검사한다. 모든 렌더링을 검토한 뒤 마지막 단계에 `--visual-reviewed`를 사용한다.
-
-PCB1을 열고 `pcb_inspect.py`와 `pcb_geometry.py`로 편집기의 배치·배선 상태를 읽는다. `verify_placement.py --live`는 핀과 실크, 적층, 부품 간 간격, 미배선 상태를 확인한다. 인자 없이 실행하면 저장된 결과를 대조한다. 배선 전이라 에어와이어 186개와 패드 259개의 미연결 경고가 예상된다. `placement_view.py`는 이 좌표와 실크에서 HTML 배치도를 생성한다.
-
-[v0.5 백업](old/v0.5-Molex/README.md) · [이전 설계](old/README.md)
+[이전 90 × 75 mm 제어 기판 원본](old/v0.6-90x75/RobotDog_Main_EasyEDA_Pro.zip) · [버전 이력](old/README.md)

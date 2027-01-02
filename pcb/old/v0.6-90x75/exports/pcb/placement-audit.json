@@ -1,0 +1,27 @@
+{
+  "sha256": "5b3170870d34178462dda5082efde6830f64763a4ee2a20b73c7ee38cb3e08b5",
+  "stage": "placement only",
+  "fabrication_ready": false,
+  "copper_layers": [
+    1,
+    15,
+    16,
+    2
+  ],
+  "thickness_mm": 1.6,
+  "components": 68,
+  "pads": 296,
+  "nets": 73,
+  "unassigned_pads": 37,
+  "tracks": 0,
+  "vias": 0,
+  "pours": 0,
+  "ratlines": 186,
+  "connector_groups": 11,
+  "connector_pin_labels": 62,
+  "silk_texts": 140,
+  "drc": {
+    "No Connection": 259,
+    "other": 0
+  }
+}

@@ -1,27 +1,51 @@
 {
-  "sha256": "5b3170870d34178462dda5082efde6830f64763a4ee2a20b73c7ee38cb3e08b5",
-  "stage": "placement only",
+  "revision": "0.7",
+  "board_sha256": "6ec4eeb3ae00be4b4986aefb23c89ef6ed939dddf96b9f0245c152b1e1cc4701",
+  "stage": "Unrouted placement",
   "fabrication_ready": false,
+  "outline_mm": [
+    168,
+    90
+  ],
+  "thickness_mm": 1.6,
   "copper_layers": [
     1,
     15,
     16,
     2
   ],
-  "thickness_mm": 1.6,
-  "components": 68,
-  "pads": 296,
-  "nets": 73,
-  "unassigned_pads": 37,
+  "dxf_sha256": "e89f080c34d7cb01a0978a5d98ecdb5f9ffb941aee0a3771f27ac433538bdd88",
+  "schematic_pages": 9,
+  "placement_items": 199,
+  "nets": 133,
+  "pads": 655,
+  "NC": 50,
+  "connector_groups": 20,
+  "labeled_connector_pins": 92,
   "tracks": 0,
   "vias": 0,
   "pours": 0,
-  "ratlines": 186,
-  "connector_groups": 11,
-  "connector_pin_labels": 62,
-  "silk_texts": 140,
+  "erc": 0,
   "drc": {
-    "No Connection": 259,
+    "No Connection": 605,
     "other": 0
-  }
+  },
+  "ratlines": 472,
+  "hidden_designators": [
+    "R35",
+    "R36",
+    "R37",
+    "C113",
+    "C126",
+    "C134",
+    "C142",
+    "C150",
+    "R102",
+    "R104",
+    "R111",
+    "R115",
+    "R116",
+    "R117"
+  ],
+  "frame_contacts": []
 }
