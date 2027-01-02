@@ -147,7 +147,7 @@ def data(source=ROOT / "RobotDog_Main" / "pcb" / "PCB1.epcb2"):
 
 PAGE = r"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RobotDog v0.9.7 · 통합 기판 배치와 배선</title>
+<title>RobotDog v0.9.8 · 통합 기판 배치와 배선</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#edf2f3;color:#172f37;font:14px/1.5 "Segoe UI","Malgun Gothic",sans-serif;word-break:keep-all}
 main{max-width:1800px;margin:auto;padding:16px clamp(12px,2.2vw,40px)}
@@ -197,7 +197,7 @@ select{width:100%;margin:12px 0;font-size:13px}
 @media(max-width:660px){.layout{display:flex;flex-direction:column}.layout>*{width:100%}main{padding:11px}#groups{grid-template-columns:repeat(3,minmax(0,1fr))}svg{height:68svh}.sub{font-size:11px}nav button{padding:5px}#info{order:3}section{order:1}.guide{order:2}}
 </style></head><body><main>
 <header><div><div class="brand">ROBOTDOG　/　PA4-L MG125-J</div><h1>통합 기판 배치와 배선</h1></div>
-<div class="row"><span class="sub" id="status"></span><span class="state">v0.9.7 · 배선 검토본</span></div></header>
+<div class="row"><span class="sub" id="status"></span><span class="state">v0.9.8 · 배선 검토본</span></div></header>
 <div class="layout">
 <aside class="guide"><h2>영역별 확대</h2><div id="groups"></div>
 <p class="note">위쪽이 머리입니다. 다리마다 앞에서 뒤로 벌림(HAA), 엉덩관절 굽힘(HFE), 무릎 굽힘(KFE) 순서입니다.</p>

@@ -42,7 +42,7 @@ def online_zip(work, dest):
         assert sorted(Path(n).suffix[1:] for n in keep) == sorted(layers)
         # The PTH file also contains all the vias. Do not drill them twice.
         keep.extend(['Drill_PTH_Through.DRL', 'Drill_NPTH_Through.DRL'])
-        data = {n: separate(z.read(n)) if n.endswith('.G2') else z.read(n) for n in keep}
+        data = {n: separate(z.read(n)) if n.endswith(('.G1', '.G2')) else z.read(n) for n in keep}
         with zipfile.ZipFile(dest, 'x', zipfile.ZIP_DEFLATED) as out:
             for n in keep:
                 out.writestr(n, data[n])
@@ -53,4 +53,4 @@ def online_zip(work, dest):
 if __name__ == '__main__':
     directory = ROOT / 'automation' / sys.argv[1]
     prepare(directory)
-    online_zip(directory, directory / 'RobotDog_Main_v0.9.7_4L_1oz.zip')
+    online_zip(directory, directory / 'RobotDog_Main_v0.9.8_4L_1oz.zip')

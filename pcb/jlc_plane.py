@@ -1,4 +1,4 @@
-"""Emit unambiguous positive and negative plane contours in an RS-274X G2.
+"""Emit unambiguous positive and negative plane contours for the G1 and G2 Gerbers.
 
 EasyEDA emits holes connected by pairs of coincident opposite strokes inside
 a G36 polygon. Retain every boundary, the file's exact grid and all the
@@ -6,6 +6,7 @@ subsequent outline strokes, vias and pads. Reparse the result before use.
 """
 
 import re
+from collections import Counter
 
 from gerbonara.rs274x import GerberFile
 from gerbonara.utils import MM
@@ -33,16 +34,37 @@ def region(obj):
     return Polygon(poly.outline), poly.polarity_dark
 
 
+def verify_edges(raw, plane):
+    """Keep every boundary segment exactly, excluding retraced and zero-length edges."""
+
+    def edges(ring):
+        xy = list(ring.coords)
+        return [(a, b) for a, b in zip(xy, xy[1:]) if a != b]
+
+    source = Counter(edges(raw.exterior))
+    if any(n != 1 for n in source.values()):
+        raise ValueError('Repeated directed plane edge')
+    expected = Counter(tuple(sorted((a, b))) for a, b in source if (b, a) not in source)
+    actual = Counter(
+        tuple(sorted(edge))
+        for ring in (plane.exterior, *plane.interiors)
+        for edge in edges(ring)
+    )
+    if expected != actual:
+        raise ValueError('Plane split introduced or lost a boundary segment')
+
+
 def separate(raw):
     src = raw.decode('ascii')
     if '%FSLAX46Y46*%' not in src or '%MOMM*%' not in src:
         raise ValueError('Unexpected Gerber format')
     objs = GerberFile.from_string(src).objects
     n = sum(type(o).__name__ == 'Region' for o in objs)
-    if n != 3 or src.count('G36*') != n or src.count('G37*') != n:
-        raise ValueError('Expected three plane zones')
+    expected = {'G04 Layer: InnerLayer1*': 1, 'G04 Layer: InnerLayer2*': 3}
+    if n != expected.get(src.splitlines()[0]) or src.count('G36*') != n or src.count('G37*') != n:
+        raise ValueError('Unexpected layer or plane zone count')
     start, end = src.index('G36*'), src.rindex('G37*') + 4
-    if not re.fullmatch(r'(?:G36\*\s*(?:G01X-?\d+Y-?\d+D0[12]\*\s*)+G37\*\s*){3}', src[start:end]):
+    if not re.fullmatch(rf'(?:G36\*\s*(?:G01X-?\d+Y-?\d+D0[12]\*\s*)+G37\*\s*){{{n}}}', src[start:end]):
         raise ValueError('Unrecognized plane commands')
     commands = []
     copper = Polygon()
@@ -53,6 +75,7 @@ def separate(raw):
         plane = shape.buffer(0)
         if plane.geom_type != 'Polygon' or not plane.is_valid or plane.is_empty:
             raise ValueError('Invalid pour')
+        verify_edges(shape, plane)
         # Do not remove any copper from a previously written plane.
         if not copper.disjoint(Polygon(plane.exterior)):
             raise ValueError('Nested planes')
@@ -72,9 +95,9 @@ def separate(raw):
             raise ValueError('Invalid output ring')
         rebuilt = rebuilt.union(ring) if dark else rebuilt.difference(ring)
     if not copper.equals(rebuilt) or not copper.symmetric_difference(rebuilt).is_empty:
-        raise ValueError('G2 copper mismatch')
+        raise ValueError('Plane copper mismatch')
     if len(objs) - n != len(plotted) - count or any(
         not o.polarity_dark or str(o) != str(p) for o, p in zip(plotted[count:], objs[n:])
     ):
-        raise ValueError('G2 stroke or land changed')
+        raise ValueError('Plane stroke or land changed')
     return result.encode('ascii')

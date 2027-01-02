@@ -134,7 +134,14 @@ def audit(proj,captures):
           and not mechanical['envelope_errors'] and not mechanical['frame_contacts'],'CAD envelope')
     silk=load((captures if (captures/'silk.json').exists() else OUT)/'silk.json')
     revision=next((l['text'].split()[1][1:] for l in silk['labels'] if l['text'].startswith('J V0.9.')), '0.9.1')
-    dfm_revision=revision in ('0.9.2','0.9.3','0.9.4','0.9.5','0.9.6','0.9.7')
+    dfm_revision=revision in ('0.9.2','0.9.3','0.9.4','0.9.5','0.9.6','0.9.7','0.9.8')
+    if revision=='0.9.8':
+        reg=next(c['props'] for c in n['components'].values() if c['props']['Designator']=='U25')
+        p25=next(p for p in g['parts'] if p['ref']=='U25')
+        pin1=next(q for q in p25['pads'] if str(q['num'])=='1')
+        check(reg.get('LCSC Part #')=='C311983' and reg['Manufacturer Part']=='TPS54302DDCR'
+              and p25['rotation']==0 and pin1['net']=='GND' and abs(mm(pin1['x'])-16.45)<.004
+              and abs(mm(pin1['y'])+89.75)<.004,'U25 part and pin 1 orientation')
     texts=Counter((v.get('text',v.get('value')),mm(v['x']),-mm(v['y']),v['angle']%360,mm(v['fontSize']))
         for k,v in active if (k=='STRING' or k=='ATTR' and v['key']=='Designator' and v['valueVisible'])
         and v['layerId']==3 and not v['mirror'] and v['origin']=='CENTER_MIDDLE')

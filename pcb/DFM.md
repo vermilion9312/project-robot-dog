@@ -1,12 +1,12 @@
-# RobotDog Main v0.9.7 로컬 제조성 재검사
+# RobotDog Main v0.9.8 로컬 제조성 재검사
 
-[공식 PCB 검사](JLCDFM.md)에서 위험 6건과 경고 5건이 표시됐다. 아래 수치는 저장한 EasyEDA Pro 프로젝트의 거버와 드릴을 별도로 측정한 결과다. FR-4 1.6 mm, 내·외층 모두 1 oz인 4층 기판과 청색 또는 녹색 솔더마스크를 기준으로 삼았다.
+[공식 PCB 검사](JLCDFM.md)에서 위험·경고 모두 0건이다. 아래 수치는 저장한 EasyEDA Pro 프로젝트의 거버와 드릴을 별도로 측정한 결과다. FR-4 1.6 mm, 내·외층 모두 1 oz인 4층 기판과 청색 또는 녹색 솔더마스크를 기준으로 삼았다.
 
-[검사한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.7_4L_1oz.zip) · [원본 ZIP](RobotDog_Main_EasyEDA_Pro.zip) · [측정 결과](exports/pcb/dfm-audit.json) · [제조사 전달용 사양](exports/pcb/fabrication-notes.txt) · [이전 검사](old/v0.9.6-before-economic/DFM.md)
+[검사한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.8_4L_1oz.zip) · [원본 ZIP](RobotDog_Main_EasyEDA_Pro.zip) · [측정 결과](exports/pcb/dfm-audit.json) · [제조사 전달용 사양](exports/pcb/fabrication-notes.txt) · [이전 검사](old/v0.9.7-before-dfm-fixes/DFM.md)
 
 ## 상면 실크와 조립 방향
 
-- 실크와 겹친 패드 및 홀은 모두 0개다. 실크에서 패드까지 최소 0.271 mm, 마스크 개구까지 0.224 mm, 비아 홀까지 0.153 mm, 부품 도금홀까지 0.920 mm다. 실제 인쇄 도형의 최소 글자 높이는 1.0055 mm, 최소 획은 0.180 mm다.
+- 실크와 겹친 패드 및 홀은 모두 0개다. 실크에서 패드까지 최소 0.271 mm, 마스크 개구까지 0.224 mm, 비아 홀까지 0.201 mm, 부품 도금홀까지 0.920 mm다. 실제 인쇄 도형의 최소 글자 높이는 1.0055 mm, 최소 획은 0.180 mm다.
 - J1~J4와 J31~J38에 다리와 관절, 4개 핀의 번호와 기능을 표시했다. [JP1 확대도](exports/pcb/jp1.png)에 BOOT0과 3.3 V, 캡을 빼면 실행하고 연결하면 부트로더로 진입하는 방법을 표시했다.
 - 상면 표기 246개는 단자명 21개, 핀 98개, 부품 번호 115개, 안내 10개, 제목 2개다. 공간이 부족한 부품 번호 85개는 [배치도](exports/pcb/placement.html)와 [부품표](exports/main-bom.csv)에서 찾을 수 있다.
 
@@ -22,7 +22,7 @@
 
 ## 4층 동박과 드릴 검사
 
-90 × 168 mm 외곽과 부품홀 및 기구홀 위치를 유지했다. U5 주변을 다시 배선했고 비아는 총 595개다. 동박면 6개를 다시 채운 뒤 저장본에서 [ERC와 DRC, 미연결 모두 0건](exports/pcb/routing-audit.json)을 확인했다. 221개 부품의 회로도와 PCB 핀 연결이 일치하고 [STEP](exports/pcb/RobotDog_Main_STEP.zip)에도 221개가 모두 있다.
+90 × 168 mm 외곽과 부품홀 및 기구홀 위치를 유지했다. L5와 C19 옆 비아 위치를 조정했고 비아는 총 595개다. 동박면 6개를 다시 채운 뒤 저장본에서 [ERC와 DRC, 미연결 모두 0건](exports/pcb/routing-audit.json)을 확인했다. 221개 부품의 회로도와 PCB 핀 연결이 일치하고 [STEP](exports/pcb/RobotDog_Main_STEP.zip)에도 221개가 모두 있다.
 
 거버와 드릴을 Gerbonara와 Shapely로 분석했다. 4개 층의 동박 도형을 도금홀에서 연결한 결과 네트 143개와 독립된 미연결 지정 패드 40개가 구분됐다. 단선, 합선, 고립된 동박은 없었다. 다시 연 프로젝트에서도 같은 검사 결과를 얻었다.
 
@@ -46,4 +46,4 @@
 - [Molex 5267](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/526/5267/022035045_sd.pdf#page=2)은 피치 2.50 mm, 홀 Ø0.85 mm다. [XT60PB-M](https://www.china-amass.net/uploads/62.XT60PB-M-SPEC-2025V0.pdf)은 피치 7.20 mm, 홀 Ø4.60 mm다. 설계값은 도면 범위에 있다. [일반 도금홀 공차](https://jlcpcb.com/help/article/difference-and-tolerance-explanation-between-via-and-pad-holes)로는 필요한 완성홀 범위를 보장할 수 없어 각각 Ø0.80~0.90 mm, Ø4.60~4.70 mm를 별도 발주 조건으로 명시했다.
 - [공식 SMT DFM](SMT-DFM.md)에서 견적용 U25 방향을 보정한 뒤에도 커넥터 52건과 전원부 10건이 표시됐다. 실물 체결, 실제 리플로 품질과 [12개 모터 부하·발열 시험](CURRENT.md)은 별도로 확인해야 한다. [전원 검증 절차](POWER.md)를 따른다.
 
-검사한 PCB 원본 SHA-256은 `7f69fa92da2100690f2873c9adfc302859b22e45503e2c42a4d95bf01d46f803`이다.
+검사한 PCB 원본 SHA-256은 `d72f096dbf7a9de437517c87fe4523af68994257669e3447300008ba34c11b58`이다.

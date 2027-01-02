@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "projectId": "809b5ef07cc075f5b575eab1812e00af5ec88754dca3d84fe9e622a9cae8075d",
+  "projectId": "ded3bdbc618e0fd2fd890ba16562130fb1420a511a69e778665e5ec38ce88f60",
   "components": {
     "gge2": {
       "props": {
@@ -11240,6 +11240,8 @@
         "3D Model": "b82f856f33de448a91344795012188a2",
         "3D Model Title": "TSOT-23-6_L2.9-W1.6-H1.1-LS2.8-P0.95",
         "3D Model Transform": "110.45568,114.173,0,90,0,0,0,0,0",
+        "LCSC Part #": "C311983",
+        "Supplier": "LCSC",
         "Group ID": "",
         "Channel ID": "$1I2",
         "Reuse Block": "",

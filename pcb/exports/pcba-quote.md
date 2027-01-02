@@ -1,4 +1,6 @@
-# RobotDog Main v0.9.7 · JLCPCB 5장 제작, 2장 전체 실장
+# RobotDog Main · JLCPCB 5장 제작, 2장 전체 실장
+
+아래 금액은 v0.9.7 당시의 [저장된 견적](../old/v0.9.7-before-dfm-fixes/exports/pcba-quote.md)이다. v0.9.8은 견적용 부품과 수량을 유지했다. 새 견적은 요청하지 않았다. 아래 대체품 표의 설계 기준은 v0.9.7이다.
 
 **234.25달러, 약 311,677원.** JLCPCB Quote & Order에서 2027년 1월 2일 23시 30분에 확인했다. 부품이 실장된 기판 2장과 빈 기판 3장이다. 배송비, 세금과 환전 수수료는 별도다. 쿠폰은 적용하지 않았으며 주문하지 않았다.
 
@@ -49,9 +51,9 @@
 | **조립 합계** | **182.68** |
 | **제작 및 조립 합계** | **234.25** |
 
-[최신 거버](pcb/RobotDog_Main_v0.9.7_4L_1oz.zip) · [견적 BOM](quote/JLCPCB_quote_BOM_v0.9.7.csv) · [설계 BOM](smt-dfm/RobotDog_BOM_v0.9.7.csv) · [견적 산출 당시 좌표](smt-dfm/JLCDFM_CPL_v0.9.7.csv) · [견적 BOM 재검사용 좌표](smt-dfm/JLCDFM_quote_CPL_v0.9.7.csv) · [제조사 확인 사항](pcb/fabrication-notes.txt)
+[v0.9.8 거버](pcb/RobotDog_Main_v0.9.8_4L_1oz.zip) · [견적 BOM](quote/JLCPCB_quote_BOM_v0.9.8.csv) · [설계 BOM](smt-dfm/RobotDog_BOM_v0.9.8.csv) · [공통 검사 좌표](smt-dfm/JLCDFM_CPL_v0.9.8.csv) · [제조사 확인 사항](pcb/fabrication-notes.txt)
 
-[견적에 사용한 거버](../old/v0.9.7-standard-trial/exports/pcb/RobotDog_Main_v0.9.7_4L_1oz.zip)는 두 센서 시안의 공통 배선이다. 최종 센서 품번 반영 후 다시 내보내 [제조성 검사](../DFM.md)를 실시했다. 외곽, 드릴, 마스크, 스텐실 및 실크는 같다. 동박 재출력 시 상면 면적 차이는 0.000001 mm² 미만이고 나머지 3층은 같다. [공식 재검사](../SMT-DFM.md)에서 견적용 U25(C311983)의 방향 오류 11건을 확인했다. 검사 사본에서 U25만 270°에서 0°로 변경하자 11건이 모두 사라졌다. 견적 산출 당시 좌표를 실장에 사용하지 않는다. 제조사와 1번 핀 및 나머지 지적 사항을 확인한다. 도면 확인, 스텐실 별도 요구, 엑스레이 검사나 공차 요청에 따라 견적이 달라질 수 있다.
+v0.9.8에서는 설계와 견적 모두 U25에 C311983을 사용한다. 검사 좌표는 0°다. [공식 SMT 검사](../SMT-DFM.md)와 조립사의 1번 핀 방향 및 최종 좌표를 대조한다. 도면 확인, 스텐실 별도 요구, 엑스레이 검사나 공차 요청에 따라 견적이 달라질 수 있다.
 
 ## 두 장분 부품비
 

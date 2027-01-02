@@ -1,4 +1,4 @@
-RobotDog Main v0.9.7
+RobotDog Main v0.9.8
 Fabrication review notes
 
 Use FR-4, 1.60 mm finished board, four copper layers, 1 oz copper on
@@ -23,7 +23,7 @@ Contact us before changing any drill size or tolerance.
 
 2 JP1 holes, 2.54 mm pitch, 1.10 mm plated holes.
 
-Use RobotDog_Main_v0.9.7_4L_1oz.zip. The plated drill file contains 679
+Use RobotDog_Main_v0.9.8_4L_1oz.zip. The plated drill file contains 679
 unique holes, including all 595 vias. The non-plated drill file contains
 10 holes, J11 locating holes (2 x 1.02 mm) and H1-H8 (8 x 3.56 mm).
 Route H9-H10 as two unplated 13.00 mm internal cutouts per the GKO layer.
@@ -56,15 +56,15 @@ For J11 option -P remove the pickup pad after assembly.
 
 L1-L5 use FEXU0660S, maximum body height 6.0 mm. Check assembled
 height against the 6.5 mm limit. Confirm exact manufacturer part numbers.
-Hold assembly pending engineering review of the PCB and SMT findings.
-Review the four G1 via-to-plane flags against the final copper image.
-Verify mask coverage at the vias near L5 pad 2 and C19 pad 1.
-Check C16 legend clearance to the nearby via.
+PCB DFM shows zero danger and warning entries. Use the supplied ZIP
+with separate dark and clear contours on both inner layers.
+Hold assembly for engineering review of the connector hole limits,
+Q20 and U26-U29 stencil coverage and the final placement drawing.
 
-For U25 TPS54302DDCR, confirm pin 1 (GND) at the lower left in top
-view with the head connectors up. The JLCDFM model for quoted C311983
-requires 0 degrees. The original C316459 model uses 270 degrees.
-Do not reuse the C316459 placement file with C311983.
+Both BOMs use C311983 for U25 TPS54302DDCR. The JLCDFM CPL uses
+0 degrees at X 17.40 mm, Y -88.50 mm. Verify pin 1 (GND) at lower
+left, X 16.45 mm, Y -89.75 mm, on the top with head connectors up.
+Do not apply the old C316459 rotation.
 The JLCDFM CPL is for model alignment during inspection only. Confirm
 machine origins and polarity before assembly, including J20 pin 1 (+).
 Please confirm any changes before drilling or cutting a stencil.

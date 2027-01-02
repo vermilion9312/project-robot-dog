@@ -1,0 +1,25 @@
+﻿report_row,check,severity,reference,mpn,jlc_part,displayed_count,value,unit,object_2
+1,Component lead too large for hole,Danger,J1,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J2,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J3,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J4,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J12,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J13,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J31,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J32,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J33,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J34,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J35,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J36,22-03-5045,C185198,4,-5.91,mil,r33.4646
+1,Component lead too large for hole,Danger,J37,22-03-5045,C185198,2,-5.91,mil,r33.4646
+14,Component lead too small for hole,Danger,J20,XT60PB-M.G.Y,C19268037,2,23.62,mil,r181.102
+18,Lead area overlapping pad,Danger,Q20,BSC010N04LS6ATMA1,C7220836,1,0.15,ratio,rect66.929x55.118
+18,Lead area overlapping pad,Danger,Q20,BSC010N04LS6ATMA1,C7220836,1,0.18,ratio,rect35.433x15.748
+18,Lead area overlapping pad,Danger,U26,TPS56837RPAR,C22428366,1,0.47,ratio,jlc.diy+6
+18,Lead area overlapping pad,Danger,U28,TPS56837RPAR,C22428366,1,0.47,ratio,jlc.diy+3
+18,Lead area overlapping pad,Danger,U27,TPS56837RPAR,C22428366,1,0.47,ratio,jlc.diy+6
+18,Lead area overlapping pad,Danger,U29,TPS56837RPAR,C22428366,1,0.47,ratio,jlc.diy+3
+18,Lead area overlapping pad,Danger,U28,TPS56837RPAR,C22428366,1,0.49,ratio,jlc.diy+1
+18,Lead area overlapping pad,Danger,U26,TPS56837RPAR,C22428366,1,0.49,ratio,jlc.diy+1
+18,Lead area overlapping pad,Danger,U29,TPS56837RPAR,C22428366,1,0.49,ratio,jlc.diy+5
+18,Lead area overlapping pad,Danger,U27,TPS56837RPAR,C22428366,1,0.49,ratio,jlc.diy+5

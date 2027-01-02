@@ -1,0 +1,988 @@
+{
+  "revision": "0.9.7",
+  "board_sha256": "d57b2521bfc269d59e96fbf36deca0caba8625fc86f4dea870b40360d079aabb",
+  "gerber_sha256": "287eb6fdd7c92135a1b4936f7b9a04ba25e06292114dbd170d522810d92ed0aa",
+  "scope": "Local Gerber and drill checks. Excludes manufacturer approval and physical testing.",
+  "units": "mm",
+  "mask_color": "blue or green",
+  "copper_oz": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "drills": {
+    "VIA 0.3": 495,
+    "VIA 0.4": 100,
+    "PTH 0.85": 80,
+    "PTH 1.1": 2,
+    "PTH 4.6": 2,
+    "NPTH 3.56": 8,
+    "NPTH 1.02": 2
+  },
+  "routed_cutouts": {
+    "GKO 13.0": 2
+  },
+  "drill_minima": {
+    "VIA_hole_to_outline": {
+      "value": 1.65,
+      "at": [
+        "via36 VBAT_RAW (45.45, 166.15)"
+      ]
+    },
+    "VIA_annular_ring": {
+      "value": 0.1575,
+      "at": [
+        "via1 VBAT_PROTECTED (19.4, 91.3)"
+      ]
+    },
+    "VIA_pad_to_outline": {
+      "value": 1.475,
+      "at": [
+        "via36 VBAT_RAW (45.45, 166.15)"
+      ]
+    },
+    "PTH_hole_to_outline": {
+      "value": 3.775,
+      "at": [
+        "J14.6  (6.75, 4.2)"
+      ]
+    },
+    "PTH_annular_ring": {
+      "value": 0.35,
+      "at": [
+        "JP1.2 MAIN_3V3 (19.700001, 52.669999)"
+      ]
+    },
+    "PTH_pad_to_outline": {
+      "value": 3.35,
+      "at": [
+        "J14.6  (6.75, 4.2)"
+      ]
+    },
+    "NPTH_hole_to_outline": {
+      "value": 2.72,
+      "at": [
+        "H1  (85.5, 159.0)"
+      ]
+    },
+    "CUTOUT_hole_to_outline": {
+      "value": 11.0539968,
+      "at": [
+        "H9  (55.0, 82.5)"
+      ]
+    },
+    "VIA_VIA_drill_gap": {
+      "value": 0.5062258,
+      "at": [
+        "via10 LOGIC_5V (22.1, 94.5)",
+        "via573 LOGIC_5V (22.0, 95.3)"
+      ]
+    },
+    "VIA_VIA_pad_gap_same_net": {
+      "value": 0.1912258,
+      "at": [
+        "via10 LOGIC_5V (22.1, 94.5)",
+        "via573 LOGIC_5V (22.0, 95.3)"
+      ]
+    },
+    "VIA_VIA_pad_gap_other_net": {
+      "value": 0.2096211,
+      "at": [
+        "via161 GND (61.6, 106.4)",
+        "via514 PWM_11 (61.8, 105.6)"
+      ]
+    },
+    "PTH_VIA_drill_gap": {
+      "value": 1.2002358,
+      "at": [
+        "via299 BOOT0 (21.6, 50.1)",
+        "JP1.1 BOOT0 (19.700001, 50.129999)"
+      ]
+    },
+    "PTH_VIA_pad_gap_other_net": {
+      "value": 1.3106008,
+      "at": [
+        "via57 GND (79.4, 144.6)",
+        "J20.1 VBAT_RAW (83.5, 149.1)"
+      ]
+    },
+    "NPTH_VIA_drill_gap": {
+      "value": 0.5319126,
+      "at": [
+        "via418 SWDIO (65.2, 30.0)",
+        "J11.peg1  (65.000076, 28.824974)"
+      ]
+    },
+    "NPTH_VIA_pad_to_npth": {
+      "value": 0.3744126,
+      "at": [
+        "via418 SWDIO (65.2, 30.0)",
+        "J11.peg1  (65.000076, 28.824974)"
+      ]
+    },
+    "CUTOUT_VIA_drill_gap": {
+      "value": 0.6998299,
+      "at": [
+        "via577 SERVO_FB_06 (47.9, 80.6)",
+        "H9  (55.0, 82.5)"
+      ]
+    },
+    "CUTOUT_VIA_pad_to_cutout": {
+      "value": 0.5423299,
+      "at": [
+        "via577 SERVO_FB_06 (47.9, 80.6)",
+        "H9  (55.0, 82.5)"
+      ]
+    },
+    "PTH_VIA_pad_gap_same_net": {
+      "value": 0.6048752,
+      "at": [
+        "via55 GND (79.4, 141.7)",
+        "J20.2 GND (83.5, 141.9)"
+      ]
+    },
+    "PTH_PTH_drill_gap": {
+      "value": 1.44,
+      "at": [
+        "JP1.2 MAIN_3V3 (19.700001, 52.669999)",
+        "JP1.1 BOOT0 (19.700001, 50.129999)"
+      ]
+    },
+    "PTH_PTH_pad_gap_other_net": {
+      "value": 0.74,
+      "at": [
+        "JP1.2 MAIN_3V3 (19.700001, 52.669999)",
+        "JP1.1 BOOT0 (19.700001, 50.129999)"
+      ]
+    },
+    "NPTH_PTH_drill_gap": {
+      "value": 6.02,
+      "at": [
+        "J20.1 VBAT_RAW (83.5, 149.1)",
+        "H1  (85.5, 159.0)"
+      ]
+    },
+    "NPTH_PTH_pad_to_npth": {
+      "value": 4.995,
+      "at": [
+        "J20.1 VBAT_RAW (83.5, 149.1)",
+        "H1  (85.5, 159.0)"
+      ]
+    },
+    "CUTOUT_PTH_drill_gap": {
+      "value": 23.600604,
+      "at": [
+        "J3.1 GND (4.5, 83.75)",
+        "H10  (35.0, 82.5)"
+      ]
+    },
+    "CUTOUT_PTH_pad_to_cutout": {
+      "value": 23.152698,
+      "at": [
+        "J3.1 GND (4.5, 83.75)",
+        "H10  (35.0, 82.5)"
+      ]
+    },
+    "PTH_PTH_pad_gap_same_net": {
+      "value": 4.660403,
+      "at": [
+        "J20.2 GND (83.5, 141.9)",
+        "J38.1 GND (85.5, 133.35)"
+      ]
+    },
+    "NPTH_NPTH_drill_gap": {
+      "value": 5.33,
+      "at": [
+        "J11.peg1  (65.000076, 28.824974)",
+        "J11.peg2  (65.000076, 35.174974)"
+      ]
+    },
+    "CUTOUT_NPTH_drill_gap": {
+      "value": 5.8355942,
+      "at": [
+        "H5  (60.5, 69.5)",
+        "H9  (55.0, 82.5)"
+      ]
+    },
+    "CUTOUT_CUTOUT_drill_gap": {
+      "value": 7.0,
+      "at": [
+        "H9  (55.0, 82.5)",
+        "H10  (35.0, 82.5)"
+      ]
+    }
+  },
+  "copper": {
+    "opens": {},
+    "shorts": {},
+    "nets": 183,
+    "nc": 40,
+    "orphan_groups": [],
+    "layers": {
+      "GTL": {
+        "nearest_different_net": [
+          0.20046,
+          "PWM_06",
+          "PWM_DRV_06",
+          [
+            [
+              17.2122,
+              38.1775
+            ],
+            [
+              17.3501,
+              38.032
+            ]
+          ]
+        ],
+        "edge": [
+          0.5364,
+          "PWM_09",
+          [
+            [
+              71.9066,
+              79.0793
+            ],
+            [
+              72.2859,
+              78.7
+            ]
+          ]
+        ],
+        "outside": [],
+        "via": [
+          0.35795,
+          [
+            17.0,
+            31.4
+          ],
+          "PWM_03",
+          "PWM_DRV_03"
+        ],
+        "PTH": [
+          0.635,
+          [
+            4.5,
+            26.25
+          ],
+          "SERVO_6V_FL",
+          "SERVO_FB_00"
+        ],
+        "NPTH": [
+          0.21891,
+          [
+            65.0001,
+            28.825
+          ],
+          "-",
+          "SWDIO"
+        ],
+        "mask_foreign_copper": [
+          0.1592,
+          "J15_3",
+          "TOF_C_SCL",
+          "HEAD_SDA",
+          [
+            [
+              47.1508,
+              16.0
+            ],
+            [
+              47.31,
+              16.0
+            ]
+          ]
+        ],
+        "under_0.09": 0
+      },
+      "G1": {
+        "nearest_different_net": [
+          0.20964,
+          "SERVO_FB_01",
+          "PWM_10",
+          [
+            [
+              25.424,
+              37.7021
+            ],
+            [
+              25.3739,
+              37.4985
+            ]
+          ]
+        ],
+        "edge": [
+          0.55307,
+          "GND",
+          [
+            [
+              71.6067,
+              78.6862
+            ],
+            [
+              72.1028,
+              78.4415
+            ]
+          ]
+        ],
+        "outside": [],
+        "via": [
+          0.36713,
+          [
+            25.3,
+            37.2
+          ],
+          "PWM_10",
+          "SERVO_FB_01"
+        ],
+        "PTH": [
+          0.60249,
+          [
+            19.7,
+            52.67
+          ],
+          "MAIN_3V3",
+          "GND"
+        ],
+        "NPTH": [
+          0.25249,
+          [
+            4.5,
+            159.0
+          ],
+          "-",
+          "GND"
+        ]
+      },
+      "G2": {
+        "nearest_different_net": [
+          0.20964,
+          "SERVO_FB_01",
+          "PWM_10",
+          [
+            [
+              25.424,
+              37.7021
+            ],
+            [
+              25.3739,
+              37.4985
+            ]
+          ]
+        ],
+        "edge": [
+          0.55145,
+          "VBAT_PROTECTED",
+          [
+            [
+              17.9426,
+              79.2322
+            ],
+            [
+              17.6101,
+              78.7923
+            ]
+          ]
+        ],
+        "outside": [],
+        "via": [
+          0.36713,
+          [
+            25.3,
+            37.2
+          ],
+          "PWM_10",
+          "SERVO_FB_01"
+        ],
+        "PTH": [
+          0.60254,
+          [
+            19.7,
+            50.13
+          ],
+          "BOOT0",
+          "MAIN_3V3"
+        ],
+        "NPTH": [
+          0.25249,
+          [
+            4.5,
+            159.0
+          ],
+          "-",
+          "VBAT_PROTECTED"
+        ]
+      },
+      "GBL": {
+        "nearest_different_net": [
+          0.2025,
+          "BUCK_EN",
+          "PWR_FAULT_N",
+          [
+            [
+              43.5,
+              109.8075
+            ],
+            [
+              43.5,
+              110.01
+            ]
+          ]
+        ],
+        "edge": [
+          0.6,
+          "GND",
+          [
+            [
+              89.4,
+              104.2016
+            ],
+            [
+              90.0,
+              104.2016
+            ]
+          ]
+        ],
+        "outside": [],
+        "via": [
+          0.36,
+          [
+            18.7,
+            98.6
+          ],
+          "LOGIC_5V",
+          "BUCK_EN"
+        ],
+        "PTH": [
+          0.635,
+          [
+            38.75,
+            16.0
+          ],
+          "NC_J15_6",
+          "HEAD_UART_RX"
+        ],
+        "NPTH": [
+          0.30008,
+          [
+            65.0001,
+            35.175
+          ],
+          "-",
+          "SWDIO"
+        ],
+        "mask_foreign_copper": [
+          0.1592,
+          "J15_6",
+          "NC_J15_6",
+          "HEAD_UART_RX",
+          [
+            [
+              39.6508,
+              16.0
+            ],
+            [
+              39.81,
+              16.0
+            ]
+          ]
+        ],
+        "under_0.09": 0
+      }
+    }
+  },
+  "silkscreen": {
+    "labels": 246,
+    "pin_labels": 98,
+    "min_text_ink_height": 1.0055,
+    "min_stroke": 0.18,
+    "min_pad_clearance": 0.27083,
+    "pad_clearance_failures": 0,
+    "min_mask_clearance": 0.2242,
+    "drill_clearances": {
+      "VIA": {
+        "minimum": [
+          0.15294,
+          "via530 MUX_EN_N (55.8, 59.1)"
+        ],
+        "overlaps": 0,
+        "under_0_15": 0
+      },
+      "PTH": {
+        "minimum": [
+          0.92002,
+          "JP1.1 BOOT0 (19.700001, 50.129999)"
+        ],
+        "overlaps": 0,
+        "under_0_15": 0
+      },
+      "NPTH": {
+        "minimum": [
+          1.04498,
+          "J11.peg1  (65.000076, 28.824974)"
+        ],
+        "overlaps": 0,
+        "under_0_15": 0
+      },
+      "CUTOUT": {
+        "minimum": [
+          1.51383,
+          "H9  (55.0, 82.5)"
+        ],
+        "overlaps": 0,
+        "under_0_15": 0
+      }
+    }
+  },
+  "different_net_pad_min": [
+    0.21455,
+    "U26_1",
+    "U26_10"
+  ],
+  "mask": {
+    "GTS": {
+      "openings": 686,
+      "mask_dams_under_0.1": [],
+      "mask_dam_min": [
+        [
+          0.16356,
+          [
+            "U26_1",
+            [
+              24.655,
+              108.25
+            ]
+          ],
+          [
+            "U26_10",
+            [
+              25.07,
+              107.6
+            ]
+          ]
+        ]
+      ],
+      "via_to_mask_opening_min": [
+        [
+          0.193,
+          [
+            30.56,
+            104.55
+          ],
+          [
+            "C120_1",
+            [
+              29.4,
+              105.4
+            ]
+          ]
+        ]
+      ],
+      "via_overlaps": [],
+      "silk_mask_under_0.15": [],
+      "silk_mask_min": [
+        [
+          0.2242,
+          [
+            "D20_1",
+            [
+              33.45,
+              150.3
+            ]
+          ],
+          [
+            [
+              32.4,
+              149.38
+            ],
+            [
+              32.6242,
+              149.38
+            ]
+          ]
+        ]
+      ],
+      "silk_outside_outline": 0,
+      "paste_apertures": 622,
+      "paste_valid_centers": 596,
+      "mask_valid_centers": 692,
+      "silk_apertures_mm": {
+        "0.18": 7830,
+        "0.19": 1584,
+        "0.2": 354,
+        "0.22": 17,
+        "0.24": 2,
+        "0.26": 4
+      }
+    },
+    "GBS": {
+      "openings": 84,
+      "mask_dams_under_0.1": [],
+      "mask_dam_min": [
+        [
+          0.6384,
+          [
+            "JP1_1",
+            [
+              19.7,
+              50.13
+            ]
+          ],
+          [
+            "JP1_2",
+            [
+              19.7,
+              52.67
+            ]
+          ]
+        ]
+      ],
+      "via_to_mask_opening_min": [
+        [
+          0.72917,
+          [
+            79.4,
+            141.7
+          ],
+          [
+            "J20_2",
+            [
+              83.5,
+              141.9
+            ]
+          ]
+        ]
+      ],
+      "via_overlaps": []
+    }
+  },
+  "stencil": {
+    "smd_pads": 608,
+    "openings": 622,
+    "min_web": 0.2,
+    "deliberately_masked": [],
+    "paste_pads": 608,
+    "missing": 0,
+    "power_pads": {
+      "Q20_1": {
+        "windows": 2,
+        "cu": 0.5275,
+        "paste": 0.5,
+        "mask": 0.0
+      },
+      "Q20_2": {
+        "windows": 2,
+        "cu": 0.5275,
+        "paste": 0.5,
+        "mask": 0.0
+      },
+      "Q20_3": {
+        "windows": 2,
+        "cu": 0.5275,
+        "paste": 0.5,
+        "mask": 0.0
+      },
+      "Q20_4": {
+        "windows": 1,
+        "cu": 0.5697,
+        "paste": 0.3397,
+        "mask": 0.05
+      },
+      "Q20_5": {
+        "windows": 1,
+        "cu": 0.4,
+        "paste": 0.32,
+        "mask": 0.0
+      },
+      "Q20_6": {
+        "windows": 1,
+        "cu": 0.4,
+        "paste": 0.32,
+        "mask": 0.0
+      },
+      "Q20_7": {
+        "windows": 1,
+        "cu": 0.4,
+        "paste": 0.32,
+        "mask": 0.0
+      },
+      "Q20_8": {
+        "windows": 1,
+        "cu": 0.4,
+        "paste": 0.32,
+        "mask": 0.0
+      },
+      "Q20_9": {
+        "windows": 4,
+        "cu": 15.1263,
+        "paste": 9.52,
+        "mask": 0.0
+      },
+      "U26_1": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U26_2": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U26_3": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U26_4": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U26_5": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.026
+      },
+      "U26_6": {
+        "windows": 2,
+        "cu": 0.425,
+        "paste": 0.37053,
+        "mask": 0.04
+      },
+      "U26_7": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.04
+      },
+      "U26_8": {
+        "windows": 1,
+        "cu": 1.26,
+        "paste": 1.26,
+        "mask": 0.0388
+      },
+      "U26_9": {
+        "windows": 2,
+        "cu": 0.84,
+        "paste": 0.75553,
+        "mask": 0.04
+      },
+      "U26_10": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.026
+      },
+      "U27_1": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U27_2": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U27_3": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U27_4": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U27_5": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.026
+      },
+      "U27_6": {
+        "windows": 2,
+        "cu": 0.425,
+        "paste": 0.37053,
+        "mask": 0.04
+      },
+      "U27_7": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.04
+      },
+      "U27_8": {
+        "windows": 1,
+        "cu": 1.26,
+        "paste": 1.26,
+        "mask": 0.0388
+      },
+      "U27_9": {
+        "windows": 2,
+        "cu": 0.84,
+        "paste": 0.75553,
+        "mask": 0.04
+      },
+      "U27_10": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.026
+      },
+      "U28_1": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U28_2": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U28_3": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U28_4": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U28_5": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.026
+      },
+      "U28_6": {
+        "windows": 2,
+        "cu": 0.425,
+        "paste": 0.37053,
+        "mask": 0.04
+      },
+      "U28_7": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.04
+      },
+      "U28_8": {
+        "windows": 1,
+        "cu": 1.26,
+        "paste": 1.26,
+        "mask": 0.0388
+      },
+      "U28_9": {
+        "windows": 2,
+        "cu": 0.84,
+        "paste": 0.75553,
+        "mask": 0.04
+      },
+      "U28_10": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.026
+      },
+      "U29_1": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U29_2": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U29_3": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U29_4": {
+        "windows": 1,
+        "cu": 0.19459,
+        "paste": 0.15242,
+        "mask": 0.025
+      },
+      "U29_5": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.026
+      },
+      "U29_6": {
+        "windows": 2,
+        "cu": 0.425,
+        "paste": 0.37053,
+        "mask": 0.04
+      },
+      "U29_7": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.04
+      },
+      "U29_8": {
+        "windows": 1,
+        "cu": 1.26,
+        "paste": 1.26,
+        "mask": 0.0388
+      },
+      "U29_9": {
+        "windows": 2,
+        "cu": 0.84,
+        "paste": 0.75553,
+        "mask": 0.04
+      },
+      "U29_10": {
+        "windows": 1,
+        "cu": 0.14785,
+        "paste": 0.14776,
+        "mask": 0.026
+      }
+    }
+  },
+  "quote_zip_sha256": "cc3ef713d34f2fe39f9eb9ca2155b4b2ec3ff7ba9b231c58e27da22d6fd14615",
+  "online_pcb_dfm": {
+    "report": "JLCDFM-v0.9.7.pdf",
+    "checks": 35,
+    "displayed": {
+      "danger": 6,
+      "warning": 5,
+      "good": 1172
+    },
+    "review_required": true
+  },
+  "online_smt_dfm": {
+    "report": "JLCDFM-v0.9.7.pdf",
+    "checks": 18,
+    "bom": "JLCPCB_quote_BOM_v0.9.7.csv",
+    "cpl": "JLCDFM_quote_CPL_v0.9.7.csv",
+    "displayed": {
+      "danger": 62,
+      "warning": 0,
+      "good": 81
+    },
+    "details": "../smt-dfm/inspection.json",
+    "review_required": true
+  }
+}

@@ -1,14 +1,14 @@
-# RobotDog Main v0.9.7 · MG125-J 통합 기판
+# RobotDog Main v0.9.8 · MG125-J 통합 기판
 
 **3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. 실물로 12개 모터를 동시에 구동하는 부하·발열 시험은 남아 있다.
 
-**[5장 제작·2장 전체 실장 견적 234.25달러](exports/pcba-quote.md)** · [거버 ZIP](exports/pcb/RobotDog_Main_v0.9.7_4L_1oz.zip) · [설계 BOM](exports/smt-dfm/RobotDog_BOM_v0.9.7.csv) · [설계용 검사 좌표](exports/smt-dfm/JLCDFM_CPL_v0.9.7.csv)
+**[이전 5장 제작·2장 전체 실장 견적 234.25달러](exports/pcba-quote.md)** · [거버 ZIP](exports/pcb/RobotDog_Main_v0.9.8_4L_1oz.zip) · [설계 BOM](exports/smt-dfm/RobotDog_BOM_v0.9.8.csv) · [공통 검사 좌표](exports/smt-dfm/JLCDFM_CPL_v0.9.8.csv)
 
 전원부는 [다리당 8 A 강압기 4개와 보호 회로](POWER.md)를 유지했다. J11은 키와 고정핀이 있는 STDC14다. 녹색 기판 5장을 만들고 2장에 221개씩 모두 실장하는 조건으로 견적을 냈다.
 
 **U5를 사용하려면 기존 MPU용 드라이버를 교체해야 한다.** [ST LSM6DSVETR](https://www.st.com/resource/en/datasheet/lsm6dsv.pdf#page=44)용 드라이버로 바꾼다. 12번 CS는 3.3 V, 1번 SA0은 GND다. I²C 7비트 주소는 `0x6A`다. `WHO_AM_I` 레지스터 `0x0F`의 응답을 확인한 뒤 가속도계와 자이로의 출력 속도와 범위를 설정한다. [공급사 사양](https://www.lcsc.com/product-detail/C41785564.html)은 최대 ±16 g와 ±4,000 °/s다. ETR 전용 제조사 원문을 확인하지 못해 LSM6DSV 제품군의 연결 예와 ETR 라이브러리를 대조했다. 발주 전 세부 사양과 레지스터 호환성을 공급사에 확인한다. 4번 INT1은 PB14에 연결된다. U5를 180° 회전 배치했으므로 실물에서 기체 축에 대한 각 축의 방향과 영점, 인터럽트를 확인한다. C16과 C19는 VDDIO와 VDD의 100 nF 바이패스다. 이전 IMU 전용 C17·C18은 제거했다.
 
-[공식 PCB 검사](JLCDFM.md)에서 **위험 6건과 경고 5건**, [공식 SMT 재검사](SMT-DFM.md)에서 **위험 62건과 경고 0건**이 표시됐다. [견적 BOM](exports/quote/JLCPCB_quote_BOM_v0.9.7.csv)은 U25가 0°인 [견적용 검사 좌표](exports/smt-dfm/JLCDFM_quote_CPL_v0.9.7.csv)로 확인했다. 기존 270°를 쓰면 U25 핀이 어긋난다. 발주 전에 내층 동박, 홀 공차, 마스크 정렬, 전원부 스텐실과 부품 방향을 확인한다. [공식 보고서](exports/pcb/JLCDFM-v0.9.7.pdf)
+[공식 PCB 검사](JLCDFM.md)의 **위험 6건과 경고 5건이 모두 해소됐다.** [공식 SMT 검사](SMT-DFM.md)는 위험 62건, 경고 0건이다. U25는 회로도와 [설계 BOM](exports/smt-dfm/RobotDog_BOM_v0.9.8.csv), [견적 BOM](exports/quote/JLCPCB_quote_BOM_v0.9.8.csv) 모두 C311983이며 [검사 좌표](exports/smt-dfm/JLCDFM_CPL_v0.9.8.csv)는 0°다. U25 지적은 없다. 발주 전 커넥터 완성홀, 전원부 마스크와 스텐실, 1번 핀 방향을 확인한다. [공식 보고서](exports/pcb/JLCDFM-v0.9.8.pdf)
 
 [로컬 제조성 재검사](DFM.md) · [제조사 전달 사양](exports/pcb/fabrication-notes.txt) · [패드별 실크 간격](exports/pcb/dfm-silk.csv) · [글자 크기](exports/pcb/dfm-text.csv)
 
@@ -79,7 +79,7 @@ L1~L5는 공급 라이브러리에서 연결한 FEXU0640S 공용 외형을 쓴�
 
 3S 팩(만충 12.6 V)의 셀 보호, 배터리 가까이의 주 퓨즈와 수동 차단기는 외부 구성으로 가정했다. 충전 회로는 없다. 전압이 회복되면 전원부가 자동 재기동할 수 있다. 회로 계산과 부품 정격만으로 연속 출력 전류를 확정하지 않는다. [전원 검토서](POWER.md)에 입력 조건, 시험 항목과 제조사 도면을 정리했다.
 
-회로도와 PCB의 배치 항목 221개, 넷 143개와 패드 692개를 대조했다. 선분 1,442개, 비아 595개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 21곳과 98핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 부품 85개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
+회로도와 PCB의 배치 항목 221개, 넷 143개와 패드 692개를 대조했다. 선분 1,443개, 비아 595개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 21곳과 98핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 부품 85개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
 
 [기구 검사](exports/pcb/mechanical.json)에서 부품 221개와 점퍼 캡을 포함한 결합 공간 20곳, 아랫면 돌출 20곳이 고정 프레임을 피했다. **CAD에 누워 있는 배터리 플러그는 보관 위치에서 옮겨 J20에 세워 꽂아야 한다.** 손가락 공간과 케이블 굽힘을 확인한다. 거버와 드릴의 [DFM 재검사](DFM.md)를 마쳤다. 청색 또는 녹색 솔더마스크를 사용하고 발주 전 Molex 5267과 XT60PB-M의 완성홀 공차를 제조사에 확인한다.
 
@@ -97,16 +97,17 @@ python -B pcb/plane_sections.py
 
 두 번째 명령은 프로젝트와 ZIP의 바이트 일치를 확인하고 별도 사본을 EasyEDA에서 열어 넷·좌표·실크·DRC를 검사한다. 자동 대체 모델 없이 STEP을 내보내 실장 부품을 대조한다. 검사용 거버를 저장한 폴더가 `CAM check directory`에 출력된다.
 
-그 폴더의 마지막 이름을 `python -B pcb/jlc_cam.py verify-숫자`의 `verify-숫자` 자리에 넣는다. [제조 파일 검사](jlc_cam.py)에서 동박, 연결, 마스크, 실크, 페이스트 및 홀을 측정한 다음 해당 폴더에 검사용 ZIP을 만든다. [내층 2 출력](jlc_plane.py)은 동박 형상이 유지되는지 검사한다. 이후 [JLCDFM](https://jlcdfm.com/)에서 생성한 ZIP을 검사한다. 이 명령들은 제조사 사이트에 자동 업로드하지 않는다.
+그 폴더의 마지막 이름을 `python -B pcb/jlc_cam.py verify-숫자`의 `verify-숫자` 자리에 넣는다. [제조 파일 검사](jlc_cam.py)에서 동박, 연결, 마스크, 실크, 페이스트 및 홀을 측정한 다음 해당 폴더에 검사용 ZIP을 만든다. [두 내층의 거버 출력](jlc_plane.py)은 동박 형상이 유지되는지 검사한다. 이후 [JLCDFM](https://jlcdfm.com/)에서 생성한 ZIP을 검사한다. 이 명령들은 제조사 사이트에 자동 업로드하지 않는다.
 
 ### 설계 변경 재현
 
-[보관한 v0.9.6](old/v0.9.6-before-economic/RobotDog_Main_EasyEDA_Pro.zip)에 [IMU 및 부품 변경](economic_update.py)을 적용했다. 아래 명령은 pcb/automation 아래 새 폴더에 작업본을 만들고 동박면을 재계산한다. trial097은 사용하지 않은 폴더 이름으로 바꾼다.
+[보관한 v0.9.7](old/v0.9.7-before-dfm-fixes/RobotDog_Main_EasyEDA_Pro.zip)에서 [비아 위치와 실크 간격을 조정하고 U25 품번과 좌표를 통일](dfm_revision98.py)했다. 아래 명령은 pcb/automation에 새로 만든 작업본에서 동박면을 재계산하고 저장본을 다시 열어 검사한다. trial098은 사용하지 않은 폴더 이름으로 바꾼다.
 
 ```powershell
-python -B pcb/economic_update.py trial097
-python -B pcb/check_editor.py --sync trial097
-python -B pcb/check_editor.py --rebuild trial097
+python -B pcb/dfm_revision98.py trial098
+python -B pcb/check_editor.py --rebuild trial098
+python -B -c "import sys; sys.path.insert(0,'pcb'); from check_editor import ROOT,inspect; inspect(ROOT/'automation/trial098',step=True,gerber=True)"
+python -B pcb/jlc_cam.py trial098
 ```
 
-[전원 배선](battery_routes.py) · [서보 배전](servo_routes.py) · [로직 전원](logic_routes.py) · [초기 신호 경로](signal-paths.json) · [이전 버전 제작 절차](old/v0.9.6-before-economic/README.md) · [버전 이력](old/README.md)
+[전원 배선](battery_routes.py) · [서보 배전](servo_routes.py) · [로직 전원](logic_routes.py) · [초기 신호 경로](signal-paths.json) · [이전 버전 제작 절차](old/v0.9.7-before-dfm-fixes/README.md) · [버전 이력](old/README.md)

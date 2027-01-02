@@ -1,7 +1,7 @@
 {
-  "revision": "0.9.7",
-  "board_sha256": "d57b2521bfc269d59e96fbf36deca0caba8625fc86f4dea870b40360d079aabb",
-  "gerber_sha256": "287eb6fdd7c92135a1b4936f7b9a04ba25e06292114dbd170d522810d92ed0aa",
+  "revision": "0.9.8",
+  "board_sha256": "d72f096dbf7a9de437517c87fe4523af68994257669e3447300008ba34c11b58",
+  "gerber_sha256": "32b616bf17dc7a3704b86c16b7b5618d9f355803fc5c98002eaa061415a7ef49",
   "scope": "Local Gerber and drill checks. Excludes manufacturer approval and physical testing.",
   "units": "mm",
   "mask_color": "blue or green",
@@ -448,10 +448,10 @@
         "via": [
           0.36,
           [
-            18.7,
-            98.6
+            19.4,
+            91.3
           ],
-          "LOGIC_5V",
+          "VBAT_PROTECTED",
           "BUCK_EN"
         ],
         "PTH": [
@@ -503,8 +503,8 @@
     "drill_clearances": {
       "VIA": {
         "minimum": [
-          0.15294,
-          "via530 MUX_EN_N (55.8, 59.1)"
+          0.20116,
+          "via123 GND (20.8, 106.4)"
         ],
         "overlaps": 0,
         "under_0_15": 0
@@ -608,7 +608,7 @@
       "paste_valid_centers": 596,
       "mask_valid_centers": 692,
       "silk_apertures_mm": {
-        "0.18": 7830,
+        "0.18": 7856,
         "0.19": 1584,
         "0.2": 354,
         "0.22": 17,
@@ -961,22 +961,22 @@
       }
     }
   },
-  "quote_zip_sha256": "cc3ef713d34f2fe39f9eb9ca2155b4b2ec3ff7ba9b231c58e27da22d6fd14615",
+  "manufacturing_zip_sha256": "4fff11d8f9fb599443b47c3950a47eb9bf0aad819a41d57eb2e80cb26fdbfae0",
   "online_pcb_dfm": {
-    "report": "JLCDFM-v0.9.7.pdf",
+    "report": "JLCDFM-v0.9.8.pdf",
     "checks": 35,
     "displayed": {
-      "danger": 6,
-      "warning": 5,
-      "good": 1172
+      "danger": 0,
+      "warning": 0,
+      "good": 1179
     },
-    "review_required": true
+    "review_required": false
   },
   "online_smt_dfm": {
-    "report": "JLCDFM-v0.9.7.pdf",
+    "report": "JLCDFM-v0.9.8.pdf",
     "checks": 18,
-    "bom": "JLCPCB_quote_BOM_v0.9.7.csv",
-    "cpl": "JLCDFM_quote_CPL_v0.9.7.csv",
+    "bom": "JLCPCB_quote_BOM_v0.9.8.csv",
+    "cpl": "JLCDFM_CPL_v0.9.8.csv",
     "displayed": {
       "danger": 62,
       "warning": 0,

@@ -2,11 +2,11 @@
   "source": "JLCDFM online PCB and SMT DFM",
   "inspection_only": true,
   "files_sha256": {
-    "JLCDFM-v0.9.7.pdf": "89ab8f411ea26f64896a12d7c07cf67f3ddbd95e800ce547bec9c13bdcfea1a3",
-    "RobotDog_Main_v0.9.7_4L_1oz.zip": "cc3ef713d34f2fe39f9eb9ca2155b4b2ec3ff7ba9b231c58e27da22d6fd14615",
-    "JLCPCB_quote_BOM_v0.9.7.csv": "df3a50ca02b6a7b0fcfadfd0cfa7b0902bac42859deb3d67994925def5204966",
-    "JLCDFM_quote_CPL_v0.9.7.csv": "bd1f6c20347e9eada6d7e7c38f39ced665b6cbb53d66815a24ebc1ed296feb33",
-    "findings.csv": "ff9dc349ab3d3e9f8235c39fbed1296a0dfbb8726d68042472fb9d7a78041dd0"
+    "JLCDFM-v0.9.8.pdf": "b0e979c95105c2a7586fb766524f71d2187523bc5a90896ebc2594acc34e477d",
+    "RobotDog_Main_v0.9.8_4L_1oz.zip": "4fff11d8f9fb599443b47c3950a47eb9bf0aad819a41d57eb2e80cb26fdbfae0",
+    "JLCPCB_quote_BOM_v0.9.8.csv": "df3a50ca02b6a7b0fcfadfd0cfa7b0902bac42859deb3d67994925def5204966",
+    "JLCDFM_CPL_v0.9.8.csv": "bd1f6c20347e9eada6d7e7c38f39ced665b6cbb53d66815a24ebc1ed296feb33",
+    "findings.csv": "edb56c11039c471bc73776cf8b2e93d0828ebdb9b16b440a2d549b722f6f836b"
   },
   "bom_input": {
     "bom_rows": 60,
@@ -14,9 +14,9 @@
     "placements": 221
   },
   "pcb_displayed": {
-    "danger": 6,
-    "warning": 5,
-    "good": 1172
+    "danger": 0,
+    "warning": 0,
+    "good": 1179
   },
   "pcb_checks": [
     {
@@ -89,19 +89,19 @@
       "row": 12,
       "danger": 0,
       "warning": 0,
-      "good": 169
+      "good": 177
     },
     {
       "row": 13,
-      "danger": 1,
-      "warning": 1,
-      "good": 197
+      "danger": 0,
+      "warning": 0,
+      "good": 200
     },
     {
       "row": 14,
-      "danger": 4,
+      "danger": 0,
       "warning": 0,
-      "good": 66
+      "good": 58
     },
     {
       "row": 15,
@@ -125,7 +125,7 @@
       "row": 18,
       "danger": 0,
       "warning": 0,
-      "good": 14
+      "good": 13
     },
     {
       "row": 19,
@@ -135,9 +135,9 @@
     },
     {
       "row": 20,
-      "danger": 1,
-      "warning": 1,
-      "good": 48
+      "danger": 0,
+      "warning": 0,
+      "good": 50
     },
     {
       "row": 21,
@@ -160,8 +160,8 @@
     {
       "row": 24,
       "danger": 0,
-      "warning": 3,
-      "good": 47
+      "warning": 0,
+      "good": 50
     },
     {
       "row": 25,
@@ -363,7 +363,7 @@
       "good": 0
     }
   ],
-  "report_generated_at": "2027-01-03 00:00:40",
+  "report_generated_at": "2027-01-03 00:16:50",
   "u25": {
     "mpn": "TPS54302DDCR",
     "order_code": "C311983",
