@@ -19,7 +19,7 @@ from pack_connector import LAND, board_pads
 
 
 ROOT = Path(__file__).resolve().parent
-PADS = ROOT / 'old/v0.8-routed/exports/pcb/geometry.json'
+PADS = ROOT / 'exports/pcb/geometry.json'
 REPORT = ROOT / 'exports/pcb/battery-drop.json'
 SHUNTS = ('R107', 'R108', 'R109', 'R110')
 SHUNT_OHM = .010
@@ -55,8 +55,17 @@ class Battery:
                 self.pads[name] = p['net'], layers, land, (x, y)
                 for layer in layers:
                     self.copper[p['net'], layer].append(land)
-        # Other local pads retain v0.8 geometry, already rotated. The new
-        # through connector terminates both sides at an ideal contact.
+        # Model the full source and drain mask openings as contacts, including
+        # the common bus area between the individually numbered copper flashes.
+        for number, coords in [
+            ('2', (39.695, 156.720, 42.885, 157.225)),
+            ('9', (39.795, 151.925, 44.205, 155.580)),
+        ]:
+            key = 'Q20.' + number
+            net, layers, g, center = self.pads[key]
+            shoulder = box(*coords)
+            self.pads[key] = net, layers, g.union(shoulder), center
+        # The through connector terminates both sides at an ideal contact.
         for num, net, x, y, shape in board_pads():
             disk = Point(x, y).buffer(LAND/2, 32)
             land = disk.envelope if shape == 'RECT' else disk
@@ -151,7 +160,9 @@ def solve(board, pitch, raw):
         node = contacts.setdefault(name, -1-len(contacts))
         mask = intersects_xy(land, x, y)
         for k in layers:
-            if not mask.any() or not (nodes[k, mask] > 0).all():
+            # Adjacent fingers overlap the common shoulder of the same terminal.
+            cells = nodes[k, mask]
+            if not cells.size or not ((cells > 0) | (cells == node)).all():
                 raise ValueError(f'Invalid grid contact {name}')
             nodes[k, mask] = node
         return node

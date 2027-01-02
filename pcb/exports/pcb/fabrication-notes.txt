@@ -1,4 +1,4 @@
-RobotDog Main v0.9.3
+RobotDog Main v0.9.4
 Fabrication review notes
 
 Use FR-4, 1.60 mm finished board, four copper layers, 1 oz copper on
@@ -22,13 +22,25 @@ Contact us before changing any drill size or tolerance.
 
 2 JP1 holes, 2.54 mm pitch, 1.10 mm plated holes.
 
-Use RobotDog_Main_v0.9.3_4L_1oz.zip. The plated drill file contains 684
+Use RobotDog_Main_v0.9.4_4L_1oz.zip. The plated drill file contains 684
 unique holes, including all 600 vias. The non-plated drill file contains
 10 holes, J11 locating holes (2 x 1.02 mm) and H1-H8 (8 x 3.56 mm).
 Route H9-H10 as two unplated 13.00 mm internal cutouts per the GKO layer.
 The nearest J11 locating hole to via drill edge clearance is 0.532 mm.
 
-For stencil review use the top paste layer as supplied, with 637 openings
-for 623 surface-mount pads. Review at 0.10 mm stencil thickness. Keep
+For stencil review use the top paste layer as supplied, with 636 openings
+for 622 soldered SMD lands. Review at 0.10 mm stencil thickness. Keep
 Q20's four centre windows, the split apertures on pins 6 and 9 of U26-U29
-and the polygonal VIN opening on pin 8. Confirm any changes before cutting.
+and the polygonal VIN opening on pin 8. Q20 has 15 paste windows on three
+exposed terminals. Check the common source and drain lands against
+Infineon BSC010N04LS6, Fig. 2. Review the four TPS56837 devices against
+TI RPA0010A 4224047/A, including all side and inner lead clearances.
+
+U5 is an MPU-6050. Leave its central paddle (25) unsoldered, completely
+covered with solder mask. No paste and no mask opening on this paddle.
+Keep all 24 perimeter pads exposed and pasted.
+
+Hold assembly pending engineering review of the open SMT DFM findings.
+The JLCDFM CPL is for model alignment during inspection only. Confirm
+machine origins and polarity before assembly, including J20 pin 1 (+).
+Please confirm any changes before drilling or cutting a stencil.

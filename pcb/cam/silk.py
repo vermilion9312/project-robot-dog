@@ -43,8 +43,10 @@ for o in load('GTL').objects:
     g = union_all([draw(p) for p in o.to_primitives(unit=mm)])
     pads[k] = g
     m = masks[mt.nearest(pt)]
-    assert m.covers(pt)
+    assert m.covers(pt) == (k != 'U5_25'), k
     for a, t in [(g, dist), (m, m_dist)]:
+        if t is m_dist and k == 'U5_25':
+            continue
         idx = st.nearest(a)
         b = silk[idx]
         t.append((metric(a, b), k, loc(b, a), int(idx)))

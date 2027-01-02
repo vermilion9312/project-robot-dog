@@ -1,7 +1,7 @@
 {
-  "revision": "0.9.3",
-  "board_sha256": "5ebeea1c743fe58703f1ef63aeeb056f240310299a2b3aca2904dfd568f5c8e3",
-  "gerber_sha256": "599a52722e0e599337f05f0fe178d58ea4cb209e63353474316cb6a92ff94d1d",
+  "revision": "0.9.4",
+  "board_sha256": "d1b36d24f0bcbb0db9c23297fb3f4e53fd6987bfa8d250ba917895218f390f9c",
+  "gerber_sha256": "2bd30d826083347c08690a068a7eaea35a34780f5f9f3aff61073f9dec072c86",
   "scope": "Local Gerber and drill checks. Excludes manufacturer approval and physical testing.",
   "units": "mm",
   "mask_color": "blue or green",
@@ -279,18 +279,18 @@
           "NC_J11_02"
         ],
         "mask_foreign_copper": [
-          0.1591,
-          "D1_2",
-          "STATUS_N",
-          "PWM_06",
+          0.1592,
+          "J15_3",
+          "TOF_C_SCL",
+          "HEAD_SDA",
           [
             [
-              17.0491,
-              69.7
+              47.1508,
+              16.0
             ],
             [
-              16.89,
-              69.7
+              47.31,
+              16.0
             ]
           ]
         ],
@@ -317,12 +317,12 @@
           "GND",
           [
             [
-              18.3933,
-              73.3138
+              71.6067,
+              78.6862
             ],
             [
-              17.8972,
-              73.5585
+              72.1028,
+              78.4415
             ]
           ]
         ],
@@ -511,7 +511,7 @@
       },
       "PTH": {
         "minimum": [
-          0.63,
+          0.92002,
           "JP1.1 BOOT0 (19.700001, 50.129999)"
         ],
         "overlaps": 0,
@@ -519,7 +519,7 @@
       },
       "NPTH": {
         "minimum": [
-          0.77497,
+          1.04497,
           "J11.peg1  (65.000076, 28.824975)"
         ],
         "overlaps": 0,
@@ -542,7 +542,7 @@
   ],
   "mask": {
     "GTS": {
-      "openings": 707,
+      "openings": 700,
       "mask_dams_under_0.1": [],
       "mask_dam_min": [
         [
@@ -604,15 +604,15 @@
         ]
       ],
       "silk_outside_outline": 0,
-      "paste_apertures": 637,
-      "paste_valid_centers": 611,
-      "mask_valid_centers": 707,
+      "paste_apertures": 636,
+      "paste_valid_centers": 610,
+      "mask_valid_centers": 706,
       "silk_apertures_mm": {
-        "0.18": 7956,
+        "0.18": 7851,
         "0.19": 1584,
-        "0.2": 356,
+        "0.2": 354,
         "0.22": 19,
-        "0.254": 6,
+        "0.24": 2,
         "0.26": 4
       }
     },
@@ -659,26 +659,30 @@
   },
   "stencil": {
     "smd_pads": 623,
-    "openings": 637,
-    "min_web": 0.15,
+    "openings": 636,
+    "min_web": 0.2,
+    "deliberately_masked": [
+      "U5_25"
+    ],
+    "paste_pads": 622,
     "missing": 0,
     "power_pads": {
       "Q20_1": {
         "windows": 2,
-        "cu": 0.8229,
-        "paste": 0.446,
+        "cu": 0.5275,
+        "paste": 0.5,
         "mask": 0.0
       },
       "Q20_2": {
         "windows": 2,
-        "cu": 0.8229,
-        "paste": 0.446,
+        "cu": 0.5275,
+        "paste": 0.5,
         "mask": 0.0
       },
       "Q20_3": {
         "windows": 2,
-        "cu": 0.8229,
-        "paste": 0.446,
+        "cu": 0.5275,
+        "paste": 0.5,
         "mask": 0.0
       },
       "Q20_4": {
@@ -689,25 +693,25 @@
       },
       "Q20_5": {
         "windows": 1,
-        "cu": 0.48,
+        "cu": 0.4,
         "paste": 0.32,
         "mask": 0.0
       },
       "Q20_6": {
         "windows": 1,
-        "cu": 0.48,
+        "cu": 0.4,
         "paste": 0.32,
         "mask": 0.0
       },
       "Q20_7": {
         "windows": 1,
-        "cu": 0.48,
+        "cu": 0.4,
         "paste": 0.32,
         "mask": 0.0
       },
       "Q20_8": {
         "windows": 1,
-        "cu": 0.48,
+        "cu": 0.4,
         "paste": 0.32,
         "mask": 0.0
       },
@@ -959,15 +963,24 @@
       }
     }
   },
-  "online_zip_sha256": "75d659fcb45c494ecf20dfe1ab6f45fd33a02feff5c486d98f285154608d1e78",
-  "online_report_sha256": "800bf01d04c007a6f9e60aaa2c62e4b3f55563d3b765f4dde529f7331c71d73a",
+  "online_zip_sha256": "9c5f5d5ccbfe57ed7b869a2a10e305fad03a4be1437519cd61c8f0a8d388a18a",
+  "online_report_sha256": "0f62af43d51d434bb6399fea17b64103ba0c32eef379760f90dab69090164d2e",
   "online_pcb_dfm": {
     "profile": "JLCDFM default",
-    "at": "2027-01-02 20:40:46",
+    "at": "2027-01-02 21:39:01",
     "danger": 0,
     "warning": 0,
     "rows": 35,
-    "smt": false,
+    "smt": true,
     "g2_symmetric_difference_mm2": 0
+  },
+  "online_smt_dfm": {
+    "profile": "JLCDFM default",
+    "at": "2027-01-02 21:39:01",
+    "danger": 96,
+    "warning": 0,
+    "rows": 18,
+    "placements": 223,
+    "reported_limit_per_rule": 50
   }
 }

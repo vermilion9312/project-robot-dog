@@ -121,7 +121,7 @@ def audit(proj,captures):
           and not mechanical['envelope_errors'] and not mechanical['frame_contacts'],'CAD envelope')
     silk=load((captures if (captures/'silk.json').exists() else OUT)/'silk.json')
     revision=next((l['text'].split()[1][1:] for l in silk['labels'] if l['text'].startswith('J V0.9.')), '0.9.1')
-    dfm_revision=revision in ('0.9.2','0.9.3')
+    dfm_revision=revision in ('0.9.2','0.9.3','0.9.4')
     texts=Counter((v.get('text',v.get('value')),mm(v['x']),-mm(v['y']),v['angle']%360,mm(v['fontSize']))
         for k,v in active if (k=='STRING' or k=='ATTR' and v['key']=='Designator' and v['valueVisible'])
         and v['layerId']==3 and not v['mirror'] and v['origin']=='CENTER_MIDDLE')

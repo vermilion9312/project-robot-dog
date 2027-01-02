@@ -9,7 +9,7 @@
   "pad_model_sha256": "8a601a807c948ad7056ad6c34e0365601e2b3ec5ab0a0892259d70ff66a2e0a5",
   "inputs_sha256": {
     "servo_routes.py": "1bbcf4865280086822dfa23d42af4cc87288818ffe2cf6d03b0310f8520fcd6c",
-    "battery_drop.py": "a25bac10b048d65498b049b2cdcd3828ac4533f2514f7b9159f07b5c9f48eb90",
+    "battery_drop.py": "c51b57eced640e2e20b9a92b78351e23e77e07b6a173fc0752a2b56537b70d88",
     "servo_drop.py": "71e6fe0e3dd653141533efb2af15a094f28dac588bef0dca5424dad7e904f275"
   },
   "assumptions": {

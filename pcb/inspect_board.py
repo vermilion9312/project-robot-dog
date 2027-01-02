@@ -147,7 +147,7 @@ def data(source=ROOT / "RobotDog_Main" / "pcb" / "PCB1.epcb2"):
 
 PAGE = r"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RobotDog v0.9.3 · 통합 기판 배치와 배선</title>
+<title>RobotDog v0.9.4 · 통합 기판 배치와 배선</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#edf2f3;color:#172f37;font:14px/1.5 "Segoe UI","Malgun Gothic",sans-serif;word-break:keep-all}
 main{max-width:1800px;margin:auto;padding:16px clamp(12px,2.2vw,40px)}
@@ -197,7 +197,7 @@ select{width:100%;margin:12px 0;font-size:13px}
 @media(max-width:660px){.layout{display:flex;flex-direction:column}.layout>*{width:100%}main{padding:11px}#groups{grid-template-columns:repeat(3,minmax(0,1fr))}svg{height:68svh}.sub{font-size:11px}nav button{padding:5px}#info{order:3}section{order:1}.guide{order:2}}
 </style></head><body><main>
 <header><div><div class="brand">ROBOTDOG　/　PA4-L MG125-J</div><h1>통합 기판 배치와 배선</h1></div>
-<div class="row"><span class="sub" id="status"></span><span class="state">v0.9.3 · 배선 검토본</span></div></header>
+<div class="row"><span class="sub" id="status"></span><span class="state">v0.9.4 · 배선 검토본</span></div></header>
 <div class="layout">
 <aside class="guide"><h2>영역별 확대</h2><div id="groups"></div>
 <p class="note">위쪽이 머리입니다. 다리마다 앞에서 뒤로 벌림(HAA), 엉덩관절 굽힘(HFE), 무릎 굽힘(KFE) 순서입니다.</p>
@@ -274,12 +274,17 @@ const peers=new Map();
 for(const [r,p] of Object.entries(parts)){
  const tr=xy(p.x,p.y,p.a),offset=p.pkg.startsWith('5267-') ? .65 : 0;
  let pads='';
+ if(r==='Q20'){
+   // Shared exposed bus areas joining the individually numbered lands.
+   pads+='<g transform="'+tr+'"><path fill="url(#gold)" d="M-2.305 2.27H.885V2.775H-2.305Z M-2.205 -2.525H2.205V1.13H-2.205Z"/></g>';
+ }
  const pegs=r==='J11'?[-3.175,3.175].map(x=>dot(x,0,.51,'#e7edef')).join(''):'';
  for(const q of p.pins){
    const id=key(r,q.n),rad=q.kind==='RECT'?(r==='J11' ? .11 : 0):Math.min(q.w,q.h)/2;
    const trans=xy(q.x,q.y,q.a);
    const shape=(margin,color)=>q.poly.length?'<polygon points="'+q.poly.map(a=>a.join(',')).join(' ')+'" fill="'+color+'"/>':rect(q.w+margin,q.h+margin,rad,color);
-   pads+='<g transform="'+trans+'">'+shape(0,'url(#gold)')+(q.hole?dot(0,0,q.hole/2,'#113130'):'')+'</g>';
+   const surface=r==='U5'&&q.n==='25'?'#135348':'url(#gold)';
+   pads+='<g transform="'+trans+'">'+shape(0,surface)+(q.hole?dot(0,0,q.hole/2,'#113130'):'')+'</g>';
    if(r==='JP1')pads+='<g class="body" transform="'+trans+'">'+rect(.64,.64,.03,'#ffe18d')+'</g>';
    if(r==='J20'){
      const plus=q.net==='VBAT_RAW';
@@ -368,6 +373,8 @@ $('groups').innerHTML=groups.map((g,i)=>(groups[i-1]?.category===g.category?'':'
  '<button data-index="'+i+'">'+g.name+'<span>'+g.tag+'</span></button>').join('');
 $('picker').innerHTML=refs.map(r=>'<option value="'+r+'">'+r+'　'+esc(short(r))+(parts[r].dnp?' · 미실장':'')+'</option>').join('');
 function meaning(r,n){
+ if(r==='U5'&&n===25)return '접지 차폐 · 마스크로 덮음 · 납땜 금지';
+ if(r==='Q20')return n===4?'게이트':n<4?'소스 공통 접점':'드레인 공통 접점';
  const i=Number(r.slice(1)),j=n-1;
  if(!r.startsWith('J'))return '';
  if(r==='JP1')return ['부팅 모드 선택','3.3 V'][j];

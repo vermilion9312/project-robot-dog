@@ -66,9 +66,10 @@ def route(b):
     b.fill('GND', top, [(36.70, 148), (38.40, 148), (38.40, 151.35),
                         (36.70, 151.35)])
     stitch('GND', [(36.98, 148.55), (38.12, 148.55)])
-    stitch(high, [(39.40 + 1.60*i, y) for i in range(4) for y in (147.55, 150.40)] +
+    # Additional standoff from Q20's drain. Keep all 17 barrels on both buses.
+    stitch(high, [(39.40 + 1.60*i, y) for i in range(4) for y in (147.55, 149.96)] +
            [(40.20 + 1.60*i, 148.98) for i in range(3)] +
-           [(x, y) for x in (37.40, 39) for y in (152.30, 153.90, 155.50)])
+           [(x, y) for x in (37.40, 38.60) for y in (152.30, 153.90, 155.50)])
     stitch(high, [(32.50, 148.55)] +
            [(32.50, 152.10 + 1.65*i) for i in range(8)] +
            [(34.35, 152.85 + 1.65*i) for i in range(8)])

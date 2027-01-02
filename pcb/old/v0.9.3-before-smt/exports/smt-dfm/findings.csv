@@ -1,0 +1,87 @@
+report_row,check,severity,reference,mpn,jlc_part,displayed_count,value,unit,object_2
+1,Component lead too large for hole,Danger,J1,22-03-5045,C185198,4,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J12,22035045,C185198,4,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J13,22035045,C185198,4,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J2,22-03-5045,C185198,4,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J3,22-03-5045,C185198,4,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J31,22-03-5045,C185198,4,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J32,22-03-5045,C185198,4,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J33,22-03-5045,C185198,4,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J34,22-03-5045,C185198,4,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J35,22-03-5045,C185198,4,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J36,22-03-5045,C185198,4,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J38,22-03-5045,C185198,2,-0.15,mm,r33.4646
+1,Component lead too large for hole,Danger,J4,22-03-5045,C185198,4,-0.15,mm,r33.4646
+5,Lead to hole distance,Danger,Q20,BSC010N04LS6ATMA1,C7220836,2,0,mm,r15.748
+6,Silkscreen covered by component,Warning,J1,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J1,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J12,22035045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J12,22035045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J13,22035045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J13,22035045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J14,22035065,C185191,1,,,
+6,Silkscreen covered by component,Warning,J14,22035065,C185191,1,15.5,mm,
+6,Silkscreen covered by component,Warning,J15,22035065,C185191,1,,,
+6,Silkscreen covered by component,Warning,J15,22035065,C185191,1,15.5,mm,
+6,Silkscreen covered by component,Warning,J2,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J2,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J3,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J3,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J31,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J31,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J32,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J32,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J33,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J33,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J34,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J34,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J35,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J35,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J36,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J36,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J37,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J37,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J38,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J38,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J4,22-03-5045,C185198,2,,,
+6,Silkscreen covered by component,Warning,J4,22-03-5045,C185198,1,11.2,mm,
+6,Silkscreen covered by component,Warning,J9,22035065,C185191,1,,,
+6,Silkscreen covered by component,Warning,J9,22035065,C185191,1,15.5,mm,
+6,Silkscreen covered by component,Warning,U3,"PCA9685PW,118",C2678753,1,,,
+6,Silkscreen covered by component,Warning,U4,CD74HC4067M96,C496123,1,,,
+9,Pin inner edge,Danger,U26,TPS56837RPAR,C22428366,4,0.06,mm,
+9,Pin inner edge,Danger,U27,TPS56837RPAR,C22428366,4,0.06,mm,
+9,Pin inner edge,Danger,U28,TPS56837RPAR,C22428366,4,0.06,mm,
+9,Pin inner edge,Danger,U29,TPS56837RPAR,C22428366,4,0.06,mm,
+10,Pin left edge,Danger,D1,KT-0603W,C2290,1,0,mm,
+10,Pin left edge,Danger,U26,TPS56837RPAR,C22428366,1,0,mm,
+10,Pin left edge,Danger,U27,TPS56837RPAR,C22428366,1,0,mm,
+10,Pin left edge,Danger,U28,TPS56837RPAR,C22428366,1,0,mm,
+10,Pin left edge,Danger,U29,TPS56837RPAR,C22428366,1,0,mm,
+11,Pin without pad,Danger,Q20,BSC010N04LS6ATMA1,C7220836,2,,,
+13,Pin right edge,Danger,D1,KT-0603W,C2290,1,0,mm,
+13,Pin right edge,Danger,U26,TPS56837RPAR,C22428366,3,0,mm,
+13,Pin right edge,Danger,U27,TPS56837RPAR,C22428366,3,0,mm,
+13,Pin right edge,Danger,U28,TPS56837RPAR,C22428366,3,0,mm,
+13,Pin right edge,Danger,U29,TPS56837RPAR,C22428366,3,0,mm,
+14,Component lead too small for hole,Danger,J20,XT60PB-M,C9900017179,2,0.6,mm,r181.102
+18,Lead area overlapping pad,Danger,Q20,BSC010N04LS6ATMA1,C7220836,1,0.15,ratio,rect66.929x55.118
+18,Lead area overlapping pad,Danger,U26,TPS56837RPAR,C22428366,1,0.37,ratio,rect9.843x29.527
+18,Lead area overlapping pad,Danger,U26,TPS56837RPAR,C22428366,1,0.4,ratio,rect15.748x37.402
+18,Lead area overlapping pad,Danger,U26,TPS56837RPAR,C22428366,3,0.74,ratio,jlc.diy+2
+18,Lead area overlapping pad,Danger,U27,TPS56837RPAR,C22428366,1,0.37,ratio,rect9.843x29.527
+18,Lead area overlapping pad,Danger,U27,TPS56837RPAR,C22428366,1,0.4,ratio,rect15.748x37.402
+18,Lead area overlapping pad,Danger,U27,TPS56837RPAR,C22428366,1,0.74,ratio,jlc.diy+2
+18,Lead area overlapping pad,Danger,U27,TPS56837RPAR,C22428366,2,0.74,ratio,jlc.diy+3
+18,Lead area overlapping pad,Danger,U28,TPS56837RPAR,C22428366,1,0.37,ratio,rect9.843x29.527
+18,Lead area overlapping pad,Danger,U28,TPS56837RPAR,C22428366,1,0.4,ratio,rect15.748x37.402
+18,Lead area overlapping pad,Danger,U28,TPS56837RPAR,C22428366,3,0.74,ratio,jlc.diy+2
+18,Lead area overlapping pad,Danger,U29,TPS56837RPAR,C22428366,1,0.37,ratio,rect9.843x29.527
+18,Lead area overlapping pad,Danger,U29,TPS56837RPAR,C22428366,1,0.4,ratio,rect15.748x37.402
+18,Lead area overlapping pad,Danger,U29,TPS56837RPAR,C22428366,1,0.74,ratio,jlc.diy+2
+18,Lead area overlapping pad,Danger,U29,TPS56837RPAR,C22428366,2,0.74,ratio,jlc.diy+3
+18,Lead area overlapping pad,Danger,U5,MPU-6050,C24112,1,0.64,ratio,s85.04
+18,Lead area overlapping pad,Warning,U26,TPS56837RPAR,C22428366,4,0.83,ratio,jlc.diy+1
+18,Lead area overlapping pad,Warning,U27,TPS56837RPAR,C22428366,4,0.83,ratio,jlc.diy+1
+18,Lead area overlapping pad,Warning,U28,TPS56837RPAR,C22428366,4,0.83,ratio,jlc.diy+1
+18,Lead area overlapping pad,Warning,U29,TPS56837RPAR,C22428366,4,0.83,ratio,jlc.diy+1

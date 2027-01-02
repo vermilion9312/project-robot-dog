@@ -1,0 +1,49 @@
+# RobotDog Main v0.9.3 로컬 제조성 재검사
+
+**[JLCDFM 공식 재검사](JLCDFM.md)에서 위험 0건, 경고 0건을 확인했다.** 아래 수치는 저장한 EasyEDA Pro 프로젝트의 거버와 드릴을 별도로 측정한 결과다. FR-4 1.6 mm, 내·외층 모두 1 oz인 4층 기판과 청색 또는 녹색 솔더마스크를 기준으로 삼았다.
+
+[검사한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.3_4L_1oz.zip) · [공식 PDF](exports/pcb/JLCDFM-PCB-v0.9.3.pdf) · [원본 ZIP](RobotDog_Main_EasyEDA_Pro.zip) · [측정 결과](exports/pcb/dfm-audit.json) · [제조사 전달용 사양](exports/pcb/fabrication-notes.txt) · [이전 검사](old/v0.9.2-before-jlcdfm/DFM.md)
+
+## 상면 실크와 조립 방향
+
+- 실크와 겹친 패드 및 홀은 모두 0개다. 실크에서 패드까지 최소 0.271 mm, 마스크 개구까지 0.224 mm, 비아 홀까지 0.201 mm, 부품 도금홀까지 0.630 mm다. 실제 인쇄 도형의 최소 글자 높이는 1.0055 mm, 최소 획은 0.180 mm다.
+- J1~J4와 J31~J38에 다리와 관절, 4개 핀의 번호와 기능을 표시했다. [JP1 확대도](exports/pcb/jp1.png)에 BOOT0과 3.3 V, 캡을 빼면 실행하고 연결하면 부트로더로 진입하는 방법을 표시했다.
+- 상면 표기 247개는 단자명 21개, 핀 98개, 부품 번호 116개, 안내 10개, 제목 2개다. 공간이 부족한 부품 번호 86개는 [배치도](exports/pcb/placement.html)와 [부품표](exports/main-bom.csv)에서 찾을 수 있다.
+
+[패드별 실크 간격 707개](exports/pcb/dfm-silk.csv)와 [문자별 높이·획 두께 247개](exports/pcb/dfm-text.csv)는 상면 좌상단에서 오른쪽으로 X, 아래쪽으로 Y가 증가한다. 크기는 mm 단위다. 글자 높이는 회전을 보정하고 획을 포함한 거버 도형의 범위를 측정했다.
+
+## 전원부와 스텐실
+
+표면실장 패드 623개에 페이스트 개구 637개가 대응한다. 패드 누락이나 중복 배정이 없고 모든 개구가 해당 패드와 마스크 안에 있다. 스텐실 개구 간 최소 간격은 0.150 mm다.
+
+- Q20의 중앙 드레인을 1.70 × 1.40 mm 창 4개로 나눴다. 끝단 4개를 합친 면적은 [Infineon 그림 2](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc010n04ls6-datasheet-en.pdf#page=11)와 같다. 기존 분리형 동박에 맞춰 끝단 창을 0.05 mm 바깥으로 옮기고 소스 접점별로 창 두 개씩 배치했다.
+- U26~U29의 6번은 0.25 × 0.75 mm 두 개, 9번은 0.40 × 0.95 mm 두 개로 분할했다. 면적 비율은 각각 88.2%와 90.5%다. 8번 VIN은 세 갈래 모양을 명시적으로 출력해 누락을 막았다. [TI의 0.10 mm 스텐실 예시](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=33)를 기준으로 삼았다.
+- U26~U29에 적용한 RPA0010A의 동박과 페이스트 개구는 유지했다. 솔더마스크 설계 여유는 편측 0.040 mm, 8번 VIN은 0.042 mm다. 거버에서 측정한 편측 최솟값은 0.0388 mm다.
+
+## 4층 동박과 드릴 검사
+
+90 × 168 mm 외곽과 홀 위치를 유지했다. 동박면 6개를 다시 채운 뒤 저장본에서 [ERC와 DRC, 미연결 모두 0건](exports/pcb/routing-audit.json)을 확인했다. 223개 부품의 회로도와 PCB 핀 연결이 일치하고 [STEP](exports/pcb/RobotDog_Main_STEP.zip)에도 223개가 모두 있다.
+
+거버와 드릴을 Gerbonara와 Shapely로 분석했다. 4개 층의 동박 도형을 도금홀에서 연결한 결과 네트 145개와 독립된 미연결 지정 패드 50개가 구분됐다. 단선, 합선, 고립된 동박은 없었다. 다시 연 프로젝트에서도 같은 검사 결과를 얻었다.
+
+| 검사 항목 | 최소 실측 mm | [JLCPCB 공개 기준](https://jlcpcb.com/capabilities/Capabilities?type=1) mm |
+|---|---:|---:|
+| 외층 거버 선폭, 상면 / 하면 | 0.160 / 0.180 | 0.090 |
+| 다른 네트 동박 간격 | 0.20046 | 0.090 |
+| 다른 네트 패드 간격 | 0.212 | 0.150 |
+| 동박과 외곽 가공선 | 0.536 | 0.200 |
+| 비도금홀과 주변 동박 | 0.219 | 0.200 |
+| 내층 비아 홀 / 부품 도금홀과 다른 네트 동박 | 0.367 / 0.602 | 0.200 / 0.300 |
+| 비아끼리 / 부품 도금홀끼리 홀 간격 | 0.506 / 1.440 | 0.200 / 0.450 |
+| 부품 도금홀 링 | 0.350 | 권장 0.200 |
+| 마스크 개구와 다른 네트 동박 | 0.159 | 0.090 |
+| 상면 / 하면 마스크 개구 사이 폭 | 0.162 / 0.638 | 청색·녹색 0.100 |
+
+## 제조사 확인 사항
+
+- 도금홀 684개는 비아 600개, Molex 80개, JP1 2개, J20 2개다. 비도금 드릴 10개는 J11 정렬홀 2개와 H1~H8 고정홀 8개다. H9와 H10은 GKO의 Ø13 mm 내부 가공선이다. J11 정렬홀과 SWDIO 비아의 드릴 간격은 0.532 mm다.
+- [TI의 RPA0010A 예시와 주 4](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=32)에는 편측 0.07 mm 이상이 표시돼 있으며 제조사별 공정 차이를 명시한다. 이 여유를 적용하면 0.50 mm 피치의 0.25 mm 패드 사이에 마스크가 0.11 mm만 남는다. 이번 판은 [JLCPCB의 LDI 공정](https://jlcpcb.com/capabilities/Capabilities?type=1)을 전제로 여유를 줄였다. 발주 전 제조사에 U26~U29 접점의 마스크 정렬과 패드 노출, 패드 사이 마스크 유지 여부를 확인한다.
+- [Molex 5267](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/526/5267/022035045_sd.pdf#page=2)은 피치 2.50 mm, 홀 Ø0.85 mm다. [XT60PB-M](https://www.china-amass.net/uploads/62.XT60PB-M-SPEC-2025V0.pdf)은 피치 7.20 mm, 홀 Ø4.60 mm다. 설계값은 도면 범위에 있다. [일반 도금홀 공차](https://jlcpcb.com/help/article/difference-and-tolerance-explanation-between-via-and-pad-holes)로는 필요한 완성홀 범위를 보장할 수 없어 각각 Ø0.80~0.90 mm, Ø4.60~4.70 mm를 별도 발주 조건으로 명시했다.
+- [공식 SMT DFM](SMT-DFM.md)에서 위험 112건과 경고 66건이 표시됐다. 실물 체결, 실제 리플로 품질과 [12개 모터 부하·발열 시험](CURRENT.md)은 별도로 확인해야 한다. [전원 검증 절차](POWER.md)를 따른다.
+
+검사한 PCB 원본 SHA-256은 `5ebeea1c743fe58703f1ef63aeeb056f240310299a2b3aca2904dfd568f5c8e3`이다.

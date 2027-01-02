@@ -6,10 +6,10 @@
     "Shapely >=2"
   ],
   "inputs_sha256": {
-    "old/v0.8-routed/exports/pcb/geometry.json": "b9098de4ceec528566200e0421a63fc05cb15c1e9f862b8c888caf31b6b2d381",
+    "exports/pcb/geometry.json": "d8330081cbf23d3bf35870b37dc08fcd31d19e05dda07b199957afd971626497",
     "pack_connector.py": "347c8ea064264b21ef45ed79b423104b496fead8f8f4ad68b1eab5744b03edba",
-    "battery_routes.py": "06dbd2fdd821865bd6273743749583cb9f06e8116f4d450dae54a3856f7a0882",
-    "battery_drop.py": "a25bac10b048d65498b049b2cdcd3828ac4533f2514f7b9159f07b5c9f48eb90"
+    "battery_routes.py": "c5827c1aa84305a4b0cea24caf4162f6ca1b28b65b24ac71eed5807b05ec8e4e",
+    "battery_drop.py": "c51b57eced640e2e20b9a92b78351e23e77e07b6a173fc0752a2b56537b70d88"
   },
   "assumptions": {
     "copper_ohm_m": 1.724e-08,
@@ -28,44 +28,44 @@
   ],
   "result": {
     "grid_mm": 0.1,
-    "J20_to_Q20_mOhm": 1.53697,
-    "Q20_to_L3_with_shunts_mOhm": 2.94568,
-    "copper_and_vias_only_mOhm": 1.9826,
+    "J20_to_Q20_mOhm": 1.54174,
+    "Q20_to_L3_with_shunts_mOhm": 2.95468,
+    "copper_and_vias_only_mOhm": 1.99638,
     "U23_sensed_mOhm": 2.50407,
     "cases": [
       {
         "input_A": 12.2,
-        "copper_drop_mV": 24.188,
-        "copper_loss_W": 0.2951,
+        "copper_drop_mV": 24.356,
+        "copper_loss_W": 0.2971,
         "shunt_loss_W": 0.3721,
         "sense_mV": 30.55,
         "shunt_A": {
-          "R107": 3.0625,
+          "R107": 3.0626,
           "R108": 3.0605,
           "R109": 3.046,
-          "R110": 3.031
+          "R110": 3.0309
         },
         "peak_via_A": {
-          "VBAT_RAW": 1.0384,
-          "SHUNT_HI": 0.6681,
+          "VBAT_RAW": 1.0343,
+          "SHUNT_HI": 0.6596,
           "VBAT_PROTECTED": 0.7327
         }
       },
       {
         "input_A": 15.0,
-        "copper_drop_mV": 29.739,
-        "copper_loss_W": 0.4461,
+        "copper_drop_mV": 29.946,
+        "copper_loss_W": 0.4492,
         "shunt_loss_W": 0.5625,
         "sense_mV": 37.561,
         "shunt_A": {
-          "R107": 3.7654,
+          "R107": 3.7655,
           "R108": 3.7629,
           "R109": 3.7451,
-          "R110": 3.7266
+          "R110": 3.7265
         },
         "peak_via_A": {
-          "VBAT_RAW": 1.2767,
-          "SHUNT_HI": 0.8214,
+          "VBAT_RAW": 1.2717,
+          "SHUNT_HI": 0.811,
           "VBAT_PROTECTED": 0.9008
         }
       }
@@ -73,7 +73,7 @@
   },
   "mesh_check": {
     "grid_mm": 0.125,
-    "copper_and_vias_only_mOhm": 1.97273,
-    "difference_percent": 0.498
+    "copper_and_vias_only_mOhm": 1.98808,
+    "difference_percent": 0.416
   }
 }

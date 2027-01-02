@@ -20,7 +20,7 @@ def prepare(work):
     for script in (ROOT / 'cam').glob('*.py'):
         shutil.copyfile(script, work / script.name)
     dfm_plot.plot(work)
-    for test in ('copper', 'nets', 'mask', 'silk', 'paste'):
+    for test in ('copper', 'nets', 'mask', 'silk', 'paste', 'contacts'):
         with (work / (test + '.log')).open('wb') as log:
             subprocess.run(
                 [sys.executable, '-B', '-X', 'utf8', str(work / (test + '.py'))], stdout=log, check=True
@@ -53,4 +53,4 @@ def online_zip(work, dest):
 if __name__ == '__main__':
     directory = ROOT / 'automation' / sys.argv[1]
     prepare(directory)
-    online_zip(directory, directory / 'RobotDog_Main_v0.9.3_4L_1oz.zip')
+    online_zip(directory, directory / 'RobotDog_Main_v0.9.4_4L_1oz.zip')

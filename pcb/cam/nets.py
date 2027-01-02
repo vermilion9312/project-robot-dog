@@ -144,12 +144,18 @@ def details(k):
     if k in ['GTL', 'GBL']:
         maskfile = 'GTS' if k == 'GTL' else 'GBS'
         out = []
-        for o, g in zip(load(maskfile).objects, objs(maskfile)):
-            pt = Point(o.x, o.y)
-            if pt.distance(pts[pttree.nearest(pt)]) > 0.30:
-                continue
-            assert g.covers(pts[pttree.nearest(pt)])
+        for g in objs(maskfile):
+            centers = pttree.query(g, predicate='covers')
+            assert len(centers), g.bounds
+            pt = pts[centers[0]]
             own = label(at(k, pt))
+            assert all(label(at(k, pts[i])) == own for i in centers)
+            if len(centers) > 1:
+                assert {names[i] for i in centers} in (
+                    {'Q20_1', 'Q20_2', 'Q20_3'}, {f'Q20_{i}' for i in range(5, 10)}
+                )
+                # Verify the whole common mask opening lies on connected copper.
+                assert metals[k][at(k, pt)[1]].buffer(.00001).covers(g)
             ids = tree.query(g, predicate='dwithin', distance=0.6)
             ids = ids[assigned[ids] != own]
             if not len(ids):

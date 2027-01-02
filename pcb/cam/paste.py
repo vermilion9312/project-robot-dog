@@ -19,14 +19,20 @@ seen = set()
 coverage = {}
 for k, g in pads.items():
     windows = [i for i in sp.query(g, predicate='intersects') if ps[i].intersection(g).area > 0.00001]
+    if k == 'U5_25':
+        # MPU-6050 section 11.4.2 prohibits solder on the exposed paddle.
+        assert not windows and not len(mp.query(g, predicate='intersects'))
+        continue
     assert len(windows) > 0 and seen.isdisjoint(windows), (k, windows)
     seen.update(windows)
     stencil = union_all([ps[i] for i in windows])
-    assert stencil.difference(g.buffer(0.001)).area < 0.0001, (
+    mask = gts[mp.nearest(g.centroid)]
+    # nets.py checks the entire joined mask against same-net GTL copper.
+    land = mask if k.startswith('Q20_') and k != 'Q20_4' else g
+    assert stencil.difference(land.buffer(0.001)).area < 0.0001, (
         k,
         stencil.difference(g.buffer(0.001)).area,
     )
-    mask = gts[mp.nearest(g.centroid)]
     assert stencil.difference(mask).area < 0.0001, k
     if k.split('_')[0] in ['Q20', 'U26', 'U27', 'U28', 'U29']:
         coverage[k] = {

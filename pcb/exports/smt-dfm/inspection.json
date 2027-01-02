@@ -1,15 +1,15 @@
 {
-  "revision": "0.9.3",
+  "revision": "0.9.4",
   "source": "JLCDFM online SMT DFM",
-  "generated_at": "2027-01-02 21:07:59",
+  "generated_at": "2027-01-02 21:39:01",
   "inspection_only": true,
-  "board_sha256": "5ebeea1c743fe58703f1ef63aeeb056f240310299a2b3aca2904dfd568f5c8e3",
+  "board_sha256": "d1b36d24f0bcbb0db9c23297fb3f4e53fd6987bfa8d250ba917895218f390f9c",
   "files_sha256": {
-    "RobotDog_Main_v0.9.3_4L_1oz.zip": "75d659fcb45c494ecf20dfe1ab6f45fd33a02feff5c486d98f285154608d1e78",
-    "RobotDog_BOM_v0.9.3.csv": "2021550bc2a2f66af700fb11b0586e2ed290ecddf400102f82f24dfefde92c7d",
-    "JLCDFM_CPL_v0.9.3.csv": "33289d27131f3cb6dfad43d236da6824b201f180700cd773419b3aee2d39281d",
-    "JLCDFM-SMT-v0.9.3.pdf": "b08e9c4ff1fd382553dccc3142093857869753cc991deec15b7f4662593f4ef5",
-    "findings.csv": "8dc50b52862b485f8521ac94598221bf551060aad6998d5a00a94bdfbee6ede6"
+    "RobotDog_Main_v0.9.4_4L_1oz.zip": "9c5f5d5ccbfe57ed7b869a2a10e305fad03a4be1437519cd61c8f0a8d388a18a",
+    "RobotDog_BOM_v0.9.4.csv": "2021550bc2a2f66af700fb11b0586e2ed290ecddf400102f82f24dfefde92c7d",
+    "JLCDFM_CPL_v0.9.4.csv": "33289d27131f3cb6dfad43d236da6824b201f180700cd773419b3aee2d39281d",
+    "JLCDFM-v0.9.4.pdf": "0f62af43d51d434bb6399fea17b64103ba0c32eef379760f90dab69090164d2e",
+    "findings.csv": "c482aba97691689b532b3580b88e6bab73759158d7f602cad00efd4b06fb1479"
   },
   "matched": {
     "bom_rows": 61,
@@ -21,8 +21,8 @@
   },
   "library_origin_test": true,
   "displayed": {
-    "danger": 112,
-    "warning": 66,
+    "danger": 96,
+    "warning": 0,
     "good": 81
   },
   "checks": [
@@ -58,7 +58,7 @@
     {
       "row": 5,
       "name": "Lead to hole distance",
-      "danger": 2,
+      "danger": 0,
       "warning": 0,
       "good": 0
     },
@@ -66,9 +66,8 @@
       "row": 6,
       "name": "Silkscreen covered by component",
       "danger": 0,
-      "warning": 50,
-      "good": 0,
-      "viewer_total_before_cap": 61
+      "warning": 0,
+      "good": 0
     },
     {
       "row": 7,
@@ -94,14 +93,14 @@
     {
       "row": 10,
       "name": "Pin left edge",
-      "danger": 5,
+      "danger": 4,
       "warning": 0,
       "good": 0
     },
     {
       "row": 11,
       "name": "Pin without pad",
-      "danger": 2,
+      "danger": 1,
       "warning": 0,
       "good": 0
     },
@@ -115,7 +114,7 @@
     {
       "row": 13,
       "name": "Pin right edge",
-      "danger": 13,
+      "danger": 12,
       "warning": 0,
       "good": 0
     },
@@ -150,9 +149,14 @@
     {
       "row": 18,
       "name": "Lead area overlapping pad",
-      "danger": 22,
-      "warning": 16,
+      "danger": 11,
+      "warning": 0,
       "good": 0
     }
-  ]
+  ],
+  "view_limit": 50,
+  "uncategorized_beyond_limit": 32,
+  "additional_local_check": {
+    "contact-check.csv": "169bc142fe69efc452f4d538975b81b0a13a877da386c4e7810c733cb1d0461b"
+  }
 }

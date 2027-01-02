@@ -1,4 +1,4 @@
-"""Summarize a v0.9.3 CAM work folder without touching the released design.
+"""Summarize a v0.9.4 CAM work folder without touching the released design.
 
 Run after the Gerber-specific copper, nets, mask, paste, silk and dfm_plot
 checks in the same work folder.  Pass the folder path or its basename.
@@ -133,7 +133,8 @@ def drill_minima(cam, holes):
 
 def silk_checks(cam, holes, silk, nets, labels):
     gaps = {k: m for m, k, *_ in silk['mask']}
-    assert set(gaps) == set(nets) == {k for _, k, *_ in silk['pad']} == set(cam.names)
+    assert set(gaps) == set(nets) - {'U5_25'}
+    assert set(nets) == {k for _, k, *_ in silk['pad']} == set(cam.names)
     centers = dict(zip(cam.names, cam.pts))
     with (cam.D / 'dfm-silk.csv').open('w', encoding='utf-8-sig', newline='') as out:
         w = csv.writer(out, lineterminator='\n')
@@ -159,7 +160,7 @@ def silk_checks(cam, holes, silk, nets, labels):
                     nets[key] or 'NC',
                     *cam.toxy(centers[key]),
                     f'{d:.5f}',
-                    f'{gaps[key]:.5f}',
+                    f'{gaps[key]:.5f}' if key in gaps else '',
                     *where[0],
                     int(d == 0),
                     int(d < 0.15),
@@ -242,6 +243,11 @@ def audit(folder):
     }
     used = Counter(i for indexes in windows.values() for i in indexes)
     assert len(used) == len(pasted) and max(used.values()) == 1
+    dry = {k for k, indexes in windows.items() if not indexes}
+    assert dry == {'U5_25'}, dry
+    mask_tree = cam.STRtree(list(cam.objs('GTS')))
+    for k, g in pad_shapes.items():
+        assert bool(len(mask_tree.query(g, predicate='intersects'))) == (k not in dry), k
     for k, item in power.items():
         assert item['windows'] == len(windows[k])
         assert item['cu'] == round(pad_shapes[k].area, 5)
@@ -250,7 +256,9 @@ def audit(folder):
         smd_pads=len(smd),
         openings=len(pasted),
         min_web=min(cam.metric(pasted[i], pasted[j]) for i, j in cam.pairs(pasted, 0.5)),
-        missing=sum(not indexes for indexes in windows.values()),
+        deliberately_masked=sorted(dry),
+        paste_pads=len(smd) - len(dry),
+        missing=len(dry - {'U5_25'}),
         power_pads=power,
     )
     (revision,) = [

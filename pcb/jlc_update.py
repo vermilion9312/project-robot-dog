@@ -53,12 +53,12 @@ def holes_and_copper(proj):
     write(path, docs)
 
 
-def revise(proj):
+def revise(proj, revision='0.9.3'):
     meta_path = proj / 'RobotDog_Main.eprj3'
     meta = json.loads(meta_path.read_bytes())
     for path in (proj / 'sch/Main').glob('*.esch2'):
         docs = read(path)
-        attr(docs[-1], 'Version')['value'] = 'v0.9.3'
+        attr(docs[-1], 'Version')['value'] = 'v' + revision
         update(docs[-1])
         write(path, docs)
         meta['profile']['sheets'][docid(docs[-1])].update(version=str(stamp), updateTime=stamp)

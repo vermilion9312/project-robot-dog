@@ -1,10 +1,10 @@
-# RobotDog Main v0.9.3 · MG125-J 통합 기판
+# RobotDog Main v0.9.4 · MG125-J 통합 기판
 
 **3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. 실물로 12개 모터를 동시에 구동하는 부하·발열 시험은 남아 있다.
 
-**[JLCDFM 온라인 PCB 재검사](JLCDFM.md)에서 위험 0건, 경고 0건을 확인했다.** [공식 보고서 PDF](exports/pcb/JLCDFM-PCB-v0.9.3.pdf)와 [검사에 사용한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.3_4L_1oz.zip)을 함께 보관한다. 발주 전에는 커넥터 완성홀 공차와 전원 IC 솔더마스크 정렬을 확인한다.
+**[JLCDFM 온라인 PCB 재검사](JLCDFM.md)에서 위험 0건, 경고 0건을 확인했다.** [공식 보고서 PDF](exports/pcb/JLCDFM-v0.9.4.pdf)와 [검사에 사용한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.4_4L_1oz.zip)을 함께 보관한다. 발주 전에는 커넥터 완성홀 공차와 전원 IC 솔더마스크 정렬을 확인한다.
 
-**[공식 SMT DFM](SMT-DFM.md)에는 위험 112건과 경고 66건이 표시됐다.** Q20, 서보 전원부와 단자 홀을 검토할 때까지 실장 발주를 보류한다. [공식 PDF](exports/smt-dfm/JLCDFM-SMT-v0.9.3.pdf) · [부품별 지적 내역](exports/smt-dfm/findings.csv)
+**[공식 SMT DFM 재검사](SMT-DFM.md) 결과는 표시 위험 96건, 경고 0건이며 실장 발주를 보류한다.** 부품 223개를 검사했다. 실크 가림, Q20의 리드와 홀 간격 및 패드 미인식, D1의 리드 여유 문제는 해소했다. 남은 관통홀 공차와 전원부 납땜 조건은 제조사 확인이 필요하다. [부품별 내역](exports/smt-dfm/findings.csv) · [접점별 면적 비교](exports/smt-dfm/contact-check.csv)
 
 [로컬 제조성 재검사](DFM.md) · [제조사 전달 사양](exports/pcb/fabrication-notes.txt) · [패드별 실크 간격](exports/pcb/dfm-silk.csv) · [글자 크기](exports/pcb/dfm-text.csv)
 
@@ -73,7 +73,7 @@
 
 3S 팩(만충 12.6 V)의 셀 보호, 배터리 가까이의 주 퓨즈와 수동 차단기는 외부 구성으로 가정했다. 충전 회로는 없다. 전압이 회복되면 전원부가 자동 재기동할 수 있다. 회로 계산과 부품 정격만으로 연속 출력 전류를 확정하지 않는다. [전원 검토서](POWER.md)에 입력 조건, 시험 항목과 제조사 도면을 정리했다.
 
-회로도와 PCB의 배치 항목 223개, 넷 145개와 패드 707개를 대조했다. 선분 1,425개, 비아 600개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 21곳과 98핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 부품 86개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
+회로도와 PCB의 배치 항목 223개, 넷 145개와 패드 707개를 대조했다. 선분 1,434개, 비아 600개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 21곳과 98핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 부품 86개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
 
 [기구 검사](exports/pcb/mechanical.json)에서 부품 223개와 점퍼 캡을 포함한 결합 공간 20곳, 아랫면 돌출 20곳이 고정 프레임을 피했다. **CAD에 누워 있는 배터리 플러그는 보관 위치에서 옮겨 J20에 세워 꽂아야 한다.** 손가락 공간과 케이블 굽힘을 확인한다. 거버와 드릴의 [DFM 재검사](DFM.md)를 마쳤다. 청색 또는 녹색 솔더마스크를 사용하고 발주 전 Molex 5267과 XT60PB-M의 완성홀 공차를 제조사에 확인한다.
 
@@ -95,11 +95,11 @@ python -B pcb/plane_sections.py
 
 ### 설계 변경 재현
 
-[보관한 v0.9.2](old/v0.9.2-before-jlcdfm/RobotDog_Main_EasyEDA_Pro.zip)를 기준으로 [배선](jlc_lines.py), [기구홀과 비아](jlc_update.py), [마스크](jlc_mask.py), [상면 실크](jlc_silk.py)를 수정했다. 변경을 재현하려면 로컬 automation 아래에 새 작업 폴더를 만든 뒤 동박면을 재계산한다. 아래 예에서 trial093은 아직 없는 폴더 이름으로 바꿀 수 있다.
+[보관한 v0.9.3](old/v0.9.3-before-smt/RobotDog_Main_EasyEDA_Pro.zip)에 [입력 보호 소자와 비아](smt_update.py), [LED·센서·전원 IC](smt_lands.py), [센서 하부 배선](smt_sensor.py), [실크](smt_silk.py) 변경을 적용했다. 아래 명령은 pcb/automation 아래 새 폴더에 작업본을 만들고 동박면을 재계산한다. trial094는 사용하지 않은 폴더 이름으로 바꾼다.
 
 ```powershell
-python -B pcb/jlc_update.py trial093
-python -B pcb/check_editor.py --rebuild trial093
+python -B pcb/smt_update.py trial094
+python -B pcb/check_editor.py --rebuild trial094
 ```
 
-[전원 배선](battery_routes.py) · [서보 배전](servo_routes.py) · [로직 전원](logic_routes.py) · [초기 신호 경로](signal-paths.json) · [이전 버전 제작 절차](old/v0.9.2-before-jlcdfm/README.md) · [버전 이력](old/README.md)
+[전원 배선](battery_routes.py) · [서보 배전](servo_routes.py) · [로직 전원](logic_routes.py) · [초기 신호 경로](signal-paths.json) · [이전 버전 제작 절차](old/v0.9.3-before-smt/README.md) · [버전 이력](old/README.md)
