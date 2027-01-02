@@ -53,8 +53,14 @@ for i,s in enumerate(['NC','NC','3V3','SWDIO','GND','SWCLK','GND','SWO','NC','NC
 group('J20','3S IN',73.6,146.1,.98)
 pin('J20',1,'+VB',75.95,149.10,.91)
 pin('J20',2,'GND',70.5,141.9,.91)
+# The open shunt leaves BOOT0 low. Keep the mode legend visible with the cap fitted.
+group('JP1','BOOT0',19.7,46.9,1.0)
+pin('JP1',1,'BOOT0',23.70,50.13,.80)
+pin('JP1',2,'3V3',23.04,52.67,.80)
+put('OPEN: RUN',19.7,56.02,1.0,'legend','JP1')
+put('SHORT: BOOT',19.7,57.97,1.0,'legend','JP1')
 put('ROBOTDOG',45,115,1.2,'title')
-put('J  V0.9  4L',45,117.5,.9,'title')
+put('J V0.9.1 4L',45,117.5,.9,'title')
 put('FRONT',25.2,2,.85)
 put('RESET',20.2,60.65,.91)
 put('5V',18,81.5,.97)
@@ -63,7 +69,7 @@ put('HFE  HIP FLEX',70.45,87.6,.92)
 put('KFE  KNEE FLEX',70.45,89.95,.92)
 put('12 AXIS  /  3S',45,120,.8)
 put('3S FUSED INPUT',45,148,.95)
-if len([l for l in labels if l['role']=='group'])!=20 or len([l for l in labels if l['role']=='pin'])!=96:
+if len([l for l in labels if l['role']=='group'])!=21 or len([l for l in labels if l['role']=='pin'])!=98:
     raise ValueError('Check connector silk')
 # Signal abbreviations on each connector can be read without the HTML viewer.
 # Reserve both edges of every connector before fitting nearby component IDs.

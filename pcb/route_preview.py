@@ -1,4 +1,4 @@
-"""Draw outer routing layers. Usage: python -B pcb/route_preview.py q9b [OUTPUT.png]"""
+"""Draw released PCB copper by default, or a router trial given its work folder."""
 from functools import lru_cache
 from pathlib import Path
 import json
@@ -6,10 +6,12 @@ import os
 import sys
 
 from PIL import Image, ImageColor, ImageDraw, ImageFont
+from shapely.geometry import LineString, Point, Polygon
 
 from board_dxf import holes, outline
 from direct_schematic import LEGS, servos
-from route_board import Board, ROOT, traces
+from inspect_board import OUT, routing
+from route_board import Board, ROOT, MM, pad_shape, traces
 
 
 # The two panels use PCB coordinates directly. Bottom copper is seen through
@@ -22,7 +24,7 @@ W, H = X4 + PANEL_W + EDGE, Y0 + PANEL_H + 166
 BG, PCB, BORDER = '#080f1a', '#112336', '#44647d'
 INK, SUB, RULE = '#f0f6ff', '#a7bed4', '#324961'
 COLORS = {
-    'signal': '#a5b8cf', 'PWM': '#46d7dd', 'FB': '#e8a1eb',
+    'signal': '#a5b8cf', 'PWM': '#46d7dd', 'FB': '#e8a1eb', 'BOOT0': '#ffcd4d',
     'GND': '#6487a6', '3V3': '#629fff', '5V': '#ad8afa',
     'VBAT_RAW': '#f06863', 'SHUNT_HI': '#ff9459', 'VBAT_PROTECTED': '#ebc96b',
     'SW': '#cb814d', 'FL': '#35dca6', 'FR': '#44bde6',
@@ -68,11 +70,48 @@ def font(size, weight):
     raise RuntimeError('Install Noto Sans KR or Malgun Gothic to render Korean labels.')
 
 
+class NativeBoard:
+    """Use saved outer copper and the editor's pad and plated-hole readback."""
+    def __init__(self):
+        geometry = json.loads((OUT / 'geometry.json').read_bytes())
+        self.pending = geometry['ratlines']['total']
+        self.pins, self.plated, self.copper, self.vias = {}, {}, [], []
+        for item in geometry['parts']:
+            for p in item['pads']:
+                key = item['ref'] + '.' + p['num']
+                x, y = p['x'] * MM, -p['y'] * MM
+                side = 3 if p['layer'] == 12 else p['layer']
+                self.pins[key] = (p['net'], x, y, side)
+                self.copper.append((key, p['net'], side, pad_shape(p, x, y)))
+                if side == 3:
+                    self.plated[key] = p['hole'][1] * MM
+        nets = routing(ROOT / 'RobotDog_Main/pcb/PCB1.epcb2')
+        for net, data in nets.items():
+            for layer, side in (('top', 1), ('bottom', 2)):
+                for width, *xy in data[layer]:
+                    points = list(zip(xy[::2], xy[1::2]))
+                    if len(points) == 2:
+                        kind, path = 'line', LineString(points)
+                    else:
+                        kind, path = 'fill', Polygon(points)
+                    self.copper.append((kind, net, side, path.buffer(width/2, 24)))
+            for x, y, dia, bore in data['vias']:
+                self.vias.append((net, x, y, dia, bore))
+                self.copper.append(('via', net, 3, Point(x, y).buffer(dia/2, 32)))
+
+    def pad(self, ref, num):
+        return self.pins[f'{ref}.{num}'][1:3]
+
+
 def drills(b):
     """Plated header pins, the two J11 alignment holes and routing vias."""
     for key, (_, x, y, layer) in b.pins.items():
         if layer == 3:
-            yield x, y, 4.6 if key.startswith('J20.') else .85
+            if isinstance(b, NativeBoard):
+                diameter = b.plated[key]
+            else:
+                diameter = {'J20': 4.6, 'JP1': 1.10}.get(key.split('.')[0], .85)
+            yield x, y, diameter
     for y in (28.825, 35.175):
         yield 65, y, 1.02
     for _, x, y, _, diameter in b.vias:
@@ -129,7 +168,7 @@ def render(b, pending):
         pen.line((x, y, end, y), RULE, 3)
 
     label(EDGE, 105, '로봇견 통합 기판   /   외층 배선도', 84, weight=800)
-    label(W - EDGE, 105, 'MG125-J     /     v0.9     ·     4층     ·     90 × 168 mm', 55, SUB, 600, 'rm')
+    label(W - EDGE, 105, 'MG125-J     /     v0.9.1     ·     4층     ·     90 × 168 mm', 55, SUB, 600, 'rm')
     label(EDGE, 212, '두 면 모두 부품면에서 본 방향입니다.  L2 접지면, L3 전원면과 외층의 접지 보강면은 생략했습니다.', 44, SUB)
     if pending:
         label(W - EDGE, 212, f'검토 중   ·   미배선 경로 {pending}개', 42, COLORS['SHUNT_HI'], 700, 'rm')
@@ -154,6 +193,7 @@ def render(b, pending):
         for port in servos:
             leg, axis = port['value'].split()
             callout(port['ref'], 4, axis, COLORS[leg])
+        callout('JP1', 2, 'BOOT', COLORS['BOOT0'])
         callout('J20', 2, 'XT60', COLORS['VBAT_RAW'])
         label(origin, Y0 + PANEL_H + 67, 'MG996R    ·    4핀 서보 단자 12개', 44, SUB, 600)
         label(origin + PANEL_W, Y0 + PANEL_H + 67, 'J20    XT60    ·    배터리 입력', 44,
@@ -171,7 +211,8 @@ def render(b, pending):
             pen.rounded_rectangle((a, center - 13, a + 54, center + 13), 5, COLORS[key])
             label(a + 84, center, name, 41)
 
-    group(590, '신호 배선', [('PWM', '서보 PWM'), ('FB', '위치 피드백'), ('signal', '기타 신호')])
+    group(536, '신호 배선', [('PWM', '서보 PWM'), ('FB', '위치 피드백'),
+                            ('BOOT0', 'JP1    BOOT0'), ('signal', '기타 신호')])
     group(1020, '전원과 접지', [('3V3', '3.3 V'), ('5V', '5 V'), ('GND', 'GND'),
                              ('SW', '강압기 SW')])
     group(1535, '배터리 경로', [('VBAT_RAW', '입력 양극'), ('SHUNT_HI', '션트 전단'),
@@ -196,9 +237,14 @@ def render(b, pending):
     pen.ellipse((a + 4, 3251, a + 48, 3295), outline=pad_color, width=11)
     label(a + 84, 3273, '비아 · 도금홀', 41)
 
+    label(a, 3410, 'JP1    부팅 점퍼', 46, COLORS['BOOT0'], 700)
+    rule(a, 3463, z)
+    label(a, 3530, 'OPEN     펌웨어 실행', 39)
+    label(a, 3600, 'SHORT   부트로더', 39)
+
     # Measured scale bar at the same pixel pitch as the boards.
     bar = 10 * SCALE
-    x, y = mid - bar, 3560
+    x, y = mid - bar, 3800
     label(mid, y - 66, '20 mm', 41, SUB, 600, 'mm')
     pen.rectangle((x, y, x + 2 * bar, y + 17), outline=SUB, width=3)
     pen.rectangle((x, y, x + bar, y + 17), SUB)
@@ -206,14 +252,19 @@ def render(b, pending):
 
 
 if __name__ == '__main__':
-    work = ROOT / 'automation' / sys.argv[1]
     target = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / 'exports/pcb/routing.png'
     if target.is_dir():
         target = target / 'routing.png'
     target.parent.mkdir(parents=True, exist_ok=True)
-    board = Board()
-    board.fixed()
-    traces(board, work)
-    jobs = json.loads((work / 'solution.json').read_bytes())
-    render(board, sum(path == '-' for _, path in jobs)).save(target)
+    if len(sys.argv) > 1:
+        work = ROOT / 'automation' / sys.argv[1]
+        board = Board()
+        board.fixed()
+        traces(board, work)
+        jobs = json.loads((work / 'solution.json').read_bytes())
+        pending = sum(path == '-' for _, path in jobs)
+    else:
+        board = NativeBoard()
+        pending = board.pending
+    render(board, pending).save(target)
     print(target)

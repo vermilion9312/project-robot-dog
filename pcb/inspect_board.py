@@ -1,5 +1,6 @@
 """Generate an offline assembly and outer-copper inspector from PCB1 and the DXF."""
 import json
+import math
 
 from board_dxf import holes, outline
 from direct_schematic import AXES, LEGS, servos
@@ -108,7 +109,7 @@ def data(source=ROOT / "RobotDog_Main" / "pcb" / "PCB1.epcb2"):
         parts[ref] = dict(x=item["x"]*MM, y=-item["y"]*MM, a=-item["rotation"],
                           w=w, h=h, ew=p["w"], eh=p["h"], z=p.get("z"),
                           section=p["section"], pkg=p["pkg"], mpn=p["mpn"],
-                          value=p["value"], dnp=ref == "R4" or p.get("dnp", False), pins=pins)
+                          value=p["value"], dnp=p.get("populate") == "DNP" or p.get("dnp", False), pins=pins)
     if set(parts) != set(catalog):
         raise ValueError("Placement inspector needs the current PCB1 and part list")
     # Verify the on-screen orientation against the actual plated holes, not the BOM.
@@ -120,6 +121,17 @@ def data(source=ROOT / "RobotDog_Main" / "pcb" / "PCB1.epcb2"):
 
     for pad in board_pads():
         check_pad("J20", *pad)
+    jumper = parts["JP1"]
+    angle = math.radians(jumper["a"])
+    if len(jumper["pins"]) != 2 or jumper["dnp"]:
+        raise ValueError("JP1 must be a fitted 2-pin header")
+    for i, net in enumerate(("BOOT0", "MAIN_3V3")):
+        dx = 1.27 if i else -1.27
+        check_pad("JP1", i+1, net, jumper["x"]+dx*math.cos(angle), jumper["y"]+dx*math.sin(angle),
+                  "ELLIPSE" if i else "RECT")
+        q = jumper["pins"][i]
+        if max(abs(q["w"]-1.8), abs(q["h"]-1.8), abs(q["hole"]-1.10)) > .01:
+            raise ValueError(f"Unexpected JP1 land or hole on pin {i+1}")
     for port in servos:
         ref = port["ref"]
         p = parts[ref]
@@ -135,7 +147,7 @@ def data(source=ROOT / "RobotDog_Main" / "pcb" / "PCB1.epcb2"):
 
 PAGE = r"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RobotDog v0.9 · 통합 기판 배치와 배선</title>
+<title>RobotDog v0.9.1 · 통합 기판 배치와 배선</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#edf2f3;color:#172f37;font:14px/1.5 "Segoe UI","Malgun Gothic",sans-serif;word-break:keep-all}
 main{max-width:1800px;margin:auto;padding:16px clamp(12px,2.2vw,40px)}
@@ -185,7 +197,7 @@ select{width:100%;margin:12px 0;font-size:13px}
 @media(max-width:660px){.layout{display:flex;flex-direction:column}.layout>*{width:100%}main{padding:11px}#groups{grid-template-columns:repeat(3,minmax(0,1fr))}svg{height:68svh}.sub{font-size:11px}nav button{padding:5px}#info{order:3}section{order:1}.guide{order:2}}
 </style></head><body><main>
 <header><div><div class="brand">ROBOTDOG　/　PA4-L MG125-J</div><h1>통합 기판 배치와 배선</h1></div>
-<div class="row"><span class="sub" id="status"></span><span class="state">v0.9 · 배선 검토본</span></div></header>
+<div class="row"><span class="sub" id="status"></span><span class="state">v0.9.1 · 배선 검토본</span></div></header>
 <div class="layout">
 <aside class="guide"><h2>영역별 확대</h2><div id="groups"></div>
 <p class="note">위쪽이 머리입니다. 다리마다 앞에서 뒤로 벌림(HAA), 엉덩관절 굽힘(HFE), 무릎 굽힘(KFE) 순서입니다.</p>
@@ -232,6 +244,8 @@ const dot=(x,y,r,fill)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'"
 function body(r,p){
  const {w,h,dnp}=p;
  if(dnp)return rect(w,h,.08,'none','stroke="#e3e6da" stroke-dasharray=".27 .16" stroke-width=".075"');
+ if(r==='JP1')return [-1.27,1.27].map(x=>
+   '<path transform="'+xy(x,0)+'" fill="#1a262e" stroke="#637a80" stroke-width=".06" d="M-.92 -1.27H.92L1.27 -.92V.92L.92 1.27H-.92L-1.27 .92V-.92Z"/>').join('');
  if(r==='J11')return rect(w,h,.15,'#17272d');
  if(r==='J20'){
    // In the footprint frame, +X is the chamfered GND end.
@@ -266,6 +280,7 @@ for(const [r,p] of Object.entries(parts)){
    const trans=xy(q.x,q.y,q.a);
    const shape=(margin,color)=>q.poly.length?'<polygon points="'+q.poly.map(a=>a.join(',')).join(' ')+'" fill="'+color+'"/>':rect(q.w+margin,q.h+margin,rad,color);
    pads+='<g transform="'+trans+'">'+shape(0,'url(#gold)')+(q.hole?dot(0,0,q.hole/2,'#113130'):'')+'</g>';
+   if(r==='JP1')pads+='<g class="body" transform="'+trans+'">'+rect(.64,.64,.03,'#ffe18d')+'</g>';
    if(r==='J20'){
      const plus=q.net==='VBAT_RAW';
      pads+='<path class="body" transform="'+xy(q.x,q.y)+'" d="M-1.3 0H1.3'+(plus?'M0 -1.3V1.3':'')+'" stroke="'+(plus?'#ff8674':'#8ce8ff')+'" stroke-width=".52" stroke-linecap="round"/>';
@@ -316,6 +331,7 @@ const section=name=>refs.filter(r=>parts[r].section===name);
 const legs={FL:'왼쪽 앞',FR:'오른쪽 앞',RL:'왼쪽 뒤',RR:'오른쪽 뒤'};
 const joints={HAA:'벌림',HFE:'엉덩관절 굽힘',KFE:'무릎 굽힘'};
 function portName(r){
+ if(r==='JP1')return '부팅 점퍼';
  if(r==='J20')return '3S 배터리';
  if(parts[r].section!=='SERVO')return '';
  const [leg,axis]=parts[r].value.split(' ');
@@ -337,6 +353,8 @@ group('헤드와 제어','OLED','J12 · J13',['J12','J13']);
 group('헤드와 제어','거리 센서','J14–J16',['J14','J15','J16']);
 group('헤드와 제어','제어 MCU','U1',['U1']);
 group('헤드와 제어','디버그','J11',['J11']);
+group('헤드와 제어','부팅 점퍼','JP1 · BOOT0',['JP1']);
+group('헤드와 제어','리셋','SW1',['SW1']);
 group('헤드와 제어','서보 PWM','U3',['U3']);
 group('헤드와 제어','위치 피드백','U4 · 분압기',['U4'],['U4',...section('FEEDBACK')]);
 $('groups').innerHTML=groups.map((g,i)=>(groups[i-1]?.category===g.category?'':'<div class="caption">'+g.category+'</div>')+
@@ -345,6 +363,7 @@ $('picker').innerHTML=refs.map(r=>'<option value="'+r+'">'+r+'　'+esc(short(r))
 function meaning(r,n){
  const i=Number(r.slice(1)),j=n-1;
  if(!r.startsWith('J'))return '';
+ if(r==='JP1')return ['부팅 모드 선택','3.3 V'][j];
  if(parts[r].section==='SERVO')return ['접지','서보 +6 V','PWM 제어','위치 피드백'][j];
  if(i===9)return ['XIAO 전원','접지','D7로 송신','D6에서 수신','D4 데이터','D5 클럭'][j];
  if(i===11)return ['예약','예약','전압 기준','디버그 데이터','접지','디버그 클럭','접지','트레이스','미연결','미연결','미연결','리셋','MCU 수신','MCU 송신'][j];
@@ -397,6 +416,7 @@ function choose(r,num=null,groupIndex=-1){
  ss.querySelectorAll('text[data-ref]').forEach(el=>el.classList.toggle('hot',chosen.includes(el.dataset.ref)));
  $('picker').value=r;
  $('detail').innerHTML='<strong>'+esc(g?.name||p.mpn)+'</strong>　'+esc(p.pkg)+(p.dnp?' · 미실장':'');
+ if(r==='JP1')$('detail').innerHTML+='<p class="note">2.54 mm · 2핀 헤더<br><b>OPEN</b>　캡을 빼면 펌웨어 실행<br><b>SHORT</b>　캡을 꽂으면 ROM 부트로더 진입<br>변경한 뒤 SW1을 눌러 리셋합니다.</p>';
  if(r==='J20')$('detail').innerHTML+='<p class="note">위쪽 모서리가 잘린 쪽이 2번 음극(−), 아래쪽 평평한 쪽이 1번 양극(+)입니다. 연결 전 플러그의 극성을 확인하세요.</p>';
  if(p.section==='SERVO')$('detail').innerHTML+='<p class="note">Molex 5267 · 2.50 mm · 4핀<br>1번 접지는 '+(p.pins[0].y<p.y?'머리':'꼬리')+' 쪽입니다. 4번은 분압 전 위치 신호입니다.</p>';
  $('coords').innerHTML=r+'　'+Math.round(((360-p.a)%360+360)%360)%360+'°'+(p.z!=null?'　높이 '+esc(p.z)+' mm':'')+
@@ -427,6 +447,9 @@ function view(z,x,y){
 function enlarge(){
  const pins=focus.flatMap(r=>parts[r].pins),xs=pins.map(q=>q.x),ys=pins.map(q=>q.y);
  if(!pins.length)return;
+ if(focus.length===1&&focus[0]==='JP1'){
+   for(const l of silk.labels.filter(l=>l.ref==='JP1')){xs.push(l.x);ys.push(l.y)}
+ }
  const x=(Math.min(...xs)+Math.max(...xs))/2,y=(Math.min(...ys)+Math.max(...ys))/2;
  const s=Math.min(board.clientWidth/(Math.max(...xs)-Math.min(...xs)+16),board.clientHeight/(Math.max(...ys)-Math.min(...ys)+16));
  view(s/baseline(),x,y);

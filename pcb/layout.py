@@ -16,13 +16,16 @@ for pin in table('main-pin-net.csv'):
         n=int(pin['pin'])
         while len(main[r]['nets'])<n:main[r]['nets'].append('')
         main[r]['nets'][n-1]=pin['net']
+del main['R4']
+main['JP1']=dict(ref='JP1',value='BOOT0',mpn='B-2100S02P-A110',pkg='HDR-TH_2P-P2.54-V-M-1',
+                 section='CONTROL',populate='FIT',lcsc='C124375',nets=['BOOT0','MAIN_3V3'])
 parts={**main,**{p['ref']:p.copy() for p in head_block.parts+power_block.parts+direct_schematic.servos+direct_schematic.dividers}}
 sizes={'R0603':(2.82,1.46,.65),'C0603':(2.32,1.52,1.1),'C1210':(4.68,2.84,2.8),
        'R2512':(7.9,3.65,1),'F2410':(7.1,3.25,3.2),'XT60PB-M':(15.8,8.6,19.3),
        'SOT23-5':(3.15,3.85,1.5),'SOT23-6':(3.15,3.85,1.6),'SOD123':(4.5,1.95,1.6),
        'SMA':(5.85,3,2.6),'RPA10':(3.6,3.6,1.2),'XAL7030':(8,8,3.2),
        'TDSON8':(5.4,6.85,1.4),'TSSOP24':(7.55,8,1.4)}
-special={'U1':(10.2,10.2,1.65),'U2':(3.1,3.9,1.5),'U3':(8.3,9.9,1.35),
+special={'JP1':(5.08,2.54,8.54),'U1':(10.2,10.2,1.65),'U2':(3.1,3.9,1.5),'U3':(8.3,9.9,1.35),
          'U4':(15.7,12.2,2.7),'U5':(5.3,5.3,1.2),'Y1':(14.6,5.05,4.8),
          'D1':(3.25,1.7,1.2),'SW1':(5.8,3.25,3.5),'J11':(9.6,7.35,5.5)}
 def put(ref,x,y,a=0):
@@ -48,6 +51,7 @@ for ch,servo in enumerate(direct_schematic.servos):
     put(f'R{140+ch}',x,38.85 if ch<8 else 64.25,270 if ch<8 else 90)
     put(f'R{152+ch}',x,42.25 if ch<8 else 60.85,90 if ch<8 else 270)
 put('J11',65,32,270)
+put('JP1',19.7,51.4,270)
 put('U10',45,30.3)
 put('C30',50.9,26.25,180)
 put('U11',29.5,9)
@@ -66,7 +70,7 @@ for i in range(4):put(f'R{39+i}',51.2,33.75+1.85*i)
 prev=json.loads((OLD/'main-pcb-placement.json').read_text(encoding='utf8'))
 for c in prev['placements']:
     r=c['ref']
-    if r in 'U1 Y1 C4 C5 C6 C7 C8 C9 C10 C11 C12 C15 C20 C21 C22 R2 R3 R4 R5 R9 R24 R25 R26'.split():
+    if r in 'U1 Y1 C4 C5 C6 C7 C8 C9 C10 C11 C12 C15 C20 C21 C22 R2 R3 R5 R9 R24 R25 R26'.split():
         put(r,c['x']+1.5,c['y']+12,c['rotation'])
 for ref,q in {
  'U3':(23.5,33.1),'C13':(29.8,29,180),'R10':(29.8,31.2),'R7':(36.25,30,90),'R8':(36.25,34.1,90),

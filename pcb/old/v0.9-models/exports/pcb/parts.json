@@ -1,0 +1,4242 @@
+[
+  {
+    "ref": "U1",
+    "value": "STM32F103C8T6",
+    "pkg": "LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL",
+    "mpn": "STM32F103C8T6",
+    "nets": [
+      "MAIN_3V3",
+      "STATUS_N",
+      "",
+      "",
+      "OSC_IN",
+      "OSC_OUT",
+      "NRST",
+      "GND",
+      "VDDA",
+      "FB_ADC",
+      "VBAT_ADC",
+      "USART2_TX",
+      "USART2_RX",
+      "CURRENT_ADC",
+      "",
+      "",
+      "",
+      "MUX_S0",
+      "MUX_S1",
+      "BOOT1",
+      "MUX_S2",
+      "MUX_S3",
+      "GND",
+      "MAIN_3V3",
+      "MUX_EN_N",
+      "SERVO_OE_N",
+      "IMU_INT",
+      "PWR_FAULT_N",
+      "",
+      "HEAD_UART_TX",
+      "HEAD_UART_RX",
+      "",
+      "",
+      "SWDIO",
+      "GND",
+      "MAIN_3V3",
+      "SWCLK",
+      "",
+      "SWO",
+      "",
+      "",
+      "MAIN_I2C_SCL",
+      "MAIN_I2C_SDA",
+      "BOOT0",
+      "",
+      "",
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C8734",
+    "x": 42.5,
+    "y": 49,
+    "a": 270,
+    "w": 10.2,
+    "h": 10.2,
+    "z": 1.65
+  },
+  {
+    "ref": "U2",
+    "value": "AP2112K-3.3TRG1",
+    "pkg": "SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL",
+    "mpn": "AP2112K-3.3TRG1",
+    "nets": [
+      "LOGIC_5V",
+      "GND",
+      "LDO_EN",
+      "",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C51118",
+    "x": 41.7,
+    "y": 68.5,
+    "a": 0,
+    "w": 3.1,
+    "h": 3.9,
+    "z": 1.5
+  },
+  {
+    "ref": "R1",
+    "value": "10kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF1002T5E",
+    "nets": [
+      "LDO_EN",
+      "LOGIC_5V"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C25804",
+    "x": 45.25,
+    "y": 69.8,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C1",
+    "value": "1uF",
+    "pkg": "C0603",
+    "mpn": "CL10A105KB8NNNC",
+    "nets": [
+      "GND",
+      "LOGIC_5V"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C15849",
+    "x": 38.4,
+    "y": 69.8,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C2",
+    "value": "1uF",
+    "pkg": "C0603",
+    "mpn": "CL10A105KB8NNNC",
+    "nets": [
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C15849",
+    "x": 38.4,
+    "y": 67.2,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C3",
+    "value": "4.7uF",
+    "pkg": "C0603",
+    "mpn": "CL10A475KO8NNNC",
+    "nets": [
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C19666",
+    "x": 41.7,
+    "y": 65.1,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "Y1",
+    "value": "8MHz",
+    "pkg": "CRYSTAL-SMD_L11.5-W4.8-LS12.7",
+    "mpn": "X49SM8MSD2SC",
+    "nets": [
+      "OSC_OUT",
+      "OSC_IN"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C12674",
+    "x": 28.85,
+    "y": 47,
+    "a": 90,
+    "w": 14.6,
+    "h": 5.05,
+    "z": 4.8
+  },
+  {
+    "ref": "C4",
+    "value": "33pF",
+    "pkg": "C0603",
+    "mpn": "CL10C330JB8NNNC",
+    "nets": [
+      "GND",
+      "OSC_IN"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C1663",
+    "x": 35.6,
+    "y": 42.55,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C5",
+    "value": "33pF",
+    "pkg": "C0603",
+    "mpn": "CL10C330JB8NNNC",
+    "nets": [
+      "GND",
+      "OSC_OUT"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C1663",
+    "x": 35.6,
+    "y": 52.05,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "R2",
+    "value": "10kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF1002T5E",
+    "nets": [
+      "NRST",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C25804",
+    "x": 35.75,
+    "y": 46.7,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C6",
+    "value": "100nF",
+    "pkg": "C0603",
+    "mpn": "CC0603KRX7R9BB104",
+    "nets": [
+      "GND",
+      "NRST"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C14663",
+    "x": 35.75,
+    "y": 48.5,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "SW1",
+    "value": "TS-1088-AR02016",
+    "pkg": "SW-SMD_L3.9-W3.0-P4.45",
+    "mpn": "TS-1088-AR02016",
+    "nets": [
+      "GND",
+      "NRST"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C720477",
+    "x": 20.2,
+    "y": 63.7,
+    "a": 0,
+    "w": 5.8,
+    "h": 3.25,
+    "z": 3.5
+  },
+  {
+    "ref": "R3",
+    "value": "10kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF1002T5E",
+    "nets": [
+      "GND",
+      "BOOT0"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C25804",
+    "x": 41.75,
+    "y": 42,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R4",
+    "value": "0Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF0000T5E",
+    "nets": [
+      "BOOT0",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "DNP",
+    "lcsc": "C21189",
+    "x": 43.75,
+    "y": 42,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R5",
+    "value": "10kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF1002T5E",
+    "nets": [
+      "GND",
+      "BOOT1"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C25804",
+    "x": 43.05,
+    "y": 55.8,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "D1",
+    "value": "KT-0603W",
+    "pkg": "LED0603-R-RD_WHITE",
+    "mpn": "KT-0603W",
+    "nets": [
+      "LED_A",
+      "STATUS_N"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C2290",
+    "x": 18.3,
+    "y": 69.3,
+    "a": 0,
+    "w": 3.25,
+    "h": 1.7,
+    "z": 1.2
+  },
+  {
+    "ref": "R6",
+    "value": "2.2kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF2201T5E",
+    "nets": [
+      "LED_A",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C4190",
+    "x": 22.1,
+    "y": 69.3,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R7",
+    "value": "4.7kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF4701T5E",
+    "nets": [
+      "MAIN_I2C_SCL",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C23162",
+    "x": 36.25,
+    "y": 30,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R8",
+    "value": "4.7kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF4701T5E",
+    "nets": [
+      "MAIN_I2C_SDA",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C23162",
+    "x": 36.25,
+    "y": 34.1,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C7",
+    "value": "100nF",
+    "pkg": "C0603",
+    "mpn": "CC0603KRX7R9BB104",
+    "nets": [
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C14663",
+    "x": 45.25,
+    "y": 55.8,
+    "a": 90,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C8",
+    "value": "100nF",
+    "pkg": "C0603",
+    "mpn": "CC0603KRX7R9BB104",
+    "nets": [
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C14663",
+    "x": 49.0,
+    "y": 46.25,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C9",
+    "value": "100nF",
+    "pkg": "C0603",
+    "mpn": "CC0603KRX7R9BB104",
+    "nets": [
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C14663",
+    "x": 39.75,
+    "y": 42,
+    "a": 270,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C10",
+    "value": "100nF",
+    "pkg": "C0603",
+    "mpn": "CC0603KRX7R9BB104",
+    "nets": [
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C14663",
+    "x": 35.75,
+    "y": 44.9,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C22",
+    "value": "100nF",
+    "pkg": "C0603",
+    "mpn": "CC0603KRX7R9BB104",
+    "nets": [
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C14663",
+    "x": 49.25,
+    "y": 54,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "R9",
+    "value": "0Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF0000T5E",
+    "nets": [
+      "MAIN_3V3",
+      "VDDA"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C21189",
+    "x": 28.7,
+    "y": 56,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C11",
+    "value": "100nF",
+    "pkg": "C0603",
+    "mpn": "CC0603KRX7R9BB104",
+    "nets": [
+      "GND",
+      "VDDA"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C14663",
+    "x": 35.75,
+    "y": 50.25,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C12",
+    "value": "1uF",
+    "pkg": "C0603",
+    "mpn": "CL10A105KB8NNNC",
+    "nets": [
+      "GND",
+      "VDDA"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C15849",
+    "x": 32.5,
+    "y": 56,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "U3",
+    "value": "-",
+    "pkg": "TSSOP-28_L9.7-W4.4-P0.65-LS6.4-TL",
+    "mpn": "PCA9685PW,118",
+    "nets": [
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "PWM_DRV_00",
+      "PWM_DRV_01",
+      "PWM_DRV_02",
+      "PWM_DRV_03",
+      "PWM_DRV_04",
+      "PWM_DRV_05",
+      "PWM_DRV_06",
+      "PWM_DRV_07",
+      "GND",
+      "PWM_DRV_08",
+      "PWM_DRV_09",
+      "PWM_DRV_10",
+      "PWM_DRV_11",
+      "",
+      "",
+      "",
+      "",
+      "SERVO_OE_N",
+      "GND",
+      "GND",
+      "MAIN_I2C_SCL",
+      "MAIN_I2C_SDA",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C2678753",
+    "x": 23.5,
+    "y": 33.1,
+    "a": 0,
+    "w": 8.3,
+    "h": 9.9,
+    "z": 1.35
+  },
+  {
+    "ref": "C13",
+    "value": "100nF",
+    "pkg": "C0603",
+    "mpn": "CC0603KRX7R9BB104",
+    "nets": [
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C14663",
+    "x": 29.8,
+    "y": 29,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "R10",
+    "value": "10kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF1002T5E",
+    "nets": [
+      "SERVO_OE_N",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C25804",
+    "x": 29.8,
+    "y": 31.2,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R11",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_00",
+      "PWM_00"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 17,
+    "y": 26.8,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R12",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_01",
+      "PWM_01"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 17,
+    "y": 28.6,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R13",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_02",
+      "PWM_02"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 17,
+    "y": 30.4,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R14",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_03",
+      "PWM_03"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 17,
+    "y": 32.2,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R15",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_04",
+      "PWM_04"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 17,
+    "y": 34.0,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R16",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_05",
+      "PWM_05"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 17,
+    "y": 35.8,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R17",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_06",
+      "PWM_06"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 17,
+    "y": 37.6,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R18",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_07",
+      "PWM_07"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 17,
+    "y": 39.4,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R19",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_08",
+      "PWM_08"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 33.4,
+    "y": 39.25,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R20",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_09",
+      "PWM_09"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 33.4,
+    "y": 37.45,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R21",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_10",
+      "PWM_10"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 33.4,
+    "y": 35.65,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R22",
+    "value": "220Ω",
+    "pkg": "R0603",
+    "mpn": "0603WAF2200T5E",
+    "nets": [
+      "PWM_DRV_11",
+      "PWM_11"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C22962",
+    "x": 33.4,
+    "y": 33.85,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "U4",
+    "value": "CD74HC4067M96",
+    "pkg": "SOIC-24_L15.4-W7.5-P1.27-LS10.3-BL",
+    "mpn": "CD74HC4067M96",
+    "nets": [
+      "MUX_COM",
+      "FB_07",
+      "FB_06",
+      "FB_05",
+      "FB_04",
+      "FB_03",
+      "FB_02",
+      "FB_01",
+      "FB_00",
+      "MUX_S0",
+      "MUX_S1",
+      "GND",
+      "MUX_S3",
+      "MUX_S2",
+      "MUX_EN_N",
+      "GND",
+      "GND",
+      "GND",
+      "GND",
+      "FB_11",
+      "FB_10",
+      "FB_09",
+      "FB_08",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C496123",
+    "x": 65.4,
+    "y": 51.4,
+    "a": 180,
+    "w": 15.7,
+    "h": 12.2,
+    "z": 2.7
+  },
+  {
+    "ref": "C14",
+    "value": "100nF",
+    "pkg": "C0603",
+    "mpn": "CC0603KRX7R9BB104",
+    "nets": [
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C14663",
+    "x": 75.55,
+    "y": 56.2,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "R23",
+    "value": "10kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF1002T5E",
+    "nets": [
+      "MUX_EN_N",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C25804",
+    "x": 63.2,
+    "y": 60.2,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R24",
+    "value": "1kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF1001T5E",
+    "nets": [
+      "MUX_COM",
+      "FB_ADC"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C21190",
+    "x": 36.45,
+    "y": 61.4,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C15",
+    "value": "1nF",
+    "pkg": "C0603",
+    "mpn": "CL10B102KB8NNNC",
+    "nets": [
+      "GND",
+      "FB_ADC"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C1588",
+    "x": 36.45,
+    "y": 55.8,
+    "a": 90,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "U5",
+    "value": "MPU-6050",
+    "pkg": "QFN-24_L4.0-W4.0-P0.50-BL-EP2.7",
+    "mpn": "MPU-6050",
+    "nets": [
+      "GND",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "MAIN_3V3",
+      "GND",
+      "IMU_REGOUT",
+      "GND",
+      "IMU_INT",
+      "MAIN_3V3",
+      "",
+      "",
+      "",
+      "",
+      "GND",
+      "",
+      "IMU_CPOUT",
+      "",
+      "",
+      "MAIN_I2C_SCL",
+      "MAIN_I2C_SDA",
+      "GND"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C24112",
+    "x": 52,
+    "y": 63.9,
+    "a": 0,
+    "w": 5.3,
+    "h": 5.3,
+    "z": 1.2
+  },
+  {
+    "ref": "C16",
+    "value": "100nF",
+    "pkg": "C0603",
+    "mpn": "CC0603KRX7R9BB104",
+    "nets": [
+      "GND",
+      "IMU_REGOUT"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C14663",
+    "x": 56.4,
+    "y": 63.5,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C17",
+    "value": "2.2nF",
+    "pkg": "C0603",
+    "mpn": "CL10B222KB8NNNC",
+    "nets": [
+      "IMU_CPOUT",
+      "GND"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C16033",
+    "x": 47.65,
+    "y": 63.1,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C18",
+    "value": "10nF",
+    "pkg": "C0603",
+    "mpn": "CL10B103KB8NNNC",
+    "nets": [
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C1589",
+    "x": 56.4,
+    "y": 65.45,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C19",
+    "value": "100nF",
+    "pkg": "C0603",
+    "mpn": "CC0603KRX7R9BB104",
+    "nets": [
+      "GND",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C14663",
+    "x": 53.25,
+    "y": 59.5,
+    "a": 270,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "J11",
+    "value": "FTSH-107-01-L-DV-K-A",
+    "pkg": "HDR-SMD_14P-P1.27_FTSH-107-01-L-DV-K-A",
+    "mpn": "FTSH-107-01-L-DV-K-A",
+    "nets": [
+      "",
+      "",
+      "MAIN_3V3",
+      "SWDIO",
+      "GND",
+      "SWCLK",
+      "GND",
+      "SWO",
+      "",
+      "",
+      "",
+      "NRST",
+      "USART2_RX",
+      "USART2_TX"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C5563894",
+    "x": 65,
+    "y": 32,
+    "a": 270,
+    "w": 9.6,
+    "h": 7.35,
+    "z": 5.5
+  },
+  {
+    "ref": "R25",
+    "value": "1kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF1001T5E",
+    "nets": [
+      "VBAT_SENSE",
+      "VBAT_ADC"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C21190",
+    "x": 38.55,
+    "y": 61.4,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C20",
+    "value": "1nF",
+    "pkg": "C0603",
+    "mpn": "CL10B102KB8NNNC",
+    "nets": [
+      "GND",
+      "VBAT_ADC"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C1588",
+    "x": 38.55,
+    "y": 55.8,
+    "a": 90,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "R26",
+    "value": "1kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF1001T5E",
+    "nets": [
+      "CURRENT_SENSE",
+      "CURRENT_ADC"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C21190",
+    "x": 40.65,
+    "y": 61.4,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C21",
+    "value": "1nF",
+    "pkg": "C0603",
+    "mpn": "CL10B102KB8NNNC",
+    "nets": [
+      "GND",
+      "CURRENT_ADC"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C1588",
+    "x": 40.65,
+    "y": 55.8,
+    "a": 90,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "R27",
+    "value": "10kΩ",
+    "pkg": "R0603",
+    "mpn": "0603WAF1002T5E",
+    "nets": [
+      "PWR_FAULT_N",
+      "MAIN_3V3"
+    ],
+    "section": "CONTROL",
+    "populate": "FIT",
+    "lcsc": "C25804",
+    "x": 54,
+    "y": 50.5,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "J9",
+    "mpn": "22035065",
+    "pkg": "5267-06A",
+    "value": "XIAO",
+    "nets": [
+      "XIAO_5V",
+      "GND",
+      "HEAD_UART_TX",
+      "HEAD_UART_RX",
+      "HEAD_SDA",
+      "HEAD_SCL"
+    ],
+    "section": "HEAD",
+    "x": 45,
+    "y": 4.2,
+    "a": 0,
+    "w": 17.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "D2",
+    "mpn": "1N5819HW-7-F",
+    "pkg": "SOD123",
+    "value": "1A 40V",
+    "nets": [
+      "XIAO_5V",
+      "LOGIC_5V"
+    ],
+    "section": "HEAD",
+    "x": 29.5,
+    "y": 4.5,
+    "a": 0,
+    "w": 4.5,
+    "h": 1.95,
+    "z": 1.6
+  },
+  {
+    "ref": "U11",
+    "mpn": "AP2112K-3.3TRG1",
+    "pkg": "SOT23-5",
+    "value": "AP2112K-3.3",
+    "nets": [
+      "LOGIC_5V",
+      "GND",
+      "LOGIC_5V",
+      "",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 29.5,
+    "y": 9,
+    "a": 0,
+    "w": 3.15,
+    "h": 3.85,
+    "z": 1.5
+  },
+  {
+    "ref": "C30",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "GND",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 50.9,
+    "y": 26.25,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C31",
+    "mpn": "CL10A105KB8NNNC",
+    "pkg": "C0603",
+    "value": "1uF",
+    "nets": [
+      "GND",
+      "LOGIC_5V"
+    ],
+    "section": "HEAD",
+    "x": 26.1,
+    "y": 10.3,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C32",
+    "mpn": "CL10A105KB8NNNC",
+    "pkg": "C0603",
+    "value": "1uF",
+    "nets": [
+      "GND",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 26.1,
+    "y": 7.7,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C33",
+    "mpn": "CL10A106KP8NNNC",
+    "pkg": "C0603",
+    "value": "10uF",
+    "nets": [
+      "GND",
+      "XIAO_5V"
+    ],
+    "section": "HEAD",
+    "x": 34,
+    "y": 5,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C34",
+    "mpn": "CL10A105KB8NNNC",
+    "pkg": "C0603",
+    "value": "1uF",
+    "nets": [
+      "GND",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 22,
+    "y": 16,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C35",
+    "mpn": "CL10A105KB8NNNC",
+    "pkg": "C0603",
+    "value": "1uF",
+    "nets": [
+      "GND",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 68,
+    "y": 16,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C36",
+    "mpn": "CL10A106KP8NNNC",
+    "pkg": "C0603",
+    "value": "10uF",
+    "nets": [
+      "GND",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 55.65,
+    "y": 15.7,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "R30",
+    "mpn": "0603WAF4701T5E",
+    "pkg": "R0603",
+    "value": "4.7k",
+    "nets": [
+      "HEAD_SDA",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 51.2,
+    "y": 28.2,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R31",
+    "mpn": "0603WAF4701T5E",
+    "pkg": "R0603",
+    "value": "4.7k",
+    "nets": [
+      "HEAD_SCL",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 51.2,
+    "y": 30.05,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R32",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "HEAD_RST_N",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 51.2,
+    "y": 31.9,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R33",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "OLED_L_SDA",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 38.9,
+    "y": 26.0,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R34",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "OLED_L_SCL",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 38.9,
+    "y": 27.85,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "J12",
+    "mpn": "22035045",
+    "pkg": "5267-04A",
+    "value": "OLED_L",
+    "nets": [
+      "GND",
+      "HEAD_3V3",
+      "OLED_L_SCL",
+      "OLED_L_SDA"
+    ],
+    "section": "HEAD",
+    "x": 13,
+    "y": 16,
+    "a": 0,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "R35",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "OLED_R_SDA",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 38.9,
+    "y": 29.7,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R36",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "OLED_R_SCL",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 38.9,
+    "y": 31.55,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "J13",
+    "mpn": "22035045",
+    "pkg": "5267-04A",
+    "value": "OLED_R",
+    "nets": [
+      "GND",
+      "HEAD_3V3",
+      "OLED_R_SCL",
+      "OLED_R_SDA"
+    ],
+    "section": "HEAD",
+    "x": 77,
+    "y": 16,
+    "a": 0,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "R37",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "TOF_L_SDA",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 38.9,
+    "y": 33.4,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R38",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "TOF_L_SCL",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 38.9,
+    "y": 35.25,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "J14",
+    "mpn": "22035065",
+    "pkg": "5267-06A",
+    "value": "TOF_L",
+    "nets": [
+      "HEAD_3V3",
+      "GND",
+      "TOF_L_SCL",
+      "TOF_L_SDA",
+      "",
+      ""
+    ],
+    "section": "HEAD",
+    "x": 13,
+    "y": 4.2,
+    "a": 0,
+    "w": 17.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "R39",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "TOF_C_SDA",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 51.2,
+    "y": 33.75,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R40",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "TOF_C_SCL",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 51.2,
+    "y": 35.6,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "J15",
+    "mpn": "22035065",
+    "pkg": "5267-06A",
+    "value": "TOF_C",
+    "nets": [
+      "HEAD_3V3",
+      "GND",
+      "TOF_C_SCL",
+      "TOF_C_SDA",
+      "",
+      ""
+    ],
+    "section": "HEAD",
+    "x": 45,
+    "y": 16,
+    "a": 0,
+    "w": 17.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "R41",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "TOF_R_SDA",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 51.2,
+    "y": 37.45,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R42",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "TOF_R_SCL",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 51.2,
+    "y": 39.3,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "J16",
+    "mpn": "22035065",
+    "pkg": "5267-06A",
+    "value": "TOF_R",
+    "nets": [
+      "HEAD_3V3",
+      "GND",
+      "TOF_R_SCL",
+      "TOF_R_SDA",
+      "",
+      ""
+    ],
+    "section": "HEAD",
+    "x": 77,
+    "y": 4.2,
+    "a": 0,
+    "w": 17.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "U10",
+    "mpn": "TCA9548APWR",
+    "pkg": "TSSOP24",
+    "value": "TCA9548A",
+    "nets": [
+      "GND",
+      "GND",
+      "HEAD_RST_N",
+      "OLED_L_SDA",
+      "OLED_L_SCL",
+      "OLED_R_SDA",
+      "OLED_R_SCL",
+      "TOF_L_SDA",
+      "TOF_L_SCL",
+      "TOF_C_SDA",
+      "TOF_C_SCL",
+      "GND",
+      "TOF_R_SDA",
+      "TOF_R_SCL",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "GND",
+      "HEAD_SCL",
+      "HEAD_SDA",
+      "HEAD_3V3"
+    ],
+    "section": "HEAD",
+    "x": 45,
+    "y": 30.3,
+    "a": 0,
+    "w": 7.55,
+    "h": 8,
+    "z": 1.4
+  },
+  {
+    "ref": "J20",
+    "mpn": "XT60PB-M",
+    "pkg": "XT60PB-M",
+    "value": "BAT 3S IN",
+    "nets": [
+      "VBAT_RAW",
+      "GND"
+    ],
+    "section": "INPUT",
+    "x": 83.5,
+    "y": 145.5,
+    "a": 90,
+    "w": 15.8,
+    "h": 8.6,
+    "z": 19.3
+  },
+  {
+    "ref": "U20",
+    "mpn": "LM74700QDBVRQ1",
+    "pkg": "SOT23-6",
+    "value": "LM74700-Q1",
+    "nets": [
+      "RB_VCAP",
+      "GND",
+      "VBAT_RAW",
+      "SHUNT_HI",
+      "RB_GATE",
+      "VBAT_RAW"
+    ],
+    "section": "INPUT",
+    "x": 51,
+    "y": 155.2,
+    "a": 0,
+    "w": 3.15,
+    "h": 3.85,
+    "z": 1.6
+  },
+  {
+    "ref": "Q20",
+    "mpn": "BSC010N04LS6ATMA1",
+    "pkg": "TDSON8",
+    "value": "BSC010N04LS6",
+    "nets": [
+      "VBAT_RAW",
+      "VBAT_RAW",
+      "VBAT_RAW",
+      "RB_GATE",
+      "SHUNT_HI",
+      "SHUNT_HI",
+      "SHUNT_HI",
+      "SHUNT_HI",
+      "SHUNT_HI"
+    ],
+    "section": "INPUT",
+    "x": 42,
+    "y": 154.45,
+    "a": 0,
+    "w": 5.4,
+    "h": 6.85,
+    "z": 1.4
+  },
+  {
+    "ref": "C100",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "RB_VCAP",
+      "VBAT_RAW"
+    ],
+    "section": "INPUT",
+    "x": 47.5,
+    "y": 156.5,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C101",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "VBAT_RAW",
+      "GND"
+    ],
+    "section": "INPUT",
+    "x": 47.5,
+    "y": 154,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "D20",
+    "mpn": "SMAJ15A-13-F",
+    "pkg": "SMA",
+    "value": "SMAJ15A",
+    "nets": [
+      "SHUNT_HI",
+      "GND"
+    ],
+    "section": "INPUT",
+    "x": 35.5,
+    "y": 150.3,
+    "a": 0,
+    "w": 5.85,
+    "h": 3,
+    "z": 2.6
+  },
+  {
+    "ref": "U21",
+    "mpn": "TPS3700DDCR",
+    "pkg": "SOT23-6",
+    "value": "TPS3700",
+    "nets": [
+      "BUCK_EN",
+      "GND",
+      "BAT_UV",
+      "BAT_OV",
+      "MON_VDD",
+      "BUCK_EN"
+    ],
+    "section": "INPUT",
+    "x": 65,
+    "y": 156,
+    "a": 0,
+    "w": 3.15,
+    "h": 3.85,
+    "z": 1.6
+  },
+  {
+    "ref": "R100",
+    "mpn": "0603WAF3301T5E",
+    "pkg": "R0603",
+    "value": "3.3k",
+    "nets": [
+      "VBAT_PROTECTED",
+      "MON_VDD"
+    ],
+    "section": "INPUT",
+    "x": 68.6,
+    "y": 152.7,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "D21",
+    "mpn": "BZT52C12-7-F",
+    "pkg": "SOD123",
+    "value": "12V Zener",
+    "nets": [
+      "MON_VDD",
+      "GND"
+    ],
+    "section": "INPUT",
+    "x": 72.65,
+    "y": 153.9,
+    "a": 0,
+    "w": 4.5,
+    "h": 1.95,
+    "z": 1.6
+  },
+  {
+    "ref": "C102",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "MON_VDD",
+      "GND"
+    ],
+    "section": "INPUT",
+    "x": 68.6,
+    "y": 154.75,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "R101",
+    "mpn": "0603WAF2673T5E",
+    "pkg": "R0603",
+    "value": "267k",
+    "nets": [
+      "VBAT_PROTECTED",
+      "BAT_UV"
+    ],
+    "section": "INPUT",
+    "x": 61.3,
+    "y": 153.4,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R102",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "BAT_UV",
+      "GND"
+    ],
+    "section": "INPUT",
+    "x": 61.3,
+    "y": 155.3,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R103",
+    "mpn": "0603WAF1004T5E",
+    "pkg": "R0603",
+    "value": "1M",
+    "nets": [
+      "BUCK_EN",
+      "BAT_UV"
+    ],
+    "section": "INPUT",
+    "x": 57.85,
+    "y": 155.3,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R104",
+    "mpn": "0603WAF3163T5E",
+    "pkg": "R0603",
+    "value": "316k",
+    "nets": [
+      "VBAT_PROTECTED",
+      "BAT_OV"
+    ],
+    "section": "INPUT",
+    "x": 68.6,
+    "y": 157.3,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R105",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "BAT_OV",
+      "GND"
+    ],
+    "section": "INPUT",
+    "x": 68.6,
+    "y": 159.2,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R106",
+    "mpn": "0603WAF2202T5E",
+    "pkg": "R0603",
+    "value": "22k",
+    "nets": [
+      "VBAT_PROTECTED",
+      "BUCK_EN"
+    ],
+    "section": "INPUT",
+    "x": 61.3,
+    "y": 159.2,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R118",
+    "mpn": "0603WAF8201T5E",
+    "pkg": "R0603",
+    "value": "8.2k",
+    "nets": [
+      "BUCK_EN",
+      "GND"
+    ],
+    "section": "INPUT",
+    "x": 61.3,
+    "y": 161.1,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C103",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "BUCK_EN",
+      "GND"
+    ],
+    "section": "INPUT",
+    "x": 61.4,
+    "y": 157.25,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "R107",
+    "mpn": "RTT25R010FTE",
+    "pkg": "R2512",
+    "value": "10mR 1W",
+    "nets": [
+      "SHUNT_HI",
+      "VBAT_PROTECTED"
+    ],
+    "section": "SENSE",
+    "x": 27.85,
+    "y": 150.15,
+    "a": 180,
+    "w": 7.9,
+    "h": 3.65,
+    "z": 1
+  },
+  {
+    "ref": "R108",
+    "mpn": "RTT25R010FTE",
+    "pkg": "R2512",
+    "value": "10mR 1W",
+    "nets": [
+      "SHUNT_HI",
+      "VBAT_PROTECTED"
+    ],
+    "section": "SENSE",
+    "x": 27.85,
+    "y": 154.4,
+    "a": 180,
+    "w": 7.9,
+    "h": 3.65,
+    "z": 1
+  },
+  {
+    "ref": "R109",
+    "mpn": "RTT25R010FTE",
+    "pkg": "R2512",
+    "value": "10mR 1W",
+    "nets": [
+      "SHUNT_HI",
+      "VBAT_PROTECTED"
+    ],
+    "section": "SENSE",
+    "x": 27.85,
+    "y": 158.65,
+    "a": 180,
+    "w": 7.9,
+    "h": 3.65,
+    "z": 1
+  },
+  {
+    "ref": "R110",
+    "mpn": "RTT25R010FTE",
+    "pkg": "R2512",
+    "value": "10mR 1W",
+    "nets": [
+      "SHUNT_HI",
+      "VBAT_PROTECTED"
+    ],
+    "section": "SENSE",
+    "x": 27.85,
+    "y": 162.9,
+    "a": 180,
+    "w": 7.9,
+    "h": 3.65,
+    "z": 1
+  },
+  {
+    "ref": "U22",
+    "mpn": "AP2112K-3.3TRG1",
+    "pkg": "SOT23-5",
+    "value": "AP2112K-3.3",
+    "nets": [
+      "LOGIC_5V",
+      "GND",
+      "LOGIC_5V",
+      "",
+      "POWER_3V3"
+    ],
+    "section": "SENSE",
+    "x": 13.5,
+    "y": 155,
+    "a": 0,
+    "w": 3.15,
+    "h": 3.85,
+    "z": 1.5
+  },
+  {
+    "ref": "C104",
+    "mpn": "CL10A105KB8NNNC",
+    "pkg": "C0603",
+    "value": "1uF",
+    "nets": [
+      "LOGIC_5V",
+      "GND"
+    ],
+    "section": "SENSE",
+    "x": 10.25,
+    "y": 156.3,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C105",
+    "mpn": "CL10A105KB8NNNC",
+    "pkg": "C0603",
+    "value": "1uF",
+    "nets": [
+      "POWER_3V3",
+      "GND"
+    ],
+    "section": "SENSE",
+    "x": 10.25,
+    "y": 153.7,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "U23",
+    "mpn": "INA180A1IDBVR",
+    "pkg": "SOT23-5",
+    "value": "INA180A1",
+    "nets": [
+      "CURRENT_SENSE",
+      "GND",
+      "SHUNT_HI",
+      "VBAT_PROTECTED",
+      "POWER_3V3"
+    ],
+    "section": "SENSE",
+    "x": 20.5,
+    "y": 155,
+    "a": 0,
+    "w": 3.15,
+    "h": 3.85,
+    "z": 1.5
+  },
+  {
+    "ref": "C106",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "POWER_3V3",
+      "GND"
+    ],
+    "section": "SENSE",
+    "x": 17.1,
+    "y": 153.7,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "R111",
+    "mpn": "0603WAF1003T5E",
+    "pkg": "R0603",
+    "value": "100k",
+    "nets": [
+      "VBAT_PROTECTED",
+      "VB_DIV1"
+    ],
+    "section": "SENSE",
+    "x": 10.7,
+    "y": 160,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R112",
+    "mpn": "0603WAF1003T5E",
+    "pkg": "R0603",
+    "value": "100k",
+    "nets": [
+      "VB_DIV1",
+      "VB_DIV2"
+    ],
+    "section": "SENSE",
+    "x": 14.1,
+    "y": 160,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R113",
+    "mpn": "0603WAF1003T5E",
+    "pkg": "R0603",
+    "value": "100k",
+    "nets": [
+      "VB_DIV2",
+      "VB_DIV3"
+    ],
+    "section": "SENSE",
+    "x": 10.7,
+    "y": 162,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R114",
+    "mpn": "0603WAF1003T5E",
+    "pkg": "R0603",
+    "value": "100k",
+    "nets": [
+      "VB_DIV3",
+      "GND"
+    ],
+    "section": "SENSE",
+    "x": 14.1,
+    "y": 162,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C107",
+    "mpn": "CL10B103KB8NNNC",
+    "pkg": "C0603",
+    "value": "10nF",
+    "nets": [
+      "VB_DIV3",
+      "GND"
+    ],
+    "section": "SENSE",
+    "x": 17.25,
+    "y": 163.25,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "U24",
+    "mpn": "TLV9001IDBVR",
+    "pkg": "SOT23-5",
+    "value": "TLV9001",
+    "nets": [
+      "VBAT_SENSE",
+      "GND",
+      "VB_DIV3",
+      "VBAT_SENSE",
+      "POWER_3V3"
+    ],
+    "section": "SENSE",
+    "x": 20.5,
+    "y": 162,
+    "a": 0,
+    "w": 3.15,
+    "h": 3.85,
+    "z": 1.5
+  },
+  {
+    "ref": "C108",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "POWER_3V3",
+      "GND"
+    ],
+    "section": "SENSE",
+    "x": 17.1,
+    "y": 160.7,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "U25",
+    "mpn": "TPS54302DDCR",
+    "pkg": "SOT23-6",
+    "value": "TPS54302",
+    "nets": [
+      "GND",
+      "V5_SW",
+      "VBAT_PROTECTED",
+      "V5_FB",
+      "BUCK_EN",
+      "V5_BOOT"
+    ],
+    "section": "LOGIC",
+    "x": 17.4,
+    "y": 88.5,
+    "a": 0,
+    "w": 3.15,
+    "h": 3.85,
+    "z": 1.6
+  },
+  {
+    "ref": "L5",
+    "mpn": "XAL7030-103MEC",
+    "pkg": "XAL7030",
+    "value": "10uH",
+    "nets": [
+      "V5_SW",
+      "LOGIC_5V"
+    ],
+    "section": "LOGIC",
+    "x": 18.45,
+    "y": 96.15,
+    "a": 0,
+    "w": 8,
+    "h": 8,
+    "z": 3.2
+  },
+  {
+    "ref": "C109",
+    "mpn": "GRM32ER71H106KA12L",
+    "pkg": "C1210",
+    "value": "10uF 50V",
+    "nets": [
+      "VBAT_PROTECTED",
+      "GND"
+    ],
+    "section": "LOGIC",
+    "x": 21.9,
+    "y": 89.35,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C110",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "LOGIC_5V",
+      "GND"
+    ],
+    "section": "LOGIC",
+    "x": 25.05,
+    "y": 92.35,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C111",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "LOGIC_5V",
+      "GND"
+    ],
+    "section": "LOGIC",
+    "x": 25.05,
+    "y": 95.45,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C112",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "V5_BOOT",
+      "V5_SW"
+    ],
+    "section": "LOGIC",
+    "x": 20.7,
+    "y": 86.65,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C113",
+    "mpn": "CL10C680JB8NNNC",
+    "pkg": "C0603",
+    "value": "68pF",
+    "nets": [
+      "LOGIC_5V",
+      "V5_FB"
+    ],
+    "section": "LOGIC",
+    "x": 14.25,
+    "y": 85.6,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "R115",
+    "mpn": "0603WAF1003T5E",
+    "pkg": "R0603",
+    "value": "100k",
+    "nets": [
+      "LOGIC_5V",
+      "V5_FB"
+    ],
+    "section": "LOGIC",
+    "x": 14.25,
+    "y": 87.5,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R116",
+    "mpn": "0603WAF1332T5E",
+    "pkg": "R0603",
+    "value": "13.3k",
+    "nets": [
+      "V5_FB",
+      "V5_TRIM"
+    ],
+    "section": "LOGIC",
+    "x": 14.25,
+    "y": 89.35,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R117",
+    "mpn": "0603WAF2700T5E",
+    "pkg": "R0603",
+    "value": "270R",
+    "nets": [
+      "V5_TRIM",
+      "GND"
+    ],
+    "section": "LOGIC",
+    "x": 14.25,
+    "y": 91.2,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "U26",
+    "mpn": "TPS56837RPAR",
+    "pkg": "RPA10",
+    "value": "TPS56837",
+    "nets": [
+      "BUCK_EN",
+      "FL_VFB",
+      "GND",
+      "PWR_FAULT_N",
+      "FL_SS",
+      "FL_SW",
+      "FL_BOOT",
+      "VBAT_PROTECTED",
+      "GND",
+      "FL_MODE"
+    ],
+    "section": "FL",
+    "x": 26,
+    "y": 109,
+    "a": 0,
+    "w": 3.6,
+    "h": 3.6,
+    "z": 1.2
+  },
+  {
+    "ref": "L1",
+    "mpn": "XAL7030-332MEC",
+    "pkg": "XAL7030",
+    "value": "3.3uH",
+    "nets": [
+      "FL_SW",
+      "FL_VREG"
+    ],
+    "section": "FL",
+    "x": 28,
+    "y": 116.5,
+    "a": 0,
+    "w": 8,
+    "h": 8,
+    "z": 3.2
+  },
+  {
+    "ref": "F1",
+    "mpn": "0451010.MRL",
+    "pkg": "F2410",
+    "value": "10A",
+    "nets": [
+      "FL_VREG",
+      "SERVO_6V_FL"
+    ],
+    "section": "FL",
+    "x": 15,
+    "y": 116,
+    "a": 90,
+    "w": 7.1,
+    "h": 3.25,
+    "z": 3.2
+  },
+  {
+    "ref": "R120",
+    "mpn": "0603WAF9102T5E",
+    "pkg": "R0603",
+    "value": "91k",
+    "nets": [
+      "FL_VREG",
+      "FL_VFB"
+    ],
+    "section": "FL",
+    "x": 21.55,
+    "y": 109.3,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R121",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "FL_VFB",
+      "GND"
+    ],
+    "section": "FL",
+    "x": 21.55,
+    "y": 107.4,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R122",
+    "mpn": "0603WAF1623T5E",
+    "pkg": "R0603",
+    "value": "162k",
+    "nets": [
+      "FL_MODE",
+      "GND"
+    ],
+    "section": "FL",
+    "x": 25,
+    "y": 105.35,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C120",
+    "mpn": "GRM32ER71H106KA12L",
+    "pkg": "C1210",
+    "value": "10uF 50V",
+    "nets": [
+      "VBAT_PROTECTED",
+      "GND"
+    ],
+    "section": "FL",
+    "x": 30.9,
+    "y": 105.4,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C121",
+    "mpn": "GRM32ER71H106KA12L",
+    "pkg": "C1210",
+    "value": "10uF 50V",
+    "nets": [
+      "VBAT_PROTECTED",
+      "GND"
+    ],
+    "section": "FL",
+    "x": 30.9,
+    "y": 108.55,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C122",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "FL_VREG",
+      "GND"
+    ],
+    "section": "FL",
+    "x": 20.4,
+    "y": 114.1,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C123",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "FL_VREG",
+      "GND"
+    ],
+    "section": "FL",
+    "x": 20.4,
+    "y": 117.35,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C124",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "FL_VREG",
+      "GND"
+    ],
+    "section": "FL",
+    "x": 20.4,
+    "y": 120.6,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C125",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "FL_BOOT",
+      "FL_SW"
+    ],
+    "section": "FL",
+    "x": 29.8,
+    "y": 111.25,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C126",
+    "mpn": "CL10B473KB8NNNC",
+    "pkg": "C0603",
+    "value": "47nF",
+    "nets": [
+      "FL_SS",
+      "GND"
+    ],
+    "section": "FL",
+    "x": 24.65,
+    "y": 111.65,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C127",
+    "mpn": "CL10C151JB8NNNC",
+    "pkg": "C0603",
+    "value": "150pF",
+    "nets": [
+      "FL_VREG",
+      "FL_VFB"
+    ],
+    "section": "FL",
+    "x": 21.35,
+    "y": 111.1,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "U27",
+    "mpn": "TPS56837RPAR",
+    "pkg": "RPA10",
+    "value": "TPS56837",
+    "nets": [
+      "BUCK_EN",
+      "FR_VFB",
+      "GND",
+      "PWR_FAULT_N",
+      "FR_SS",
+      "FR_SW",
+      "FR_BOOT",
+      "VBAT_PROTECTED",
+      "GND",
+      "FR_MODE"
+    ],
+    "section": "FR",
+    "x": 61,
+    "y": 109,
+    "a": 0,
+    "w": 3.6,
+    "h": 3.6,
+    "z": 1.2
+  },
+  {
+    "ref": "L2",
+    "mpn": "XAL7030-332MEC",
+    "pkg": "XAL7030",
+    "value": "3.3uH",
+    "nets": [
+      "FR_SW",
+      "FR_VREG"
+    ],
+    "section": "FR",
+    "x": 63,
+    "y": 116.5,
+    "a": 0,
+    "w": 8,
+    "h": 8,
+    "z": 3.2
+  },
+  {
+    "ref": "F2",
+    "mpn": "0451010.MRL",
+    "pkg": "F2410",
+    "value": "10A",
+    "nets": [
+      "FR_VREG",
+      "SERVO_6V_FR"
+    ],
+    "section": "FR",
+    "x": 75,
+    "y": 116,
+    "a": 90,
+    "w": 7.1,
+    "h": 3.25,
+    "z": 3.2
+  },
+  {
+    "ref": "R123",
+    "mpn": "0603WAF9102T5E",
+    "pkg": "R0603",
+    "value": "91k",
+    "nets": [
+      "FR_VREG",
+      "FR_VFB"
+    ],
+    "section": "FR",
+    "x": 56.55,
+    "y": 109.3,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R124",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "FR_VFB",
+      "GND"
+    ],
+    "section": "FR",
+    "x": 56.55,
+    "y": 107.4,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R125",
+    "mpn": "0603WAF1623T5E",
+    "pkg": "R0603",
+    "value": "162k",
+    "nets": [
+      "FR_MODE",
+      "GND"
+    ],
+    "section": "FR",
+    "x": 60,
+    "y": 105.35,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C128",
+    "mpn": "GRM32ER71H106KA12L",
+    "pkg": "C1210",
+    "value": "10uF 50V",
+    "nets": [
+      "VBAT_PROTECTED",
+      "GND"
+    ],
+    "section": "FR",
+    "x": 65.9,
+    "y": 105.4,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C129",
+    "mpn": "GRM32ER71H106KA12L",
+    "pkg": "C1210",
+    "value": "10uF 50V",
+    "nets": [
+      "VBAT_PROTECTED",
+      "GND"
+    ],
+    "section": "FR",
+    "x": 65.9,
+    "y": 108.55,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C130",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "FR_VREG",
+      "GND"
+    ],
+    "section": "FR",
+    "x": 55.4,
+    "y": 114.1,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C131",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "FR_VREG",
+      "GND"
+    ],
+    "section": "FR",
+    "x": 55.4,
+    "y": 117.35,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C132",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "FR_VREG",
+      "GND"
+    ],
+    "section": "FR",
+    "x": 55.4,
+    "y": 120.6,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C133",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "FR_BOOT",
+      "FR_SW"
+    ],
+    "section": "FR",
+    "x": 64.8,
+    "y": 111.25,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C134",
+    "mpn": "CL10B473KB8NNNC",
+    "pkg": "C0603",
+    "value": "47nF",
+    "nets": [
+      "FR_SS",
+      "GND"
+    ],
+    "section": "FR",
+    "x": 59.65,
+    "y": 111.65,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C135",
+    "mpn": "CL10C151JB8NNNC",
+    "pkg": "C0603",
+    "value": "150pF",
+    "nets": [
+      "FR_VREG",
+      "FR_VFB"
+    ],
+    "section": "FR",
+    "x": 56.35,
+    "y": 111.1,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "U28",
+    "mpn": "TPS56837RPAR",
+    "pkg": "RPA10",
+    "value": "TPS56837",
+    "nets": [
+      "BUCK_EN",
+      "RL_VFB",
+      "GND",
+      "PWR_FAULT_N",
+      "RL_SS",
+      "RL_SW",
+      "RL_BOOT",
+      "VBAT_PROTECTED",
+      "GND",
+      "RL_MODE"
+    ],
+    "section": "RL",
+    "x": 26,
+    "y": 132.5,
+    "a": 0,
+    "w": 3.6,
+    "h": 3.6,
+    "z": 1.2
+  },
+  {
+    "ref": "L3",
+    "mpn": "XAL7030-332MEC",
+    "pkg": "XAL7030",
+    "value": "3.3uH",
+    "nets": [
+      "RL_SW",
+      "RL_VREG"
+    ],
+    "section": "RL",
+    "x": 28,
+    "y": 140.0,
+    "a": 0,
+    "w": 8,
+    "h": 8,
+    "z": 3.2
+  },
+  {
+    "ref": "F3",
+    "mpn": "0451010.MRL",
+    "pkg": "F2410",
+    "value": "10A",
+    "nets": [
+      "RL_VREG",
+      "SERVO_6V_RL"
+    ],
+    "section": "RL",
+    "x": 15,
+    "y": 139.5,
+    "a": 90,
+    "w": 7.1,
+    "h": 3.25,
+    "z": 3.2
+  },
+  {
+    "ref": "R126",
+    "mpn": "0603WAF9102T5E",
+    "pkg": "R0603",
+    "value": "91k",
+    "nets": [
+      "RL_VREG",
+      "RL_VFB"
+    ],
+    "section": "RL",
+    "x": 21.55,
+    "y": 132.8,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R127",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "RL_VFB",
+      "GND"
+    ],
+    "section": "RL",
+    "x": 21.55,
+    "y": 130.9,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R128",
+    "mpn": "0603WAF1623T5E",
+    "pkg": "R0603",
+    "value": "162k",
+    "nets": [
+      "RL_MODE",
+      "GND"
+    ],
+    "section": "RL",
+    "x": 25,
+    "y": 128.85,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C136",
+    "mpn": "GRM32ER71H106KA12L",
+    "pkg": "C1210",
+    "value": "10uF 50V",
+    "nets": [
+      "VBAT_PROTECTED",
+      "GND"
+    ],
+    "section": "RL",
+    "x": 30.9,
+    "y": 128.9,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C137",
+    "mpn": "GRM32ER71H106KA12L",
+    "pkg": "C1210",
+    "value": "10uF 50V",
+    "nets": [
+      "VBAT_PROTECTED",
+      "GND"
+    ],
+    "section": "RL",
+    "x": 30.9,
+    "y": 132.05,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C138",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "RL_VREG",
+      "GND"
+    ],
+    "section": "RL",
+    "x": 20.4,
+    "y": 137.6,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C139",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "RL_VREG",
+      "GND"
+    ],
+    "section": "RL",
+    "x": 20.4,
+    "y": 140.85,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C140",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "RL_VREG",
+      "GND"
+    ],
+    "section": "RL",
+    "x": 20.4,
+    "y": 144.1,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C141",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "RL_BOOT",
+      "RL_SW"
+    ],
+    "section": "RL",
+    "x": 29.8,
+    "y": 134.75,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C142",
+    "mpn": "CL10B473KB8NNNC",
+    "pkg": "C0603",
+    "value": "47nF",
+    "nets": [
+      "RL_SS",
+      "GND"
+    ],
+    "section": "RL",
+    "x": 24.65,
+    "y": 135.15,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C143",
+    "mpn": "CL10C151JB8NNNC",
+    "pkg": "C0603",
+    "value": "150pF",
+    "nets": [
+      "RL_VREG",
+      "RL_VFB"
+    ],
+    "section": "RL",
+    "x": 21.35,
+    "y": 134.6,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "U29",
+    "mpn": "TPS56837RPAR",
+    "pkg": "RPA10",
+    "value": "TPS56837",
+    "nets": [
+      "BUCK_EN",
+      "RR_VFB",
+      "GND",
+      "PWR_FAULT_N",
+      "RR_SS",
+      "RR_SW",
+      "RR_BOOT",
+      "VBAT_PROTECTED",
+      "GND",
+      "RR_MODE"
+    ],
+    "section": "RR",
+    "x": 61,
+    "y": 132.5,
+    "a": 0,
+    "w": 3.6,
+    "h": 3.6,
+    "z": 1.2
+  },
+  {
+    "ref": "L4",
+    "mpn": "XAL7030-332MEC",
+    "pkg": "XAL7030",
+    "value": "3.3uH",
+    "nets": [
+      "RR_SW",
+      "RR_VREG"
+    ],
+    "section": "RR",
+    "x": 63,
+    "y": 140.0,
+    "a": 0,
+    "w": 8,
+    "h": 8,
+    "z": 3.2
+  },
+  {
+    "ref": "F4",
+    "mpn": "0451010.MRL",
+    "pkg": "F2410",
+    "value": "10A",
+    "nets": [
+      "RR_VREG",
+      "SERVO_6V_RR"
+    ],
+    "section": "RR",
+    "x": 75,
+    "y": 139.5,
+    "a": 90,
+    "w": 7.1,
+    "h": 3.25,
+    "z": 3.2
+  },
+  {
+    "ref": "R129",
+    "mpn": "0603WAF9102T5E",
+    "pkg": "R0603",
+    "value": "91k",
+    "nets": [
+      "RR_VREG",
+      "RR_VFB"
+    ],
+    "section": "RR",
+    "x": 56.55,
+    "y": 132.8,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R130",
+    "mpn": "0603WAF1002T5E",
+    "pkg": "R0603",
+    "value": "10k",
+    "nets": [
+      "RR_VFB",
+      "GND"
+    ],
+    "section": "RR",
+    "x": 56.55,
+    "y": 130.9,
+    "a": 180,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R131",
+    "mpn": "0603WAF1623T5E",
+    "pkg": "R0603",
+    "value": "162k",
+    "nets": [
+      "RR_MODE",
+      "GND"
+    ],
+    "section": "RR",
+    "x": 60,
+    "y": 128.85,
+    "a": 0,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "C144",
+    "mpn": "GRM32ER71H106KA12L",
+    "pkg": "C1210",
+    "value": "10uF 50V",
+    "nets": [
+      "VBAT_PROTECTED",
+      "GND"
+    ],
+    "section": "RR",
+    "x": 65.9,
+    "y": 128.9,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C145",
+    "mpn": "GRM32ER71H106KA12L",
+    "pkg": "C1210",
+    "value": "10uF 50V",
+    "nets": [
+      "VBAT_PROTECTED",
+      "GND"
+    ],
+    "section": "RR",
+    "x": 65.9,
+    "y": 132.05,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C146",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "RR_VREG",
+      "GND"
+    ],
+    "section": "RR",
+    "x": 55.4,
+    "y": 137.6,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C147",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "RR_VREG",
+      "GND"
+    ],
+    "section": "RR",
+    "x": 55.4,
+    "y": 140.85,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C148",
+    "mpn": "GRM32ER71E226KE15L",
+    "pkg": "C1210",
+    "value": "22uF 25V",
+    "nets": [
+      "RR_VREG",
+      "GND"
+    ],
+    "section": "RR",
+    "x": 55.4,
+    "y": 144.1,
+    "a": 0,
+    "w": 4.68,
+    "h": 2.84,
+    "z": 2.8
+  },
+  {
+    "ref": "C149",
+    "mpn": "CC0603KRX7R9BB104",
+    "pkg": "C0603",
+    "value": "100nF",
+    "nets": [
+      "RR_BOOT",
+      "RR_SW"
+    ],
+    "section": "RR",
+    "x": 64.8,
+    "y": 134.75,
+    "a": 180,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C150",
+    "mpn": "CL10B473KB8NNNC",
+    "pkg": "C0603",
+    "value": "47nF",
+    "nets": [
+      "RR_SS",
+      "GND"
+    ],
+    "section": "RR",
+    "x": 59.65,
+    "y": 135.15,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "C151",
+    "mpn": "CL10C151JB8NNNC",
+    "pkg": "C0603",
+    "value": "150pF",
+    "nets": [
+      "RR_VREG",
+      "RR_VFB"
+    ],
+    "section": "RR",
+    "x": 56.35,
+    "y": 134.6,
+    "a": 0,
+    "w": 2.32,
+    "h": 1.52,
+    "z": 1.1
+  },
+  {
+    "ref": "J1",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FL HAA",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FL",
+      "PWM_00",
+      "SERVO_FB_00"
+    ],
+    "x": 4.5,
+    "y": 27.5,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J31",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FL HFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FL",
+      "PWM_01",
+      "SERVO_FB_01"
+    ],
+    "x": 4.5,
+    "y": 43,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J32",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FL KFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FL",
+      "PWM_02",
+      "SERVO_FB_02"
+    ],
+    "x": 4.5,
+    "y": 59,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J2",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FR HAA",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FR",
+      "PWM_03",
+      "SERVO_FB_03"
+    ],
+    "x": 85.5,
+    "y": 27.5,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J33",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FR HFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FR",
+      "PWM_04",
+      "SERVO_FB_04"
+    ],
+    "x": 85.5,
+    "y": 43,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J34",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FR KFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FR",
+      "PWM_05",
+      "SERVO_FB_05"
+    ],
+    "x": 85.5,
+    "y": 59,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J3",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RL HAA",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RL",
+      "PWM_06",
+      "SERVO_FB_06"
+    ],
+    "x": 4.5,
+    "y": 87.5,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J35",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RL HFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RL",
+      "PWM_07",
+      "SERVO_FB_07"
+    ],
+    "x": 4.5,
+    "y": 115,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J36",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RL KFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RL",
+      "PWM_08",
+      "SERVO_FB_08"
+    ],
+    "x": 4.5,
+    "y": 129.6,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J4",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RR HAA",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RR",
+      "PWM_09",
+      "SERVO_FB_09"
+    ],
+    "x": 85.5,
+    "y": 87.5,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J37",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RR HFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RR",
+      "PWM_10",
+      "SERVO_FB_10"
+    ],
+    "x": 85.5,
+    "y": 115,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J38",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RR KFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RR",
+      "PWM_11",
+      "SERVO_FB_11"
+    ],
+    "x": 85.5,
+    "y": 129.6,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "R140",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_00",
+      "FB_00"
+    ],
+    "x": 59.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R152",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_00",
+      "GND"
+    ],
+    "x": 59.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R141",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_01",
+      "FB_01"
+    ],
+    "x": 61.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R153",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_01",
+      "GND"
+    ],
+    "x": 61.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R142",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_02",
+      "FB_02"
+    ],
+    "x": 63.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R154",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_02",
+      "GND"
+    ],
+    "x": 63.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R143",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_03",
+      "FB_03"
+    ],
+    "x": 65.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R155",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_03",
+      "GND"
+    ],
+    "x": 65.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R144",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_04",
+      "FB_04"
+    ],
+    "x": 67.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R156",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_04",
+      "GND"
+    ],
+    "x": 67.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R145",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_05",
+      "FB_05"
+    ],
+    "x": 69.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R157",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_05",
+      "GND"
+    ],
+    "x": 69.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R146",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_06",
+      "FB_06"
+    ],
+    "x": 71.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R158",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_06",
+      "GND"
+    ],
+    "x": 71.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R147",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_07",
+      "FB_07"
+    ],
+    "x": 73.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R159",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_07",
+      "GND"
+    ],
+    "x": 73.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R148",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_08",
+      "FB_08"
+    ],
+    "x": 72.25,
+    "y": 64.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R160",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_08",
+      "GND"
+    ],
+    "x": 72.25,
+    "y": 60.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R149",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_09",
+      "FB_09"
+    ],
+    "x": 70.15,
+    "y": 64.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R161",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_09",
+      "GND"
+    ],
+    "x": 70.15,
+    "y": 60.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R150",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_10",
+      "FB_10"
+    ],
+    "x": 68.05,
+    "y": 64.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R162",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_10",
+      "GND"
+    ],
+    "x": 68.05,
+    "y": 60.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R151",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_11",
+      "FB_11"
+    ],
+    "x": 65.95,
+    "y": 64.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R163",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_11",
+      "GND"
+    ],
+    "x": 65.95,
+    "y": 60.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  }
+]

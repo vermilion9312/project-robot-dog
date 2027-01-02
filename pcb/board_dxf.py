@@ -201,6 +201,14 @@ def check_parts(raw, bodies, parts):
             x0,y0,_,x1,y1,_=boxes['J20_tail']
             if any(box(x0,y0,x1,y1).distance(Point(u,v))<r for u,v,r in bottom_keepouts):
                 errors.append([ref,'underside keepout'])
+        if ref == 'JP1':
+            # 2.54 mm shunt incl. pull tab and installation clearance.
+            check(p['a']==270 and (p['x'],p['y'])==(19.7,51.4),'JP1 pose')
+            x, y = p['x'], p['y']
+            boxes['JP1_plug'] = (x-2.0,y-3.5,0,x+2.0,y+3.5,16.)
+            boxes['JP1_tail'] = (x-1.3,y-2.6,-thickness-3,x+1.3,y+2.6,-thickness)
+            if any(box(x-1.3,y-2.6,x+1.3,y+2.6).distance(Point(u,v))<r for u,v,r in bottom_keepouts):
+                errors.append([ref, 'underside keepout'])
         if molex or p['pkg'] == 'POWER2':
             # Underside solder tails. POWER2 has 2.6 mm holes, 6 mm pitch.
             dx, dy = ((len(p['nets']) - 1) * 1.25 + 1.35, 1.3) if molex else (5.45, 2.55)
@@ -211,6 +219,11 @@ def check_parts(raw, bodies, parts):
             if any(tail.distance(Point(u, v)) < r for u, v, r in bottom_keepouts):
                 errors.append([ref, 'underside keepout'])
             boxes[ref + '_tail'] = (x-dx, y-dy, -thickness-3, x+dx, y+dy, -thickness)
+    if 'JP1_plug' in boxes:
+        left,top,_,right,bottom,_=boxes['JP1_plug']
+        for ref, shape in housings.items():
+            if ref!='JP1' and box(left,top,right,bottom).intersects(shape):
+                errors.append([ref,'JP1 cap clearance'])
     contacts=check_boxes(raw,bodies,boxes)
     stowed=[]
     if 'J20_plug' in boxes:

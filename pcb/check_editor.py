@@ -11,7 +11,7 @@ def run(folder,s,code,name,timeout=90000):
     (folder/(name+'.json')).write_text(json.dumps(v,ensure_ascii=False,indent=2),encoding='utf8')
     return v
 
-def inspect(folder,sync=False,step=False):
+def inspect(folder,sync=False,step=False,rebuild=False):
     project=folder/'RobotDog_Main/RobotDog_Main.eprj3'
     session=call(['open','--path',project.as_posix(),'--headless','true'])['value']
     if not session['headless'] or Path(session['path']).resolve()!=project.resolve():
@@ -41,6 +41,13 @@ def inspect(folder,sync=False,step=False):
               return [imp,(await eda.pcb_PrimitiveComponent.getAll()).length,await eda.pcb_Document.save()];""",'sync')
             if r!=[True,223,True]:raise ValueError(r)
             return
+        if rebuild:
+            poured=capture("""const result=[];
+                for(const pour of await eda.pcb_PrimitivePour.getAll()){
+                  result.push(!!(await pour.rebuildCopperRegion()));
+                }
+                return [result,await eda.pcb_Document.save()];""","poured",180000)
+            if poured!=[[True]*6,True]:raise ValueError('Copper rebuild failed')
         capture("""const parts=[];
             for(const c of await eda.pcb_PrimitiveComponent.getAll()){
               const id=c.getState_PrimitiveId(),ps=await eda.pcb_PrimitiveComponent.getAllPinsByPrimitiveId(id);
@@ -72,10 +79,10 @@ def inspect(folder,sync=False,step=False):
         call(['session','close','--session',sid])
 
 if __name__=='__main__':
-    if len(sys.argv)==3 and sys.argv[1]=='--sync':
+    if len(sys.argv)==3 and sys.argv[1] in ('--sync','--rebuild'):
         folder=ROOT/'automation'/sys.argv[2]
         if folder.resolve().parent!=(ROOT/'automation').resolve():raise ValueError('Invalid work copy')
-        inspect(folder,True)
+        inspect(folder,sync=sys.argv[1]=='--sync',rebuild=sys.argv[1]=='--rebuild')
     else:
         folder=ROOT/'automation'/('verify-'+str(time.time_ns()))
         with zipfile.ZipFile(ROOT/'RobotDog_Main_EasyEDA_Pro.zip') as z:

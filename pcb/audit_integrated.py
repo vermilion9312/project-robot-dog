@@ -32,6 +32,12 @@ def audit(proj,captures):
     sch={(c['props']['Designator'],int(k)):v['net'] for c in n['components'].values() for k,v in c['pinInfoMap'].items()}
     pinlist={(ref,i+1):net for ref,p in parts.items() for i,net in enumerate(p['nets'])}
     check(pads==sch==pinlist and len(pads)==707,'Schematic, design list or PCB net mismatch')
+    check('R4' not in parts and parts['JP1']['populate']=='FIT' and parts['JP1']['mpn']=='B-2100S02P-A110','BOOT jumper')
+    check(pads['JP1',1]==pads['R3',2]==pads['U1',44]=='BOOT0' and pads['JP1',2]=='MAIN_3V3'
+          and pads['R3',1]==pads['R5',1]=='GND' and pads['R5',2]==pads['U1',20]=='BOOT1'
+          and parts['R3']['value']==parts['R5']['value']=='10kΩ','BOOT straps')
+    jumper=next(c['props'] for c in n['components'].values() if c['props']['Designator']=='JP1')
+    check(jumper.get('DNP')!='yes' and jumper.get('Add into BOM')!='no','JP1 assembly')
     ports=[]
     for ch in range(12):
         leg,axis=divmod(ch,3)
@@ -57,6 +63,12 @@ def audit(proj,captures):
                 check(q['layer']==12 and mm(q['hole'][1])==.85 and abs(mm(q['shape'][1])-1.7)<.005,'5267 geometry')
             for a,b in zip(pins,pins[1:]):
                 check(abs(math.hypot(a['x']-b['x'],a['y']-b['y'])*MM-2.5)<.004,'5267 pitch')
+        if r=='JP1':
+            pins=sorted(p['pads'],key=lambda a:int(a['num']))
+            check(len(pins)==2 and [q['shape'][0] for q in pins]==['RECT','ELLIPSE'],'JP1 pad shapes')
+            for i,q in enumerate(pins):
+                check(q['layer']==12 and mm(q['hole'][1])==1.10 and abs(mm(q['shape'][1])-1.80)<.004
+                      and abs(mm(q['x'])-19.7)<.004 and abs(-mm(q['y'])-(50.13+2.54*i))<.004,'JP1 through hole')
         if r=='J20':
             check(t['pkg']=='XT60PB-M' and len(p['pads'])==2,'Battery connector')
             for q in p['pads']:
@@ -109,14 +121,17 @@ def audit(proj,captures):
     check(texts==Counter((l['text'],l['x'],l['y'],l['a'],l['h']) for l in silk['labels']),'Silk readback')
     labels={(l['ref'],l['pin']):l for l in silk['labels'] if l['role']=='pin'}
     groups={l['ref'] for l in silk['labels'] if l['role']=='group'}
-    check(groups=={r for r in parts if r.startswith('J')} and len(groups)==20 and
-          set(labels)=={k for k in pads if k[0] in groups} and len(labels)==96,'Connector silk')
+    check(groups=={r for r in parts if r.startswith('J')} and len(groups)==21 and
+          set(labels)=={k for k in pads if k[0] in groups} and len(labels)==98,'Connector silk')
     for p in g['parts']:
         if p['ref'] not in groups:continue
         for pad in p['pads']:
             idx=int(pad['num']);l=labels[p['ref'],idx]
             delta=(l['x']-mm(pad['x']) if parts[p['ref']]['a']%180==0 else l['y']+mm(pad['y']))
             check(abs(delta)<.004 and l['text'].split()[0]==str(idx),'Pin alignment '+p['ref'])
+    check([labels['JP1',i]['text'] for i in (1,2)]==['1 BOOT0','2 3V3']
+          and {l['text'] for l in silk['labels'] if l['ref']=='JP1'}==
+          {'JP1 BOOT0','1 BOOT0','2 3V3','OPEN: RUN','SHORT: BOOT'},'JP1 legends')
     for port in ports:
         ref=port['ref']
         check([labels[ref,i]['text'] for i in range(1,5)]==['1 GND','2 +6V','3 PWM','4 FB'],'Servo silk')
@@ -128,12 +143,13 @@ def audit(proj,captures):
     check(drc['state']=='passed' and drc['failedItems']==drc['totalCount']==0 and not drc['violations']
           and all(group['count']==0 for group in drc['groups']),'DRC')
     check(len(list((proj/'sch/Main').glob('*.esch2')))==9,'Schematic pages')
-    summary=dict(revision='0.9',board_sha256=sha(pcb),stage='Routed, bench verification pending',fabrication_ready=False,
+    summary=dict(revision='0.9.1',board_sha256=sha(pcb),stage='Routed, bench verification pending',fabrication_ready=False,
         outline_mm=[168,90],thickness_mm=1.6,copper_layers=copper,dxf_sha256=source_sha256,
         schematic_pages=9,placement_items=len(parts),nets=len(nets),pads=len(pads),NC=len(pads)-sum(nets.values()),
         connector_groups=len(groups),labeled_connector_pins=len(labels),tracks=counts['LINE'],vias=counts['VIA'],
         fills=counts['FILL'],pours=counts['POUR'],copper_um=[35,35,35,35],
         erc=0,drc={'No Connection':drc['totalCount'],'other':0},ratlines=rats['total'],
+        boot_jumper=dict(reference='JP1',pitch_mm=2.54,default='OPEN: RUN',short='SHORT: BOOT'),
         models_3d=models,servo_ports=ports,pack_input='J20 XT60PB-M',hidden_designators=silk['hidden_refs'],frame_contacts=mechanical['frame_contacts'])
     print(summary)
     return summary,n,g,labels

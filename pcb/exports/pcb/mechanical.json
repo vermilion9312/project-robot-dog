@@ -35,7 +35,7 @@
     "J1_plug",
     0.2
   ],
-  "mating_checks": 19,
-  "solder_tail_checks": 19,
+  "mating_checks": 20,
+  "solder_tail_checks": 20,
   "frame_contacts": []
 }

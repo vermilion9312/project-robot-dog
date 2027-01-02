@@ -1161,6 +1161,56 @@
       "a": 0
     },
     {
+      "text": "JP1 BOOT0",
+      "x": 19.7,
+      "y": 46.9,
+      "h": 1.0,
+      "role": "group",
+      "ref": "JP1",
+      "pin": null,
+      "a": 0
+    },
+    {
+      "text": "1 BOOT0",
+      "x": 23.7,
+      "y": 50.13,
+      "h": 0.8,
+      "role": "pin",
+      "ref": "JP1",
+      "pin": 1,
+      "a": 0
+    },
+    {
+      "text": "2 3V3",
+      "x": 23.04,
+      "y": 52.67,
+      "h": 0.8,
+      "role": "pin",
+      "ref": "JP1",
+      "pin": 2,
+      "a": 0
+    },
+    {
+      "text": "OPEN: RUN",
+      "x": 19.7,
+      "y": 56.02,
+      "h": 1.0,
+      "role": "legend",
+      "ref": "JP1",
+      "pin": null,
+      "a": 0
+    },
+    {
+      "text": "SHORT: BOOT",
+      "x": 19.7,
+      "y": 57.97,
+      "h": 1.0,
+      "role": "legend",
+      "ref": "JP1",
+      "pin": null,
+      "a": 0
+    },
+    {
       "text": "ROBOTDOG",
       "x": 45,
       "y": 115,
@@ -1171,7 +1221,7 @@
       "a": 0
     },
     {
-      "text": "J  V0.9  4L",
+      "text": "J V0.9.1 4L",
       "x": 45,
       "y": 117.5,
       "h": 0.9,
@@ -1697,16 +1747,6 @@
       "h": 0.8,
       "role": "ref",
       "ref": "R3",
-      "pin": null,
-      "a": 0
-    },
-    {
-      "text": "R4",
-      "x": 43.75,
-      "y": 39.73,
-      "h": 0.8,
-      "role": "ref",
-      "ref": "R4",
       "pin": null,
       "a": 0
     },

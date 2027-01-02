@@ -49,10 +49,14 @@ class Board:
                 self.pins[key]=(p['net'],x,y,3 if through else 1)
                 self.copper.append((key,p['net'],3 if through else 1,pad_shape(p,x,y)))
         for ref,c in parts.items():
-            if c['section'] not in ('SERVO','FEEDBACK') and ref!='J20':continue
+            if c['section'] not in ('SERVO','FEEDBACK') and ref not in ('J20','JP1'):continue
             for i,n in enumerate(c['nets']):
                 x,y=c['x'],c['y']
-                if ref=='J20':
+                if ref=='JP1':
+                    assert c['a']==270
+                    y+=1.27*(2*i-1)
+                    g=Point(x,y).buffer(.90,32) if i else box(x-.9,y-.9,x+.9,y+.9)
+                elif ref=='J20':
                     y+=3.6*(1-2*i)
                     g=Point(x,y).buffer(3.125,32) if i else box(x-3.125,y-3.125,x+3.125,y+3.125)
                 elif c['section']=='SERVO':
@@ -83,6 +87,17 @@ class Board:
         self.copper.append(('fill',n,l,g.buffer(.1*MM,16)))
     def fixed(self):
         for cell in CELLS:cell.route(self)
+        # Keep BOOT0 behind the ground plane as it crosses the oscillator.
+        # Short layer changes clear the existing PWM fanout and the 5 V trunk.
+        boot='BOOT0'
+        self.line(boot,1,.18,[(41.7,42.8),(41.7,43.6),(41.7,44.7)])
+        self.line(boot,1,.18,[(41.7,43.6),(39.2,43.6)])
+        self.line(boot,2,.18,[(39.2,43.6),(32.4,43.6),(25.9,50.1)])
+        self.line(boot,1,.18,[(25.9,50.1),(22.95,50.1)])
+        self.line(boot,2,.18,[(22.95,50.1),(21.6,50.1)])
+        self.line(boot,1,.18,[(21.6,50.1),(19.7,50.1)])
+        # Append these vias after the fixed power nets (signal path IDs refer to via indices).
+        self.done.update({'JP1.1','R3.2','U1.44'})
         # Each potentiometer signal gets its own 56k:47k divider. Keep
         # the divided node on L1 next to its U4 pin and bypass the GND pad.
         for i in range(12):
@@ -129,6 +144,9 @@ class Board:
         self.via('STATUS_N',39.55,46.75)
         self.done.add('U1.2')
         self.done.update(k for k,vv in self.pins.items() if vv[0]=='LOGIC_5V' and vv[2]<80)
+        for x,y in [(39.2,43.6),(25.9,50.1),(22.95,50.1),(21.6,50.1)]:
+            self.via(boot,x,y)
+
     def checks(self):
         geo=[v[3] for v in self.copper]
         ii,jj=STRtree(geo).query(geo,predicate='dwithin',distance=.3)

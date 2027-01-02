@@ -136,5 +136,11 @@
     "uuid": "d73dd68ae7d14946a2f3e86641bfee40",
     "title": "CONN-TH_XT60PB-M",
     "transform": "629.92,318.897,0,180,0,0,0,0,-157.48"
+  },
+  "B-2100S02P-A110": {
+    "source": "C124375",
+    "uuid": "70340d9e381f4936b1a8d2d4f934ccc6",
+    "title": "HDR-TH_2P-P2.54-V-M-1",
+    "transform": "200,100,0,0,0,0,0,0,-118.11"
   }
 }

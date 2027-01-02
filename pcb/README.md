@@ -1,4 +1,4 @@
-# RobotDog Main v0.9 · MG125-J 통합 기판
+# RobotDog Main v0.9.1 · MG125-J 통합 기판
 
 **3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. MG996R 12개 동시 부하를 가정했다. 실물 부하·발열 시험 전의 검토본이며 제작용 Gerber와 조립 파일은 발행하지 않았다.
 
@@ -8,13 +8,26 @@
 
 [부품과 좌표](exports/main-bom.csv) · [핀별 넷과 실크](exports/main-pin-net.csv) · [헤드 하네스](HEAD.md) · [전원 설계](POWER.md) · [기구 검토](MECHANICAL.md) · [검사 결과](exports/pcb/routing-audit.json)
 
+## JP1 부팅 점퍼
+
+[회로도 1쪽](exports/RobotDog_Main.pdf#page=1) · [부팅 점퍼 위치](exports/pcb/placement.html) · [JP1 실크 확대](exports/pcb/jp1.png) · [헤더 부품 정보](https://www.lcsc.com/product-detail/C124375.html)
+
+기존 미실장 저항 R4를 대체한 JP1은 리셋 버튼 위에 배치했다. **2.54 mm 수직 2핀 헤더(B-2100S02P-A110)를 실장하고 평상시에는 캡을 빼 둔다.** 1번 사각 패드는 BOOT0이고 2번은 MAIN_3V3다. 캡은 2.54 mm 피치용 2핀 쇼트 캡을 쓴다. 캡은 별도 부속품이다.
+
+| 상면 실크 | 캡 상태 | 전원 인가 또는 리셋 시 동작 |
+|---|---|---|
+| OPEN: RUN | 제거 | R3 10 kΩ이 BOOT0을 낮춰 플래시의 펌웨어 실행 |
+| SHORT: BOOT | 두 핀 연결 | BOOT0은 3.3 V, BOOT1은 R5로 낮게 유지되어 내장 ROM 부트로더 진입 |
+
+전원을 끄고 캡을 바꾼 다음 다시 켠다. 정상 운전으로 돌아가려면 캡을 빼고 다시 켠다. J11의 SWD로 프로그램할 때는 캡을 꽂을 필요가 없다. ROM 부트로더로 통신할 때에는 헤드 모듈을 분리하고 J9의 USART1을 사용한다. [STM32F103 부팅 설정](https://www.st.com/resource/en/reference_manual/rm0008-.pdf#page=60) · [ST 부트로더 통신 핀](https://www.st.com/resource/en/application_note/an2606-.pdf#page=120)
+
 ## EasyEDA Pro 3D 실장 확인
 
 [실장 미리보기](exports/pcb/assembly-3d.png) · [기판과 부품이 포함된 STEP 압축 파일](exports/pcb/RobotDog_Main_STEP.zip) · [3D 모델 연결 정보](models-3d.json)
 
-기존에 가져온 사본은 그대로 남을 수 있다. 작업 중인 다른 변경을 저장한 뒤 위의 최신 프로젝트를 다시 열거나 새 폴더에 최신 ZIP을 풀고 RobotDog_Main.eprj3을 연다. PCB의 3D 보기에서 오른쪽 뒤 XT60, 인덕터 L1~L5와 퓨즈 F1~F4가 표시되는지 확인한다. 라이브러리 접속 없이 형상을 확인하려면 STEP 압축 파일을 사용한다.
+기존에 가져온 사본은 그대로 남을 수 있다. 작업 중인 다른 변경을 저장한 뒤 위의 최신 프로젝트를 다시 열거나 새 폴더에 최신 ZIP을 풀고 RobotDog_Main.eprj3을 연다. PCB의 3D 보기에서 JP1의 두 핀, 오른쪽 뒤 XT60, 인덕터 L1~L5와 퓨즈 F1~F4가 표시되는지 확인한다. 라이브러리 접속 없이 형상을 확인하려면 STEP 압축 파일을 사용한다.
 
-회로도와 PCB 양쪽에 모델을 연결했다. EasyEDA에서 자동 대체 형상을 끄고 내보낸 STEP의 부품 번호를 대조해 실장 대상 **222개 모두** 확인했다. **R4는 미실장(DNP)** 이지만 3D 보기와 STEP에는 표시될 수 있다. 조립 기준은 [부품표](exports/main-bom.csv)의 populate 열이다. 실장 미리보기는 실제 내보낸 OBJ 부품의 배치와 방향을 볼 수 있도록 렌더링한 그림이다. 패드와 실크는 [배치도](exports/pcb/placement.html)에서 확인한다.
+회로도와 PCB 양쪽에 모델을 연결했다. EasyEDA에서 자동 대체 형상을 끄고 내보낸 STEP의 부품 번호를 대조해 실장 대상 **223개 모두** 확인했다. JP1은 캡을 뺀 상태로 표시된다. 조립 기준은 [부품표](exports/main-bom.csv)의 populate 열이다. 실장 미리보기는 실제 내보낸 OBJ 부품의 배치와 방향을 볼 수 있도록 렌더링한 그림이다. 패드와 실크는 [배치도](exports/pcb/placement.html)에서 확인한다.
 
 [모델 연결 코드](component_models.py)는 기판의 패드와 부품 좌표를 유지한 채 기기별 모델 정보만 적용한다. 0603 저항과 커패시터는 같은 외형을 공유한다. XT60은 원본 모델의 단자 방향을 180° 돌려 1번 양극을 꼬리 쪽에 맞췄다. 일부 IC도 1번 패드에 맞춰 회전했다. 라이브러리 모형은 실물 치수와 다를 수 있으므로 [기구 검사](MECHANICAL.md)에 쓰는 여유 공간은 유지한다.
 
@@ -54,9 +67,9 @@
 
 3S 팩(만충 12.6 V)의 셀 보호, 배터리 가까이의 주 퓨즈와 수동 차단기는 외부 구성으로 가정했다. 충전 회로는 없다. 전압이 회복되면 전원부가 자동 재기동할 수 있다. 회로 계산과 부품 정격만으로 연속 출력 전류를 확정하지 않는다. [전원 검토서](POWER.md)에 입력 조건, 시험 항목과 제조사 도면을 정리했다.
 
-회로도와 PCB의 배치 항목 223개, 넷 145개와 패드 707개를 대조했다. R4는 미실장이다. 선분 1,417개, 비아 597개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 20곳과 96핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 수동 부품 23개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
+회로도와 PCB의 배치 항목 223개, 넷 145개와 패드 707개를 대조했다. 선분 1,422개, 비아 600개, 고정 동박 50개, 재계산한 구리면 6개를 사용했다. 단자 21곳과 98핀을 상면에 표시했다. 밀집 구간에서 번호를 숨긴 수동 부품 23개는 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
 
-[기구 검사](exports/pcb/mechanical.json)에서 부품 223개와 플러그 19개, 아랫면 돌출 19곳이 고정 프레임을 피했다. **CAD에 누워 있는 배터리 플러그는 보관 위치에서 옮겨 J20에 세워 꽂아야 한다.** 손가락 공간과 케이블 굽힘을 확인한다. 발주 전 전력 부품과 커넥터의 권장 랜드·스텐실·완성 홀 공차를 대조하고 제조 파일의 DFM 검사를 진행한다.
+[기구 검사](exports/pcb/mechanical.json)에서 부품 223개와 점퍼 캡을 포함한 결합 공간 20곳, 아랫면 돌출 20곳이 고정 프레임을 피했다. **CAD에 누워 있는 배터리 플러그는 보관 위치에서 옮겨 J20에 세워 꽂아야 한다.** 손가락 공간과 케이블 굽힘을 확인한다. 발주 전 전력 부품과 커넥터의 권장 랜드·스텐실·완성 홀 공차를 대조하고 제조 파일의 DFM 검사를 진행한다.
 
 ## 검사 재현
 
@@ -70,18 +83,16 @@ python -B pcb/servo_drop.py
 python -B pcb/plane_sections.py
 ```
 
-두 번째 명령은 프로젝트와 ZIP의 바이트 일치를 확인하고 별도 사본을 EasyEDA에서 열어 넷·좌표·실크·DRC와 3D 모델 연결을 검사한다. `--step`을 지정하면 자동 생성 모델 없이 STEP을 새로 내보내고 실장 대상 부품 번호를 대조한다. 검증용 사본은 로컬 automation 아래에 둔다. 기판 재생성에는 [4선 회로 생성기](direct_schematic.py), [헤드 정의](head_block.py), [전원 정의](power_block.py), [배치 좌표](layout.py), [실크 배치](place_integrated.py)를 사용했다.
+두 번째 명령은 프로젝트와 ZIP의 바이트 일치를 확인하고 별도 사본을 EasyEDA에서 열어 넷·좌표·실크·DRC와 3D 모델 연결을 검사한다. `--step`을 지정하면 자동 생성 모델 없이 STEP을 새로 내보내고 실장 대상 부품 번호를 대조한다. 검증용 사본은 로컬 automation 아래에 둔다. 기판 재생성에는 [부팅 점퍼 적용](boot_jumper.py), [4선 회로 생성기](direct_schematic.py), [헤드 정의](head_block.py), [전원 정의](power_block.py), [배치 좌표](layout.py), [실크 배치](place_integrated.py)를 사용했다.
 
 [배터리](battery_routes.py), [모터](servo_routes.py), [5 V 강압기](logic_routes.py), [공통 배선](route_board.py)과 [신호 경로](signal-paths.json)를 함께 보관한다. 신호 경로는 0.1 mm 격자로 기록했다. `python -B pcb/route_board.py trial`은 새 작업 폴더에 현재 배치와 저장한 배선을 복원한다. `--reroute` 옵션은 Windows .NET Framework의 C# 컴파일러로 [경로 탐색기](signals.cs)를 실행한다. 생성한 사본은 EasyEDA에서 구리면을 재계산하고 DRC를 다시 검사해야 한다. 배포 ZIP에는 계산한 구리면이 포함돼 있다.
 
-회로도 변경부터 재현하려면 아래 순서로 별도 작업 사본을 만든다. 기존 폴더와 겹치지 않는 이름을 쓴다. 배치 단계는 실크 좌표 파일도 갱신한다.
+이전 v0.9 원본에 JP1을 적용하고 다시 검사하려면 아래 순서로 새 작업 사본을 만든다. 배치 단계는 실크 좌표 파일도 갱신한다. 회로도와 PCB의 점퍼 부품 정보를 동기화한 다음 구리면을 다시 채우고 검사한다.
 
 ```powershell
-python -B pcb/direct_schematic.py schematic09
-python -B pcb/check_editor.py --sync schematic09
-python -B pcb/direct_schematic.py parts09 --from-synced schematic09
-python -B pcb/place_integrated.py parts09 placed09
-python -B pcb/route_board.py routed09 placed09
+python -B pcb/boot_jumper.py trial091
+python -B pcb/check_editor.py --sync trial091
+python -B pcb/check_editor.py --rebuild trial091
 ```
 
-[이전 v0.8 원본](old/v0.8-routed/RobotDog_Main_EasyEDA_Pro.zip) · [버전 이력](old/README.md)
+[이전 v0.9 원본](old/v0.9-models/RobotDog_Main_EasyEDA_Pro.zip) · [버전 이력](old/README.md)
