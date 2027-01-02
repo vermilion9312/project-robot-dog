@@ -1,6 +1,8 @@
-# RobotDog Main v0.9.2 제조성 재검사
+# RobotDog Main v0.9.2 로컬 제조성 재검사
 
-**청색 또는 녹색 솔더마스크, 내·외층 모두 1 oz인 4층 기판에서 이번에 검사한 설계 항목은 모두 통과했다.** 발주 전에는 제조사가 커넥터 완성홀 공차를 맞출 수 있는지 확인해야 한다. 실물 전류·발열 시험도 남아 있다.
+**[후속 JLCDFM 온라인 검사](JLCDFM.md)에서 위험 94건과 경고 233건이 표시돼 발주 전 확인이 필요하다.** [공식 PDF](exports/pcb/JLCDFM-PCB-v0.9.2.pdf)와 [실크·비아 중첩 위치](exports/pcb/jlcdfm-silk-vias.csv)를 함께 참조한다.
+
+아래 로컬 검사는 청색 또는 녹색 솔더마스크, 내·외층 모두 1 oz인 4층 기판을 기준으로 진행했다. 이 범위의 항목은 통과했다. 발주 전에는 제조사가 커넥터 완성홀 공차를 맞출 수 있는지 확인해야 한다. 실물 전류·발열 시험도 남아 있다.
 
 [EasyEDA Pro 원본](RobotDog_Main_EasyEDA_Pro.zip) · [거버 실크를 표시한 배치도](exports/pcb/placement.html) · [측정 결과](exports/pcb/dfm-audit.json) · [제조사 전달용 영문 사양](exports/pcb/fabrication-notes.txt) · [이전 검사](old/v0.9.1-before-dfm/DFM.md)
 

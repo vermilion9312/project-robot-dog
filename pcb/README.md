@@ -2,7 +2,9 @@
 
 **3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. MG996R 12개 동시 부하를 가정했다. 실물 부하·발열 시험 전의 검토본이며 제작용 Gerber와 조립 파일은 발행하지 않았다.
 
-[제조성 재검사](DFM.md) · [제조사 전달 사양](exports/pcb/fabrication-notes.txt) · [패드별 실크 간격](exports/pcb/dfm-silk.csv) · [글자 크기](exports/pcb/dfm-text.csv)
+**발주 전 검토 필요** · [JLCDFM 온라인 검사](JLCDFM.md)에서 위험 94건과 경고 233건이 표시됐다. [공식 PDF](exports/pcb/JLCDFM-PCB-v0.9.2.pdf)와 [실크·비아 중첩 위치](exports/pcb/jlcdfm-silk-vias.csv)를 확인한다.
+
+[로컬 제조성 재검사](DFM.md) · [제조사 전달 사양](exports/pcb/fabrication-notes.txt) · [패드별 실크 간격](exports/pcb/dfm-silk.csv) · [글자 크기](exports/pcb/dfm-text.csv)
 
 [배선도 PNG](exports/pcb/routing.png) · [모터 전류와 전압 강하](CURRENT.md) · [피드백 회로와 측정법](FEEDBACK.md) · [EasyEDA DRC](exports/pcb/native-drc.json)
 
