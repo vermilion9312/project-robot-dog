@@ -1,6 +1,6 @@
 # RobotDog Main v0.9.3 · JLCDFM 온라인 PCB 재검사
 
-**위험 0건, 경고 0건.** 2027년 1월 2일 20시 40분 46초에 발행된 [공식 PDF](exports/pcb/JLCDFM-PCB-v0.9.3.pdf) 기준이다. [JLCDFM](https://jlcdfm.com/)에서 기존 기본 규칙을 유지해 4층, 90 × 168 mm 기판을 검사했다. PCB DFM을 실행했고 SMT DFM은 실행하지 않았다.
+**위험 0건, 경고 0건.** 2027년 1월 2일 20시 40분 46초에 발행된 [공식 PDF](exports/pcb/JLCDFM-PCB-v0.9.3.pdf) 기준이다. [JLCDFM](https://jlcdfm.com/)에서 기존 기본 규칙을 유지해 4층, 90 × 168 mm 기판을 검사했다. 이 시점에는 PCB DFM만 실행했다. 이후 [공식 SMT DFM](SMT-DFM.md)에서 위험 112건과 경고 66건이 표시됐다.
 
 [검사를 통과한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.3_4L_1oz.zip) · [EasyEDA Pro 원본](RobotDog_Main_EasyEDA_Pro.zip) · [실크와 배선](exports/pcb/placement.html) · [로컬 검사](DFM.md) · [제조사 전달 사양](exports/pcb/fabrication-notes.txt)
 

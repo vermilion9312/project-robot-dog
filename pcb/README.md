@@ -2,7 +2,9 @@
 
 **3S 배터리 1개와 4선으로 개조한 MG996R 12개를 4층 기판 한 장에 직접 연결한다.** 배터리 선을 분기할 필요가 없다. 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. 실물로 12개 모터를 동시에 구동하는 부하·발열 시험은 남아 있다.
 
-**[JLCDFM 온라인 PCB 재검사](JLCDFM.md)에서 위험 0건, 경고 0건을 확인했다.** [공식 보고서 PDF](exports/pcb/JLCDFM-PCB-v0.9.3.pdf)와 [검사에 사용한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.3_4L_1oz.zip)을 함께 보관한다. 발주 전에는 커넥터 완성홀 공차와 전원 IC 솔더마스크 정렬을 확인한다. SMT DFM은 별도다.
+**[JLCDFM 온라인 PCB 재검사](JLCDFM.md)에서 위험 0건, 경고 0건을 확인했다.** [공식 보고서 PDF](exports/pcb/JLCDFM-PCB-v0.9.3.pdf)와 [검사에 사용한 거버 ZIP](exports/pcb/RobotDog_Main_v0.9.3_4L_1oz.zip)을 함께 보관한다. 발주 전에는 커넥터 완성홀 공차와 전원 IC 솔더마스크 정렬을 확인한다.
+
+**[공식 SMT DFM](SMT-DFM.md)에는 위험 112건과 경고 66건이 표시됐다.** Q20, 서보 전원부와 단자 홀을 검토할 때까지 실장 발주를 보류한다. [공식 PDF](exports/smt-dfm/JLCDFM-SMT-v0.9.3.pdf) · [부품별 지적 내역](exports/smt-dfm/findings.csv)
 
 [로컬 제조성 재검사](DFM.md) · [제조사 전달 사양](exports/pcb/fabrication-notes.txt) · [패드별 실크 간격](exports/pcb/dfm-silk.csv) · [글자 크기](exports/pcb/dfm-text.csv)
 

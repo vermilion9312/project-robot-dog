@@ -2,6 +2,8 @@
 
 [현재 v0.9.3](../README.md)은 MG125-J용 168 × 90 mm 통합 기판이다. 이전 제조 파일을 이 설계에 사용하지 않는다.
 
+- [v0.9.3 첫 SMT DFM](v0.9.3-smt-first/JLCDFM-SMT-v0.9.3.pdf) · 설계 중심 좌표로 검사한 결과다. [같은 거버로 진행한 기준점 비교](../SMT-DFM.md)에 두 회차의 결과를 정리했다.
+
 - [v0.9.2 JLCDFM 수정 전](v0.9.2-before-jlcdfm/RobotDog_Main_EasyEDA_Pro.zip) · [기존 공식 PDF](v0.9.2-before-jlcdfm/exports/pcb/JLCDFM-PCB-v0.9.2.pdf) · [판정 내역](v0.9.2-before-jlcdfm/JLCDFM.md) · 위험 94건, 경고 233건이 나온 원본과 당시의 검사 자료다.
 
 - [v0.9.1 DFM 수정 전](v0.9.1-before-dfm/RobotDog_Main_EasyEDA_Pro.zip) · [검사 보고서](v0.9.1-before-dfm/DFM.md) · [실크 겹침](v0.9.1-before-dfm/exports/pcb/dfm-overlap.png) · JP1 도입 후 실크·스텐실과 J11 주변을 수정하기 전 원본이다.

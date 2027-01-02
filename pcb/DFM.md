@@ -44,6 +44,6 @@
 - 도금홀 684개는 비아 600개, Molex 80개, JP1 2개, J20 2개다. 비도금 드릴 10개는 J11 정렬홀 2개와 H1~H8 고정홀 8개다. H9와 H10은 GKO의 Ø13 mm 내부 가공선이다. J11 정렬홀과 SWDIO 비아의 드릴 간격은 0.532 mm다.
 - [TI의 RPA0010A 예시와 주 4](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=32)에는 편측 0.07 mm 이상이 표시돼 있으며 제조사별 공정 차이를 명시한다. 이 여유를 적용하면 0.50 mm 피치의 0.25 mm 패드 사이에 마스크가 0.11 mm만 남는다. 이번 판은 [JLCPCB의 LDI 공정](https://jlcpcb.com/capabilities/Capabilities?type=1)을 전제로 여유를 줄였다. 발주 전 제조사에 U26~U29 접점의 마스크 정렬과 패드 노출, 패드 사이 마스크 유지 여부를 확인한다.
 - [Molex 5267](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/526/5267/022035045_sd.pdf#page=2)은 피치 2.50 mm, 홀 Ø0.85 mm다. [XT60PB-M](https://www.china-amass.net/uploads/62.XT60PB-M-SPEC-2025V0.pdf)은 피치 7.20 mm, 홀 Ø4.60 mm다. 설계값은 도면 범위에 있다. [일반 도금홀 공차](https://jlcpcb.com/help/article/difference-and-tolerance-explanation-between-via-and-pad-holes)로는 필요한 완성홀 범위를 보장할 수 없어 각각 Ø0.80~0.90 mm, Ø4.60~4.70 mm를 별도 발주 조건으로 명시했다.
-- SMT DFM, 실물 체결, 실제 리플로 품질과 [12개 모터 부하·발열 시험](CURRENT.md)은 별도로 확인해야 한다. [전원 검증 절차](POWER.md)를 따른다.
+- [공식 SMT DFM](SMT-DFM.md)에서 위험 112건과 경고 66건이 표시됐다. 실물 체결, 실제 리플로 품질과 [12개 모터 부하·발열 시험](CURRENT.md)은 별도로 확인해야 한다. [전원 검증 절차](POWER.md)를 따른다.
 
 검사한 PCB 원본 SHA-256은 `5ebeea1c743fe58703f1ef63aeeb056f240310299a2b3aca2904dfd568f5c8e3`이다.

@@ -1,0 +1,158 @@
+{
+  "revision": "0.9.3",
+  "source": "JLCDFM online SMT DFM",
+  "generated_at": "2027-01-02 21:03:55",
+  "inspection_only": true,
+  "board_sha256": "5ebeea1c743fe58703f1ef63aeeb056f240310299a2b3aca2904dfd568f5c8e3",
+  "files_sha256": {
+    "RobotDog_Main_v0.9.3_4L_1oz.zip": "75d659fcb45c494ecf20dfe1ab6f45fd33a02feff5c486d98f285154608d1e78",
+    "RobotDog_BOM_v0.9.3.csv": "2021550bc2a2f66af700fb11b0586e2ed290ecddf400102f82f24dfefde92c7d",
+    "RobotDog_CPL_v0.9.3.csv": "9d8fe6a9e16948375910f4e46f8ab62927f905a4d4b1c017e5b2e684c8a48ad9",
+    "JLCDFM-SMT-v0.9.3.pdf": "d73b98de2ceb94e837b629e1167ac460852e88f469cbcec2e0e5b17de85a46a0",
+    "findings.csv": "9103ead105990fe38f37589d9ebe48f5c35851ead6aa68799192146764a8a3c1"
+  },
+  "matched": {
+    "bom_rows": 61,
+    "confirmed": 61,
+    "unique_part_numbers": 60,
+    "placements": 223,
+    "smd": 203,
+    "through_hole": 20
+  },
+  "library_origin_test": false,
+  "displayed": {
+    "danger": 112,
+    "warning": 66,
+    "good": 81
+  },
+  "checks": [
+    {
+      "row": 1,
+      "name": "Component lead too large for hole",
+      "danger": 50,
+      "warning": 0,
+      "good": 0,
+      "viewer_total_before_cap": 82
+    },
+    {
+      "row": 2,
+      "name": "Component collision warning",
+      "danger": 0,
+      "warning": 0,
+      "good": 3
+    },
+    {
+      "row": 3,
+      "name": "Component spacing",
+      "danger": 0,
+      "warning": 0,
+      "good": 50
+    },
+    {
+      "row": 4,
+      "name": "Component to board edge distance",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 5,
+      "name": "Lead to hole distance",
+      "danger": 2,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 6,
+      "name": "Silkscreen covered by component",
+      "danger": 0,
+      "warning": 50,
+      "good": 0,
+      "viewer_total_before_cap": 61
+    },
+    {
+      "row": 7,
+      "name": "Coponent pad spacing",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 8,
+      "name": "Component clipped by board outline",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 9,
+      "name": "Pin inner edge",
+      "danger": 16,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 10,
+      "name": "Pin left edge",
+      "danger": 5,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 11,
+      "name": "Pin without pad",
+      "danger": 2,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 12,
+      "name": "Pin outer edge",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 13,
+      "name": "Pin right edge",
+      "danger": 13,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 14,
+      "name": "Component lead too small for hole",
+      "danger": 2,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 15,
+      "name": "Component through-hole alignment",
+      "danger": 0,
+      "warning": 0,
+      "good": 28
+    },
+    {
+      "row": 16,
+      "name": "Overlapping component through-hole",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 17,
+      "name": "Missing hole for component pin",
+      "danger": 0,
+      "warning": 0,
+      "good": 0
+    },
+    {
+      "row": 18,
+      "name": "Lead area overlapping pad",
+      "danger": 22,
+      "warning": 16,
+      "good": 0
+    }
+  ]
+}
