@@ -101,6 +101,10 @@ for ref,q in {
  'R115':(14.25,87.5),'R116':(14.25,89.35),'R117':(14.25,91.2)
 }.items():put(ref,*q)
 for i in range(4):put(f'R{107+i}',27.85,150.15+4.25*i,180)
+# Keep assembly angles aligned with the local power cell layouts.
+import battery_routes,logic_routes,servo_routes
+for cell in (battery_routes,logic_routes,servo_routes):
+    for ref in cell.flips:parts[ref]['a']=(parts[ref]['a']+180)%360
 missing=[r for r,p in parts.items() if 'x' not in p]
 if missing:raise ValueError(missing)
 bodies={ref:extent(p)[0] for ref,p in parts.items()}

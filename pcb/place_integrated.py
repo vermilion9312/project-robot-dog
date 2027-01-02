@@ -57,7 +57,7 @@ for i in range(5):
     for j,s in enumerate(['+VB' if not i else '+6V','GND']):
         pin(r,j+1,s,x+(j*6-3)*(-1 if p['a']==180 else 1),y-3.8,.94)
 put('ROBOTDOG',45,115,1.2,'title')
-put('J  V0.7  4L',45,117.5,.9,'title')
+put('J  V0.8  4L',45,117.5,.9,'title')
 put('FRONT',25.2,2,.85)
 put('RESET',20.2,60.65,.91)
 put('5V',18,81.5,.97)

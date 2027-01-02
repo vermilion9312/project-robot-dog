@@ -1,0 +1,600 @@
+{
+  "reproduce": "python -B pcb/servo_drop.py",
+  "dependencies": [
+    "Python >=3.9",
+    "NumPy",
+    "Shapely >=2"
+  ],
+  "inputs_sha256": {
+    "old/v0.7-unrouted/exports/pcb/geometry.json": "285c0822806a9e2f72d69e4a5f4366b6dcaf91c8e3c908e01c5210da8b7deee6",
+    "servo_routes.py": "e7b9439385e6d3e2e98d5553ea3b41102731804537fbbeeca2458cf58b066e96",
+    "battery_drop.py": "92333dc8194c9f9dd10c7cdad9d547eaeba398c258c85f6ea4102e667493d94b",
+    "servo_drop.py": "31c3ee61b961fb7ed6f5f3c2352051ebc1b743e97c34f9d5b1e0f8ae2ff68fa3"
+  },
+  "assumptions": {
+    "temperature_C": 20,
+    "leg_A": 4.2,
+    "copper_ohm_m": 1.724e-08,
+    "outer_copper_um": 35.0,
+    "via_plating_um": 20.0,
+    "via_length_mm": 1.6
+  },
+  "scope": [
+    "다리당 모터 3개가 각 1.4 A를 요구한다고 가정한다. 4개 출력은 독립 회로다.",
+    "양극 동박 전압 강하는 인덕터 2번에서 퓨즈 1번까지와 퓨즈 2번에서 전선 1번까지의 합이다.",
+    "실온 동박을 정사각형 저항망으로 근사하고 시작·종료 패드를 각각 등전위로 본다. 두 격자 간격의 결과를 비교한다.",
+    "왼쪽 뒷다리(RL)는 하부 보강 동박과 양쪽 비아 6개씩을 포함한다. top_only_drop_mV는 홀을 제외한 상층 동박만의 비교값이다.",
+    "스위치 6번에서 인덕터 1번까지는 같은 전류의 직류 근삿값으로 별도 표기한다. 출력 경로 합계에 포함하지 않는다.",
+    "입력부, 접지 귀환, 부품 내부, 퓨즈, 접점과 외부 배선의 손실은 제외한다. 스위칭 리플, 발열, 과도 응답과 허용 전류는 실측한다.",
+    "단면은 설계 원본에서 선택한 위치의 공칭 구리 폭이다. 전체 경로 최솟값이나 제작 후 실측값을 의미하지 않는다. 좌표는 좌상단 기준 mm다."
+  ],
+  "legs": {
+    "FL": {
+      "result": {
+        "grid_mm": 0.05,
+        "top_only_drop_mV": 11.619,
+        "coil_to_fuse_mV": 8.226,
+        "fuse_to_wire_mV": 3.394,
+        "positive_copper_mOhm": 2.76646,
+        "positive_copper_mV": 11.619,
+        "positive_copper_mW": 48.8,
+        "separate_switch_copper_mV": 5.552
+      },
+      "mesh_check": {
+        "grid_mm": 0.1,
+        "top_only_drop_mV": 11.771,
+        "coil_to_fuse_mV": 8.337,
+        "fuse_to_wire_mV": 3.434,
+        "positive_copper_mOhm": 2.80258,
+        "positive_copper_mV": 11.771,
+        "positive_copper_mW": 49.438,
+        "separate_switch_copper_mV": 5.68,
+        "difference_percent": 1.306
+      },
+      "sections": {
+        "switch_land": {
+          "net": "FL_SW",
+          "layer": "Top",
+          "width_mm": 0.25,
+          "ends_mm": [
+            [
+              26.245,
+              109.35
+            ],
+            [
+              26.495,
+              109.35
+            ]
+          ]
+        },
+        "switch_escape": {
+          "net": "FL_SW",
+          "layer": "Top",
+          "width_mm": 0.486,
+          "ends_mm": [
+            [
+              26.04,
+              111.12
+            ],
+            [
+              26.495,
+              110.95
+            ]
+          ]
+        },
+        "switch_to_coil": {
+          "net": "FL_SW",
+          "layer": "Top",
+          "width_mm": 2.34,
+          "ends_mm": [
+            [
+              26.04,
+              112.2
+            ],
+            [
+              28.38,
+              112.2
+            ]
+          ]
+        },
+        "coil_output": {
+          "net": "FL_VREG",
+          "layer": "Top",
+          "width_mm": 4.6,
+          "ends_mm": [
+            [
+              28.38,
+              115.3
+            ],
+            [
+              32.98,
+              115.3
+            ]
+          ]
+        },
+        "capacitor_bend": {
+          "net": "FL_VREG",
+          "layer": "Top",
+          "width_mm": 3.85,
+          "ends_mm": [
+            [
+              23.5,
+              122.3
+            ],
+            [
+              23.5,
+              126.15
+            ]
+          ]
+        },
+        "left_fuse_feed": {
+          "net": "FL_VREG",
+          "layer": "Top",
+          "width_mm": 4.14,
+          "ends_mm": [
+            [
+              16.2,
+              121.7
+            ],
+            [
+              20.34,
+              121.7
+            ]
+          ]
+        },
+        "post_fuse_diagonal": {
+          "net": "SERVO_6V_FL",
+          "layer": "Top",
+          "width_mm": 5.289,
+          "ends_mm": [
+            [
+              14.3907,
+              109.5562
+            ],
+            [
+              10.6509,
+              113.296
+            ]
+          ]
+        },
+        "lead_straight": {
+          "net": "SERVO_6V_FL",
+          "layer": "Top",
+          "width_mm": 4.8,
+          "ends_mm": [
+            [
+              8.1994,
+              106.5456
+            ],
+            [
+              12.9994,
+              106.5456
+            ]
+          ]
+        }
+      }
+    },
+    "FR": {
+      "result": {
+        "grid_mm": 0.05,
+        "top_only_drop_mV": 6.495,
+        "coil_to_fuse_mV": 3.108,
+        "fuse_to_wire_mV": 3.387,
+        "positive_copper_mOhm": 1.5464,
+        "positive_copper_mV": 6.495,
+        "positive_copper_mW": 27.278,
+        "separate_switch_copper_mV": 5.552
+      },
+      "mesh_check": {
+        "grid_mm": 0.1,
+        "top_only_drop_mV": 6.558,
+        "coil_to_fuse_mV": 3.14,
+        "fuse_to_wire_mV": 3.418,
+        "positive_copper_mOhm": 1.5614,
+        "positive_copper_mV": 6.558,
+        "positive_copper_mW": 27.543,
+        "separate_switch_copper_mV": 5.68,
+        "difference_percent": 0.97
+      },
+      "sections": {
+        "switch_land": {
+          "net": "FR_SW",
+          "layer": "Top",
+          "width_mm": 0.251,
+          "ends_mm": [
+            [
+              61.2445,
+              109.35
+            ],
+            [
+              61.495,
+              109.35
+            ]
+          ]
+        },
+        "switch_escape": {
+          "net": "FR_SW",
+          "layer": "Top",
+          "width_mm": 0.486,
+          "ends_mm": [
+            [
+              61.04,
+              111.12
+            ],
+            [
+              61.495,
+              110.95
+            ]
+          ]
+        },
+        "switch_to_coil": {
+          "net": "FR_SW",
+          "layer": "Top",
+          "width_mm": 2.34,
+          "ends_mm": [
+            [
+              61.04,
+              112.2
+            ],
+            [
+              63.38,
+              112.2
+            ]
+          ]
+        },
+        "coil_output": {
+          "net": "FR_VREG",
+          "layer": "Top",
+          "width_mm": 4.6,
+          "ends_mm": [
+            [
+              63.38,
+              115.3
+            ],
+            [
+              67.98,
+              115.3
+            ]
+          ]
+        },
+        "capacitor_bend": {
+          "net": "FR_VREG",
+          "layer": "Top",
+          "width_mm": 3.85,
+          "ends_mm": [
+            [
+              58.5,
+              122.3
+            ],
+            [
+              58.5,
+              126.15
+            ]
+          ]
+        },
+        "right_fuse_feed": {
+          "net": "FR_VREG",
+          "layer": "Top",
+          "width_mm": 4.87,
+          "ends_mm": [
+            [
+              71.0,
+              116.32
+            ],
+            [
+              71.0,
+              121.19
+            ]
+          ]
+        },
+        "post_fuse_diagonal": {
+          "net": "SERVO_6V_FR",
+          "layer": "Top",
+          "width_mm": 5.289,
+          "ends_mm": [
+            [
+              75.6109,
+              109.5554
+            ],
+            [
+              79.351,
+              113.2955
+            ]
+          ]
+        },
+        "lead_straight": {
+          "net": "SERVO_6V_FR",
+          "layer": "Top",
+          "width_mm": 4.8,
+          "ends_mm": [
+            [
+              77.0004,
+              106.5456
+            ],
+            [
+              81.8004,
+              106.5456
+            ]
+          ]
+        }
+      }
+    },
+    "RL": {
+      "result": {
+        "grid_mm": 0.05,
+        "top_only_drop_mV": 11.742,
+        "peak_bypass_via_A": 0.4732,
+        "coil_to_fuse_mV": 7.363,
+        "fuse_to_wire_mV": 1.076,
+        "positive_copper_mOhm": 2.00949,
+        "positive_copper_mV": 8.44,
+        "positive_copper_mW": 35.447,
+        "separate_switch_copper_mV": 5.552
+      },
+      "mesh_check": {
+        "grid_mm": 0.1,
+        "top_only_drop_mV": 11.924,
+        "peak_bypass_via_A": 0.4778,
+        "coil_to_fuse_mV": 7.472,
+        "fuse_to_wire_mV": 1.11,
+        "positive_copper_mOhm": 2.04342,
+        "positive_copper_mV": 8.582,
+        "positive_copper_mW": 36.046,
+        "separate_switch_copper_mV": 5.68,
+        "difference_percent": 1.688
+      },
+      "sections": {
+        "switch_land": {
+          "net": "RL_SW",
+          "layer": "Top",
+          "width_mm": 0.25,
+          "ends_mm": [
+            [
+              26.245,
+              132.85
+            ],
+            [
+              26.495,
+              132.85
+            ]
+          ]
+        },
+        "switch_escape": {
+          "net": "RL_SW",
+          "layer": "Top",
+          "width_mm": 0.486,
+          "ends_mm": [
+            [
+              26.04,
+              134.62
+            ],
+            [
+              26.495,
+              134.45
+            ]
+          ]
+        },
+        "switch_to_coil": {
+          "net": "RL_SW",
+          "layer": "Top",
+          "width_mm": 2.34,
+          "ends_mm": [
+            [
+              26.04,
+              135.7
+            ],
+            [
+              28.38,
+              135.7
+            ]
+          ]
+        },
+        "coil_output": {
+          "net": "RL_VREG",
+          "layer": "Top",
+          "width_mm": 4.6,
+          "ends_mm": [
+            [
+              28.38,
+              138.8
+            ],
+            [
+              32.98,
+              138.8
+            ]
+          ]
+        },
+        "capacitor_bend": {
+          "net": "RL_VREG",
+          "layer": "Top",
+          "width_mm": 1.8,
+          "ends_mm": [
+            [
+              23.5,
+              145.8
+            ],
+            [
+              23.5,
+              147.6
+            ]
+          ]
+        },
+        "capacitor_bypass": {
+          "net": "RL_VREG",
+          "layer": "Bottom",
+          "width_mm": 3.6,
+          "ends_mm": [
+            [
+              23.5,
+              143.9
+            ],
+            [
+              23.5,
+              147.5
+            ]
+          ]
+        },
+        "left_fuse_feed": {
+          "net": "RL_VREG",
+          "layer": "Top",
+          "width_mm": 4.14,
+          "ends_mm": [
+            [
+              16.2,
+              145.2
+            ],
+            [
+              20.34,
+              145.2
+            ]
+          ]
+        },
+        "post_fuse_diagonal": {
+          "net": "SERVO_6V_RL",
+          "layer": "Top",
+          "width_mm": 5.289,
+          "ends_mm": [
+            [
+              14.3907,
+              133.0563
+            ],
+            [
+              10.6509,
+              136.7961
+            ]
+          ]
+        }
+      }
+    },
+    "RR": {
+      "result": {
+        "grid_mm": 0.05,
+        "top_only_drop_mV": 4.171,
+        "coil_to_fuse_mV": 3.108,
+        "fuse_to_wire_mV": 1.063,
+        "positive_copper_mOhm": 0.99308,
+        "positive_copper_mV": 4.171,
+        "positive_copper_mW": 17.518,
+        "separate_switch_copper_mV": 5.552
+      },
+      "mesh_check": {
+        "grid_mm": 0.1,
+        "top_only_drop_mV": 4.243,
+        "coil_to_fuse_mV": 3.14,
+        "fuse_to_wire_mV": 1.104,
+        "positive_copper_mOhm": 1.01032,
+        "positive_copper_mV": 4.243,
+        "positive_copper_mW": 17.822,
+        "separate_switch_copper_mV": 5.68,
+        "difference_percent": 1.736
+      },
+      "sections": {
+        "switch_land": {
+          "net": "RR_SW",
+          "layer": "Top",
+          "width_mm": 0.251,
+          "ends_mm": [
+            [
+              61.2445,
+              132.85
+            ],
+            [
+              61.495,
+              132.85
+            ]
+          ]
+        },
+        "switch_escape": {
+          "net": "RR_SW",
+          "layer": "Top",
+          "width_mm": 0.486,
+          "ends_mm": [
+            [
+              61.04,
+              134.62
+            ],
+            [
+              61.495,
+              134.45
+            ]
+          ]
+        },
+        "switch_to_coil": {
+          "net": "RR_SW",
+          "layer": "Top",
+          "width_mm": 2.34,
+          "ends_mm": [
+            [
+              61.04,
+              135.7
+            ],
+            [
+              63.38,
+              135.7
+            ]
+          ]
+        },
+        "coil_output": {
+          "net": "RR_VREG",
+          "layer": "Top",
+          "width_mm": 4.6,
+          "ends_mm": [
+            [
+              63.38,
+              138.8
+            ],
+            [
+              67.98,
+              138.8
+            ]
+          ]
+        },
+        "capacitor_bend": {
+          "net": "RR_VREG",
+          "layer": "Top",
+          "width_mm": 3.85,
+          "ends_mm": [
+            [
+              58.5,
+              145.8
+            ],
+            [
+              58.5,
+              149.65
+            ]
+          ]
+        },
+        "right_fuse_feed": {
+          "net": "RR_VREG",
+          "layer": "Top",
+          "width_mm": 4.87,
+          "ends_mm": [
+            [
+              71.0,
+              139.82
+            ],
+            [
+              71.0,
+              144.69
+            ]
+          ]
+        },
+        "post_fuse_diagonal": {
+          "net": "SERVO_6V_RR",
+          "layer": "Top",
+          "width_mm": 5.289,
+          "ends_mm": [
+            [
+              75.6109,
+              133.0555
+            ],
+            [
+              79.351,
+              136.7956
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

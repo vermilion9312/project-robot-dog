@@ -1,10 +1,19 @@
-# RobotDog Main v0.7 · MG125-J 통합 기판
+# RobotDog Main v0.8 · MG125-J 통합 기판
 
-**4층 기판 한 장에 헤드 인터페이스, 제어, 전원부를 배치했다.** 회로도와 부품 배치, 상면 실크를 검토하는 단계다. 배선·비아·구리면은 비워 두었으며 제작용 Gerber와 조립 파일은 없다.
+**헤드·제어·전원부를 4층 기판 한 장에 배선했다.** 저장한 EasyEDA Pro ZIP을 다시 열어 회로도 ERC, PCB DRC, 미연결이 모두 0건임을 확인했다. MG996R 12개 동시 부하를 가정했다. 실물 부하·발열 시험 전의 검토본이며 제작용 Gerber와 조립 파일은 발행하지 않았다.
 
-[단자와 핀을 확대해 보기](exports/pcb/placement.html) · [상면 배치도](exports/pcb/placement.png) · [회로도 PDF 9장](exports/RobotDog_Main.pdf) · [EasyEDA 프로젝트](RobotDog_Main/RobotDog_Main.eprj3) · [전체 원본 ZIP](RobotDog_Main_EasyEDA_Pro.zip)
+[배선도 PNG](exports/pcb/routing.png) · [모터 전류와 전압 강하](CURRENT.md) · [EasyEDA DRC](exports/pcb/native-drc.json)
 
-[부품과 좌표](exports/main-bom.csv) · [핀별 넷과 실크](exports/main-pin-net.csv) · [헤드 하네스](HEAD.md) · [전원 설계](POWER.md) · [기구 검토](MECHANICAL.md) · [검사 결과](exports/pcb/placement-audit.json)
+[단자·핀 및 외층 배선 탐색](exports/pcb/placement.html) · [상면 배치도](exports/pcb/placement.png) · [회로도 PDF 9장](exports/RobotDog_Main.pdf) · [EasyEDA 프로젝트](RobotDog_Main/RobotDog_Main.eprj3) · [전체 원본 ZIP](RobotDog_Main_EasyEDA_Pro.zip)
+
+[부품과 좌표](exports/main-bom.csv) · [핀별 넷과 실크](exports/main-pin-net.csv) · [헤드 하네스](HEAD.md) · [전원 설계](POWER.md) · [기구 검토](MECHANICAL.md) · [검사 결과](exports/pcb/routing-audit.json)
+
+## 배선과 전류 조건
+
+- L1에는 부품, 신호 배선 및 강압기 주변의 출력 동박이 있다. L2는 전체 GND다. L3 전면은 헤드와 제어부의 3.3 V 전원면으로 나누고 후면은 보호된 배터리 입력으로 채웠다. L4에는 5 V 배전, 보조 신호와 고전류 보강 동박을 두었다. L1과 L4 후방에서 GND 동박을 추가로 채웠다.
+- 전 층 35 µm(1 oz), 완성 두께 1.6 mm를 가정한다. **JLCPCB 주문 시 내층도 1 oz로 견적을 확인한다.** 내층 0.5 oz로 변경하면 전원과 귀환 경로를 다시 검토한다.
+- 6.06 V 출력은 다리당 4.2 A, 네 다리 합계 16.8 A다. 3S 입력은 10.2 V, 효율 90%, 로직 10 W 기준 약 12.2 A다. J20 양극 주 경로는 양면 각각 9.1 mm이고 션트 뒤에는 Ø0.40 mm 드릴의 비아 18개를 분산했다. IC·퓨즈·패드 접속부의 국소 폭과 손실은 [전류 검토서](CURRENT.md)에서 구분했다.
+- 대화형 배치도에서 L1과 L4를 켜고 끄거나 단자 핀과 배선을 선택해 같은 넷을 따라갈 수 있다. 내층 및 외층의 자동 접지 채움은 EasyEDA 원본에서 확인한다.
 
 ## 설치 방향과 단자
 
@@ -35,7 +44,7 @@
 
 3S 팩(만충 12.6 V)의 셀 보호, 배터리 가까이의 주 퓨즈와 수동 차단기는 외부 구성으로 가정했다. 충전 회로는 없다. 전압이 회복되면 전원부가 자동 재기동할 수 있다. 회로 계산과 부품 정격만으로 연속 출력 전류를 확정하지 않는다. [전원 검토서](POWER.md)에 입력 조건, 시험 항목과 제조사 도면을 정리했다.
 
-회로도·PCB·설계 명세를 대조한 결과는 199개 배치 항목, 133개 넷, 655핀이다. R4는 미실장이고 J20~J24는 전선 납땜부다. 부품표는 설계 검토용이다. 회로도 ERC는 0건이다. PCB DRC에서 미연결 패드 605개가 표시되며 에어와이어는 472개다. 미연결 외 오류는 없었다. 총 20곳의 단자와 92핀은 모두 상면에 표기했다. 밀집 구간의 수동 부품 14개는 참조 번호를 숨겼으며 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
+회로도·PCB·설계 명세를 대조한 결과는 199개 배치 항목, 133개 넷, 655핀이다. R4는 미실장이고 J20~J24는 전선 납땜부다. 부품표는 설계 검토용이다. 회로도 ERC는 0건이다. 배선 1,259개, 비아 527개, 고정 동박 46개와 구리면 6개를 사용했다. 전원부 수동 부품 C100·C101·C112·R121·R124·R127·R130은 위치를 유지하고 180° 돌렸다. 총 20곳의 단자와 92핀은 모두 상면에 표기했다. 밀집 구간의 수동 부품 14개는 참조 번호를 숨겼으며 [배치도](exports/pcb/placement.html)에서 검색할 수 있다.
 
 [CAD 모형 검사](exports/pcb/mechanical.json)에서 199개 실장 외형과 플러그 14개, 하부 돌출 19곳에 간섭이 없었다. 후방의 J3·J4·J7·J8은 낮은 부품만 허용되는 배터리 아래를 피하고 양쪽 빈 공간을 쓴다. 케이블 굽힘과 탈착, 납땜 공차, 진동, 방열과 전원 과도응답은 아직 실물 검증 전이다. 전원 IC와 전력 소자용 내장 풋프린트는 발주 전 제조사 권장 랜드·스텐실과 재대조한다.
 
@@ -46,8 +55,13 @@
 ```powershell
 python -B pcb/board_dxf.py --parts pcb/exports/pcb/parts.json
 python -B pcb/check_editor.py
+python -B pcb/battery_drop.py
+python -B pcb/servo_drop.py
+python -B pcb/plane_sections.py
 ```
 
 두 번째 명령은 프로젝트와 ZIP의 바이트 일치를 확인하고 별도 사본을 EasyEDA에서 열어 넷·좌표·실크·DRC를 검사한다. 검증용 사본은 로컬 automation 아래에 둔다. 기판 재생성에는 [회로 생성기](integrate.py), [헤드 정의](head_block.py), [전원 정의](power_block.py), [배치 좌표](layout.py), [실크 배치](place_integrated.py)를 사용했다.
 
-[이전 90 × 75 mm 제어 기판 원본](old/v0.6-90x75/RobotDog_Main_EasyEDA_Pro.zip) · [버전 이력](old/README.md)
+[배터리](battery_routes.py), [모터](servo_routes.py), [5 V 강압기](logic_routes.py), [공통 배선](route_board.py)과 [신호 경로](signal-paths.json)를 함께 보관한다. 신호 경로는 0.1 mm 격자로 기록했다. `python -B pcb/route_board.py trial`은 새 작업 폴더에 이동 경로를 복원한다. `--reroute` 옵션은 Windows .NET Framework의 C# 컴파일러로 [경로 탐색기](signals.cs)를 실행한다. 생성한 사본은 EasyEDA에서 구리면을 재계산하고 DRC를 다시 검사해야 한다. 배포 ZIP에는 계산한 구리면이 포함돼 있다.
+
+[이전 미배선 통합 기판 원본](old/v0.7-unrouted/RobotDog_Main_EasyEDA_Pro.zip) · [버전 이력](old/README.md)

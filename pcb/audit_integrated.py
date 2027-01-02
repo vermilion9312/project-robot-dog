@@ -1,4 +1,4 @@
-"""Release only a checked, deliberately unrouted RobotDog v0.7 placement."""
+"""Audit a routed MG125-J board against the schematics, DXF and editor checks."""
 from collections import Counter
 from pathlib import Path
 import csv, hashlib, json, math, sys, zipfile
@@ -52,8 +52,17 @@ def audit(proj,captures):
             check(poly[:-1]==power_block.rpa8_polygon and poly[-1]==poly[0],'RPA VIN polygon offsets')
     pcb=proj/'pcb/PCB1.epcb2';docs=read(pcb);d=docs[-1]
     active=[(h['type'],v) for h,v in d if v]
-    check(not any(k in ('POUR','POURED','VIA') or (k in ('POLY','LINE','ARC','FILL','REGION')
-        and v.get('layerId') in copper) for k,v in active),'Copper routing present')
+    counts=Counter(k for k,v in active)
+    check(all(abs(l['thickness']*MM-.035)<.0001 for l in layers if l['kind']=='copper'),'1 oz on all layers')
+    check(counts['LINE']>0 and counts['VIA']>0 and counts['FILL']>0,'Missing routing')
+    check(all(v['layerId'] in (1,2) for k,v in active if k in ('LINE','FILL')),'Unexpected inner routing')
+    pours={(v['layerId'],v['netName']) for k,v in active if k=='POUR' and not v['keepIsland']}
+    check(pours=={(15,'GND'),(16,'VBAT_PROTECTED'),(16,'MAIN_3V3'),(16,'HEAD_3V3'),(1,'GND'),(2,'GND')}
+          and counts['POURED']==counts['POUR']==6,'Missing plane or ground pour')
+    check({h['id'] for h,v in collect(d,'POUR')}=={json.loads(h['id'])[1] for h,v in collect(d,'POURED')
+          if v['pourFill'] and all(o['fill'] and o['path'] for o in v['pourFill'])},'Empty copper')
+    check(all(v['ruleContext'][key]['content'][0]['connType']=='DIRECT'
+              for h,v in collect(d,'RULE') if '"COPPER"' in h['id'] for key in ('sglPad','mulPad')),'Thermals')
     check(all((not p['hole'] or p['hole'].get('width')==p['hole'].get('height')==0) for doc in docs if doc[0][1]['docType']=='FOOTPRINT'
         for h,p in collect(doc,'PAD') if p['layerId']==1),'SMD hole in native library')
     nh=[(mm(v['centerX']),-mm(v['centerY']),mm(v['hole']['width'])) for k,v in active
@@ -86,16 +95,16 @@ def audit(proj,captures):
             check(abs(delta)<.004 and l['text'].split()[0]==str(idx),'Pin alignment '+p['ref'])
     nets=Counter(v for v in pads.values() if v)
     rats=g['ratlines']
-    check(not rats['hasMore'] and Counter(v['net'] for v in rats['items'])=={k:v-1 for k,v in nets.items()},'Unexpected short')
+    check(not rats['hasMore'] and not rats['items'] and rats['total']==0,'Unrouted connections')
     drc=load(captures/'drc.json')
-    check(drc['failedItems']==0 and drc['totalCount']==sum(nets.values()) and
-          Counter((v['errorType'],v['obj1']) for v in drc['violations'])==
-          Counter(('No Connection',q['id']) for p in g['parts'] for q in p['pads'] if q['net']),'DRC')
+    check(drc['state']=='passed' and drc['failedItems']==drc['totalCount']==0 and not drc['violations']
+          and all(group['count']==0 for group in drc['groups']),'DRC')
     check(len(list((proj/'sch/Main').glob('*.esch2')))==9,'Schematic pages')
-    summary=dict(revision='0.7',board_sha256=sha(pcb),stage='Unrouted placement',fabrication_ready=False,
+    summary=dict(revision='0.8',board_sha256=sha(pcb),stage='Routed, bench verification pending',fabrication_ready=False,
         outline_mm=[168,90],thickness_mm=1.6,copper_layers=copper,dxf_sha256=source_sha256,
         schematic_pages=9,placement_items=len(parts),nets=len(nets),pads=len(pads),NC=len(pads)-sum(nets.values()),
-        connector_groups=len(groups),labeled_connector_pins=len(labels),tracks=0,vias=0,pours=0,
+        connector_groups=len(groups),labeled_connector_pins=len(labels),tracks=counts['LINE'],vias=counts['VIA'],
+        fills=counts['FILL'],pours=counts['POUR'],copper_um=[35,35,35,35],
         erc=0,drc={'No Connection':drc['totalCount'],'other':0},ratlines=rats['total'],
         hidden_designators=silk['hidden_refs'],frame_contacts=mechanical['frame_contacts'])
     print(summary)
@@ -114,7 +123,7 @@ def release(proj,captures):
                              state='CONNECTED' if v['net'] else 'NC',top_silk=label))
     csvwrite(E/'main-bom.csv',bom);csvwrite(E/'main-pin-net.csv',pins)
     save(E/'native-netlist.json',n);save(E/'native-erc.json',[])
-    save(OUT/'geometry.json',g);save(OUT/'placement-audit.json',summary)
+    save(OUT/'geometry.json',g);save(OUT/'routing-audit.json',summary);save(OUT/'native-drc.json',load(captures/'drc.json'))
     save(E/'native-source-sha256.json',{p.relative_to(proj.parent).as_posix():sha(p) for p in sorted(proj.rglob('*')) if p.is_file()})
     with zipfile.ZipFile(ROOT/'RobotDog_Main_EasyEDA_Pro.zip','w',zipfile.ZIP_DEFLATED) as z:
         for f in sorted(proj.rglob('*')):

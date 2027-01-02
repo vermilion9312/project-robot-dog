@@ -1,6 +1,8 @@
 # 이전 PCB 설계
 
-[현재 v0.7](../README.md)은 MG125-J용 168 × 90 mm 통합 기판이다. 이전 제조 파일을 이 설계에 사용하지 않는다.
+[현재 v0.8](../README.md)은 MG125-J용 168 × 90 mm 통합 기판이다. 이전 제조 파일을 이 설계에 사용하지 않는다.
+
+- [v0.7 미배선 통합 기판](v0.7-unrouted/RobotDog_Main_EasyEDA_Pro.zip) · [배치도](v0.7-unrouted/exports/pcb/placement.html) · [검사 결과](v0.7-unrouted/exports/pcb/placement-audit.json)
 
 - [v0.6 제어 기판 90 × 75 mm](v0.6-90x75/README.md) · [원본 ZIP](v0.6-90x75/RobotDog_Main_EasyEDA_Pro.zip) · [배치도](v0.6-90x75/exports/pcb/placement.html) · [회로도](v0.6-90x75/exports/RobotDog_Main.pdf)
 

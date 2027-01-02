@@ -1,6 +1,6 @@
 # 통합 기판 전원부 설계 검토
 
-**3S 배터리용 미배선 시안이다.** 제어 보드와 전원 보드를 잇던 케이블 대신 같은 기판에서 5 V, 전압·전류 감시, 전원 상태 신호를 연결한다. [부품 및 핀 순서](power_block.py)에 104개 배치 항목을 정의했다. 이 중 J20~J24는 전선 납땜 위치다. 충전 회로와 셀별 보호 회로는 포함하지 않는다.
+**3S 배터리용 4층 배선 검토본이다.** [동시 부하 계산과 패턴 폭](CURRENT.md) 및 [외층 배선도](exports/pcb/routing.png)를 함께 확인한다. 제어 보드와 전원 보드를 잇던 케이블 대신 같은 기판에서 5 V, 전압·전류 감시, 전원 상태 신호를 연결한다. [부품 및 핀 순서](power_block.py)에 104개 배치 항목을 정의했다. 이 중 J20~J24는 전선 납땜 위치다. 충전 회로와 셀별 보호 회로는 포함하지 않는다.
 
 ## 전원 경로와 단자
 
@@ -33,8 +33,8 @@
 | U23 [INA180A1 A형](https://www.ti.com/lit/ds/symlink/ina180.pdf#page=4) | R107~110 각 10 mΩ, 합성 2.5 mΩ. 20배 증폭해 CURRENT_SENSE = 50 mV/A → U1 PA4 | 션트 양끝에서 켈빈 검출한다. 20 A 예시에서 합계 손실 1 W, 균등 분배 시 개당 0.25 W다. |
 | U24 [TLV9001 DBV](https://www.ti.com/lit/ds/symlink/tlv9001.pdf#page=7) | R111~114 각 100 kΩ, 1/4 분압 후 버퍼. 12.6 V일 때 약 3.15 V → U1 PA1 | 실제로는 션트 뒤의 전압을 읽는다. 감시 전원 정지 중 분압기의 역주입과 두 3.3 V 전원의 기동 순서를 확인한다. |
 
-## 배선 및 제작 전 검토
+## 제작 전 검토
 
 1. [Tower Pro MG996R](https://towerpro.com.tw/product/mg996r/)의 실속전류 표기 1.4 A를 단순 합산하면 다리당 4.2 A, 전체 16.8 A다. 서보 6.06 V와 로직 5 V·2 A, 효율 90%, 팩 10.2 V를 가정한 입력 전류는 약 12.2 A다. 실제 구매한 서보의 기동·정지·잠김 전류와 하네스 손실을 실측한다. 강압기 하나의 8 A 사양을 네 채널 동시 연속 정격으로 적용하지 않는다.
-2. [RPA0010A 권장 패턴](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=32)의 8번 VIN은 오른쪽에 접점 세 개가 뻗은 공통 패드다. [Q20 TDSON-8 그림 2](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc010n04ls6-datasheet-en.pdf#page=11)의 접합부를 핀별로 분리하고 노출 드레인을 9번으로 정의했다. [XAL7030](https://www.coilcraft.com/getmedia/0d05a05e-d55d-4a0c-911d-46bd73686633/xal7030.pdf#page=2)의 3.3 µH와 10 µH 모델은 권장 랜드 폭이 다르다. 배선 전에 실제 랜드·솔더마스크·스텐실을 대조한다.
+2. [RPA0010A 권장 패턴](https://www.ti.com/lit/ds/symlink/tps56837.pdf#page=32)의 8번 VIN은 오른쪽에 접점 세 개가 뻗은 공통 패드다. [Q20 TDSON-8 그림 2](https://www.infineon.com/assets/row/public/documents/24/49/infineon-bsc010n04ls6-datasheet-en.pdf#page=11)의 접합부를 핀별로 분리하고 노출 드레인을 9번으로 정의했다. [XAL7030](https://www.coilcraft.com/getmedia/0d05a05e-d55d-4a0c-911d-46bd73686633/xal7030.pdf#page=2)의 3.3 µH와 10 µH 모델은 권장 랜드 폭이 다르다. 발주 전에 실제 랜드·솔더마스크·스텐실을 대조한다.
 3. 입력 커패시터와 VIN·PGND 사이의 루프를 작게 잡고, SW 구리 영역을 FB와 션트 검출선에서 멀리 둔다. 각 IC에서 AGND와 PGND 접속점을 관리한다. 배터리 하부 온도, 부하 과도응답, 콘덴서의 DC 바이어스 저하, 저전압 복귀 반복과 출력별 전류 제한은 배선 후 시제품에서 검증한다.
