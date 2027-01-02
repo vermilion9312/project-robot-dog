@@ -6,20 +6,21 @@
     "Shapely >=2"
   ],
   "inputs_sha256": {
-    "old/v0.7-unrouted/exports/pcb/geometry.json": "285c0822806a9e2f72d69e4a5f4366b6dcaf91c8e3c908e01c5210da8b7deee6",
-    "battery_routes.py": "20c1cdcea876b170126e6ffefc4c26cd77c2dfad2cd61ea42540d192fd23f3f8",
-    "battery_drop.py": "92333dc8194c9f9dd10c7cdad9d547eaeba398c258c85f6ea4102e667493d94b"
+    "old/v0.8-routed/exports/pcb/geometry.json": "b9098de4ceec528566200e0421a63fc05cb15c1e9f862b8c888caf31b6b2d381",
+    "pack_connector.py": "347c8ea064264b21ef45ed79b423104b496fead8f8f4ad68b1eab5744b03edba",
+    "battery_routes.py": "06dbd2fdd821865bd6273743749583cb9f06e8116f4d450dae54a3856f7a0882",
+    "battery_drop.py": "a25bac10b048d65498b049b2cdcd3828ac4533f2514f7b9159f07b5c9f48eb90"
   },
   "assumptions": {
     "copper_ohm_m": 1.724e-08,
     "outer_copper_um": 35,
-    "via_plating_um": 20,
+    "via_plating_um": 18,
     "via_length_mm": 1.6,
     "each_shunt_mOhm": 10,
     "temperature_C": 20
   },
   "scope": [
-    "J20 양극부터 Q20 소스까지, Q20 드레인부터 션트를 거쳐 L3 주입 비아까지 계산한다.",
+    "오른쪽 뒤의 XT60PB-M 양극부터 Q20 소스까지, Q20 드레인부터 션트를 거쳐 L3 주입 비아까지 계산한다.",
     "두 외층의 동박을 정사각형 저항망으로 근사한다. 비아 홀 지름은 배선 원본을 따르고 L3까지의 길이도 기판 전체 두께로 잡는다.",
     "각 패드와 Q20의 소스끼리, 드레인끼리, L3는 각각 등전위로 본다. 제어 회로와 검출 입력의 소비 전류는 무시한다.",
     "Q20 내부, L3 분배, 접지 귀환, 접촉부와 배선 하네스의 손실은 제외한다. 동박 손실에는 션트 저항의 발열이 포함되지 않는다.",
@@ -27,52 +28,52 @@
   ],
   "result": {
     "grid_mm": 0.1,
-    "J20_to_Q20_mOhm": 0.24258,
-    "Q20_to_L3_with_shunts_mOhm": 2.93496,
-    "copper_and_vias_only_mOhm": 0.67749,
-    "U23_sensed_mOhm": 2.50404,
+    "J20_to_Q20_mOhm": 1.53697,
+    "Q20_to_L3_with_shunts_mOhm": 2.94568,
+    "copper_and_vias_only_mOhm": 1.9826,
+    "U23_sensed_mOhm": 2.50407,
     "cases": [
       {
         "input_A": 12.2,
-        "copper_drop_mV": 8.265,
-        "copper_loss_W": 0.1008,
+        "copper_drop_mV": 24.188,
+        "copper_loss_W": 0.2951,
         "shunt_loss_W": 0.3721,
-        "sense_mV": 30.549,
+        "sense_mV": 30.55,
         "shunt_A": {
-          "R107": 3.063,
-          "R108": 3.0607,
-          "R109": 3.0458,
-          "R110": 3.0306
+          "R107": 3.0625,
+          "R108": 3.0605,
+          "R109": 3.046,
+          "R110": 3.031
         },
         "peak_via_A": {
-          "VBAT_RAW": 0.9528,
-          "SHUNT_HI": 0.6948,
-          "VBAT_PROTECTED": 0.7357
+          "VBAT_RAW": 1.0384,
+          "SHUNT_HI": 0.6681,
+          "VBAT_PROTECTED": 0.7327
         }
       },
       {
         "input_A": 15.0,
-        "copper_drop_mV": 10.162,
-        "copper_loss_W": 0.1524,
+        "copper_drop_mV": 29.739,
+        "copper_loss_W": 0.4461,
         "shunt_loss_W": 0.5625,
         "sense_mV": 37.561,
         "shunt_A": {
-          "R107": 3.7659,
-          "R108": 3.7631,
-          "R109": 3.7448,
-          "R110": 3.7261
+          "R107": 3.7654,
+          "R108": 3.7629,
+          "R109": 3.7451,
+          "R110": 3.7266
         },
         "peak_via_A": {
-          "VBAT_RAW": 1.1715,
-          "SHUNT_HI": 0.8543,
-          "VBAT_PROTECTED": 0.9046
+          "VBAT_RAW": 1.2767,
+          "SHUNT_HI": 0.8214,
+          "VBAT_PROTECTED": 0.9008
         }
       }
     ]
   },
   "mesh_check": {
     "grid_mm": 0.125,
-    "copper_and_vias_only_mOhm": 0.67817,
-    "difference_percent": 0.1
+    "copper_and_vias_only_mOhm": 1.97273,
+    "difference_percent": 0.498
   }
 }

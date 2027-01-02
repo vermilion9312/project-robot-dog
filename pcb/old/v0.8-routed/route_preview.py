@@ -1,0 +1,205 @@
+"""Draw outer routing layers. Usage: python -B pcb/route_preview.py WORK [OUTPUT.png]"""
+from functools import lru_cache
+from pathlib import Path
+import json
+import os
+import sys
+
+from PIL import Image, ImageColor, ImageDraw, ImageFont
+
+from board_dxf import holes, outline
+from route_board import Board, MM, ORIG, ROOT, traces
+
+
+# The two panels use PCB coordinates directly. Bottom copper is seen through
+# the board, so that all terminal and via locations line up across the page.
+SCALE = 20
+PANEL_W, PANEL_H = 90 * SCALE, 168 * SCALE
+EDGE, GUTTER, Y0 = 172, 800, 360
+X1, X4 = EDGE, EDGE + PANEL_W + GUTTER
+W, H = X4 + PANEL_W + EDGE, Y0 + PANEL_H + 166
+BG, PCB, BORDER = '#080f1a', '#112336', '#44647d'
+INK, SUB, RULE = '#f0f6ff', '#a7bed4', '#324961'
+COLORS = {
+    'signal': '#a5b8cf', 'PWM': '#46d7dd', 'FB': '#e8a1eb',
+    'GND': '#6487a6', '3V3': '#629fff', '5V': '#ad8afa',
+    'VBAT_RAW': '#f06863', 'SHUNT_HI': '#ff9459', 'VBAT_PROTECTED': '#ebc96b',
+    'SW': '#cb814d', 'FL': '#35dca6', 'FR': '#44bde6',
+    'RL': '#abd75c', 'RR': '#ef80ab', 'NC': '#6a7382',
+}
+LEGS = ('FL', 'FR', 'RL', 'RR')
+
+
+def category(net):
+    if not net:
+        return 'NC'
+    if net in COLORS:
+        return net
+    if net.startswith(('PWM_', 'FB_')):
+        return net.split('_')[0]
+    if net.endswith('_SW'):
+        return 'SW'
+    if net.endswith(('_5V', '_3V3')):
+        return net.rsplit('_', 1)[1]
+    for leg in LEGS:
+        if net in (f'{leg}_VREG', f'SERVO_6V_{leg}'):
+            return leg
+    return 'signal'
+
+
+@lru_cache(None)
+def tint(color, amount):
+    return tuple(round(v + (255 - v) * amount) for v in ImageColor.getrgb(color))
+
+
+@lru_cache(None)
+def font(size, weight):
+    directory = Path(os.getenv('WINDIR', 'C:/Windows')) / 'Fonts'
+    for path in (directory / 'NotoSansKR-VF.ttf',
+                 directory / ('malgunbd.ttf' if weight >= 600 else 'malgun.ttf'),
+                 Path('/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc')):
+        if path.is_file():
+            f = ImageFont.truetype(str(path), size, index=1 if path.suffix == '.ttc' else 0)
+            if path.name.endswith('-VF.ttf'):
+                f.set_variation_by_axes([weight])
+            return f
+    raise RuntimeError('Install Noto Sans KR or Malgun Gothic to render Korean labels.')
+
+
+def drills(b):
+    """Use the footprint drill diameter, including the wire terminals."""
+    data = json.loads((ORIG / 'exports/pcb/geometry.json').read_bytes())
+    for part in data['parts']:
+        for pad in part['pads']:
+            if pad['hole']:
+                kind, diameter = pad['hole']
+                assert kind == 'ROUND', kind
+                yield (*b.pad(part['ref'], pad['num']), diameter * MM)
+    for _, x, y, _, diameter in b.vias:
+        yield x, y, diameter
+
+
+def panel(b, side, bores):
+    # Supersample individual layers to keep the fine traces and small holes
+    # legible without making the full composition four times as large.
+    aa = 2
+    scale = SCALE * aa
+    image = Image.new('RGB', (PANEL_W * aa, PANEL_H * aa), BG)
+    draw = ImageDraw.Draw(image)
+
+    def pixels(points):
+        return [(round(x * scale), round(y * scale)) for x, y in points]
+
+    def hole(x, y, d, rim=None):
+        draw.ellipse(pixels([(x - d/2, y - d/2), (x + d/2, y + d/2)]),
+                     fill=BG, outline=rim, width=2 * aa)
+
+    boundary = pixels(outline)
+    draw.polygon(boundary, fill=PCB)
+    draw.line(boundary + boundary[:1], BORDER, 4 * aa)
+    priority = {'fill': 0, 'line': 1, 'via': 2}
+    for kind, net, layer, shape in sorted(b.copper, key=lambda row: priority.get(row[0], 3)):
+        if not layer & side:
+            continue
+        color = COLORS[category(net)]
+        copper = pixels(shape.exterior.coords)
+        if kind in ('fill', 'line'):
+            draw.polygon(copper, fill=color)
+        else:
+            # Brighten only the pad or annulus, preserving its true footprint.
+            draw.polygon(copper, fill=tint(color, .36 if kind == 'via' else .30),
+                         outline=tint(color, .64))
+        for ring in shape.interiors:
+            draw.polygon(pixels(ring.coords), fill=PCB)
+    for x, y, d in bores:
+        hole(x, y, d)
+    for x, y, d in holes:
+        hole(x, y, d, BORDER)
+    return image.resize((PANEL_W, PANEL_H), Image.Resampling.LANCZOS)
+
+
+def render(b, pending):
+    page = Image.new('RGB', (W, H), BG)
+    pen = ImageDraw.Draw(page)
+
+    def label(x, y, string, size=40, color=INK, weight=500, anchor='lm'):
+        pen.text((x, y), string, font=font(size, weight), fill=color, anchor=anchor)
+
+    def rule(x, y, end):
+        pen.line((x, y, end, y), RULE, 3)
+
+    label(EDGE, 105, '로봇견 통합 기판   /   외층 배선도', 84, weight=800)
+    label(W - EDGE, 105, 'MG125-J     ·     4층     ·     90 × 168 mm', 55, SUB, 600, 'rm')
+    label(EDGE, 212, '두 면 모두 부품면에서 본 방향입니다.  L2 접지면, L3 전원면과 외층의 접지 보강면은 생략했습니다.', 44, SUB)
+    if pending:
+        label(W - EDGE, 212, f'검토 중   ·   미배선 경로 {pending}개', 42, COLORS['SHUNT_HI'], 700, 'rm')
+
+    bores = list(drills(b))
+    for side, origin, title in ((1, X1, 'L1    부품면'), (2, X4, 'L4    뒷면')):
+        label(origin, 299, title, 55, weight=700)
+        rule(origin + 340, 305, origin + PANEL_W)
+        page.paste(panel(b, side, bores), (origin, Y0))
+        # Identify side connectors without covering any tracks or pads.
+        for i in range(4):
+            left = i % 2 == 0
+            x, sign = (origin, -1) if left else (origin + PANEL_W, 1)
+            for j, group in ((1 + i, 'PWM'), (5 + i, 'FB'), (21 + i, LEGS[i])):
+                ref = f'J{j}'
+                ys = [v[2] for k, v in b.pins.items() if k.startswith(ref + '.')]
+                y = Y0 + SCALE * sum(ys) / len(ys)
+                pen.line((x + 12 * sign, y, x + 43 * sign, y), COLORS[group], 4)
+                label(x + 56 * sign, y, ref, 39, COLORS[group], 700, 'rm' if left else 'lm')
+        label(origin + PANEL_W // 2, Y0 + PANEL_H + 66, 'J20   배터리 입력', 44,
+              COLORS['VBAT_RAW'], 700, 'mm')
+
+    mid, a, z = W // 2, W // 2 - 230, W // 2 + 230
+    pen.polygon([(mid, 322), (mid - 27, 377), (mid, 367), (mid + 27, 377)], INK)
+    label(mid, 436, '헤드 방향', 47, weight=700, anchor='mm')
+
+    def group(y, heading, rows):
+        label(a, y, heading, 47, weight=700)
+        rule(a, y + 61, z)
+        for i, (key, name) in enumerate(rows):
+            center = y + 135 + i * 98
+            pen.rounded_rectangle((a, center - 13, a + 54, center + 13), 5, COLORS[key])
+            label(a + 84, center, name, 41)
+
+    group(630, '신호 배선', [('PWM', '서보 PWM'), ('FB', '위치 피드백'), ('signal', '기타 신호')])
+    group(1160, '전원과 접지', [('3V3', '3.3 V'), ('5V', '5 V'), ('GND', 'GND'),
+                             ('SW', '강압기 SW')])
+    group(1810, '배터리 경로', [('VBAT_RAW', '입력 양극'), ('SHUNT_HI', '션트 전단'),
+                              ('VBAT_PROTECTED', '션트 후단')])
+    group(2350, '다리별 6.06 V', [
+        (leg, f'J{21 + i}   {leg}   {name}')
+        for i, (leg, name) in enumerate(zip(LEGS, ('왼쪽 앞', '오른쪽 앞', '왼쪽 뒤', '오른쪽 뒤')))
+    ])
+    label(a, 2895, '다리별로 퓨즈 양쪽에', 37, SUB)
+    label(a, 2950, '같은 색을 썼습니다.', 37, SUB)
+    rule(a, 3080, z)
+    pad_color = tint(COLORS['signal'], .48)
+    pen.rectangle((a + 4, 3158, a + 48, 3192), pad_color)
+    label(a + 84, 3175, '패드', 41)
+    pen.ellipse((a + 4, 3251, a + 48, 3295), outline=pad_color, width=11)
+    label(a + 84, 3273, '비아 · 도금홀', 41)
+
+    # Measured scale bar at the same pixel pitch as the boards.
+    bar = 10 * SCALE
+    x, y = mid - bar, 3560
+    label(mid, y - 66, '20 mm', 41, SUB, 600, 'mm')
+    pen.rectangle((x, y, x + 2 * bar, y + 17), outline=SUB, width=3)
+    pen.rectangle((x, y, x + bar, y + 17), SUB)
+    return page
+
+
+if __name__ == '__main__':
+    work = ROOT / 'automation' / sys.argv[1]
+    target = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / 'exports/pcb/routing.png'
+    if target.is_dir():
+        target = target / 'routing.png'
+    target.parent.mkdir(parents=True, exist_ok=True)
+    board = Board()
+    board.fixed()
+    traces(board, work)
+    jobs = json.loads((work / 'solution.json').read_bytes())
+    render(board, sum(path == '-' for _, path in jobs)).save(target)
+    print(target)

@@ -2,7 +2,9 @@
 import json
 
 from board_dxf import holes, outline
+from direct_schematic import AXES, LEGS, servos
 from integrate import MM, ROOT, read as read_project
+from pack_connector import board_pads
 
 OUT = ROOT / "exports" / "pcb"
 BODY = {"U1": (7, 7), "U2": (2.9, 1.6), "U3": (4.4, 9.7), "U4": (15.4, 7.5),
@@ -16,11 +18,11 @@ def read(name):
     return json.loads((OUT / name).read_text(encoding="utf-8-sig"))
 
 
-def case(ref, part, count):
+def case(ref, part):
     if ref in BODY:
         return BODY[ref]
-    if ref.startswith("J") and int(ref[1:]) < 20:
-        return 2.5*(count-1) + 4.9, 4.9
+    if ref.startswith("J"):
+        return part["w"], part["h"]
     pkg = part["pkg"]
     if ref[0] in "CR":
         for code, size in PASSIVES.items():
@@ -102,20 +104,38 @@ def data(source=ROOT / "RobotDog_Main" / "pcb" / "PCB1.epcb2"):
                              w=w, h=h, kind=kind, poly=polygon,
                              hole=q["hole"][1]*MM if q.get("hole") and q["layer"] == 12 else 0))
         pins.sort(key=lambda q: int(q['n']) if q['n'].isdigit() else 10000)
-        w, h = case(ref, p, len(pins))
+        w, h = case(ref, p)
         parts[ref] = dict(x=item["x"]*MM, y=-item["y"]*MM, a=-item["rotation"],
                           w=w, h=h, ew=p["w"], eh=p["h"], z=p.get("z"),
                           section=p["section"], pkg=p["pkg"], mpn=p["mpn"],
                           value=p["value"], dnp=ref == "R4" or p.get("dnp", False), pins=pins)
     if set(parts) != set(catalog):
         raise ValueError("Placement inspector needs the current PCB1 and part list")
+    # Verify the on-screen orientation against the actual plated holes, not the BOM.
+    def check_pad(ref, number, net, x, y, shape):
+        q = parts[ref]["pins"][int(number)-1]
+        if ((q["n"], q["net"], q["kind"]) != (str(number), net, shape)
+                or max(abs(q["x"]-x), abs(q["y"]-y)) > .01):
+            raise ValueError(f"Unexpected {ref} pin {number} in exported geometry")
+
+    for pad in board_pads():
+        check_pad("J20", *pad)
+    for port in servos:
+        ref = port["ref"]
+        p = parts[ref]
+        sign = 1 if port["value"].split()[0].endswith("L") else -1
+        for j, net in enumerate(port["nets"]):
+            check_pad(ref, j+1, net, p["x"], p["y"]+sign*(2.5*j-3.75),
+                      "ELLIPSE" if j else "RECT")
+    by_axis = {port["value"]: port["ref"] for port in servos}
+    motors = {leg: [by_axis[leg+" "+axis] for axis in AXES] for leg in LEGS}
     return dict(parts=parts, silk=read("silk.json"), holes=holes, outline=outline,
-                routes=routing(source))
+                motors=motors, routes=routing(source))
 
 
 PAGE = r"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RobotDog v0.8 · 통합 기판 배치와 배선</title>
+<title>RobotDog v0.9 · 통합 기판 배치와 배선</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#edf2f3;color:#172f37;font:14px/1.5 "Segoe UI","Malgun Gothic",sans-serif;word-break:keep-all}
 main{max-width:1800px;margin:auto;padding:16px clamp(12px,2.2vw,40px)}
@@ -165,10 +185,11 @@ select{width:100%;margin:12px 0;font-size:13px}
 @media(max-width:660px){.layout{display:flex;flex-direction:column}.layout>*{width:100%}main{padding:11px}#groups{grid-template-columns:repeat(3,minmax(0,1fr))}svg{height:68svh}.sub{font-size:11px}nav button{padding:5px}#info{order:3}section{order:1}.guide{order:2}}
 </style></head><body><main>
 <header><div><div class="brand">ROBOTDOG　/　PA4-L MG125-J</div><h1>통합 기판 배치와 배선</h1></div>
-<div class="row"><span class="sub" id="status"></span><span class="state">v0.8 · 배선 검토본</span></div></header>
+<div class="row"><span class="sub" id="status"></span><span class="state">v0.9 · 배선 검토본</span></div></header>
 <div class="layout">
 <aside class="guide"><h2>영역별 확대</h2><div id="groups"></div>
-<p class="note">위쪽이 머리입니다. 다리마다 PWM과 피드백 단자가 한 쌍입니다. 6 V 전원 패드는 별도로 표시합니다.</p>
+<p class="note">위쪽이 머리입니다. 다리마다 앞에서 뒤로 벌림(HAA), 엉덩관절 굽힘(HFE), 무릎 굽힘(KFE) 순서입니다.</p>
+<p class="note">MG996R 4선 개조형은 Molex 5267 단자에 연결합니다. 1번 접지는 왼쪽 단자에서는 위쪽, 오른쪽 단자에서는 아래쪽입니다.</p>
 <p class="note">상면과 하면 배선을 모두 부품면에서 본 방향으로 표시합니다. L2 접지면, L3 전원면과 외층의 GND 보강면은 생략했습니다.</p>
 <p class="note">DXF 표시를 켜면 M3 체결 여유 Ø8, 기둥 통과홀 Ø13, 배터리 아래 저상 구역이 보입니다. 저상 구역의 권장 부품 높이는 6.5 mm 이하입니다.</p></aside>
 <section>
@@ -198,7 +219,7 @@ select{width:100%;margin:12px 0;font-size:13px}
 <p class="note">후단 중앙을 원점으로 하는 DXF 좌표는 전방이 +X, 로봇 왼쪽이 +Y입니다. 화면 좌표는 왼쪽 위 기준 오른쪽과 아래가 양수입니다. 패드와 실크는 설계 데이터이며 부품 외형은 근사치입니다. 체결과 커넥터 간섭은 실물 확인이 필요합니다.</p>
 </main><script>
 'use strict';
-const {parts,silk,holes,outline,routes}=PAYLOAD;
+const {parts,silk,holes,outline,motors,routes}=PAYLOAD;
 const $=id=>document.getElementById(id),board=$('board'),ss=$('silkscreen');
 const esc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const key=(r,n)=>r+'-'+(Number(n)||n);
@@ -212,7 +233,17 @@ function body(r,p){
  const {w,h,dnp}=p;
  if(dnp)return rect(w,h,.08,'none','stroke="#e3e6da" stroke-dasharray=".27 .16" stroke-width=".075"');
  if(r==='J11')return rect(w,h,.15,'#17272d');
- if(r.startsWith('J'))return +r.slice(1)>=20?'':'<g transform="translate(0 .65)">'+rect(w,h,.25,'#c7d9bd60','stroke="#e4efcf" stroke-width=".08"')+rect(w-.7,.28,.07,'#dae4c8','transform="translate(0 2.05)"')+'</g>';
+ if(r==='J20'){
+   // In the footprint frame, +X is the chamfered GND end.
+   const a=w/2,b=h/2,c=1.45;
+   return '<path d="M'+(-a)+' '+(-b)+'H'+(a-c)+'l'+c+' '+c+'V'+(b-c)+'l-'+c+' '+c+'H'+(-a)+'Z" fill="#efa713cc" stroke="#ffe383" stroke-width=".17"/>';
+ }
+ if(p.pkg.startsWith('5267-')){
+   const a=w/2,one=a-2.45;
+   return '<path d="M'+(-a)+' -1.8H'+(a-.75)+'l.75 .75V3.1H'+(-a)+'Z" fill="#c7d9bd60" stroke="#e4efcf" stroke-width=".08"/>'+
+     rect(w-1,.28,.07,'#dae4c8','transform="translate(0 2.7)"')+
+     '<path d="M'+one+' 1.22l.46 .88h-.92Z" fill="#fffadc"/>';
+ }
  if(r==='Y1')return rect(w,h,h/2,'#a8b9be')+rect(w-.46,h-.46,h/2-.22,'#dfe6e9');
  if(r==='SW1')return rect(w,h,.17,'#bcc7c4')+dot(0,0,1.13,'#364448')+dot(0,0,.87,'#16272c');
  if(r.startsWith('U')||r.startsWith('Q'))return rect(w,h,.16,'#18282e')+rect(w-.25,h-.25,.1,'#293b40');
@@ -227,7 +258,7 @@ $('limits').innerHTML='<g clip-path="url(#edge)"><rect x="0" y="79" width="90" h
 let art='',hit='';
 const peers=new Map();
 for(const [r,p] of Object.entries(parts)){
- const tr=xy(p.x,p.y,p.a),offset=r.startsWith('J')&&r!=='J11'&&+r.slice(1)<20 ? .65 : 0;
+ const tr=xy(p.x,p.y,p.a),offset=p.pkg.startsWith('5267-') ? .65 : 0;
  let pads='';
  const pegs=r==='J11'?[-3.175,3.175].map(x=>dot(x,0,.51,'#e7edef')).join(''):'';
  for(const q of p.pins){
@@ -235,6 +266,10 @@ for(const [r,p] of Object.entries(parts)){
    const trans=xy(q.x,q.y,q.a);
    const shape=(margin,color)=>q.poly.length?'<polygon points="'+q.poly.map(a=>a.join(',')).join(' ')+'" fill="'+color+'"/>':rect(q.w+margin,q.h+margin,rad,color);
    pads+='<g transform="'+trans+'">'+shape(0,'url(#gold)')+(q.hole?dot(0,0,q.hole/2,'#113130'):'')+'</g>';
+   if(r==='J20'){
+     const plus=q.net==='VBAT_RAW';
+     pads+='<path class="body" transform="'+xy(q.x,q.y)+'" d="M-1.3 0H1.3'+(plus?'M0 -1.3V1.3':'')+'" stroke="'+(plus?'#ff8674':'#8ce8ff')+'" stroke-width=".52" stroke-linecap="round"/>';
+   }
    hit+='<g class="pin" id="pin-'+id+'" data-ref="'+r+'" data-pin="'+q.n+'" transform="'+trans+'">'+shape(.12,'transparent')+'</g>';
    if(q.net!=='NC'){
      if(!peers.has(q.net))peers.set(q.net,[]);
@@ -278,30 +313,44 @@ function group(category,name,tag,ids,focus=ids){
  const list=ids.filter(r=>parts[r]); if(list.length)groups.push({category,name,tag,ids:list,focus:focus.filter(r=>parts[r])});
 }
 const section=name=>refs.filter(r=>parts[r].section===name);
-const legs=['왼쪽 앞','오른쪽 앞','왼쪽 뒤','오른쪽 뒤'], codes=['FL','FR','RL','RR'];
+const legs={FL:'왼쪽 앞',FR:'오른쪽 앞',RL:'왼쪽 뒤',RR:'오른쪽 뒤'};
+const joints={HAA:'벌림',HFE:'엉덩관절 굽힘',KFE:'무릎 굽힘'};
+function portName(r){
+ if(r==='J20')return '3S 배터리';
+ if(parts[r].section!=='SERVO')return '';
+ const [leg,axis]=parts[r].value.split(' ');
+ return legs[leg]+' '+joints[axis];
+}
+for(const [leg,ids] of Object.entries(motors))
+ group('다리별 서보 · MG996R',legs[leg]+' '+leg,ids.join(' '),ids);
+group('입력과 전압 변환','3S 배터리','J20 · XT60',['J20']);
+group('입력과 전압 변환','입력 보호','U20 · U21',['U20','U21','Q20'],section('INPUT').filter(r=>r!=='J20'));
+group('입력과 전압 변환','전압·전류 측정','U23 · U24',['U23','U24'],section('SENSE'));
+group('입력과 전압 변환','로직 5 V','U25',['U25','L5'],section('LOGIC'));
+Object.keys(motors).forEach((leg,i)=>{
+ const u='U'+(26+i),f='F'+(1+i);
+ group('입력과 전압 변환',leg+' 6 V',u+' · '+f,[f,u,'L'+(1+i)],section(leg));
+});
 group('헤드와 제어','헤드 회로','U10 · U11',['U10','U11'],section('HEAD').filter(r=>!r.startsWith('J')));
 group('헤드와 제어','카메라','J9',['J9']);
 group('헤드와 제어','OLED','J12 · J13',['J12','J13']);
 group('헤드와 제어','거리 센서','J14–J16',['J14','J15','J16']);
 group('헤드와 제어','제어 MCU','U1',['U1']);
 group('헤드와 제어','디버그','J11',['J11']);
-for(let i=0;i<4;i++)group('다리 · PWM과 피드백',legs[i]+' '+codes[i],'J'+(i+1)+' · J'+(i+5),['J'+(i+1),'J'+(i+5)]);
-group('입력과 전압 변환','3S 입력','J20',['J20','U20','U21'],section('INPUT'));
-group('입력과 전압 변환','로직 5 V','U25',['U25','L5'],section('LOGIC'));
-for(let i=0;i<4;i++)group('입력과 전압 변환',codes[i]+' 6 V','U'+(26+i)+' · J'+(21+i),['J'+(21+i),'U'+(26+i),'L'+(1+i),'F'+(1+i)],section(codes[i]));
+group('헤드와 제어','서보 PWM','U3',['U3']);
+group('헤드와 제어','위치 피드백','U4 · 분압기',['U4'],['U4',...section('FEEDBACK')]);
 $('groups').innerHTML=groups.map((g,i)=>(groups[i-1]?.category===g.category?'':'<div class="caption">'+g.category+'</div>')+
  '<button data-index="'+i+'">'+g.name+'<span>'+g.tag+'</span></button>').join('');
 $('picker').innerHTML=refs.map(r=>'<option value="'+r+'">'+r+'　'+esc(short(r))+(parts[r].dnp?' · 미실장':'')+'</option>').join('');
 function meaning(r,n){
  const i=Number(r.slice(1)),j=n-1;
  if(!r.startsWith('J'))return '';
- if(i<5)return ['접지','벌림','허벅지','무릎'][j];
- if(i<9)return ['3.3 V','접지','벌림','허벅지','무릎'][j];
+ if(parts[r].section==='SERVO')return ['접지','서보 +6 V','PWM 제어','위치 피드백'][j];
  if(i===9)return ['XIAO 전원','접지','D7로 송신','D6에서 수신','D4 데이터','D5 클럭'][j];
  if(i===11)return ['예약','예약','전압 기준','디버그 데이터','접지','디버그 클럭','접지','트레이스','미연결','미연결','미연결','리셋','MCU 수신','MCU 송신'][j];
  if(i===12||i===13)return ['접지','3.3 V','클럭','데이터'][j];
  if(i>=14&&i<=16)return ['3.3 V','접지','클럭','데이터','GPIO1 비움','XSHUT 비움'][j];
- if(i>=20)return j?'접지':i===20?'배터리 +':'서보 +';
+ if(i===20)return j?'배터리 − (접지)':'배터리 +';
  return '';
 }
 let chosen=[],focus=[],pinned=null,last='';
@@ -348,11 +397,12 @@ function choose(r,num=null,groupIndex=-1){
  ss.querySelectorAll('text[data-ref]').forEach(el=>el.classList.toggle('hot',chosen.includes(el.dataset.ref)));
  $('picker').value=r;
  $('detail').innerHTML='<strong>'+esc(g?.name||p.mpn)+'</strong>　'+esc(p.pkg)+(p.dnp?' · 미실장':'');
+ if(r==='J20')$('detail').innerHTML+='<p class="note">위쪽 모서리가 잘린 쪽이 2번 음극(−), 아래쪽 평평한 쪽이 1번 양극(+)입니다. 연결 전 플러그의 극성을 확인하세요.</p>';
+ if(p.section==='SERVO')$('detail').innerHTML+='<p class="note">Molex 5267 · 2.50 mm · 4핀<br>1번 접지는 '+(p.pins[0].y<p.y?'머리':'꼬리')+' 쪽입니다. 4번은 분압 전 위치 신호입니다.</p>';
  $('coords').innerHTML=r+'　'+Math.round(((360-p.a)%360+360)%360)%360+'°'+(p.z!=null?'　높이 '+esc(p.z)+' mm':'')+
   '<br>화면　'+p.x.toFixed(2)+'　'+p.y.toFixed(2)+' mm<br>DXF　 X '+(168-p.y).toFixed(2)+'　Y '+(45-p.x).toFixed(2)+' mm';
  $('pins').innerHTML=chosen.map(ref=>{
-   const n=+ref.slice(1),label=ref[0]==='J'&&n<=8?(n<=4?'PWM':'피드백'):'';
-   return '<div class="tag">'+ref+'　'+label+' <small>'+esc(short(ref))+'</small></div>'+
+   return '<div class="tag">'+ref+'　'+esc(portName(ref))+' <small>'+esc(short(ref))+'</small></div>'+
    parts[ref].pins.map(q=>{
      const id=key(ref,q.n),desc=meaning(ref,+q.n)||(q.net==='NC'?'미연결':'');
      return '<button class="padrow" id="row-'+id+'" data-id="'+id+'" aria-label="'+ref+' '+q.n+'번 '+esc(q.net)+' '+desc+'"><b>'+
@@ -420,7 +470,7 @@ board.onclick=e=>{
  else pin(null);
 };
 new ResizeObserver(()=>view(scale,cx,cy)).observe(board);
-view(1,45,84);choose('J9');layers();
+view(1,45,84);choose(motors.FL[0],null,0);layers();
 </script></body></html>"""
 
 

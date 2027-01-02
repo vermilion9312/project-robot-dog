@@ -645,27 +645,6 @@
     "z": 0.65
   },
   {
-    "ref": "J1",
-    "value": "22035045",
-    "pkg": "5267-04A",
-    "mpn": "22035045",
-    "nets": [
-      "GND",
-      "PWM_00",
-      "PWM_01",
-      "PWM_02"
-    ],
-    "section": "CONTROL",
-    "populate": "FIT",
-    "lcsc": "C185198",
-    "x": 4.5,
-    "y": 32,
-    "a": 90,
-    "w": 12.4,
-    "h": 4.9,
-    "z": 10.2
-  },
-  {
     "ref": "R11",
     "value": "220Ω",
     "pkg": "R0603",
@@ -721,27 +700,6 @@
     "w": 2.82,
     "h": 1.46,
     "z": 0.65
-  },
-  {
-    "ref": "J2",
-    "value": "22035045",
-    "pkg": "5267-04A",
-    "mpn": "22035045",
-    "nets": [
-      "GND",
-      "PWM_03",
-      "PWM_04",
-      "PWM_05"
-    ],
-    "section": "CONTROL",
-    "populate": "FIT",
-    "lcsc": "C185198",
-    "x": 85.5,
-    "y": 32,
-    "a": 270,
-    "w": 12.4,
-    "h": 4.9,
-    "z": 10.2
   },
   {
     "ref": "R14",
@@ -801,27 +759,6 @@
     "z": 0.65
   },
   {
-    "ref": "J3",
-    "value": "22035045",
-    "pkg": "5267-04A",
-    "mpn": "22035045",
-    "nets": [
-      "GND",
-      "PWM_06",
-      "PWM_07",
-      "PWM_08"
-    ],
-    "section": "CONTROL",
-    "populate": "FIT",
-    "lcsc": "C185198",
-    "x": 4.5,
-    "y": 89,
-    "a": 90,
-    "w": 12.4,
-    "h": 4.9,
-    "z": 10.2
-  },
-  {
     "ref": "R17",
     "value": "220Ω",
     "pkg": "R0603",
@@ -877,27 +814,6 @@
     "w": 2.82,
     "h": 1.46,
     "z": 0.65
-  },
-  {
-    "ref": "J4",
-    "value": "22035045",
-    "pkg": "5267-04A",
-    "mpn": "22035045",
-    "nets": [
-      "GND",
-      "PWM_09",
-      "PWM_10",
-      "PWM_11"
-    ],
-    "section": "CONTROL",
-    "populate": "FIT",
-    "lcsc": "C185198",
-    "x": 85.5,
-    "y": 89,
-    "a": 270,
-    "w": 12.4,
-    "h": 4.9,
-    "z": 10.2
   },
   {
     "ref": "R20",
@@ -1015,94 +931,6 @@
     "w": 2.32,
     "h": 1.52,
     "z": 1.1
-  },
-  {
-    "ref": "J5",
-    "value": "22035055",
-    "pkg": "5267-05A",
-    "mpn": "22035055",
-    "nets": [
-      "MAIN_3V3",
-      "GND",
-      "FB_00",
-      "FB_01",
-      "FB_02"
-    ],
-    "section": "CONTROL",
-    "populate": "FIT",
-    "lcsc": "C293436",
-    "x": 4.5,
-    "y": 53,
-    "a": 90,
-    "w": 14.9,
-    "h": 4.9,
-    "z": 10.2
-  },
-  {
-    "ref": "J6",
-    "value": "22035055",
-    "pkg": "5267-05A",
-    "mpn": "22035055",
-    "nets": [
-      "MAIN_3V3",
-      "GND",
-      "FB_03",
-      "FB_04",
-      "FB_05"
-    ],
-    "section": "CONTROL",
-    "populate": "FIT",
-    "lcsc": "C293436",
-    "x": 85.5,
-    "y": 53,
-    "a": 270,
-    "w": 14.9,
-    "h": 4.9,
-    "z": 10.2
-  },
-  {
-    "ref": "J7",
-    "value": "22035055",
-    "pkg": "5267-05A",
-    "mpn": "22035055",
-    "nets": [
-      "MAIN_3V3",
-      "GND",
-      "FB_06",
-      "FB_07",
-      "FB_08"
-    ],
-    "section": "CONTROL",
-    "populate": "FIT",
-    "lcsc": "C293436",
-    "x": 4.5,
-    "y": 117,
-    "a": 90,
-    "w": 14.9,
-    "h": 4.9,
-    "z": 10.2
-  },
-  {
-    "ref": "J8",
-    "value": "22035055",
-    "pkg": "5267-05A",
-    "mpn": "22035055",
-    "nets": [
-      "MAIN_3V3",
-      "GND",
-      "FB_09",
-      "FB_10",
-      "FB_11"
-    ],
-    "section": "CONTROL",
-    "populate": "FIT",
-    "lcsc": "C293436",
-    "x": 85.5,
-    "y": 117,
-    "a": 270,
-    "w": 14.9,
-    "h": 4.9,
-    "z": 10.2
   },
   {
     "ref": "R23",
@@ -1945,20 +1773,20 @@
   },
   {
     "ref": "J20",
-    "mpn": "WIRE-2",
-    "pkg": "POWER2",
+    "mpn": "XT60PB-M",
+    "pkg": "XT60PB-M",
     "value": "BAT 3S IN",
     "nets": [
       "VBAT_RAW",
       "GND"
     ],
     "section": "INPUT",
-    "x": 45,
-    "y": 164.6,
-    "a": 0,
-    "w": 11.2,
-    "h": 5.4,
-    "z": 4.8
+    "x": 83.5,
+    "y": 145.5,
+    "a": 90,
+    "w": 15.8,
+    "h": 8.6,
+    "z": 19.3
   },
   {
     "ref": "U20",
@@ -2779,23 +2607,6 @@
     "z": 3.2
   },
   {
-    "ref": "J21",
-    "mpn": "WIRE-2",
-    "pkg": "POWER2",
-    "value": "6V FL",
-    "nets": [
-      "SERVO_6V_FL",
-      "GND"
-    ],
-    "section": "FL",
-    "x": 7.6,
-    "y": 103.25,
-    "a": 180,
-    "w": 11.2,
-    "h": 5.4,
-    "z": 4.8
-  },
-  {
     "ref": "R120",
     "mpn": "0603WAF9102T5E",
     "pkg": "R0603",
@@ -3040,23 +2851,6 @@
     "w": 7.1,
     "h": 3.25,
     "z": 3.2
-  },
-  {
-    "ref": "J22",
-    "mpn": "WIRE-2",
-    "pkg": "POWER2",
-    "value": "6V FR",
-    "nets": [
-      "SERVO_6V_FR",
-      "GND"
-    ],
-    "section": "FR",
-    "x": 82.4,
-    "y": 103.25,
-    "a": 0,
-    "w": 11.2,
-    "h": 5.4,
-    "z": 4.8
   },
   {
     "ref": "R123",
@@ -3305,23 +3099,6 @@
     "z": 3.2
   },
   {
-    "ref": "J23",
-    "mpn": "WIRE-2",
-    "pkg": "POWER2",
-    "value": "6V RL",
-    "nets": [
-      "SERVO_6V_RL",
-      "GND"
-    ],
-    "section": "RL",
-    "x": 7.6,
-    "y": 132.25,
-    "a": 180,
-    "w": 11.2,
-    "h": 5.4,
-    "z": 4.8
-  },
-  {
     "ref": "R126",
     "mpn": "0603WAF9102T5E",
     "pkg": "R0603",
@@ -3568,23 +3345,6 @@
     "z": 3.2
   },
   {
-    "ref": "J24",
-    "mpn": "WIRE-2",
-    "pkg": "POWER2",
-    "value": "6V RR",
-    "nets": [
-      "SERVO_6V_RR",
-      "GND"
-    ],
-    "section": "RR",
-    "x": 82.4,
-    "y": 132.25,
-    "a": 0,
-    "w": 11.2,
-    "h": 5.4,
-    "z": 4.8
-  },
-  {
     "ref": "R129",
     "mpn": "0603WAF9102T5E",
     "pkg": "R0603",
@@ -3770,5 +3530,713 @@
     "w": 2.32,
     "h": 1.52,
     "z": 1.1
+  },
+  {
+    "ref": "J1",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FL HAA",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FL",
+      "PWM_00",
+      "SERVO_FB_00"
+    ],
+    "x": 4.5,
+    "y": 27.5,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J31",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FL HFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FL",
+      "PWM_01",
+      "SERVO_FB_01"
+    ],
+    "x": 4.5,
+    "y": 43,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J32",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FL KFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FL",
+      "PWM_02",
+      "SERVO_FB_02"
+    ],
+    "x": 4.5,
+    "y": 59,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J2",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FR HAA",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FR",
+      "PWM_03",
+      "SERVO_FB_03"
+    ],
+    "x": 85.5,
+    "y": 27.5,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J33",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FR HFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FR",
+      "PWM_04",
+      "SERVO_FB_04"
+    ],
+    "x": 85.5,
+    "y": 43,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J34",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "FR KFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_FR",
+      "PWM_05",
+      "SERVO_FB_05"
+    ],
+    "x": 85.5,
+    "y": 59,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J3",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RL HAA",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RL",
+      "PWM_06",
+      "SERVO_FB_06"
+    ],
+    "x": 4.5,
+    "y": 87.5,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J35",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RL HFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RL",
+      "PWM_07",
+      "SERVO_FB_07"
+    ],
+    "x": 4.5,
+    "y": 115,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J36",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RL KFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RL",
+      "PWM_08",
+      "SERVO_FB_08"
+    ],
+    "x": 4.5,
+    "y": 129.6,
+    "a": 90,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J4",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RR HAA",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RR",
+      "PWM_09",
+      "SERVO_FB_09"
+    ],
+    "x": 85.5,
+    "y": 87.5,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J37",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RR HFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RR",
+      "PWM_10",
+      "SERVO_FB_10"
+    ],
+    "x": 85.5,
+    "y": 115,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "J38",
+    "pkg": "5267-04A",
+    "mpn": "22-03-5045",
+    "section": "SERVO",
+    "value": "RR KFE",
+    "lcsc": "C185198",
+    "populate": "FIT",
+    "nets": [
+      "GND",
+      "SERVO_6V_RR",
+      "PWM_11",
+      "SERVO_FB_11"
+    ],
+    "x": 85.5,
+    "y": 129.6,
+    "a": 270,
+    "w": 12.4,
+    "h": 4.9,
+    "z": 10.2
+  },
+  {
+    "ref": "R140",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_00",
+      "FB_00"
+    ],
+    "x": 59.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R152",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_00",
+      "GND"
+    ],
+    "x": 59.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R141",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_01",
+      "FB_01"
+    ],
+    "x": 61.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R153",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_01",
+      "GND"
+    ],
+    "x": 61.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R142",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_02",
+      "FB_02"
+    ],
+    "x": 63.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R154",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_02",
+      "GND"
+    ],
+    "x": 63.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R143",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_03",
+      "FB_03"
+    ],
+    "x": 65.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R155",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_03",
+      "GND"
+    ],
+    "x": 65.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R144",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_04",
+      "FB_04"
+    ],
+    "x": 67.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R156",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_04",
+      "GND"
+    ],
+    "x": 67.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R145",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_05",
+      "FB_05"
+    ],
+    "x": 69.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R157",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_05",
+      "GND"
+    ],
+    "x": 69.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R146",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_06",
+      "FB_06"
+    ],
+    "x": 71.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R158",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_06",
+      "GND"
+    ],
+    "x": 71.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R147",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_07",
+      "FB_07"
+    ],
+    "x": 73.67,
+    "y": 38.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R159",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_07",
+      "GND"
+    ],
+    "x": 73.67,
+    "y": 42.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R148",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_08",
+      "FB_08"
+    ],
+    "x": 72.25,
+    "y": 64.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R160",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_08",
+      "GND"
+    ],
+    "x": 72.25,
+    "y": 60.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R149",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_09",
+      "FB_09"
+    ],
+    "x": 70.15,
+    "y": 64.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R161",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_09",
+      "GND"
+    ],
+    "x": 70.15,
+    "y": 60.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R150",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_10",
+      "FB_10"
+    ],
+    "x": 68.05,
+    "y": 64.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R162",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_10",
+      "GND"
+    ],
+    "x": 68.05,
+    "y": 60.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R151",
+    "value": "56k",
+    "mpn": "0603WAF5602T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "SERVO_FB_11",
+      "FB_11"
+    ],
+    "x": 65.95,
+    "y": 64.25,
+    "a": 90,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
+  },
+  {
+    "ref": "R163",
+    "value": "47k",
+    "mpn": "0603WAF4702T5E",
+    "pkg": "R0603",
+    "section": "FEEDBACK",
+    "lcsc": "",
+    "populate": "FIT",
+    "nets": [
+      "FB_11",
+      "GND"
+    ],
+    "x": 65.95,
+    "y": 60.85,
+    "a": 270,
+    "w": 2.82,
+    "h": 1.46,
+    "z": 0.65
   }
 ]

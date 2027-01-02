@@ -107,22 +107,44 @@ def _leg(b, i, leg):
         copper(vout, (-13.34, 7.96), (-12.70, 7.32), (-7.10, 7.32),
                (-7.10, 12.19), (-12.70, 12.19), (-13.34, 11.55))
 
-    # Post-fuse lead, mirrored for each side. The rear leads are closer
-    # to their fuses than the front leads. J21..24 are plated wire holes.
-    lead = f'J{21 + i}'
-    gx, gy = b.pad(lead, 2)
-    b.fill(gnd, 1, [(gx - 2.40, gy), (gx + 2.40, gy),
-                    (gx + 2.40, gy + 3.80), (gx - 2.40, gy + 3.80)])
-    for u in (-1.9, -.95, 0, .95, 1.9):
-        b.via(gnd, gx + u, gy + 3.30, diameter=.6, hole=.3)
+    _feed(b, i, leg)
+
+
+# Each fuse feeds three individual pin-2 connections. Pin 1 is plated
+# directly into the solid L2 ground plane. PWM and FB leave on the top.
+HEADERS = (('J1', 'J31', 'J32'), ('J2', 'J33', 'J34'),
+           ('J3', 'J35', 'J36'), ('J4', 'J37', 'J38'))
+
+
+def _feed(b, i, leg):
+    from shapely.geometry import LineString
+
     post = f'SERVO_6V_{leg}'
     fx, fy = b.pad(f'F{1 + i}', 2)
-    jx, jy = b.pad(lead, 1)
-    sign = 1 if i % 2 else -1
-    junction = (jx - sign * 2.40, fy - 5.38)
-    path = [(fx - sign * 1.80, fy + 1.40), (fx - sign * 1.80, fy - 1.58), junction]
+    # Mirror the entire run, including the short via landing at each fuse.
+    def x(u):
+        return 90-u if i % 2 else u
+
+    for layer, end in [(1, 1.32), (2, -1.42)]:
+        b.fill(post, layer, [(x(u), fy+v) for u, v in [
+            (13.14, -3.52), (16.86, -3.52), (16.86, end), (13.14, end)]])
+    for dx in (-1.44, -.48, .48, 1.44):
+        for dy in (-3.05, -1.90):
+            b.via(post, fx+dx, fy+dy)
+
+    taps = [b.pad(ref, 2) for ref in HEADERS[i]]
     if i < 2:
-        path.append((jx - sign * 2.40, jy))
-    path.extend([(jx + sign * 2.40, min(jy, junction[1])),
-                 (jx + sign * 2.40, fy - 2.70), (fx + sign * 2.70, fy + 1.40)])
-    b.fill(post, 1, path)
+        # L4 clears the edge slots and side-steps the U25 via bank.
+        width, rail = 4., 8.3
+        path = [(15, 111.05), (11.9, 107.95), (11.9, 84.10),
+                (13.80, 82.20), (18.70, 82.20), (20.80, 80.10),
+                (20.80, 71.90), (rail, 59.40), (rail, taps[0][1]-1)]
+    else:
+        width, rail = 3.5, 7.45
+        path = [(15, 134.55), (11.30, 134.55),
+                (rail, 130.70), (rail, taps[0][1]-1)]
+    stripe = LineString([(x(u), v) for u, v in path]).buffer(
+        width/2, cap_style='flat', join_style='mitre')
+    b.fill(post, 2, list(stripe.exterior.coords)[:-1])
+    for px, py in taps:
+        b.line(post, 2, 1.55, [(px, py), (x(rail), py)])

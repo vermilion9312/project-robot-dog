@@ -1,4 +1,4 @@
-"""Electrical and package inputs for the integrated, unrouted 3S power section.
+"""Electrical and package inputs for the integrated 3S power section.
 
 Coordinates are mm, viewed from above, +X right, +Y down. Parts contain the
 actual package-pin order. Empty string denotes an intentional no-connect.
@@ -69,7 +69,7 @@ V3 = 'POWER_3V3'
 # External: protected 3S pack, main fuse and user disconnect upstream of J20.
 # LM74700-Q1 VCAP, GND, EN, CATHODE, GATE, ANODE. Raw input enters source.
 s = 'INPUT'
-add('J20', 'WIRE-2', 'POWER2', 'BAT 3S IN', ['VBAT_RAW', G], s)
+add('J20', 'XT60PB-M', 'XT60PB-M', 'BAT 3S IN', ['VBAT_RAW', G], s)
 add('U20', 'LM74700QDBVRQ1', 'SOT23-6', 'LM74700-Q1',
     ['RB_VCAP', G, 'VBAT_RAW', 'SHUNT_HI', 'RB_GATE', 'VBAT_RAW'], s)
 add('Q20', 'BSC010N04LS6ATMA1', 'TDSON8', 'BSC010N04LS6',
@@ -133,7 +133,7 @@ for i,s in enumerate(['FL','FR','RL','RR']):
         [EN, fb, G, 'PWR_FAULT_N', ss, sw, boot, VIN, G, mode], s)
     add('L'+str(i+1), 'XAL7030-332MEC', 'XAL7030', '3.3uH', [sw, out], s)
     add('F'+str(i+1), '0451010.MRL', 'F2410', '10A', [out, cable], s)
-    add('J'+str(21+i), 'WIRE-2', 'POWER2', '6V '+s, [cable, G], s)
+    # The fused rail feeds three individual servo connectors on sheet 02.
     r=120+3*i
     resistor(r, '9102', '91k', out, fb, s)
     resistor(r+1, '1002', '10k', fb, G, s)

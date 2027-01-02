@@ -34,30 +34,27 @@ def pin(r,n,s,x,y,h=.9,a=0):
     return put(str(n)+' '+s,x,y,h,'pin',r,n,a)
 leg=['FL','FR','RL','RR']
 motors=['HAA','HFE','KFE']
-for i in range(1,9):
-    r=f'J{i}';p=parts[r];left=i%2
-    names=(['GND'] if i<=4 else ['3V3','GND'])+motors
-    y=p['y']-1.25*(len(names)-1)
-    group(r,leg[(i-1)%4]+(' PWM' if i<=4 else ' FB'),11.6 if left else 78.4,y-2.3,.93)
-    for j,s in enumerate(names):
-        pin(r,j+1,s,10.85 if left else 79.15,y+2.5*(j if left else len(names)-1-j),.91)
+import direct_schematic
+for i,q in enumerate(direct_schematic.servos):
+    r=q['ref'];p=parts[r];left=p['a']==90
+    group(r,p['value'],11.45 if left else 78.55,p['y']+(6.13 if i in (0,3) else -6.13),.87)
+    for j,name in enumerate(['GND','+6V','PWM','FB']):
+        pin(r,j+1,name,10.22 if left else 79.78,p['y']+(2.5*j-3.75)*(1 if left else -1),.85)
 for i,name in [(9,'XIAO'),(12,'OLED L'),(13,'OLED R'),(14,'TOF L'),(15,'TOF C'),(16,'TOF R')]:
     r=f'J{i}';p=parts[r];x,y=p['x'],p['y']
     group(r,name,x,1.25 if y<10 else 13.03,.92)
     signals=['5V','GND','TX1','RX1','SDA','SCL'] if i==9 else (
         ['GND','3V3','SCL','SDA'] if i<14 else ['3V3','GND','SCL','SDA','NC','NC'])
     for j,s in enumerate(signals):
-        pin(r,j+1,s,x+1.25*(len(signals)-1-2*j),y+5.55,.86,90)
+        pin(r,j+1,s,x+1.25*(len(signals)-1-2*j),y+(5.14 if i in (12,13) else 5.55),.78 if i in (12,13) else .86,90)
 group('J11','STDC14',65,25.95,.97)
 for i,s in enumerate(['NC','NC','3V3','SWDIO','GND','SWCLK','GND','SWO','NC','NC','NC','NRST','RX2','TX2']):
     pin('J11',i+1,s,58 if i%2==0 else 72,32-3.81+1.27*(i//2),.78)
-for i in range(5):
-    r=f'J{20+i}';p=parts[r];x,y=p['x'],p['y']
-    group(r,'BAT 3S' if not i else leg[i-1]+' 6V',x,y-5.8,1.03)
-    for j,s in enumerate(['+VB' if not i else '+6V','GND']):
-        pin(r,j+1,s,x+(j*6-3)*(-1 if p['a']==180 else 1),y-3.8,.94)
+group('J20','3S IN',73.6,146.1,.98)
+pin('J20',1,'+VB',75.95,149.10,.91)
+pin('J20',2,'GND',70.5,141.9,.91)
 put('ROBOTDOG',45,115,1.2,'title')
-put('J  V0.8  4L',45,117.5,.9,'title')
+put('J  V0.9  4L',45,117.5,.9,'title')
 put('FRONT',25.2,2,.85)
 put('RESET',20.2,60.65,.91)
 put('5V',18,81.5,.97)
@@ -66,7 +63,7 @@ put('HFE  HIP FLEX',70.45,87.6,.92)
 put('KFE  KNEE FLEX',70.45,89.95,.92)
 put('12 AXIS  /  3S',45,120,.8)
 put('3S FUSED INPUT',45,148,.95)
-if len([l for l in labels if l['role']=='group'])!=20 or len([l for l in labels if l['role']=='pin'])!=92:
+if len([l for l in labels if l['role']=='group'])!=20 or len([l for l in labels if l['role']=='pin'])!=96:
     raise ValueError('Check connector silk')
 # Signal abbreviations on each connector can be read without the HTML viewer.
 # Reserve both edges of every connector before fitting nearby component IDs.

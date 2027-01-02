@@ -5,15 +5,37 @@
   "mount_holes": 8,
   "post_holes": 2,
   "r1_arcs": 4,
-  "parts": 199,
+  "parts": 223,
   "envelope_errors": [],
   "rear_over_6_5_mm": [
+    "J20",
     "J3",
+    "J35",
+    "J36",
     "J4",
-    "J7",
-    "J8"
+    "J37",
+    "J38"
   ],
-  "mating_checks": 14,
+  "stowed_plug_intersections": [
+    [
+      "J20",
+      "BAT_XT60"
+    ],
+    [
+      "J20_plug",
+      "BAT_XT60"
+    ],
+    [
+      "J38_plug",
+      "BAT_XT60"
+    ]
+  ],
+  "closest_plugs_mm": [
+    "J12_plug",
+    "J1_plug",
+    0.2
+  ],
+  "mating_checks": 19,
   "solder_tail_checks": 19,
   "frame_contacts": []
 }

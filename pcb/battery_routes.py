@@ -1,5 +1,7 @@
 """3S pack input, reverse polarity protection and shunt bank, top-view mm."""
 
+from pack_connector import board_pads
+
 flips = ['C100', 'C101']
 
 
@@ -11,25 +13,42 @@ def route(b):
         for x, y in points:
             b.via(net, x, y, .75, .40)
 
-    # J20.1 to Q20 sources. Keep the gate and the ANODE pickup separate
-    # from the high-current fanout. J20's plated barrel joins both faces.
+    for number, _, x, y, _ in board_pads():
+        px, py = b.pad('J20', int(number))
+        if abs(px - x) > .005 or abs(py - y) > .005:
+            raise ValueError('J20 rotation or contact positions changed')
+
+    # Rear-right XT60PB-M to Q20. Use both faces of the board and turn
+    # inside the Ø9 mounting tool envelope. The main back run is 10.50 mm
+    # wide below the monitor circuit. Top copper is continuous past U21.
+    # J20 is a plated connector, not a wire landing.
     source = [(36, 158.30), (37.80, 156.50)]
-    pack = [(45.10, 166.45), (44.30, 167.25), (36.80, 167.25), (36, 166.45)]
-    b.fill(raw, top, source + [(43.20, 156.50), (43.20, 157.90),
-                               (44.48, 159.18), (45.10, 159.18)] + pack)
-    b.fill(raw, bottom, source + [(44.10, 156.50), (45.10, 157.50)] + pack)
+    pad = [(80.20, 145.50), (87.90, 145.50), (88.60, 146.20),
+           (88.60, 152.90), (87.90, 153.60), (83.70, 153.60),
+           (80.50, 156.80), (80.50, 161.00), (74.25, 167.25),
+           (36.80, 167.25), (36, 166.45)]
+    b.fill(raw, top, source + [
+        (43.20, 156.50), (43.20, 157.90), (44.48, 159.18),
+        (53.00, 159.18), (56.02, 162.20), (68.00, 162.20),
+        (74.80, 155.40), (75.50, 155.40), (75.50, 150.20)] + pad)
+    b.fill(raw, bottom, source + [
+        (44.10, 156.50), (46.30, 158.70), (52.40, 158.70),
+        (54.35, 156.75), (68.95, 156.75)] + pad)
     stitch(raw, [(38.05, 157.15)] +
            [(37.15 + 1.6*i, 158.55) for i in range(4)] +
            [(36.50 + 1.6*i, 159.95) for i in range(6)] +
-           [(37.15 + 1.6*i, 161.35) for i in range(5)])
+           [(37.15 + 1.6*i, 161.35) for i in range(5)] +
+           [(45.45, 161.35 + 1.6*i) for i in range(4)] +
+           [(x, y) for x in (55.0, 70.0) for y in (163.05, 164.60, 166.15)] +
+           [(x, y) for x in (77.50, 79.10) for y in (150.0, 151.6, 153.2, 154.8, 156.4)])
 
-    # Parallel return paths from the battery negative lug to the GND plane.
+    # Plated pin 2 and ten GND stitches distribute the return onto L2.
     for layer in (top, bottom):
-        b.fill('GND', layer, [(45.55, 159.20), (51.40, 159.20), (52.20, 160),
-                              (52.20, 166.45), (51.40, 167.25), (45.55, 167.25)])
-    stitch('GND', [(47.00 + 1.6*i, 159.90) for i in range(3)] +
-           [(46.20 + 1.6*i, 161.30) for i in range(4)] +
-           [(51.25, y) for y in (162.70, 164.30, 165.90)])
+        b.fill('GND', layer, [
+            (79.00, 138.00), (88.00, 138.00), (88.60, 138.60),
+            (88.60, 145.15), (79.00, 145.15), (78.40, 144.55), (78.40, 138.60)])
+    stitch('GND', [(x, y) for x in (79.40, 87.60) for y in
+                   (138.80, 140.25, 141.70, 143.15, 144.60)])
 
     # Q20 exposed drain and pins 5..8 to D20.K and all four shunts.
     # The deeper cutout on top clears D20.A. Bottom stays wide under it.

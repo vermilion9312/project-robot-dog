@@ -1,4 +1,4 @@
-"""Draw outer routing layers. Usage: python -B pcb/route_preview.py WORK [OUTPUT.png]"""
+"""Draw outer routing layers. Usage: python -B pcb/route_preview.py q9b [OUTPUT.png]"""
 from functools import lru_cache
 from pathlib import Path
 import json
@@ -8,14 +8,15 @@ import sys
 from PIL import Image, ImageColor, ImageDraw, ImageFont
 
 from board_dxf import holes, outline
-from route_board import Board, MM, ORIG, ROOT, traces
+from direct_schematic import LEGS, servos
+from route_board import Board, ROOT, traces
 
 
 # The two panels use PCB coordinates directly. Bottom copper is seen through
 # the board, so that all terminal and via locations line up across the page.
 SCALE = 20
 PANEL_W, PANEL_H = 90 * SCALE, 168 * SCALE
-EDGE, GUTTER, Y0 = 172, 800, 360
+EDGE, GUTTER, Y0 = 204, 890, 360
 X1, X4 = EDGE, EDGE + PANEL_W + GUTTER
 W, H = X4 + PANEL_W + EDGE, Y0 + PANEL_H + 166
 BG, PCB, BORDER = '#080f1a', '#112336', '#44647d'
@@ -27,7 +28,6 @@ COLORS = {
     'SW': '#cb814d', 'FL': '#35dca6', 'FR': '#44bde6',
     'RL': '#abd75c', 'RR': '#ef80ab', 'NC': '#6a7382',
 }
-LEGS = ('FL', 'FR', 'RL', 'RR')
 
 
 def category(net):
@@ -35,8 +35,10 @@ def category(net):
         return 'NC'
     if net in COLORS:
         return net
-    if net.startswith(('PWM_', 'FB_')):
-        return net.split('_')[0]
+    if net.startswith('PWM_'):
+        return 'PWM'
+    if net.startswith(('FB_', 'SERVO_FB_')):
+        return 'FB'
     if net.endswith('_SW'):
         return 'SW'
     if net.endswith(('_5V', '_3V3')):
@@ -67,14 +69,12 @@ def font(size, weight):
 
 
 def drills(b):
-    """Use the footprint drill diameter, including the wire terminals."""
-    data = json.loads((ORIG / 'exports/pcb/geometry.json').read_bytes())
-    for part in data['parts']:
-        for pad in part['pads']:
-            if pad['hole']:
-                kind, diameter = pad['hole']
-                assert kind == 'ROUND', kind
-                yield (*b.pad(part['ref'], pad['num']), diameter * MM)
+    """Plated header pins, the two J11 alignment holes and routing vias."""
+    for key, (_, x, y, layer) in b.pins.items():
+        if layer == 3:
+            yield x, y, 4.6 if key.startswith('J20.') else .85
+    for y in (28.825, 35.175):
+        yield 65, y, 1.02
     for _, x, y, _, diameter in b.vias:
         yield x, y, diameter
 
@@ -129,7 +129,7 @@ def render(b, pending):
         pen.line((x, y, end, y), RULE, 3)
 
     label(EDGE, 105, '로봇견 통합 기판   /   외층 배선도', 84, weight=800)
-    label(W - EDGE, 105, 'MG125-J     ·     4층     ·     90 × 168 mm', 55, SUB, 600, 'rm')
+    label(W - EDGE, 105, 'MG125-J     /     v0.9     ·     4층     ·     90 × 168 mm', 55, SUB, 600, 'rm')
     label(EDGE, 212, '두 면 모두 부품면에서 본 방향입니다.  L2 접지면, L3 전원면과 외층의 접지 보강면은 생략했습니다.', 44, SUB)
     if pending:
         label(W - EDGE, 212, f'검토 중   ·   미배선 경로 {pending}개', 42, COLORS['SHUNT_HI'], 700, 'rm')
@@ -139,43 +139,57 @@ def render(b, pending):
         label(origin, 299, title, 55, weight=700)
         rule(origin + 340, 305, origin + PANEL_W)
         page.paste(panel(b, side, bores), (origin, Y0))
-        # Identify side connectors without covering any tracks or pads.
-        for i in range(4):
-            left = i % 2 == 0
-            x, sign = (origin, -1) if left else (origin + PANEL_W, 1)
-            for j, group in ((1 + i, 'PWM'), (5 + i, 'FB'), (21 + i, LEGS[i])):
-                ref = f'J{j}'
-                ys = [v[2] for k, v in b.pins.items() if k.startswith(ref + '.')]
-                y = Y0 + SCALE * sum(ys) / len(ys)
-                pen.line((x + 12 * sign, y, x + 43 * sign, y), COLORS[group], 4)
-                label(x + 56 * sign, y, ref, 39, COLORS[group], 700, 'rm' if left else 'lm')
-        label(origin + PANEL_W // 2, Y0 + PANEL_H + 66, 'J20   배터리 입력', 44,
-              COLORS['VBAT_RAW'], 700, 'mm')
+        # Keep the callout outside the board. The exact centre and side
+        # follow the pins, including connectors rotated through 180 degrees.
+        def callout(ref, last_pin, name, color):
+            px, py = b.pad(ref, 1)
+            _, end_y = b.pad(ref, last_pin)
+            y = Y0 + SCALE * (py + end_y) / 2
+            x, sign, anchor = ((origin, -1, 'rm') if px < 45 else
+                               (origin + PANEL_W, 1, 'lm'))
+            pen.line((x + 10 * sign, y, x + 40 * sign, y), color, 4)
+            label(x + 51 * sign, y - 25, ref, 43, color, 750, anchor)
+            label(x + 51 * sign, y + 25, name, 34, SUB, 550, anchor)
 
-    mid, a, z = W // 2, W // 2 - 230, W // 2 + 230
+        for port in servos:
+            leg, axis = port['value'].split()
+            callout(port['ref'], 4, axis, COLORS[leg])
+        callout('J20', 2, 'XT60', COLORS['VBAT_RAW'])
+        label(origin, Y0 + PANEL_H + 67, 'MG996R    ·    4핀 서보 단자 12개', 44, SUB, 600)
+        label(origin + PANEL_W, Y0 + PANEL_H + 67, 'J20    XT60    ·    배터리 입력', 44,
+              COLORS['VBAT_RAW'], 700, 'rm')
+
+    mid, a, z = W // 2, W // 2 - 244, W // 2 + 244
     pen.polygon([(mid, 322), (mid - 27, 377), (mid, 367), (mid + 27, 377)], INK)
     label(mid, 436, '헤드 방향', 47, weight=700, anchor='mm')
 
     def group(y, heading, rows):
-        label(a, y, heading, 47, weight=700)
-        rule(a, y + 61, z)
+        label(a, y, heading, 46, weight=700)
+        rule(a, y + 53, z)
         for i, (key, name) in enumerate(rows):
-            center = y + 135 + i * 98
+            center = y + 117 + i * 85
             pen.rounded_rectangle((a, center - 13, a + 54, center + 13), 5, COLORS[key])
             label(a + 84, center, name, 41)
 
-    group(630, '신호 배선', [('PWM', '서보 PWM'), ('FB', '위치 피드백'), ('signal', '기타 신호')])
-    group(1160, '전원과 접지', [('3V3', '3.3 V'), ('5V', '5 V'), ('GND', 'GND'),
+    group(590, '신호 배선', [('PWM', '서보 PWM'), ('FB', '위치 피드백'), ('signal', '기타 신호')])
+    group(1020, '전원과 접지', [('3V3', '3.3 V'), ('5V', '5 V'), ('GND', 'GND'),
                              ('SW', '강압기 SW')])
-    group(1810, '배터리 경로', [('VBAT_RAW', '입력 양극'), ('SHUNT_HI', '션트 전단'),
+    group(1535, '배터리 경로', [('VBAT_RAW', '입력 양극'), ('SHUNT_HI', '션트 전단'),
                               ('VBAT_PROTECTED', '션트 후단')])
-    group(2350, '다리별 6.06 V', [
-        (leg, f'J{21 + i}   {leg}   {name}')
+    group(1965, '다리별 6.06 V', [
+        (leg, f'{leg}    {name}    F{i + 1}')
         for i, (leg, name) in enumerate(zip(LEGS, ('왼쪽 앞', '오른쪽 앞', '왼쪽 뒤', '오른쪽 뒤')))
     ])
-    label(a, 2895, '다리별로 퓨즈 양쪽에', 37, SUB)
-    label(a, 2950, '같은 색을 썼습니다.', 37, SUB)
-    rule(a, 3080, z)
+    label(a, 2440, '각 퓨즈의 앞뒤 배선은', 36, SUB)
+    label(a, 2494, '같은 색으로 표시했습니다.', 36, SUB)
+    label(a, 2635, 'Molex 5267  4핀', 46, weight=700)
+    rule(a, 2688, z)
+    for i, (key, name) in enumerate([('GND', 'GND'), ('signal', '6 V 전원'),
+                                    ('PWM', 'PWM'), ('FB', '아날로그 피드백')]):
+        y = 2752 + 85*i
+        label(a + 27, y, str(i+1), 43, COLORS[key], 750, 'mm')
+        label(a + 84, y, name, 41)
+    rule(a, 3100, z)
     pad_color = tint(COLORS['signal'], .48)
     pen.rectangle((a + 4, 3158, a + 48, 3192), pad_color)
     label(a + 84, 3175, '패드', 41)

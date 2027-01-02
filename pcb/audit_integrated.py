@@ -27,11 +27,25 @@ def audit(proj,captures):
     layers=g['stackup']['layers']
     copper=[l['layerId'] for l in layers if l['kind']=='copper']
     check(copper==[1,15,16,2] and mm(g['stackup']['totalThickness'])==1.6,'stackup')
-    check(len(g['parts'])==len(parts)==len(n['components'])==199,'component count')
+    check(len(g['parts'])==len(parts)==len(n['components'])==223,'component count')
     pads={(p['ref'],int(q['num'])):q['net'] for p in g['parts'] for q in p['pads']}
     sch={(c['props']['Designator'],int(k)):v['net'] for c in n['components'].values() for k,v in c['pinInfoMap'].items()}
     pinlist={(ref,i+1):net for ref,p in parts.items() for i,net in enumerate(p['nets'])}
-    check(pads==sch==pinlist and len(pads)==655,'Schematic, design list or PCB net mismatch')
+    check(pads==sch==pinlist and len(pads)==707,'Schematic, design list or PCB net mismatch')
+    ports=[]
+    for ch in range(12):
+        leg,axis=divmod(ch,3)
+        ref='J'+str(1+leg if axis==0 else 30+leg*2+axis)
+        name=('FL','FR','RL','RR')[leg]
+        rail='SERVO_6V_'+name
+        raw,div=f'SERVO_FB_{ch:02}',f'FB_{ch:02}'
+        check([pads[ref,k] for k in range(1,5)]==['GND',rail,f'PWM_{ch:02}',raw],ref+' servo pinout')
+        check(pads['F'+str(leg+1),2]==rail and sum(v==rail for v in pads.values())==4,'Fuse '+name)
+        check(pads[f'R{140+ch}',1]==raw and pads[f'R{140+ch}',2]==pads[f'R{152+ch}',1]==div
+              and pads[f'R{152+ch}',2]=='GND' and pads['U4',9-ch if ch<8 else 31-ch]==div,'ADC '+div)
+        check(parts[ref]['mpn']=='22-03-5045','5267 motor connector')
+        ports.append({'ref':ref,'leg':name,'axis':('HAA','HFE','KFE')[axis],'channel':ch})
+    check(not set(parts).intersection({f'J{k}' for k in (5,6,7,8,21,22,23,24)}),'Obsolete connectors')
     check(not verify() and list(parts.values())==load(OUT/'parts.json'),'Incorrect placement plan')
     for p in g['parts']:
         r=p['ref'];t=parts[r]
@@ -43,6 +57,13 @@ def audit(proj,captures):
                 check(q['layer']==12 and mm(q['hole'][1])==.85 and abs(mm(q['shape'][1])-1.7)<.005,'5267 geometry')
             for a,b in zip(pins,pins[1:]):
                 check(abs(math.hypot(a['x']-b['x'],a['y']-b['y'])*MM-2.5)<.004,'5267 pitch')
+        if r=='J20':
+            check(t['pkg']=='XT60PB-M' and len(p['pads'])==2,'Battery connector')
+            for q in p['pads']:
+                plus=int(q['num'])==1
+                check(q['layer']==12 and mm(q['hole'][1])==4.60 and abs(mm(q['shape'][1])-6.25)<.004
+                      and q['net']==('VBAT_RAW' if plus else 'GND') and abs(mm(q['x'])-83.5)<.003
+                      and abs(-mm(q['y'])-(149.1 if plus else 141.9))<.003,'XT60 pinout')
         if t['pkg']=='RPA10':
             q=next(q for q in p['pads'] if str(q['num'])=='8')
             check(q['layer']==1 and q['shape'][0]=='POLYGON','VIN fingers')
@@ -86,13 +107,17 @@ def audit(proj,captures):
     labels={(l['ref'],l['pin']):l for l in silk['labels'] if l['role']=='pin'}
     groups={l['ref'] for l in silk['labels'] if l['role']=='group'}
     check(groups=={r for r in parts if r.startswith('J')} and len(groups)==20 and
-          set(labels)=={k for k in pads if k[0] in groups} and len(labels)==92,'Connector silk')
+          set(labels)=={k for k in pads if k[0] in groups} and len(labels)==96,'Connector silk')
     for p in g['parts']:
         if p['ref'] not in groups:continue
         for pad in p['pads']:
             idx=int(pad['num']);l=labels[p['ref'],idx]
             delta=(l['x']-mm(pad['x']) if parts[p['ref']]['a']%180==0 else l['y']+mm(pad['y']))
             check(abs(delta)<.004 and l['text'].split()[0]==str(idx),'Pin alignment '+p['ref'])
+    for port in ports:
+        ref=port['ref']
+        check([labels[ref,i]['text'] for i in range(1,5)]==['1 GND','2 +6V','3 PWM','4 FB'],'Servo silk')
+        check(any(l['text']==' '.join((ref,port['leg'],port['axis'])) for l in silk['labels']),'Motor label '+ref)
     nets=Counter(v for v in pads.values() if v)
     rats=g['ratlines']
     check(not rats['hasMore'] and not rats['items'] and rats['total']==0,'Unrouted connections')
@@ -100,13 +125,13 @@ def audit(proj,captures):
     check(drc['state']=='passed' and drc['failedItems']==drc['totalCount']==0 and not drc['violations']
           and all(group['count']==0 for group in drc['groups']),'DRC')
     check(len(list((proj/'sch/Main').glob('*.esch2')))==9,'Schematic pages')
-    summary=dict(revision='0.8',board_sha256=sha(pcb),stage='Routed, bench verification pending',fabrication_ready=False,
+    summary=dict(revision='0.9',board_sha256=sha(pcb),stage='Routed, bench verification pending',fabrication_ready=False,
         outline_mm=[168,90],thickness_mm=1.6,copper_layers=copper,dxf_sha256=source_sha256,
         schematic_pages=9,placement_items=len(parts),nets=len(nets),pads=len(pads),NC=len(pads)-sum(nets.values()),
         connector_groups=len(groups),labeled_connector_pins=len(labels),tracks=counts['LINE'],vias=counts['VIA'],
         fills=counts['FILL'],pours=counts['POUR'],copper_um=[35,35,35,35],
         erc=0,drc={'No Connection':drc['totalCount'],'other':0},ratlines=rats['total'],
-        hidden_designators=silk['hidden_refs'],frame_contacts=mechanical['frame_contacts'])
+        servo_ports=ports,pack_input='J20 XT60PB-M',hidden_designators=silk['hidden_refs'],frame_contacts=mechanical['frame_contacts'])
     print(summary)
     return summary,n,g,labels
 def release(proj,captures):
@@ -114,7 +139,7 @@ def release(proj,captures):
     schrefs={c['props']['Designator']:c for c in n['components'].values()}
     bom=[];pins=[]
     for ref,p in sorted(parts.items(),key=lambda kv:(kv[0].rstrip('0123456789'),int(''.join(filter(str.isdigit,kv[0]))))):
-        fit='WIRE_PAD' if p['pkg']=='POWER2' else p.get('populate','FIT')
+        fit=p.get('populate','FIT')
         bom.append(dict(reference=ref,section=p['section'],mpn=p['mpn'],footprint=p['pkg'],value=p['value'],
                         populate=fit,x_mm=p['x'],y_mm=p['y'],rotation_ccw=p['a']))
         for num,v in sorted(schrefs[ref]['pinInfoMap'].items(),key=lambda item:int(item[0])):

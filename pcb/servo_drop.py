@@ -10,10 +10,11 @@ from math import pi
 from pathlib import Path
 
 import numpy as np
-from shapely import LineString, Point, Polygon, box, contains_xy, union_all
+from shapely import LineString, Point, Polygon, contains_xy, union_all
 
-from battery_drop import FOIL, LENGTH, PADS, PLATING, RHO, SHEET, potentials
+from battery_drop import FOIL, LENGTH, PLATING, RHO, SHEET, potentials
 import servo_routes
+from route_board import Board
 
 ROOT = Path(__file__).resolve().parent
 REPORT = ROOT / 'exports/pcb/servo-drop.json'
@@ -28,26 +29,18 @@ class Branches:
         self.pads = {}
         self.vias = defaultdict(list)
         self.copper = defaultdict(list)
-        for part in json.loads(PADS.read_bytes())['parts']:
-            ref = part['ref']
-            for p in part['pads']:
-                net = p['net']
-                if not (net.startswith('SERVO_6V_') or net.endswith(('_VREG', '_SW'))
-                        or ref in ('J21', 'J22', 'J23', 'J24')):
-                    continue
-                x, y = p['x'], p['y']
-                if ref in servo_routes.flips:
-                    x, y = 2*part['x']-x, 2*part['y']-y
-                x, y = x*.0254, -y*.0254
-                shape, w, h, radius = p['shape']
-                if shape != 'RECT' or radius or abs(p['rotation']/90 - round(p['rotation']/90)) > .001:
-                    raise ValueError(f'Review pad shape {ref}')
-                if round(p['rotation']/90) % 2:
-                    w, h = h, w
-                a, b = w*.0127, h*.0127
-                land = box(x-a, y-b, x+a, y+b)
-                self.pads[ref+'.'+p['num']] = net, land, (x, y)
-                self.copper[net, 1].append(land)
+        routed = Board()
+        for ref, net, layer, land in routed.copper:
+            if not (net.startswith('SERVO_6V_') or net.endswith(('_VREG', '_SW'))):
+                continue
+            _, x, y, _ = routed.pins[ref]
+            self.pads[ref] = net, land, (x, y)
+            self.copper[net, 1].append(land)
+            if layer == 3:
+                self.copper[net, 2].append(land)
+        pad_data = [(ref, net, pt, land.wkb_hex)
+                    for ref, (net, land, pt) in sorted(self.pads.items())]
+        self.pad_hash = sha256(json.dumps(pad_data).encode()).hexdigest()
         servo_routes.route(self)
         self.metal = {k: union_all(parts) for k, parts in self.copper.items()}
 
@@ -67,12 +60,13 @@ class Branches:
             self.copper[net, layer].append(point.buffer(diameter/2))
 
 
-def solve(board, a, b, pitch, include_bottom=False):
-    """1 A between two ideal contacts. Every grid edge is one copper square."""
-    net, start, _ = board.pads[a]
-    end_net, end, _ = board.pads[b]
-    if net != end_net:
-        raise ValueError(f'{a} and {b} are on different nets')
+def solve(board, a, outputs, pitch, include_bottom=False):
+    """1 A per output, all loaded simultaneously, with input at zero potential.
+
+    Reciprocal DC resistance permits solving from terminal to supply. All
+    endpoint potentials are positive voltage drops. Each edge is one square.
+    """
+    net = board.pads[a][0]
     sheets = [board.metal[net, 1]]
     if include_bottom:
         sheets.append(board.metal[net, 2])
@@ -81,11 +75,20 @@ def solve(board, a, b, pitch, include_bottom=False):
     y = np.arange(y0+.1*pitch, y1, pitch)[:, None]
     nodes = np.array([contains_xy(s, x, y) for s in sheets], dtype=int)
     nodes[nodes > 0] = np.arange(1, nodes.sum()+1)
-    for node, land in ((-1, start), (-2, end)):
+    outputs = [outputs] if isinstance(outputs, str) else outputs
+    contacts = [-2-i for i in range(len(outputs))]
+    for name, node in zip([a, *outputs], [-1, *contacts]):
+        end_net, land, _ = board.pads[name]
+        if net != end_net:
+            raise ValueError(f'{a} and {name} are on different nets')
         mask = contains_xy(land, x, y)
         if not mask.any() or not (nodes[0, mask] > 0).all():
-            raise ValueError(f'Invalid grid contact for {a} to {b}')
+            raise ValueError(f'Invalid grid contact for {name}')
         nodes[0, mask] = node
+        if name.startswith('J'):
+            # Current terminates on the bottom annulus. The pin and
+            # solder joint are treated as equipotential ideal contacts.
+            nodes[1, mask] = node
     links = []
     for i, (point, hole) in enumerate(board.vias[net]):
         if not include_bottom:
@@ -95,7 +98,7 @@ def solve(board, a, b, pitch, include_bottom=False):
         rim = contains_xy(point.buffer(hole/2+.05), x, y)
         if not rim.any() or not (nodes[:, rim] > 0).all():
             raise ValueError(f'Invalid via contact on {net}')
-        u, v = -3-2*i, -4-2*i
+        u, v = min(contacts)-1-2*i, min(contacts)-2-2*i
         nodes[0, rim], nodes[1, rim] = u, v
         barrel = RHO*LENGTH / (pi * hole*1e-3 * PLATING)
         links.append((u, v, SHEET/barrel))
@@ -107,9 +110,9 @@ def solve(board, a, b, pitch, include_bottom=False):
     grid = [edges(nodes[:, 1:], nodes[:, :-1]), edges(nodes[:, :, 1:], nodes[:, :, :-1])]
     if links:
         grid.append(np.array(links).T)
-    voltage = potentials(np.concatenate(grid, axis=1), -1, -2)
+    voltage = potentials(np.concatenate(grid, axis=1), contacts, -1)
     peak = max((abs(voltage[u]-voltage[v])*g/SHEET for u, v, g in links), default=0.)
-    return voltage[-1], peak*LOAD
+    return np.array([voltage[j] for j in contacts])*LOAD/len(outputs), peak*LOAD/len(outputs)
 
 
 def measure(board, i, leg):
@@ -147,54 +150,58 @@ def measure(board, i, leg):
     else:
         section('right_fuse_feed', reg, x+10.00, y+9.45, 0, 1)
     fx, fy = board.pad(f'F{i}', 2)
-    sign = -1 if i % 2 else 1
-    section('post_fuse_diagonal', post, fx+sign*2.30, fy-2.30, sign, 1)
+    section('fuse_launch', post, fx, fy-1.4, 1, 0)
+    xx = (lambda v: v) if i % 2 else (lambda v: 90-v)
     if i <= 2:
-        section('lead_straight', post, fx+sign*4.40, fy-7, 1, 0)
+        section('main_rail', post, xx(20.80), 76., 1, 0, layer=2)
+    else:
+        section('main_rail', post, xx(12.4), 134.55, 0, 1, layer=2)
+    for ref in servo_routes.HEADERS[i-1]:
+        section('tap_'+ref, post, xx(5.5), board.pad(ref, 2)[1], 0, 1, layer=2)
     return sections
 
 
 def estimate(board, i, leg, pitch):
     coil, fuse = f'L{i}', f'F{i}'
-    wire = f'J{20+i}.1'
-    pre, _ = solve(board, coil+'.2', fuse+'.1', pitch)
-    post, _ = solve(board, fuse+'.2', wire, pitch)
-    sw, _ = solve(board, f'U{25+i}.6', coil+'.1', pitch)
-    result = dict(grid_mm=pitch, top_only_drop_mV=round(1000*LOAD*(pre+post), 3))
+    ends = [r+'.2' for r in servo_routes.HEADERS[i-1]]
+    (pre,), bypass = solve(board, coil+'.2', fuse+'.1', pitch, include_bottom=leg=='RL')
+    post, peak = solve(board, fuse+'.2', ends, pitch, include_bottom=True)
+    (sw,), _ = solve(board, f'U{25+i}.6', coil+'.1', pitch)
+    result = dict(grid_mm=pitch, coil_to_fuse_mV=round(1000*pre, 3),
+                  fuse_to_servo_mV=dict(zip(ends, np.round(1000*post, 3))),
+                  positive_copper_mV=dict(zip(ends, np.round(1000*(pre+post), 3))),
+                  worst_positive_copper_mV=round(1000*(pre+post.max()), 3),
+                  positive_copper_mW=round(1000*LOAD*(pre+post.mean()), 3),
+                  peak_feed_via_A=round(peak, 4),
+                  separate_switch_copper_mV=round(1000*sw, 3))
     if leg == 'RL':
-        pre, peak = solve(board, coil+'.2', fuse+'.1', pitch, include_bottom=True)
-        result['peak_bypass_via_A'] = round(peak, 4)
-    result.update(coil_to_fuse_mV=round(1000*LOAD*pre, 3),
-                  fuse_to_wire_mV=round(1000*LOAD*post, 3),
-                  positive_copper_mOhm=round(1000*(pre+post), 5),
-                  positive_copper_mV=round(1000*LOAD*(pre+post), 3),
-                  positive_copper_mW=round(1000*LOAD**2*(pre+post), 3),
-                  separate_switch_copper_mV=round(1000*LOAD*sw, 3))
+        result['peak_bypass_via_A'] = round(bypass, 4)
     return result
 
 
 def main():
     board = Branches()
-    inputs = [PADS, ROOT/'servo_routes.py', ROOT/'battery_drop.py', Path(__file__).resolve()]
+    inputs = [ROOT/'servo_routes.py', ROOT/'battery_drop.py', Path(__file__).resolve()]
     report = dict(
-        reproduce='python -B pcb/servo_drop.py', dependencies=['Python >=3.9', 'NumPy', 'Shapely >=2'],
+        reproduce='python -B pcb/servo_drop.py', dependencies=['Python >=3.9', 'NumPy', 'Shapely >=2', 'ezdxf'],
+        pad_model_sha256=board.pad_hash,
         inputs_sha256={p.relative_to(ROOT).as_posix(): sha256(p.read_bytes()).hexdigest() for p in inputs},
         assumptions=dict(temperature_C=20, leg_A=LOAD, copper_ohm_m=RHO,
                          outer_copper_um=round(FOIL*1e6, 2), via_plating_um=round(PLATING*1e6, 2),
                          via_length_mm=LENGTH*1e3),
         scope=[
             '다리당 모터 3개가 각 1.4 A를 요구한다고 가정한다. 4개 출력은 독립 회로다.',
-            '양극 동박 전압 강하는 인덕터 2번에서 퓨즈 1번까지와 퓨즈 2번에서 전선 1번까지의 합이다.',
+            '양극 동박 전압 강하는 인덕터 2번에서 퓨즈 1번까지와 퓨즈 2번에서 해당 서보 단자 2번까지의 합이다.',
             '실온 동박을 정사각형 저항망으로 근사하고 시작·종료 패드를 각각 등전위로 본다. 두 격자 간격의 결과를 비교한다.',
-            '왼쪽 뒷다리(RL)는 하부 보강 동박과 양쪽 비아 6개씩을 포함한다. top_only_drop_mV는 홀을 제외한 상층 동박만의 비교값이다.',
+            '퓨즈마다 비아 8개를 거쳐 하면에서 서보 3개로 분배한다. 왼쪽 뒷다리(RL)는 퓨즈 전단의 하면 보강과 양쪽 비아 6개씩도 포함한다.',
             '스위치 6번에서 인덕터 1번까지는 같은 전류의 직류 근삿값으로 별도 표기한다. 출력 경로 합계에 포함하지 않는다.',
             '입력부, 접지 귀환, 부품 내부, 퓨즈, 접점과 외부 배선의 손실은 제외한다. 스위칭 리플, 발열, 과도 응답과 허용 전류는 실측한다.',
             '단면은 설계 원본에서 선택한 위치의 공칭 구리 폭이다. 전체 경로 최솟값이나 제작 후 실측값을 의미하지 않는다. 좌표는 좌상단 기준 mm다.'
         ], legs={})
     for i, leg in enumerate(LEGS, 1):
         sections = measure(board, i, leg)
-        fine, coarse = (estimate(board, i, leg, p) for p in (.05, .10))
-        key = 'positive_copper_mOhm'
+        fine, coarse = (estimate(board, i, leg, p) for p in (.10, .125))
+        key = 'worst_positive_copper_mV'
         coarse['difference_percent'] = round(abs(coarse[key]/fine[key]-1)*100, 3)
         report['legs'][leg] = dict(result=fine, mesh_check=coarse, sections=sections)
         print(leg, fine, flush=True)

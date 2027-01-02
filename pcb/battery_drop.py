@@ -15,16 +15,18 @@ import numpy as np
 from shapely import LineString, Point, Polygon, box, intersects_xy, union_all
 
 import battery_routes
+from pack_connector import LAND, board_pads
 
 
 ROOT = Path(__file__).resolve().parent
-PADS = ROOT / 'old/v0.7-unrouted/exports/pcb/geometry.json'
+PADS = ROOT / 'old/v0.8-routed/exports/pcb/geometry.json'
 REPORT = ROOT / 'exports/pcb/battery-drop.json'
 SHUNTS = ('R107', 'R108', 'R109', 'R110')
 SHUNT_OHM = .010
 RHO = 1.724e-8
 FOIL = 35e-6
-PLATING = 20e-6
+# Average through-hole plating from https://jlcpcb.com/capabilities/pcb-capabilities
+PLATING = 18e-6
 LENGTH = 1.6e-3
 SHEET = RHO / FOIL
 
@@ -38,12 +40,10 @@ class Battery:
         self.vias = []
         for c in json.loads(PADS.read_bytes())['parts']:
             ref = c['ref']
-            if ref not in (*SHUNTS, 'J20', 'Q20', 'U20', 'U23', 'D20', 'C100', 'C101'):
+            if ref not in (*SHUNTS, 'Q20', 'U20', 'U23', 'D20', 'C100', 'C101'):
                 continue
             for p in c['pads']:
                 x, y = p['x'], p['y']
-                if ref in battery_routes.flips:
-                    x, y = 2*c['x'] - x, 2*c['y'] - y
                 x, y = x*.0254, -y*.0254
                 kind, w, h, radius = p['shape']
                 if kind != 'RECT' or radius or p['rotation'] % 180:
@@ -55,6 +55,14 @@ class Battery:
                 self.pads[name] = p['net'], layers, land, (x, y)
                 for layer in layers:
                     self.copper[p['net'], layer].append(land)
+        # Other local pads retain v0.8 geometry, already rotated. The new
+        # through connector terminates both sides at an ideal contact.
+        for num, net, x, y, shape in board_pads():
+            disk = Point(x, y).buffer(LAND/2, 32)
+            land = disk.envelope if shape == 'RECT' else disk
+            self.pads['J20.'+num] = net, (0, 1), land, (x, y)
+            for layer in (0, 1):
+                self.copper[net, layer].append(land)
         battery_routes.route(self)
 
     def pad(self, ref, num):
@@ -212,11 +220,11 @@ def main():
         reproduce='python -B pcb/battery_drop.py',
         dependencies=['Python >=3.9', 'NumPy', 'Shapely >=2'],
         inputs_sha256={p.relative_to(ROOT).as_posix(): sha256(p.read_bytes()).hexdigest()
-                       for p in (PADS, ROOT/'battery_routes.py', ROOT/'battery_drop.py')},
-        assumptions=dict(copper_ohm_m=RHO, outer_copper_um=35, via_plating_um=20,
+                       for p in (PADS, ROOT/'pack_connector.py', ROOT/'battery_routes.py', ROOT/'battery_drop.py')},
+        assumptions=dict(copper_ohm_m=RHO, outer_copper_um=35, via_plating_um=18,
                          via_length_mm=1.6, each_shunt_mOhm=10, temperature_C=20),
         scope=[
-            'J20 양극부터 Q20 소스까지, Q20 드레인부터 션트를 거쳐 L3 주입 비아까지 계산한다.',
+            '오른쪽 뒤의 XT60PB-M 양극부터 Q20 소스까지, Q20 드레인부터 션트를 거쳐 L3 주입 비아까지 계산한다.',
             '두 외층의 동박을 정사각형 저항망으로 근사한다. 비아 홀 지름은 배선 원본을 따르고 L3까지의 길이도 기판 전체 두께로 잡는다.',
             '각 패드와 Q20의 소스끼리, 드레인끼리, L3는 각각 등전위로 본다. 제어 회로와 검출 입력의 소비 전류는 무시한다.',
             'Q20 내부, L3 분배, 접지 귀환, 접촉부와 배선 하네스의 손실은 제외한다. 동박 손실에는 션트 저항의 발열이 포함되지 않는다.',

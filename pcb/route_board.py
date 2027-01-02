@@ -1,18 +1,18 @@
 """MG125-J: power copper, signal escape and native EasyEDA Pro work copy.
-Run python -B route_board.py <workdir name>. Source v0.7 is immutable.
+Rebuild from the checked-in board or a new synchronized v0.9 placement.
 """
 import os, subprocess, math
 from collections import defaultdict
 import numpy as np
 from shapely.geometry import Point, Polygon, LineString, box
 from shapely import contains_xy, STRtree
-from integrate import ROOT, MM, read, write, stamp, uid, docid, collect, rec, update, tick, json, zipfile, sys
+from integrate import ROOT, MM, read, write, stamp, uid, docid, collect, rec, update, tick, json
 from board_dxf import board, keepouts, bottom_keepouts
 import logic_routes, battery_routes, servo_routes
 
-ORIG=ROOT/'old/v0.7-unrouted'
+ORIG=ROOT/'old/v0.8-routed'
 CELLS=[logic_routes, battery_routes, servo_routes]
-flips=sum((cell.flips for cell in CELLS),[])
+from layout import parts
 W,H=901,1681
 WIDTHS=[.18,.25,.4,.6]
 plane_id={'GND':1,'MAIN_3V3':2,'HEAD_3V3':4,'VBAT_PROTECTED':8}
@@ -38,15 +38,32 @@ class Board:
     def __init__(self):
         self.pins={};self.copper=[];self.lines=[];self.vias=[];self.fills=[]
         self.done=set()
-        for c in json.loads((ORIG/'exports/pcb/geometry.json').read_bytes())['parts']:
+        original=json.loads((ORIG/'exports/pcb/geometry.json').read_bytes())['parts']
+        for c in original:
             ref=c['ref']
+            if ref not in parts or parts[ref]['section'] in ('SERVO','FEEDBACK') or ref=='J20':continue
             for p in c['pads']:
                 x,y=p['x']*MM,-p['y']*MM
-                if ref in flips:x,y=2*c['x']*MM-x,-2*c['y']*MM-y
                 through=p['layer']==12
                 key=ref+'.'+p['num']
                 self.pins[key]=(p['net'],x,y,3 if through else 1)
                 self.copper.append((key,p['net'],3 if through else 1,pad_shape(p,x,y)))
+        for ref,c in parts.items():
+            if c['section'] not in ('SERVO','FEEDBACK') and ref!='J20':continue
+            for i,n in enumerate(c['nets']):
+                x,y=c['x'],c['y']
+                if ref=='J20':
+                    y+=3.6*(1-2*i)
+                    g=Point(x,y).buffer(3.125,32) if i else box(x-3.125,y-3.125,x+3.125,y+3.125)
+                elif c['section']=='SERVO':
+                    y+=(2.5*i-3.75)*(1 if c['a']==90 else -1)
+                    g=Point(x,y).buffer(.85,32) if i else box(x-.85,y-.85,x+.85,y+.85)
+                else:
+                    y+=.754*(1-2*i)*(1 if c['a']==90 else -1)
+                    g=box(x-.432,y-.404,x+.432,y+.404)
+                key=ref+'.'+str(i+1);l=3 if ref.startswith('J') else 1
+                self.pins[key]=(n,x,y,l)
+                self.copper.append((key,n,l,g))
         self.nets=sorted(set(v[0] for v in self.pins.values())-{''})
         self.ids={n:i+1 for i,n in enumerate(self.nets)}
     def pad(self,ref,num):
@@ -66,6 +83,23 @@ class Board:
         self.copper.append(('fill',n,l,g.buffer(.1*MM,16)))
     def fixed(self):
         for cell in CELLS:cell.route(self)
+        # Each potentiometer signal gets its own 56k:47k divider. Keep
+        # the divided node on L1 next to its U4 pin and bypass the GND pad.
+        for i in range(12):
+            a,b='R'+str(140+i),'R'+str(152+i)
+            x,y=self.pad(a,2);sx,sy=self.pad(b,1)
+            sign=1 if i<8 else -1
+            px,py=self.pad('U4',9-i if i<8 else 31-i)
+            net=f'FB_{i:02}'
+            ex=x+.93
+            self.line(net,1,.20,[(x,y),(ex-.28,y),(ex,y+sign*.28),
+                  (ex,sy-sign*.28),(ex-.28,sy),(x,sy)])
+            self.line(net,1,.20,[(x,sy),(x,sy+sign*.16),
+                   (px,sy+sign*(.16+abs(px-x))),(px,py)])
+            vg=round((y+self.pad(b,2)[1])/2,3)
+            self.line('GND',1,.28,[self.pad(b,2),(x,vg)])
+            self.via('GND',x,vg)
+            self.done.update([a+'.2',b+'.1',b+'.2','U4.'+str(9-i if i<8 else 31-i)])
         # The main 5 V run stays on the back and passes to the left of
         # both posts. Branch to U2 below the M3 fastener keepout.
         v='LOGIC_5V'
@@ -155,10 +189,11 @@ def tasks(b):
     nodes=defaultdict(list)
     tasks=[]
     omit={'U20','Q20','D20','J20','C100','C101','U25','L5','U23.3','U23.4'}
-    for p,lo,hi in [('U',26,29),('L',1,4),('J',21,24),('F',1,4),('C',120,151),
+    for p,lo,hi in [('U',26,29),('L',1,4),('F',1,4),('C',120,151),
                     ('R',120,131),('R',107,110),('C',109,113),('R',115,117)]:
         omit.update(p+str(i) for i in range(lo,hi+1))
     for key,(n,x,y,l) in b.pins.items():
+        if n.startswith('SERVO_6V_'):continue  # hard-routed after the fuses
         if not n or key in omit or key.split('.')[0] in omit or key in b.done:continue
         pt=(round(x*10),round(y*10),l)
         if n in plane_id:
@@ -256,16 +291,18 @@ def run(folder,reuse=False):
     print('vias',len(b.vias),'tracks',sum(len(pts)-1 for n,l,w,pts in b.lines),'fills',len(b.fills))
     return b
 
-def export(b,folder):
+def export(b,folder,source=ROOT):
     base=folder/'RobotDog_Main'
-    with zipfile.ZipFile(ORIG/'RobotDog_Main_EasyEDA_Pro.zip') as z:z.extractall(folder)
+    import shutil
+    shutil.copytree(source/'RobotDog_Main',base)
     f=base/'pcb/PCB1.epcb2'
     docs=read(f);d=docs[-1]
-    refs={v['parentId']:v['value'] for h,v in collect(d,'ATTR') if v.get('key')=='Designator'}
-    for h,v in collect(d,'STRING'):
-        if v['text']=='J  V0.7  4L':v['text']='J  V0.8  4L'
-    for h,v in collect(d,'COMPONENT'):
-        if refs[h['id']] in flips:v['angle']=(v['angle']+180)%360
+    copper=('LINE','VIA','POUR','POURED','FILL')
+    if source==ROOT:
+        # In the work copy only, replace the routed copper. Keep all silkscreen and holes.
+        d[:]=[(h,e) for h,e in d if h['type'] not in copper]
+    elif any(collect(d,k) for k in copper):
+        raise ValueError('Expected an unrouted synchronized placement')
     for h,v in collect(d,'RULE'):
         if any(name in h['id'] for name in ['"COPPER"','"PLANE"']):
             for key,q in v['ruleContext'].items():
@@ -307,8 +344,19 @@ def export(b,folder):
     proj.write_bytes(json.dumps(meta,ensure_ascii=False,indent=2).encode())
 
 if __name__=='__main__':
-    dest=ROOT/'automation'/sys.argv[1]
+    import argparse
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('target',help='new directory under pcb/automation')
+    parser.add_argument('placement',nargs='?',help='optional placement directory under pcb/automation')
+    parser.add_argument('--reroute',action='store_true',help='solve signal routes again')
+    args=parser.parse_args()
+    source=ROOT
+    if args.placement:
+        source=ROOT/'automation'/args.placement
+        if source.resolve().parent!=(ROOT/'automation').resolve():
+            raise ValueError('Invalid placement directory')
+    dest=ROOT/'automation'/args.target
     if dest.resolve().parent!=(ROOT/'automation').resolve() or dest.exists():
         raise ValueError('Use a new work folder under pcb/automation')
-    b=run(dest,'--reroute' not in sys.argv)
-    export(b,dest)
+    b=run(dest,not args.reroute)
+    export(b,dest,source)

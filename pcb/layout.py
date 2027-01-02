@@ -3,22 +3,22 @@ from integrate import ROOT,OLD,OUT,csv,json
 from board_dxf import extent,board,keepouts
 from shapely.geometry import Point
 from itertools import combinations
-import head_block,power_block
+import head_block,power_block,direct_schematic
 
 def table(name):
     with (OLD/'exports'/name).open(encoding='utf-8-sig') as f:return list(csv.DictReader(f))
 main={p['reference']:dict(ref=p['reference'],value=p['value'],pkg=p['footprint'],mpn=p['mpn'],
                           nets=[],section='CONTROL',populate=p['populate'],lcsc=p['lcsc'])
-      for p in table('main-bom.csv') if p['reference'] not in ('J9','J10')}
+      for p in table('main-bom.csv') if p['reference'] not in {f'J{i}' for i in range(1,11)}}
 for pin in table('main-pin-net.csv'):
     r=pin['reference']
     if r in main:
         n=int(pin['pin'])
         while len(main[r]['nets'])<n:main[r]['nets'].append('')
         main[r]['nets'][n-1]=pin['net']
-parts={**main,**{p['ref']:p.copy() for p in head_block.parts+power_block.parts}}
+parts={**main,**{p['ref']:p.copy() for p in head_block.parts+power_block.parts+direct_schematic.servos+direct_schematic.dividers}}
 sizes={'R0603':(2.82,1.46,.65),'C0603':(2.32,1.52,1.1),'C1210':(4.68,2.84,2.8),
-       'R2512':(7.9,3.65,1),'F2410':(7.1,3.25,3.2),'POWER2':(11.2,5.4,4.8),
+       'R2512':(7.9,3.65,1),'F2410':(7.1,3.25,3.2),'XT60PB-M':(15.8,8.6,19.3),
        'SOT23-5':(3.15,3.85,1.5),'SOT23-6':(3.15,3.85,1.6),'SOD123':(4.5,1.95,1.6),
        'SMA':(5.85,3,2.6),'RPA10':(3.6,3.6,1.2),'XAL7030':(8,8,3.2),
        'TDSON8':(5.4,6.85,1.4),'TSSOP24':(7.55,8,1.4)}
@@ -28,7 +28,7 @@ special={'U1':(10.2,10.2,1.65),'U2':(3.1,3.9,1.5),'U3':(8.3,9.9,1.35),
 def put(ref,x,y,a=0):
     p=parts[ref]
     if ref in special:w,h,z=special[ref]
-    elif ref.startswith('J') and p['pkg']!='POWER2':
+    elif ref.startswith('J') and p['pkg']!='XT60PB-M':
         p['pkg']=f"5267-0{len(p['nets'])}A"
         w,h,z=2.5*(len(p['nets'])-1)+4.9,4.9,10.2
     else:w,h,z=sizes[p['pkg']]
@@ -38,8 +38,15 @@ def put(ref,x,y,a=0):
 # point upwards. Leg signal connectors stay in verified side openings.
 for ref,x in [('J14',13),('J9',45),('J16',77)]:put(ref,x,4.2)
 for ref,x in [('J12',13),('J15',45),('J13',77)]:put(ref,x,16)
-for i,y in [(1,32),(5,53),(3,89),(7,117)]:
-    put(f'J{i}',4.5,y,90);put(f'J{i+1}',85.5,y,270)
+for ch,servo in enumerate(direct_schematic.servos):
+    leg,axis=divmod(ch,3)
+    row=((27.5,43,59) if leg<2 else (87.5,115,129.6))[axis]
+    put(servo['ref'],85.5 if leg%2 else 4.5,row,270 if leg%2 else 90)
+    # Keep divided nodes beside the analog switch. The two rows
+    # follow U4's channel order, including the reversed group 8..11.
+    x=59.67+ch*2 if ch<8 else 72.25-(ch-8)*2.1
+    put(f'R{140+ch}',x,38.85 if ch<8 else 64.25,270 if ch<8 else 90)
+    put(f'R{152+ch}',x,42.25 if ch<8 else 60.85,90 if ch<8 else 270)
 put('J11',65,32,270)
 put('U10',45,30.3)
 put('C30',50.9,26.25,180)
@@ -85,10 +92,10 @@ for i in range(4):
     for j,(dx,dy) in enumerate([(-4.45,.3),(-4.45,-1.6),(-1,-3.65)]):
         put(f'R{120+i*3+j}',x+dx,y+dy)
     put(f'F{i+1}',15 if not i%2 else 75,y+7,90)
-    put(f'J{21+i}',7.6 if not i%2 else 82.4,103.25 if i<2 else 132.25,180 if not i%2 else 0)
+
 
 for ref,q in {
- 'J20':(45,164.6),'U20':(51,155.2),'Q20':(42,154.45),'D20':(35.5,150.3),
+ 'J20':(83.5,145.5,90),'U20':(51,155.2),'Q20':(42,154.45),'D20':(35.5,150.3),
  'C100':(47.5,156.5),'C101':(47.5,154),
  'U21':(65,156),'D21':(72.65,153.9),'C102':(68.6,154.75,180),'C103':(61.4,157.25),
  'R100':(68.6,152.7),'R101':(61.3,153.4),'R102':(61.3,155.3),'R103':(57.85,155.3),

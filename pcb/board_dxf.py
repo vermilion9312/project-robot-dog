@@ -194,6 +194,13 @@ def check_parts(raw, bodies, parts):
         if molex:
             # Reserve space for the mated harness above the connector.
             boxes[ref + '_plug'] = (x0-1, y0-1, 0, x1+1, y1+1, max(z, 35.))
+        if p['pkg']=='XT60PB-M':
+            import pack_connector
+            check(ref=='J20' and (p['x'],p['y'],p['a'])==(pack_connector.X,pack_connector.Y,pack_connector.ANGLE),'Pack pose')
+            boxes.update(pack_connector.envelopes())
+            x0,y0,_,x1,y1,_=boxes['J20_tail']
+            if any(box(x0,y0,x1,y1).distance(Point(u,v))<r for u,v,r in bottom_keepouts):
+                errors.append([ref,'underside keepout'])
         if molex or p['pkg'] == 'POWER2':
             # Underside solder tails. POWER2 has 2.6 mm holes, 6 mm pitch.
             dx, dy = ((len(p['nets']) - 1) * 1.25 + 1.35, 1.3) if molex else (5.45, 2.55)
@@ -204,10 +211,24 @@ def check_parts(raw, bodies, parts):
             if any(tail.distance(Point(u, v)) < r for u, v, r in bottom_keepouts):
                 errors.append([ref, 'underside keepout'])
             boxes[ref + '_tail'] = (x-dx, y-dy, -thickness-3, x+dx, y+dy, -thickness)
+    contacts=check_boxes(raw,bodies,boxes)
+    stowed=[]
+    if 'J20_plug' in boxes:
+        # BAT_XT60 is the same cable connector shown loose in the CAD.
+        # Record its parked position explicitly, then check the mated pose.
+        stowed=[c for c in contacts if c[1]=='BAT_XT60']
+        contacts=[c for c in contacts if c not in stowed]
+        plugs={r:box(v[0],v[1],v[3],v[4]) for r,v in boxes.items() if r.endswith('_plug')}
+        from itertools import combinations
+        pairs=[(a,b,round(u.distance(v),3)) for (a,u),(b,v) in combinations(plugs.items(),2)]
+        for a,b,gap in pairs:
+            if gap<=0:errors.append([a,b,'plug clearance'])
+    else:pairs=[]
     return dict(parts=len(parts), envelope_errors=errors, rear_over_6_5_mm=rear_tall,
+                stowed_plug_intersections=stowed, closest_plugs_mm=min(pairs,key=lambda t:t[2],default=None),
                 mating_checks=sum(k.endswith('_plug') for k in boxes),
                 solder_tail_checks=sum(k.endswith('_tail') for k in boxes),
-                frame_contacts=check_boxes(raw, bodies, boxes))
+                frame_contacts=contacts)
 
 
 if __name__ == '__main__':

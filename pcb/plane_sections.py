@@ -58,7 +58,7 @@ def measure(path):
         metal=area.difference(holes)
         item=report['planes'][name]={'layer':v['layerId'],'area_mm2':round(metal.area,2)}
         if name not in ('VBAT_PROTECTED','GND'):continue
-        lo,hi=(133.2,148.9) if name=='VBAT_PROTECTED' else (145.6,159.8)
+        lo,hi=(133.2,148.9) if name=='VBAT_PROTECTED' else (108.0,145.6)
         rows=[]
         for step in range(round(lo*20),round(hi*20)+1):
             y=step/20
